@@ -1,14 +1,13 @@
-import React, { useEffect, useRef } from 'react';
-import { X } from 'lucide-react';
+import React from 'react';
 import type { StudentProgress, SubjectId } from '../types';
-import { buildReport } from '../utils/classroom';
+import { buildReport, formatDay } from '../utils/classroom';
+import type { UnitReport } from '../utils/classroom';
 
 interface ReportCardProps {
   studentName: string;
   progress: StudentProgress;
   /** Öğretmen yalnızca grubunun derslerini, öğrenci tüm derslerini görür. */
   subjects: SubjectId[];
-  onClose: () => void;
 }
 
 function remark(pct: number): string {
@@ -17,91 +16,102 @@ function remark(pct: number): string {
   return 'Tekrarla güçlenecek';
 }
 
-export const ReportCard: React.FC<ReportCardProps> = ({ studentName, progress, subjects, onClose }) => {
-  const dialogRef = useRef<HTMLDialogElement>(null);
+const groupTitleStyle: React.CSSProperties = { marginTop: 12, fontSize: 13.5, fontWeight: 800 };
+const secondaryStyle: React.CSSProperties = { color: 'var(--ink-secondary)' };
 
-  useEffect(() => {
-    const dialog = dialogRef.current;
-    if (dialog && !dialog.open) dialog.showModal();
-  }, []);
+const StudiedUnit: React.FC<{ unit: UnitReport }> = ({ unit }) => (
+  <li style={{ padding: '7px 0' }}>
+    <div style={{ display: 'flex', justifyContent: 'space-between', gap: 12 }}>
+      <span style={{ fontWeight: 700 }}>{unit.title}</span>
+      <span
+        style={{
+          whiteSpace: 'nowrap',
+          fontWeight: 700,
+          color: unit.needsReview ? '#996314' : unit.status === 'bitti' ? '#2C7250' : 'var(--ink-secondary)',
+        }}
+      >
+        {unit.needsReview ? 'Tekrar edilmeli' : unit.status === 'bitti' ? 'Bitti' : 'Yarım kaldı'}
+      </span>
+    </div>
+    <div style={secondaryStyle}>
+      {unit.pct === null
+        ? 'Soru kaydı yok'
+        : `%${unit.pct} başarı · ${unit.correct} doğru, ${unit.wrong} yanlış cevap`}
+      {unit.needsReview && unit.status === 'yarim' && ' · Yarım kaldı'}
+      {unit.lastStudied && ` · Son çalışma ${formatDay(unit.lastStudied)}`}
+    </div>
+    {unit.hardQuestions.length > 0 && (
+      <details style={{ marginTop: 3 }}>
+        <summary style={{ cursor: 'pointer', fontWeight: 700, color: 'var(--brand-teal-dark)' }}>
+          Zorlanılan sorular ({unit.hardQuestions.length})
+        </summary>
+        <ul style={{ margin: '4px 0 0', paddingLeft: 18 }}>
+          {unit.hardQuestions.map((prompt) => (
+            <li key={prompt}>{prompt}</li>
+          ))}
+        </ul>
+      </details>
+    )}
+  </li>
+);
+
+export const ReportCard: React.FC<ReportCardProps> = ({ studentName, progress, subjects }) => {
+  const report = buildReport(progress, subjects);
+  const allUnits = report.flatMap((r) => r.units);
+  const totals = [
+    { label: 'Biten konu', value: allUnits.filter((u) => u.status === 'bitti').length },
+    { label: 'Yarım kalan', value: allUnits.filter((u) => u.status === 'yarim').length },
+    { label: 'Tekrar edilmeli', value: allUnits.filter((u) => u.needsReview).length },
+    { label: 'Eksik konu', value: allUnits.filter((u) => u.status === 'baslamadi').length },
+  ];
 
   return (
-    <dialog
-      ref={dialogRef}
-      className="surface-card report-dialog animate-pop-in"
-      aria-labelledby="report-title"
-      onClose={onClose}
-      onClick={(e) => {
-        if (e.target === e.currentTarget) onClose();
-      }}
-    >
-      <div style={{ padding: '24px 26px' }}>
-        <div
-          style={{
-            display: 'flex',
-            alignItems: 'flex-start',
-            justifyContent: 'space-between',
-            gap: 12,
-            marginBottom: 14,
-          }}
-        >
-          <div style={{ minWidth: 0, overflowWrap: 'anywhere' }}>
-            <h2 id="report-title" style={{ margin: 0, fontSize: 22 }}>
-              {studentName ? `${studentName} · Karne` : 'Karnem'}
-            </h2>
-            <div style={{ fontSize: 13, color: 'var(--ink-secondary)' }}>
-              Bugüne kadar çözülen tüm sorulara göre
-            </div>
-          </div>
-          <button
-            type="button"
-            onClick={onClose}
-            aria-label="Karneyi kapat"
-            style={{
-              width: 34,
-              height: 34,
-              flexShrink: 0,
-              borderRadius: 999,
-              border: '1px solid var(--border-hairline)',
-              background: 'var(--bg-ground)',
-              display: 'inline-flex',
-              alignItems: 'center',
-              justifyContent: 'center',
-              color: 'var(--ink-secondary)',
-            }}
-          >
-            <X size={16} />
-          </button>
+    <div style={{ display: 'flex', flexDirection: 'column', gap: 18, minWidth: 0 }}>
+      <section className="surface-card" style={{ padding: '20px 24px' }}>
+        <h1 style={{ margin: 0, fontSize: 24, overflowWrap: 'anywhere' }}>
+          {studentName ? `${studentName} · Karne` : 'Karnem'}
+        </h1>
+        <div style={{ ...secondaryStyle, fontSize: 13.5, marginBottom: 14 }}>
+          Bugüne kadar çözülen tüm sorulara göre
         </div>
-
-        {buildReport(progress, subjects).map((r) => (
-          <section
-            key={r.subject.id}
-            className="tabular-nums"
-            style={{ padding: '13px 0', borderTop: '1px solid var(--border-hairline)', fontSize: 13.5 }}
-          >
-            <div style={{ display: 'flex', justifyContent: 'space-between', gap: 12 }}>
-              <h3 style={{ margin: 0, fontSize: 16, color: r.subject.accent }}>{r.subject.name}</h3>
-              {r.pct !== null && (
-                <strong style={{ whiteSpace: 'nowrap' }}>
-                  %{r.pct} · {remark(r.pct)}
-                </strong>
-              )}
+        <dl className="report-totals tabular-nums">
+          {totals.map((t) => (
+            <div key={t.label}>
+              <dt>{t.label}</dt>
+              <dd className="font-display">{t.value}</dd>
             </div>
+          ))}
+        </dl>
+      </section>
 
-            {r.pct === null && r.doneUnits === 0 ? (
-              <div style={{ color: 'var(--ink-secondary)' }}>Henüz başlamadı</div>
-            ) : (
-              <>
-                <div style={{ color: 'var(--ink-secondary)' }}>
-                  {r.doneUnits}/{r.totalUnits} ünite bitti
-                  {r.pct !== null && ` · ${r.correct} doğru, ${r.wrong} yanlış cevap`}
-                </div>
-                {r.pct !== null && (
+      <div className="report-grid">
+        {report.map((r) => {
+          const studied = r.units.filter((u) => u.status !== 'baslamadi');
+          const missing = r.units.filter((u) => u.status === 'baslamadi');
+          return (
+            <section
+              key={r.subject.id}
+              className="surface-card tabular-nums"
+              style={{ padding: '18px 20px', minWidth: 0, fontSize: 13.5 }}
+            >
+              <div style={{ display: 'flex', justifyContent: 'space-between', gap: 12 }}>
+                <h2 style={{ margin: 0, fontSize: 18, color: r.subject.accent }}>{r.subject.name}</h2>
+                <strong style={{ whiteSpace: 'nowrap' }}>
+                  {r.pct !== null
+                    ? `%${r.pct} · ${remark(r.pct)}`
+                    : studied.length === 0 && 'Henüz başlamadı'}
+                </strong>
+              </div>
+
+              {r.pct !== null && (
+                <>
+                  <div style={secondaryStyle}>
+                    {r.correct} doğru, {r.wrong} yanlış cevap
+                  </div>
                   <div
                     style={{
                       height: 8,
-                      margin: '8px 0',
+                      marginTop: 8,
                       borderRadius: 999,
                       background: 'var(--bg-subtle)',
                       overflow: 'hidden',
@@ -116,22 +126,34 @@ export const ReportCard: React.FC<ReportCardProps> = ({ studentName, progress, s
                       }}
                     />
                   </div>
-                )}
-                {r.strong.length > 0 && (
-                  <div>
-                    <strong>Güçlü olduğu konular:</strong> {r.strong.join(', ')}
-                  </div>
-                )}
-                {r.review.length > 0 && (
-                  <div>
-                    <strong>Tekrar edilecek konular:</strong> {r.review.join(', ')}
-                  </div>
-                )}
-              </>
-            )}
-          </section>
-        ))}
+                </>
+              )}
+
+              {studied.length > 0 && (
+                <>
+                  <div style={groupTitleStyle}>Çalışılan konular ({studied.length})</div>
+                  <ul style={{ listStyle: 'none', margin: 0, padding: 0 }}>
+                    {studied.map((u) => (
+                      <StudiedUnit key={u.id} unit={u} />
+                    ))}
+                  </ul>
+                </>
+              )}
+
+              {missing.length > 0 && (
+                <>
+                  <div style={groupTitleStyle}>Eksik konular ({missing.length})</div>
+                  <ul style={{ ...secondaryStyle, margin: '4px 0 0', paddingLeft: 18 }}>
+                    {missing.map((u) => (
+                      <li key={u.id}>{u.title}</li>
+                    ))}
+                  </ul>
+                </>
+              )}
+            </section>
+          );
+        })}
       </div>
-    </dialog>
+    </div>
   );
 };

@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import {
+  ClipboardCheck,
   Coins,
   Flame,
   FlaskConical,
@@ -36,6 +37,7 @@ import { LessonModal } from './components/LessonModal';
 import { FenLabView } from './components/FenLabView';
 import { WardrobeView } from './components/WardrobeView';
 import { AxolotlAvatar } from './components/AxolotlAvatar';
+import { ReportCard } from './components/ReportCard';
 import { TeacherPanel } from './components/TeacherPanel';
 import { soundEngine } from './utils/sound';
 import {
@@ -115,7 +117,7 @@ function loadState(): PlayerState {
 
 export function App() {
   const [state, setState] = useState<PlayerState>(loadState);
-  const [navTab, setNavTab] = useState<'anasayfa' | 'patika' | 'lab' | 'hazine'>('anasayfa');
+  const [navTab, setNavTab] = useState<'anasayfa' | 'patika' | 'lab' | 'hazine' | 'karne'>('anasayfa');
   const [activeSubjectId, setActiveSubjectId] = useState<SubjectId>('matematik');
   const [activeUnitModal, setActiveUnitModal] = useState<CurriculumUnit | null>(null);
   const [growthCelebration, setGrowthCelebration] = useState<GrowthStage | null>(null);
@@ -406,6 +408,7 @@ export function App() {
               { id: 'patika', label: 'Su Patikası', icon: Waves },
               { id: 'lab', label: 'Fen Laboratuvarı', icon: FlaskConical },
               { id: 'hazine', label: 'Hazine Köşesi', icon: Heart },
+              { id: 'karne', label: 'Karnem', icon: ClipboardCheck },
             ].map((item) => {
               const Icon = item.icon;
               const active = navTab === item.id;
@@ -624,6 +627,14 @@ export function App() {
             onUnlockWardrobe={handleUnlockWardrobe}
             onEquipAccessory={(id) => setState((p) => ({ ...p, equippedAccessory: id }))}
             onEquipAquarium={(id) => setState((p) => ({ ...p, equippedAquarium: id }))}
+          />
+        )}
+
+        {navTab === 'karne' && (
+          <ReportCard
+            studentName={state.studentName}
+            progress={state}
+            subjects={SUBJECTS.map((s) => s.id)}
           />
         )}
       </main>

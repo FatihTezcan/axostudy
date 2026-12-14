@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Archive, ArchiveRestore, CheckCircle2, Copy, Plus, Send } from 'lucide-react';
+import { Archive, ArchiveRestore, ArrowLeft, CheckCircle2, Copy, Plus, Send } from 'lucide-react';
 import { CURRICULUM_UNITS, SUBJECTS } from '../data/curriculum';
 import type { GroupMember, GroupMessage, PlayerState, StudentGroup } from '../types';
 import {
@@ -121,6 +121,27 @@ export const GroupDetail: React.FC<GroupDetailProps> = ({ group, student, onChan
     setMessageText('');
   };
 
+  if (reportRow?.progress) {
+    return (
+      <div style={{ display: 'flex', flexDirection: 'column', gap: 14, minWidth: 0 }}>
+        <button
+          type="button"
+          className="btn-soft"
+          style={{ alignSelf: 'flex-start' }}
+          onClick={() => setReportMemberId(null)}
+        >
+          <ArrowLeft size={15} />
+          {group.name} grubuna dön
+        </button>
+        <ReportCard
+          studentName={reportRow.member.name}
+          progress={reportRow.progress}
+          subjects={group.subjects}
+        />
+      </div>
+    );
+  }
+
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 18, minWidth: 0 }}>
       {/* Grup bilgisi ve katılım kodu */}
@@ -228,7 +249,10 @@ export const GroupDetail: React.FC<GroupDetailProps> = ({ group, student, onChan
                           type="button"
                           style={{ ...linkButtonStyle, color: 'var(--brand-teal-dark)' }}
                           aria-label={`${member.name} karnesi`}
-                          onClick={() => setReportMemberId(member.id)}
+                          onClick={() => {
+                            setReportMemberId(member.id);
+                            window.scrollTo(0, 0);
+                          }}
                         >
                           Karne
                         </button>
@@ -573,15 +597,6 @@ export const GroupDetail: React.FC<GroupDetailProps> = ({ group, student, onChan
           )}
         </section>
       </div>
-
-      {reportRow?.progress && (
-        <ReportCard
-          studentName={reportRow.member.name}
-          progress={reportRow.progress}
-          subjects={group.subjects}
-          onClose={() => setReportMemberId(null)}
-        />
-      )}
     </div>
   );
 };

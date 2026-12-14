@@ -1,8 +1,7 @@
-import React, { useState } from 'react';
+import React from 'react';
 import {
   ArrowRight,
   Award,
-  ClipboardCheck,
   FlaskConical,
   Heart,
   Sparkles,
@@ -18,7 +17,6 @@ import {
 import type { CurriculumUnit, GroupAssignment, PlayerState, StudentGroup, SubjectId } from '../types';
 import { AxolotlAvatar } from './AxolotlAvatar';
 import { DailySpotlight } from './DailySpotlight';
-import { ReportCard } from './ReportCard';
 import { StudentGroupsCard } from './StudentGroupsCard';
 
 interface HomeViewProps {
@@ -57,7 +55,6 @@ export const HomeView: React.FC<HomeViewProps> = ({
   onOpenUnit,
   onClaimAssignment,
 }) => {
-  const [reportOpen, setReportOpen] = useState(false);
   const stage = getGrowthStage(state.growthXp);
   const speciesInfo = SPECIES_MAP[state.species];
   const stageInfo = STAGE_LABELS[stage];
@@ -252,15 +249,9 @@ export const HomeView: React.FC<HomeViewProps> = ({
               Bir ders seç, aksolotlunla su patikasına dal!
             </div>
           </div>
-          <div style={{ display: 'flex', alignItems: 'center', flexWrap: 'wrap', gap: 12 }}>
-            <span style={{ fontSize: 12, color: 'var(--ink-muted)', fontWeight: 700 }}>
-              2026–2027 MEB Konu Sırası
-            </span>
-            <button type="button" className="btn-soft" onClick={() => setReportOpen(true)}>
-              <ClipboardCheck size={15} />
-              Karnem
-            </button>
-          </div>
+          <span style={{ fontSize: 12, color: 'var(--ink-muted)', fontWeight: 700 }}>
+            2026–2027 MEB Konu Sırası
+          </span>
         </div>
 
         <div
@@ -464,15 +455,6 @@ export const HomeView: React.FC<HomeViewProps> = ({
           <ArrowRight size={17} color="#C25368" style={{ flexShrink: 0 }} />
         </button>
       </section>
-
-      {reportOpen && (
-        <ReportCard
-          studentName={state.studentName}
-          progress={state}
-          subjects={SUBJECTS.map((s) => s.id)}
-          onClose={() => setReportOpen(false)}
-        />
-      )}
     </div>
   );
 };

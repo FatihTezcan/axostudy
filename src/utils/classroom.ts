@@ -133,42 +133,66 @@ export function successBy(answers: AnswerRecord[], key: 'unitId' | 'questionId')
     .sort((a, b) => a.pct - b.pct || b.wrong - a.wrong);
 }
 
-export interface SubjectReport {
-  subject: SubjectMeta;
-  doneUnits: number;
-  totalUnits: number;
+/** Bu yüzdenin altında kalan konu karnede "tekrar edilmeli" sayılır. */
+const REVIEW_BELOW_PCT = 75;
+
+export interface UnitReport {
+  id: string;
+  title: string;
+  status: 'bitti' | 'yarim' | 'baslamadi';
   correct: number;
   wrong: number;
-  /** Hiç cevap yoksa null. */
+  /** Cevap kaydı yoksa null. */
   pct: number | null;
-  strong: string[];
-  review: string[];
+  needsReview: boolean;
+  /** YYYY-MM-DD */
+  lastStudied: string | null;
+  hardQuestions: string[];
+}
+
+export interface SubjectReport {
+  subject: SubjectMeta;
+  correct: number;
+  wrong: number;
+  pct: number | null;
+  units: UnitReport[];
+}
+
+function successPct(correct: number, wrong: number): number | null {
+  return correct + wrong === 0 ? null : Math.round((correct / (correct + wrong)) * 100);
+}
+
+function buildUnitReport(unit: CurriculumUnit, progress: StudentProgress): UnitReport {
+  const answers = progress.answerLog.filter((a) => a.unitId === unit.id);
+  const solved = new Set(answers.filter((a) => a.correct).map((a) => a.questionId));
+  const missed = new Set(answers.filter((a) => !a.correct).map((a) => a.questionId));
+  const correct = answers.filter((a) => a.correct).length;
+  const wrong = answers.length - correct;
+  const pct = successPct(correct, wrong);
+  // Yeni yumurta completedUnits'i sıfırlar; tüm soruları çözülmüş konu yine de bitmiştir
+  const done =
+    progress.completedUnits.includes(unit.id) || unit.questions.every((q) => solved.has(q.id));
+  const last = answers.at(-1);
+  return {
+    id: unit.id,
+    title: unit.shortTitle,
+    status: done ? 'bitti' : answers.length > 0 ? 'yarim' : 'baslamadi',
+    correct,
+    wrong,
+    pct,
+    needsReview: pct !== null && pct < REVIEW_BELOW_PCT,
+    lastStudied: last ? localDay(new Date(last.at)) : null,
+    hardQuestions: unit.questions.filter((q) => missed.has(q.id)).map((q) => q.prompt),
+  };
 }
 
 /** Karne: öğrenci ve öğretmen ekranı aynı hesabı kullanır. */
 export function buildReport(progress: StudentProgress, subjects: SubjectId[]): SubjectReport[] {
   return SUBJECTS.filter((s) => subjects.includes(s.id)).map((subject) => {
-    const units = CURRICULUM_UNITS[subject.id];
-    const answers = answersInSubjects(progress, [subject.id]);
-    const correct = answers.filter((a) => a.correct).length;
-    const rates = new Map(successBy(answers, 'unitId').map((r) => [r.id, r.pct]));
-    const titles = (match: (pct: number) => boolean) =>
-      units
-        .filter((u) => {
-          const pct = rates.get(u.id);
-          return pct !== undefined && match(pct);
-        })
-        .map((u) => u.shortTitle);
-    return {
-      subject,
-      doneUnits: units.filter((u) => progress.completedUnits.includes(u.id)).length,
-      totalUnits: units.length,
-      correct,
-      wrong: answers.length - correct,
-      pct: answers.length === 0 ? null : Math.round((correct / answers.length) * 100),
-      strong: titles((pct) => pct >= 75),
-      review: titles((pct) => pct < 75),
-    };
+    const units = CURRICULUM_UNITS[subject.id].map((u) => buildUnitReport(u, progress));
+    const correct = units.reduce((sum, u) => sum + u.correct, 0);
+    const wrong = units.reduce((sum, u) => sum + u.wrong, 0);
+    return { subject, correct, wrong, pct: successPct(correct, wrong), units };
   });
 }
 
