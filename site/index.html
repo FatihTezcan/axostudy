@@ -105,6 +105,12 @@ h1,h2,h3,p{margin:0}
 .bar{height:14px;border-radius:999px;background:#0F6274;overflow:hidden}
 .bar i{display:block;height:100%;border-radius:999px;transform-origin:left;transition:transform 280ms var(--ease-in-out)}
 .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+/* Evreler: geçilen ve şimdiki evre renkli, sıradakiler gölge (merak uyandırsın) */
+.evreler{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:4px}
+.ev{display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 4px 8px;border-radius:14px;background:rgba(255,255,255,.07);font-size:.8125rem;font-weight:800;color:var(--mint);text-align:center}
+.ev svg{display:block;width:100%;max-width:96px;height:auto}
+.ev.on{background:rgba(255,200,61,.18);color:#fff;box-shadow:inset 0 0 0 2px var(--sun)}
+.ev.kilit svg{filter:brightness(0) opacity(.28)}
 .tank{position:relative;flex:1.3 1 420px;max-width:620px;margin-left:auto}
 .say{position:absolute;z-index:3;left:0;top:-6px;max-width:290px;padding:12px 16px;background:#fff;color:var(--ink);border-radius:20px 20px 20px 6px;font-family:'Fredoka',sans-serif;font-size:1.125rem;font-weight:500;line-height:1.25;box-shadow:0 6px 0 rgba(4,40,50,.2);transform-origin:12% 100%}
 .say.in{animation:pop 220ms var(--ease-out)}
@@ -353,7 +359,7 @@ h1,h2,h3,p{margin:0}
 <main id="app"></main>
 <div id="layer"></div>
 
-<script src="axi.js?v=3"></script>
+<script src="axi.js?v=4"></script>
 <script src="veri.js?v=2"></script>
 <script src="dunyalar.js?v=2"></script>
 <script>
@@ -447,10 +453,11 @@ function axi(o) {
   const glow = oz.includes('glow') || S.desen === 'parlayan';
   return `<div class="axw">${glow ? '<span class="halo"></span>' : ''}${axiSVG(S.desen || 'pembe', {
     wings: oz.includes('wings'), stars: oz.includes('stars'),
-    eating: o.eating, pop: o.pop, acc: aksesuar(S.takili)
+    eating: o.eating, pop: o.pop, acc: aksesuar(S.takili), evre: o.evre == null ? evre() : o.evre
   })}</div>`;
 }
-function axiMini(key) { return axiSVG(key, {}); }
+// Yumurtadan yeni çıkan her Axi bebektir
+function axiMini(key) { return axiSVG(key, { evre: 0 }); }
 
 function yumurta(durum) {
   const n = Math.min(10, S.kazanilan);
@@ -514,6 +521,7 @@ function anaEkran() {
       <div class="bar"><i style="background:#FFC83D;transform:scaleX(${tok / 100})"></i></div>
       <div class="meter" style="margin-top:4px"><span>Büyüme</span><span>${evre() < 2 ? (evre() === 0 ? 3 - S.besleme : 6 - S.besleme) + ' besleme sonra ' + EVRE[evre() + 1].toLowerCase() : 'Tam boy!'}</span></div>
       <div class="bar"><i style="background:#FF8FB1;transform:scaleX(${Math.min(1, S.besleme / 6)})"></i></div>
+      <div class="evreler" aria-label="Evreler">${EVRE.map((ad, i) => `<div class="ev ${i === evre() ? 'on' : i > evre() ? 'kilit' : ''}">${axiSVG(S.desen, { evre: i })}<span>${i > evre() ? (i === 1 ? 3 : 6) + '. beslemede' : ad}</span></div>`).join('')}</div>
       <div class="acts"><button class="btn pink" data-act="besle" ${S.token < 10 || ui.yeme ? 'disabled' : ''} aria-describedby="besle-neden">Besle · 10 ${COIN}</button><button class="btn ghost" data-git="lab">Laboratuvar</button></div>
       ${S.token < 10 ? '<p class="why" id="besle-neden">Beslemek için 10 axotoken lazım. Birkaç soru çözmeye ne dersin?</p>' : ''}
     </div>` : `
@@ -826,7 +834,10 @@ document.addEventListener('click', (e) => {
       setTimeout(() => {
         ui.yeme = false; ui.yiyor = false; S.tokluk = Math.min(100, S.tokluk + 25); S.besleme++; kaydet();
         ui.say = evre() > once ? 'Büyüdüm! Artık ' + EVRE[evre()].toLowerCase() + ' bir aksolotlum!' : 'Teşekkürler! Çok lezzetliydi.';
-        if (evre() > once) toast('Axi büyüdü: ' + EVRE[evre()] + '!');
+        if (evre() > once) modal(`<h2>Axi büyüdü!</h2><div class="mini">${axi()}</div>
+          <p style="font-size:1.125rem;font-weight:800">Artık <span style="color:#E0457B">${EVRE[evre()].toLowerCase()}</span> bir aksolotl.</p>
+          <p class="muted" style="margin:4px 0 16px">${evre() === 1 ? 'Solungaçları çoğaldı, kuyruğu uzayıp kıvrıldı!' : 'Solungaç tacı gürleşti, kuyruğuna yüzgeç çıktı!'}</p>
+          <button class="btn pink" data-act="kapat">Harika!</button>`);
         ciz();
       }, 1500);
       break;

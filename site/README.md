@@ -41,6 +41,14 @@ Platformun parası. Altın bir para, ortasında Axi'nin yüzü: [axotoken.svg](a
 - **Günün görevleri ve seri:** 3 günlük görev (+15, +10, +20 axotoken). Her gün çalışınca seri bir artar; bir gün atlanırsa yeniden başlar.
 - **Dönen günün kartları:** Ön yüzde kelime/deyim ve tahmin, arka yüzde anlamı ve örnek cümle.
 
+## Axi'nin evreleri
+Axi beslendikçe büyür ve her evrede görünüşü değişir (taç, gözlük, fular her evrede yerinde kalır):
+- **Bebek** (yumurtadan çıkınca): iri parlak açık gözler, iki küçük solungaç filizi, kısa kuyruk
+- **Genç** (3. beslemede): gülen gözler, üç solungaç, kıvrık kuyruk
+- **Yetişkin** (6. beslemede): dört solungaçlı gür taç, uzun kuyruk ve yüzgeç
+
+Axi kartında üç evre yan yana durur; sıradakiler gölge olarak görünür. Büyüyünce kutlama penceresi açılır.
+
 ## Çizim tarzı
 Axi, axotoken ve logo örnek görsele göre çizildi: tombul yuvarlak kafa, kapalı gülen gözler, pembe yanaklar, "w" ağız, kalın koyu kontur, yaprak gibi solungaçlar. `tasarim/` taslakları hâlâ eski çizimi kullanıyor.
 
