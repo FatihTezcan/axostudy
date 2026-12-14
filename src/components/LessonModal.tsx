@@ -12,6 +12,7 @@ interface LessonModalProps {
   equippedTraits: string[];
   equippedAccessory: string | null;
   onClose: () => void;
+  onAnswer: (unit: CurriculumUnit, questionId: string, correct: boolean) => void;
   onCompleteUnit: (unit: CurriculumUnit, earnedTokens: number) => void;
 }
 
@@ -23,6 +24,7 @@ export const LessonModal: React.FC<LessonModalProps> = ({
   equippedTraits,
   equippedAccessory,
   onClose,
+  onAnswer,
   onCompleteUnit,
 }) => {
   const [step, setStep] = useState<'summary' | 'quiz' | 'done'>('summary');
@@ -35,6 +37,8 @@ export const LessonModal: React.FC<LessonModalProps> = ({
 
   const handleSelectOption = (idx: number) => {
     if (selectedIdx === currentQ.correctIndex) return;
+    // Aynı yanlış şıkka tekrar basmak yeni bir cevap sayılmaz
+    if (idx !== selectedIdx) onAnswer(unit, currentQ.id, idx === currentQ.correctIndex);
     setSelectedIdx(idx);
     if (idx === currentQ.correctIndex) {
       soundEngine.playCorrect();

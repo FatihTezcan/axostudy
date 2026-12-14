@@ -123,4 +123,60 @@ export interface PlayerState {
   unlockedWardrobe: string[];
   equippedAccessory: string | null;
   equippedAquarium: string;
+  studentId: string;
+  answerLog: AnswerRecord[];
+  claimedAssignmentIds: string[];
+}
+
+/* ---- Öğretmen paneli / gruplar ---- */
+
+/** Öğrencinin bir soruya verdiği tek bir cevap (yanlış denemeler dahil). */
+export interface AnswerRecord {
+  unitId: string;
+  questionId: string;
+  correct: boolean;
+  at: string; // ISO
+}
+
+/** Öğretmenin görebildiği tek veri: ders ilerlemesi. */
+export type StudentProgress = Pick<
+  PlayerState,
+  'completedUnits' | 'currentNodeBySubject' | 'lastVisitDate' | 'answerLog'
+>;
+
+export interface GroupMember {
+  id: string;
+  name: string;
+  /** Kodla katılıp veli iznini onayladığı an; null = öğretmen ekledi, henüz katılmadı. */
+  joinedAt: string | null;
+  /** Yalnızca örnek gruptaki öğrencilerde dolu; gerçek öğrencinin verisi PlayerState'ten okunur. */
+  sampleProgress?: StudentProgress;
+}
+
+export interface GroupAssignment {
+  id: string;
+  unitId: string;
+  questionCount: number;
+  dueDate: string; // YYYY-MM-DD
+  createdAt: string; // ISO
+}
+
+export interface GroupMessage {
+  id: string;
+  kind: 'duyuru' | 'tebrik';
+  text: string;
+  createdAt: string; // ISO
+}
+
+export interface StudentGroup {
+  id: string;
+  name: string;
+  className: string;
+  subjects: SubjectId[];
+  code: string;
+  archived: boolean;
+  isSample: boolean;
+  members: GroupMember[];
+  assignments: GroupAssignment[];
+  messages: GroupMessage[];
 }

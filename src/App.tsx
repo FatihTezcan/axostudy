@@ -20,9 +20,11 @@ import {
 import type {
   CurriculumUnit,
   FenTrait,
+  GroupAssignment,
   GrowthStage,
   PlayerState,
   SpeciesId,
+  StudentGroup,
   SubjectId,
   WardrobeItem,
 } from './types';
@@ -34,9 +36,19 @@ import { LessonModal } from './components/LessonModal';
 import { FenLabView } from './components/FenLabView';
 import { WardrobeView } from './components/WardrobeView';
 import { AxolotlAvatar } from './components/AxolotlAvatar';
+import { TeacherPanel } from './components/TeacherPanel';
 import { soundEngine } from './utils/sound';
+import {
+  ASSIGNMENT_REWARD,
+  GROUPS_STORAGE_KEY,
+  assignmentSolvedCount,
+  createId,
+  joinGroup,
+  loadGroups,
+} from './utils/classroom';
 
 const STORAGE_KEY = 'axostudy_state_v1';
+const TEACHER_HASH = '#ogretmen';
 
 function todayStr() {
   return new Date().toISOString().slice(0, 10);
@@ -68,6 +80,9 @@ const DEFAULT_STATE: PlayerState = {
   unlockedWardrobe: ['aq-nilufer'],
   equippedAccessory: null,
   equippedAquarium: 'aq-nilufer',
+  studentId: createId(),
+  answerLog: [],
+  claimedAssignmentIds: [],
 };
 
 function loadState(): PlayerState {
@@ -105,6 +120,36 @@ export function App() {
   const [activeUnitModal, setActiveUnitModal] = useState<CurriculumUnit | null>(null);
   const [growthCelebration, setGrowthCelebration] = useState<GrowthStage | null>(null);
 
+  const [groups, setGroups] = useState<StudentGroup[]>(loadGroups);
+  const [teacherMode, setTeacherMode] = useState(() => window.location.hash === TEACHER_HASH);
+
+  useEffect(() => {
+    const onHashChange = () => {
+      setTeacherMode(window.location.hash === TEACHER_HASH);
+      window.scrollTo(0, 0);
+    };
+    // Öğretmen ve öğrenci ekranı ayrı sekmelerde açıkken birbirinin verisini ezmesin
+    const onStorage = (e: StorageEvent) => {
+      if (e.newValue === null) return;
+      if (e.key === STORAGE_KEY) setState(loadState());
+      if (e.key === GROUPS_STORAGE_KEY) setGroups(loadGroups());
+    };
+    window.addEventListener('hashchange', onHashChange);
+    window.addEventListener('storage', onStorage);
+    return () => {
+      window.removeEventListener('hashchange', onHashChange);
+      window.removeEventListener('storage', onStorage);
+    };
+  }, []);
+
+  useEffect(() => {
+    try {
+      localStorage.setItem(GROUPS_STORAGE_KEY, JSON.stringify(groups));
+    } catch {
+      // ignore storage quota errors
+    }
+  }, [groups]);
+
   useEffect(() => {
     soundEngine.enabled = state.soundEnabled;
     try {
@@ -122,6 +167,10 @@ export function App() {
   const activeSubject = SUBJECTS.find((s) => s.id === activeSubjectId) || SUBJECTS[0];
   const subjectUnits = CURRICULUM_UNITS[activeSubjectId];
   const stage = getGrowthStage(state.growthXp);
+
+  if (teacherMode) {
+    return <TeacherPanel groups={groups} student={state} onChangeGroups={setGroups} />;
+  }
 
   // First-time egg hatching experience
   if (!state.hatched) {
@@ -152,6 +201,46 @@ export function App() {
     if (openModal) {
       setActiveUnitModal(unit);
     }
+  };
+
+  const handleAnswer = (unit: CurriculumUnit, questionId: string, correct: boolean) => {
+    setState((prev) => ({
+      ...prev,
+      answerLog: [
+        ...prev.answerLog,
+        { unitId: unit.id, questionId, correct, at: new Date().toISOString() },
+      ],
+    }));
+  };
+
+  /** Hata varsa mesajını, başarılıysa null döndürür. */
+  const handleJoinGroup = (code: string, studentName: string): string | null => {
+    const result = joinGroup(groups, code, { id: state.studentId, name: studentName });
+    if ('error' in result) return result.error;
+    setGroups(result.groups);
+    setState((prev) => ({ ...prev, studentName }));
+    return null;
+  };
+
+  const handleLeaveGroup = (groupId: string) => {
+    setGroups((prev) =>
+      prev.map((g) =>
+        g.id === groupId ? { ...g, members: g.members.filter((m) => m.id !== state.studentId) } : g
+      )
+    );
+  };
+
+  const handleClaimAssignment = (assignment: GroupAssignment) => {
+    setState((prev) =>
+      prev.claimedAssignmentIds.includes(assignment.id) ||
+      assignmentSolvedCount(assignment, prev) < assignment.questionCount
+        ? prev
+        : {
+            ...prev,
+            tokens: prev.tokens + ASSIGNMENT_REWARD,
+            claimedAssignmentIds: [...prev.claimedAssignmentIds, assignment.id],
+          }
+    );
   };
 
   const handleCompleteUnit = (unit: CurriculumUnit, earnedTokens: number) => {
@@ -263,6 +352,10 @@ export function App() {
         ...DEFAULT_STATE,
         studentName: state.studentName,
         soundEnabled: state.soundEnabled,
+        // Yeni yumurta maskotu sıfırlar; öğrenci kimliği ve grup görevleri aynı kalır
+        studentId: state.studentId,
+        answerLog: state.answerLog,
+        claimedAssignmentIds: state.claimedAssignmentIds,
       });
     }
   };
@@ -442,6 +535,11 @@ export function App() {
             onFeed={handleFeed}
             onSolveWord={handleSolveDailyWord}
             onSolveIdiom={handleSolveDailyIdiom}
+            groups={groups}
+            onJoinGroup={handleJoinGroup}
+            onLeaveGroup={handleLeaveGroup}
+            onOpenUnit={setActiveUnitModal}
+            onClaimAssignment={handleClaimAssignment}
           />
         )}
 
@@ -540,6 +638,7 @@ export function App() {
           equippedTraits={state.equippedTraits}
           equippedAccessory={state.equippedAccessory}
           onClose={() => setActiveUnitModal(null)}
+          onAnswer={handleAnswer}
           onCompleteUnit={handleCompleteUnit}
         />
       )}

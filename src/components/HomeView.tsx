@@ -1,7 +1,8 @@
-import React from 'react';
+import React, { useState } from 'react';
 import {
   ArrowRight,
   Award,
+  ClipboardCheck,
   FlaskConical,
   Heart,
   Sparkles,
@@ -14,9 +15,11 @@ import {
   STAGE_LABELS,
   getGrowthStage,
 } from '../data/gameData';
-import type { PlayerState, SubjectId } from '../types';
+import type { CurriculumUnit, GroupAssignment, PlayerState, StudentGroup, SubjectId } from '../types';
 import { AxolotlAvatar } from './AxolotlAvatar';
 import { DailySpotlight } from './DailySpotlight';
+import { ReportCard } from './ReportCard';
+import { StudentGroupsCard } from './StudentGroupsCard';
 
 interface HomeViewProps {
   state: PlayerState;
@@ -26,6 +29,11 @@ interface HomeViewProps {
   onFeed: () => void;
   onSolveWord: (id: string) => void;
   onSolveIdiom: (id: string) => void;
+  groups: StudentGroup[];
+  onJoinGroup: (code: string, studentName: string) => string | null;
+  onLeaveGroup: (groupId: string) => void;
+  onOpenUnit: (unit: CurriculumUnit) => void;
+  onClaimAssignment: (assignment: GroupAssignment) => void;
 }
 
 const AQUARIUM_BG: Record<string, string> = {
@@ -43,7 +51,13 @@ export const HomeView: React.FC<HomeViewProps> = ({
   onFeed,
   onSolveWord,
   onSolveIdiom,
+  groups,
+  onJoinGroup,
+  onLeaveGroup,
+  onOpenUnit,
+  onClaimAssignment,
 }) => {
+  const [reportOpen, setReportOpen] = useState(false);
   const stage = getGrowthStage(state.growthXp);
   const speciesInfo = SPECIES_MAP[state.species];
   const stageInfo = STAGE_LABELS[stage];
@@ -208,6 +222,16 @@ export const HomeView: React.FC<HomeViewProps> = ({
         onSolveIdiom={onSolveIdiom}
       />
 
+      {/* Günün Görevleri: öğretmen grupları, görevler ve duyurular */}
+      <StudentGroupsCard
+        state={state}
+        groups={groups}
+        onJoinGroup={onJoinGroup}
+        onLeaveGroup={onLeaveGroup}
+        onOpenUnit={onOpenUnit}
+        onClaimAssignment={onClaimAssignment}
+      />
+
       {/* 5. Sınıf Dersleri — Quick Subject Jump Grid */}
       <section className="surface-card" style={{ padding: '18px 20px' }}>
         <div
@@ -228,9 +252,15 @@ export const HomeView: React.FC<HomeViewProps> = ({
               Bir ders seç, aksolotlunla su patikasına dal!
             </div>
           </div>
-          <span style={{ fontSize: 12, color: 'var(--ink-muted)', fontWeight: 700 }}>
-            2026–2027 MEB Konu Sırası
-          </span>
+          <div style={{ display: 'flex', alignItems: 'center', flexWrap: 'wrap', gap: 12 }}>
+            <span style={{ fontSize: 12, color: 'var(--ink-muted)', fontWeight: 700 }}>
+              2026–2027 MEB Konu Sırası
+            </span>
+            <button type="button" className="btn-soft" onClick={() => setReportOpen(true)}>
+              <ClipboardCheck size={15} />
+              Karnem
+            </button>
+          </div>
         </div>
 
         <div
@@ -434,6 +464,15 @@ export const HomeView: React.FC<HomeViewProps> = ({
           <ArrowRight size={17} color="#C25368" style={{ flexShrink: 0 }} />
         </button>
       </section>
+
+      {reportOpen && (
+        <ReportCard
+          studentName={state.studentName}
+          progress={state}
+          subjects={SUBJECTS.map((s) => s.id)}
+          onClose={() => setReportOpen(false)}
+        />
+      )}
     </div>
   );
 };

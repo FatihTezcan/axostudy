@@ -69,7 +69,10 @@ button {
 }
 
 button:focus-visible,
-input:focus-visible {
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+a:focus-visible {
   outline: 2px solid var(--brand-teal);
   outline-offset: 2px;
 }
@@ -468,7 +471,87 @@ input:focus-visible {
   align-items: start;
 }
 
+.report-dialog {
+  width: calc(100% - 32px);
+  max-width: 600px;
+  max-height: 90vh;
+  padding: 0;
+  overflow-y: auto;
+  color: var(--ink-primary);
+}
+
+.report-dialog::backdrop {
+  background: rgba(30, 42, 48, 0.42);
+  backdrop-filter: blur(4px);
+}
+
+/* Öğretmen paneli ve grup kartı */
+.teacher-grid {
+  display: grid;
+  grid-template-columns: 300px minmax(0, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+
+.teacher-pair-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  align-items: start;
+}
+
+.text-link {
+  display: inline-block;
+  color: var(--brand-teal-dark);
+  font-size: 13px;
+  font-weight: 700;
+  text-underline-offset: 3px;
+}
+
+.field-input {
+  width: 100%;
+  min-width: 0;
+  padding: 9px 13px;
+  border-radius: 12px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-ground);
+  color: var(--ink-primary);
+  font-family: var(--font-body);
+  font-size: 14px;
+}
+
+.field-label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--ink-secondary);
+}
+
+.student-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13.5px;
+}
+
+.student-table th {
+  text-align: left;
+  font-size: 12px;
+  color: var(--ink-secondary);
+  padding: 6px 10px;
+  white-space: nowrap;
+}
+
+.student-table td {
+  padding: 9px 10px;
+  border-top: 1px solid var(--border-hairline);
+  vertical-align: top;
+}
+
 @media (max-width: 1024px) {
+  .teacher-grid,
+  .teacher-pair-grid,
   .workspace-grid,
   .lab-grid,
   .wardrobe-grid,
