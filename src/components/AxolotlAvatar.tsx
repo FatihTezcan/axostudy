@@ -23,10 +23,11 @@ export const AxolotlAvatar: React.FC<AxolotlAvatarProps> = ({
   className = '',
 }) => {
   const uid = useId().replace(/:/g, '');
+  const baseUrl = import.meta.env.BASE_URL;
   const spriteSrc =
     mode === 'swim'
-      ? `/sprites/${species}/swim.png`
-      : `/sprites/${species}/stage${stage}.png`;
+      ? `${baseUrl}sprites/${species}/swim.png`
+      : `${baseUrl}sprites/${species}/stage${stage}.png`;
 
   const hasTrait = (id: string) => equippedTraits.includes(id);
 

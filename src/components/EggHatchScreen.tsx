@@ -135,7 +135,7 @@ export const EggHatchScreen: React.FC<EggHatchScreenProps> = ({
                 style={{ position: 'relative', width: 175, height: 175 }}
               >
                 <img
-                  src="/sprites/egg.png"
+                  src={`${import.meta.env.BASE_URL}sprites/egg.png`}
                   alt="Aksolotl yumurtası"
                   draggable={false}
                   style={{ width: '100%', height: '100%', objectFit: 'contain' }}
