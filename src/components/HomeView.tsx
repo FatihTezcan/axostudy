@@ -14,9 +14,10 @@ import {
   STAGE_LABELS,
   getGrowthStage,
 } from '../data/gameData';
-import type { PlayerState, SubjectId } from '../types';
+import type { CurriculumUnit, GroupAssignment, PlayerState, StudentGroup, SubjectId } from '../types';
 import { AxolotlAvatar } from './AxolotlAvatar';
 import { DailySpotlight } from './DailySpotlight';
+import { StudentGroupsCard } from './StudentGroupsCard';
 
 interface HomeViewProps {
   state: PlayerState;
@@ -26,6 +27,11 @@ interface HomeViewProps {
   onFeed: () => void;
   onSolveWord: (id: string) => void;
   onSolveIdiom: (id: string) => void;
+  groups: StudentGroup[];
+  onJoinGroup: (code: string, studentName: string) => string | null;
+  onLeaveGroup: (groupId: string) => void;
+  onOpenUnit: (unit: CurriculumUnit) => void;
+  onClaimAssignment: (assignment: GroupAssignment) => void;
 }
 
 const AQUARIUM_BG: Record<string, string> = {
@@ -43,6 +49,11 @@ export const HomeView: React.FC<HomeViewProps> = ({
   onFeed,
   onSolveWord,
   onSolveIdiom,
+  groups,
+  onJoinGroup,
+  onLeaveGroup,
+  onOpenUnit,
+  onClaimAssignment,
 }) => {
   const stage = getGrowthStage(state.growthXp);
   const speciesInfo = SPECIES_MAP[state.species];
@@ -206,6 +217,16 @@ export const HomeView: React.FC<HomeViewProps> = ({
         solvedIdiomIds={state.solvedDailyIdiomIds}
         onSolveWord={onSolveWord}
         onSolveIdiom={onSolveIdiom}
+      />
+
+      {/* Günün Görevleri: öğretmen grupları, görevler ve duyurular */}
+      <StudentGroupsCard
+        state={state}
+        groups={groups}
+        onJoinGroup={onJoinGroup}
+        onLeaveGroup={onLeaveGroup}
+        onOpenUnit={onOpenUnit}
+        onClaimAssignment={onClaimAssignment}
       />
 
       {/* 5. Sınıf Dersleri — Quick Subject Jump Grid */}

@@ -246,6 +246,12 @@ export const EggHatchScreen: React.FC<EggHatchScreenProps> = ({
             </div>
           )
         )}
+
+        {!hatchedSpecies && (
+          <a href="#ogretmen" className="text-link" style={{ marginTop: 16 }}>
+            Öğretmen misin? Öğretmen paneline geç
+          </a>
+        )}
       </div>
     </div>
   );
