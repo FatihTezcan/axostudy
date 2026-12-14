@@ -144,13 +144,107 @@ input:focus-visible {
   }
 }
 
-@keyframes wing-flutter {
+@keyframes wing-flutter-left {
   0%,
   100% {
-    transform: scaleX(1) rotate(0deg);
+    transform: rotate(0deg) scaleX(1);
   }
   50% {
-    transform: scaleX(0.91) rotate(-4deg);
+    transform: rotate(-7deg) scaleX(0.92);
+  }
+}
+
+@keyframes wing-flutter-right {
+  0%,
+  100% {
+    transform: rotate(0deg) scaleX(1);
+  }
+  50% {
+    transform: rotate(7deg) scaleX(0.92);
+  }
+}
+
+@keyframes aura-breathe {
+  0%,
+  100% {
+    opacity: 0.58;
+    transform: scale(0.98);
+  }
+  50% {
+    opacity: 0.92;
+    transform: scale(1.04);
+  }
+}
+
+@keyframes mist-veil-in {
+  0% {
+    opacity: 0;
+    transform: scale(0.88);
+  }
+  28% {
+    opacity: 0.96;
+    transform: scale(1.02);
+  }
+  72% {
+    opacity: 0.96;
+    transform: scale(1.05);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.16);
+  }
+}
+
+@keyframes mist-curtain-left {
+  0% {
+    opacity: 0;
+    transform: translateX(-38%) scale(0.95);
+  }
+  30% {
+    opacity: 0.94;
+    transform: translateX(0%) scale(1.04);
+  }
+  68% {
+    opacity: 0.92;
+    transform: translateX(-2%) scale(1.06);
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(-52%) scale(1.12);
+  }
+}
+
+@keyframes mist-curtain-right {
+  0% {
+    opacity: 0;
+    transform: translateX(38%) scale(0.95);
+  }
+  30% {
+    opacity: 0.94;
+    transform: translateX(0%) scale(1.04);
+  }
+  68% {
+    opacity: 0.92;
+    transform: translateX(2%) scale(1.06);
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(52%) scale(1.12);
+  }
+}
+
+@keyframes reveal-glow-burst {
+  0% {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+  45% {
+    opacity: 0.85;
+    transform: scale(1.08);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.38);
   }
 }
 
@@ -211,9 +305,19 @@ input:focus-visible {
   animation: pop-in 0.28s cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }
 
-.animate-wing {
-  transform-origin: center;
-  animation: wing-flutter 1.6s ease-in-out infinite;
+.animate-wing-left {
+  transform-origin: 86px 118px;
+  animation: wing-flutter-left 2.1s ease-in-out infinite;
+}
+
+.animate-wing-right {
+  transform-origin: 118px 118px;
+  animation: wing-flutter-right 2.1s ease-in-out infinite;
+}
+
+.animate-aura {
+  transform-origin: 100px 105px;
+  animation: aura-breathe 3s ease-in-out infinite;
 }
 
 .animate-twinkle {
