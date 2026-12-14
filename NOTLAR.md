@@ -26,6 +26,7 @@ Başlangıç: 14 Aralık 2026
 | Maskot sistemi (yumurta → besleme → özelleştirme) | Öğrenci | MVP adayı | Platformun ana motivasyon kancası, bkz. 4.1 |
 | Günün kelimesi (İngilizce) | Öğrenci | MVP adayı | Ana ekranda, bkz. 4.2 |
 | Günün deyimi (Türkçe) | Öğrenci | MVP adayı | Ana ekranda, bkz. 4.3 |
+| Fen laboratuvarı: deney tüpüyle maskota özellik ekleme | Öğrenci | MVP adayı | Özelleştirmenin Fen'e bağlı kısmı, bkz. 4.4 |
 
 ### 4.1 Maskot Sistemi
 Ana fikir: Öğrenci çalıştıkça token kazanıyor, bu tokenlarla maskotunu besliyor ve özelleştiriyor.
@@ -65,7 +66,33 @@ Ana fikir: Ana ekranda her gün bir Türkçe deyim gösteriliyor (günün kelime
 - [ ] Deyimler nereden gelecek? (5. sınıf Türkçe müfredatı / yaşa uygun deyim listesi)
 - [ ] Etkileşim: mini quiz ("Bu deyim ne demek?") → token
 - [ ] Biriken deyimler "deyim defteri"ne mi gidiyor?
-- [ ] Günün kelimesiyle aynı kart tasarımı mı? (Ortak "Günün ..." kart sistemi, ileride diğer derslere de genişler: günün sorusu, günün bilgisi vb.)
+- [ ] Günün kelimesiyle aynı kart tasarımı mı?
+
+### 4.4 Fen Laboratuvarı: Deney Tüpüyle Özelleştirme
+Ana fikir: Fen dersinde, karakter özelleştirmenin içinde bir **deney tüpü** var. Öğrenci tüpe ekleme yapıyor, karışım maskota yeni bir özellik kazandırıyor. Örnek: **kanat**.
+
+**Akış (taslak):**
+1. Öğrenci laboratuvarı açar, maskot tüpün yanında durur.
+2. Tüpe malzeme ekler (Fen'den kazandığı malzemeler / tokenla alınanlar).
+3. Tüp karışır, köpürür → maskota özellik eklenir (kanat vb.).
+
+**Fikir: özellikler Fen ünitelerine bağlı olsun** (öğrenme ile ödül aynı konudan)
+| Fen ünitesi | Kazanılan özellik (örnek) |
+|---|---|
+| Gökyüzündeki Komşularımız | Yıldızlı desen / Ay parıltısı |
+| Kuvveti Tanıyalım | Kanat (uçma = kuvvet) |
+| Canlıların Yapısına Yolculuk | Renk değiştiren pul / kabuk |
+| Işığın Dünyası | Karanlıkta parlayan solungaç |
+| Maddenin Doğası | Buz / ateş görünümü |
+| Yaşamımızdaki Elektrik | Kıvılcımlı kuyruk |
+| Geri Dönüşüm | Geri dönüşüm şapkası |
+
+**Karar verilecekler:**
+- [ ] "Başlangıçta" ne demek: yumurtadan çıkınca ilk özelleştirmede mi, yoksa her Fen dersinin başında mı?
+- [ ] Malzemeler nereden geliyor? (Fen sorusu çöz → malzeme; ya da token ile)
+- [ ] Ünitesini bitirmeden özellik açılır mı?
+- [ ] Mini deney: malzemeyi doğru seçerse mi özellik çıkıyor (küçük bir bilgi sorusu)?
+- [ ] Kaç özellik aynı anda takılabilir? (Kanat + parlayan solungaç birlikte mi?) (Ortak "Günün ..." kart sistemi, ileride diğer derslere de genişler: günün sorusu, günün bilgisi vb.)
 
 ## 5. MVP — İlk Sürümde Olacaklar
 -
