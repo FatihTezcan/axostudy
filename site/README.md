@@ -24,7 +24,7 @@ Platformun parası. Altın bir para, ortasında Axi'nin yüzü: [axotoken.svg](a
 - Birlikte giren öğeler (kartlar, patika durakları, cevap şıkları) 30-80 ms'lik düzensiz aralıklarla gelir.
 - Giriş animasyonları sadece içerik gerçekten değişince oynar; sürekli hareketler saate bağlı olduğu için sayfa yeniden çizilince zıplamaz.
 - Modal ve bildirim çıkışları girişten hızlı. "Hareketi azalt" açıksa hareket yok, yumuşak opaklık geçişleri kalır.
-- Bilinçli istisnalar (seyrek görülen kutlama/sahne anları): yem düşmesi, yumurtanın çatlaması, laboratuvar patlaması.
+- Bilinçli istisnalar (seyrek görülen kutlama/sahne anları): yem düşmesi, yumurtanın çatlaması, laboratuvar patlaması, ders değişirken baloncuk perdesi (500 ms) ve Axi'nin patikada yüzmesi (uzaklığa göre 380-1000 ms).
 
 ## Tasarım kuralları
 `apple-design`, `mobile-native`, `break-ui` ve `emil-design-eng` skill'lerine göre:
@@ -34,7 +34,19 @@ Platformun parası. Altın bir para, ortasında Axi'nin yüzü: [axotoken.svg](a
 - **Geri bildirim:** bir düğme kapalıysa nedeni yazar (ör. "Beslemek için 10 axotoken lazım").
 - **Zorlu veri testi:** altta **Zorlu veriyle dene** (`?veri=zor`) — uzun ad, 6 haneli axotoken, bütün aksesuar ve özellikler. Kaydedilmez, ilerlemeye dokunmaz. 320 px genişlikte ve yazı %200 büyütülmüşken taşma yok.
 
+## Taslaklardan gelenler
+- **Ders dünyaları:** Matematik kristal mağara, Fen mercan resifi, Türkçe yosun ormanı, Sosyal batık şehir, İngilizce liman (`dunyalar.js`).
+- **Patikada Axi:** Bulunduğu durağın yanında durur; açık bir durağa tıklayınca oraya yüzer, varınca sorular açılır.
+- **Ders değişimi:** Baloncuk perdesi eski sahneyi siler, yeni dünya aşağıdan yükselir.
+- **Günün görevleri ve seri:** 3 günlük görev (+15, +10, +20 axotoken). Her gün çalışınca seri bir artar; bir gün atlanırsa yeniden başlar.
+- **Dönen günün kartları:** Ön yüzde kelime/deyim ve tahmin, arka yüzde anlamı ve örnek cümle.
+
+## Çizim tarzı
+Axi, axotoken ve logo örnek görsele göre çizildi: tombul yuvarlak kafa, kapalı gülen gözler, pembe yanaklar, "w" ağız, kalın koyu kontur, yaprak gibi solungaçlar. `tasarim/` taslakları hâlâ eski çizimi kullanıyor.
+
 ## Dosyalar
 - `index.html` — ekranlar ve oyun mantığı
 - `veri.js` — sorular, günün kelimeleri/deyimleri, kavanozlar, dolap
-- `axi.js` — Axi çizimi; `tasarim/` taslaklarındaki çizimden üretildi
+- `axi.js` — Axi çizimi (10 desen)
+- `dunyalar.js` — derslerin su altı sahneleri; `tasarim/patika.html` taslağından üretildi
+- `axotoken.svg` — axotoken'ın büyük hâli

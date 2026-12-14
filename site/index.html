@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
 <style>
 :root{
-  --ease-out:cubic-bezier(0.23,1,0.32,1);--ease-in-out:cubic-bezier(0.77,0,0.175,1);
+  --ease-out:cubic-bezier(0.23,1,0.32,1);--ease-in-out:cubic-bezier(0.77,0,0.175,1);--ease-swim:cubic-bezier(0.65,0,0.35,1);
   --sea:#1F8F98;--deep:#0B4A5B;--deeper:#083845;--sand:#FCE7C2;--ink:#0E2F3A;--sun:#FFC83D;--pink:#FF4F86;--mint:#A9E3DD;
 }
 *,*::before,*::after{box-sizing:border-box;min-width:0}
@@ -133,6 +133,35 @@ h1,h2,h3,p{margin:0}
 .daily .big{font-family:'Fredoka',sans-serif;font-size:2.5rem;font-weight:600;line-height:1.05}
 .daily .ex{font-weight:700;opacity:.92}
 .daily .opts{display:flex;flex-direction:column;gap:8px;margin-top:auto}
+/* Kart çevrilince yeni yüz bulanıklıkla belirir (iki yüz üst üste görünmesin diye) */
+.fc{display:flex;flex-direction:column;gap:8px;flex:1}
+.fc.in{animation:fc 260ms var(--ease-out)}
+@keyframes fc{from{opacity:0;transform:translateY(8px);filter:blur(2px)}}
+.turn{margin-top:auto;align-self:flex-start;min-height:44px;padding:0 16px;border-radius:14px;background:#fff;color:#4C33B8;font-weight:900;transition:transform 160ms var(--ease-out)}
+.daily.i .turn{color:#A82B59}
+.turn:active{transform:scale(.97)}
+.linkbtn{align-self:flex-start;min-height:44px;font-weight:800;text-decoration:underline;text-underline-offset:3px;opacity:.9}
+.daily .rtag{align-self:flex-start;padding:5px 12px;border-radius:999px;background:rgba(255,255,255,.2);font-weight:900;font-size:.8125rem}
+/* Günün görevleri ve seri */
+.tasks{display:flex;flex-direction:column;gap:10px}
+.trow{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.trow h2{font-size:1.625rem;font-weight:600}
+.cnt{color:#A66A00;font-weight:900}
+.streak{display:flex;align-items:center;gap:6px;align-self:flex-start;padding:6px 12px 6px 8px;border-radius:999px;background:#FFF1D6;color:#8A4A00;font-weight:800}
+.streak b{font-size:1.0625rem}
+.tasks ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.t{width:100%;display:flex;align-items:center;gap:12px;min-height:56px;padding:10px 12px;border-radius:18px;background:#fff;border:3px dashed #E6C68A;text-align:left;transition:transform 160ms var(--ease-out)}
+.t:active:not(:disabled){transform:scale(.98)}
+.t .tx{flex:1;font-weight:800;line-height:1.25}
+.t .tx small{display:block;font-size:.8125rem;color:#8A7A5A;font-weight:800}
+.t>b{color:#A66A00;font-weight:900}
+.ck{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;border:3px solid #E6C68A;background:#fff;transition:background-color 200ms ease,border-color 200ms ease}
+.ck svg{opacity:0;transform:scale(.7);transition:opacity 200ms var(--ease-out),transform 260ms var(--ease-out)}
+.t.done{border-style:solid;border-color:#FFF4DD;background:#FFF4DD;cursor:default}
+.t.done .ck{background:#0E7C86;border-color:#0E7C86}
+.t.done .ck svg{opacity:1;transform:none}
+.t.done .tx{text-decoration:line-through;color:#6F8A8F}
+.hint{font-size:.875rem;font-weight:700;color:#6F8A8F;margin-top:auto}
 .opt{min-height:44px;padding:8px 14px;border-radius:14px;background:rgba(255,255,255,.16);color:#fff;font-weight:800;text-align:left;transition:transform 160ms var(--ease-out)}
 .opt:active:not(:disabled){transform:scale(.97)}
 @media (hover:hover) and (pointer:fine){.opt:hover:not(:disabled){background:rgba(255,255,255,.26)}}
@@ -141,7 +170,7 @@ h1,h2,h3,p{margin:0}
 .speak{position:absolute;top:16px;right:16px;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.2);display:grid;place-items:center;transition:transform 160ms var(--ease-out)}
 .speak:active{transform:scale(.96)}
 .why{margin:0;font-size:.875rem;font-weight:700;color:var(--mint)}
-.lessons{display:flex;flex-direction:column;gap:10px}
+.lessons{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:10px}
 .ls{display:flex;align-items:center;gap:12px;padding:10px;border-radius:18px;background:#F6F1E6;text-align:left;width:100%;transition:transform 160ms var(--ease-out)}
 .ls:active{transform:scale(.98)}
 .ls .ic{flex:none;width:48px;height:48px;border-radius:14px;display:grid;place-items:center;color:#fff;font-family:'Fredoka',sans-serif;font-weight:600;font-size:1rem}
@@ -163,7 +192,22 @@ h1,h2,h3,p{margin:0}
 .ptab{min-height:44px;padding:0 16px;border-radius:999px;font-weight:900;background:#fff;color:var(--ink);transition:transform 160ms var(--ease-out)}
 .ptab:active{transform:scale(.97)}
 .ptab.on{color:#fff}
-.world{position:relative;border-radius:30px;padding:28px 16px 40px;color:#fff;overflow:hidden}
+.world{position:relative;border-radius:30px;color:#fff;overflow:hidden;isolation:isolate}
+.scene{position:relative;isolation:isolate;padding:28px 16px 48px}
+.deco{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.biome{display:inline-block;padding:5px 14px;border-radius:999px;background:#fff;font-weight:900;font-size:.875rem;margin-bottom:8px}
+/* Ders değişince: baloncuk perdesi eski sahneyi siler, yeni dünya aşağıdan yükselir */
+.world.sw .scene{animation:sahne 380ms var(--ease-out) 120ms both}
+@keyframes sahne{from{opacity:0;transform:translateY(32px)}}
+.curtain{position:absolute;inset:-100% 0 0;z-index:5;pointer-events:none;background:radial-gradient(circle,rgba(255,255,255,.75) 0 7px,transparent 8px) 0 0/56px 56px,radial-gradient(circle,rgba(255,255,255,.5) 0 4px,transparent 5px) 28px 20px/56px 56px;animation:perde 500ms var(--ease-in-out) both}
+@keyframes perde{0%{transform:translateY(100%)}70%{opacity:1}100%{transform:translateY(-55%);opacity:0}}
+/* Patikada yüzen Axi: düğümün yanına yerleşir, seçilen durağa yüzer */
+.pav{position:absolute;left:0;top:0;width:72px;z-index:1;pointer-events:none;transition:transform 700ms var(--ease-swim)}
+.pav .axw{transition:transform 220ms var(--ease-out)}
+.pav.fl .axw{transform:scaleX(-1)}
+.pav.mv .float{animation:swim .5s ease-in-out infinite}
+@keyframes swim{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg) translateY(-6px)}}
+.stg>.pav{animation:fade 300ms ease 200ms both}
 .world.in{animation:worldin 260ms var(--ease-out)}
 @keyframes worldin{from{opacity:0;transform:translateY(16px)}}
 /* Birlikte giren öğeler: düzensiz 30-80 ms aralıklarla (choreograph) */
@@ -179,14 +223,16 @@ h1,h2,h3,p{margin:0}
 .stop:nth-child(4n+2){padding-left:22%}
 .stop:nth-child(4n+3){padding-left:44%}
 .stop:nth-child(4n+4){padding-left:22%}
-.node{position:relative;flex:none;width:76px;height:76px;border-radius:50%;display:grid;place-items:center;font-family:'Fredoka',sans-serif;font-weight:600;font-size:1.625rem;background:#fff;color:var(--ink);box-shadow:0 7px 0 rgba(0,0,0,.25);transition:transform 160ms var(--ease-out)}
+.node{position:relative;z-index:2;flex:none;width:76px;height:76px;border-radius:50%;display:grid;place-items:center;font-family:'Fredoka',sans-serif;font-weight:600;font-size:1.625rem;background:#fff;color:var(--ink);box-shadow:0 7px 0 rgba(0,0,0,.25);transition:transform 160ms var(--ease-out)}
 .node:active:not(:disabled){transform:translateY(4px) scale(.97);box-shadow:0 3px 0 rgba(0,0,0,.25)}
 .node.done{background:var(--sun)}
 .node.now::after{content:'';position:absolute;inset:-8px;border-radius:50%;border:4px solid #fff;animation:ring 1.6s var(--ease-out) infinite var(--p16,0s)}
 @keyframes ring{from{transform:scale(.9);opacity:1}to{transform:scale(1.25);opacity:0}}
 .node:disabled{background:rgba(255,255,255,.25);color:rgba(255,255,255,.7);box-shadow:none;cursor:not-allowed}
+.stop .lbl{padding:6px 12px;border-radius:14px;background:#fff;color:var(--ink);box-shadow:0 4px 0 rgba(0,0,0,.15);line-height:1.25}
+.stop:has(.node:disabled) .lbl{background:rgba(255,255,255,.78);color:#3E5459}
 .stop .lbl b{display:block;font-size:1.0625rem}
-.stop .lbl span{font-size:0.8125rem;font-weight:700;opacity:.85}
+.stop .lbl span{font-size:0.8125rem;font-weight:700;color:#5E7377}
 
 /* ---------- soru ---------- */
 .quiz{max-width:640px;margin:0 auto}
@@ -291,7 +337,8 @@ h1,h2,h3,p{margin:0}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition-property:opacity!important}
-  .say.in,.qcard.in,.world.in,.res.in,.stg>*,.liq.in,.modal,.veil{animation:fade 200ms ease!important}
+  .say.in,.qcard.in,.world.in,.world.sw .scene,.fc.in,.res.in,.stg>*,.liq.in,.modal,.veil{animation:fade 200ms ease!important}
+  .curtain{display:none}
   .veil.out,.veil.out .modal{animation:fadeout 150ms ease both!important}
   .toast,.toast.out{transform:translateX(-50%)!important}
 }
@@ -299,25 +346,29 @@ h1,h2,h3,p{margin:0}
 </head>
 <body>
 <header class="hud"><div class="hudin">
-  <div class="logo"><svg width="36" height="36" viewBox="0 0 38 38" aria-hidden="true"><circle cx="19" cy="21" r="15" fill="#FFB3C7"/><path d="M6 12L1 6M5 18L-1 16M32 12L37 6M33 18L39 16" stroke="#FF4F86" stroke-width="4" stroke-linecap="round"/><circle cx="13" cy="21" r="2.4" fill="#2A1630"/><circle cx="25" cy="21" r="2.4" fill="#2A1630"/><path d="M13 27Q19 31 25 27" stroke="#5A2440" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg>axo<b>study</b></div>
+  <div class="logo"><svg width="38" height="36" viewBox="0 0 40 38" aria-hidden="true"><g fill="#FF8FB1" stroke="#5A2440" stroke-width="1.6"><ellipse cx="6" cy="13" rx="5.5" ry="2.8" transform="rotate(28 6 13)"/><ellipse cx="4" cy="19.5" rx="5.6" ry="2.8"/><ellipse cx="6" cy="26" rx="5" ry="2.6" transform="rotate(-28 6 26)"/><ellipse cx="34" cy="13" rx="5.5" ry="2.8" transform="rotate(-28 34 13)"/><ellipse cx="36" cy="19.5" rx="5.6" ry="2.8"/><ellipse cx="34" cy="26" rx="5" ry="2.6" transform="rotate(28 34 26)"/><ellipse cx="20" cy="20" rx="14" ry="12" fill="#FFB3C7" stroke-width="1.8"/></g><g fill="#FF8FA8"><ellipse cx="12.5" cy="24" rx="2.4" ry="1.4"/><ellipse cx="27.5" cy="24" rx="2.4" ry="1.4"/></g><g stroke="#5A2440" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5Q14.4 17.6 16.8 20.5"/><path d="M23.2 20.5Q25.6 17.6 28 20.5"/><path d="M17.4 24Q18.7 25.6 20 24.2Q21.3 25.6 22.6 24"/></g></svg>axo<b>study</b></div>
   <nav class="nav" id="nav"></nav>
   <span class="pill" id="pill"></span>
 </div></header>
 <main id="app"></main>
 <div id="layer"></div>
 
-<script src="axi.js"></script>
-<script src="veri.js"></script>
+<script src="axi.js?v=3"></script>
+<script src="veri.js?v=2"></script>
+<script src="dunyalar.js?v=2"></script>
 <script>
 (() => {
 // ================= durum =================
 const KEY = 'axostudy-ornek-v1';
+const gun = () => Math.floor((Date.now() - new Date().getTimezoneOffset() * 60000) / 86400000);
+const bugun = String(gun());
 const ilk = () => ({ ad: 'Ela', token: 0, kazanilan: 0, cikti: false, desen: null, tokluk: 60, besleme: 0,
-  cozulen: {}, biten: {}, sahip: [], takili: [], ozellik: [], acik: [], gunluk: {} });
+  cozulen: {}, biten: {}, sahip: [], takili: [], ozellik: [], acik: [], gunluk: {}, seri: { gun: null, say: 0 } });
 // Zorlu veri (break-ui): ?veri=zor → gerçekçi en kötü durum. Kaydedilmez, öğrencinin ilerlemesine dokunmaz.
 const ZOR = new URLSearchParams(location.search).get('veri') === 'zor';
 const zorVeri = () => Object.assign(ilk(), { ad: 'Aleksandra Wiśniewska-Kowalczyk', token: 128450, kazanilan: 130000, cikti: true, desen: 'bakır', tokluk: 8, besleme: 1,
-  biten: { mat1: 1, mat2: 1, mat3: 1, fen1: 1, fen2: 1, fen3: 1, tr1: 1 }, sahip: ['sapka', 'tac', 'gozluk', 'fular'], takili: ['tac', 'gozluk', 'fular'], ozellik: ['wings', 'stars', 'glow'], acik: ['wings', 'stars', 'glow'] });
+  biten: { mat1: 1, mat2: 1, mat3: 1, fen1: 1, fen2: 1, fen3: 1, tr1: 1 }, sahip: ['sapka', 'tac', 'gozluk', 'fular'], takili: ['tac', 'gozluk', 'fular'], ozellik: ['wings', 'stars', 'glow'], acik: ['wings', 'stars', 'glow'],
+  seri: { gun: gun(), say: 365 }, gunluk: { [bugun]: { dogru: 2, kelime: 1, s_kelime: 'dogru', gorev: {} } } });
 let S;
 if (ZOR) S = zorVeri();
 else try { S = Object.assign(ilk(), JSON.parse(localStorage.getItem(KEY) || 'null') || {}); } catch (e) { S = ilk(); }
@@ -330,30 +381,52 @@ let ekran = { ad: 'ana' };          // ana | patika | soru | lab
 let ders = 'mat';
 let soru = null;                    // {unite, i, secilen, dogruSay, kazanc}
 let lab = { secili: null, son: null, boom: 0, pop: null };
-let ui = { say: null, yeme: false, yiyor: false, wig: false, egg: '' };
+const uiIlk = () => ({ say: null, yeme: false, yiyor: false, wig: false, egg: '', yuz: {}, secenek: {} });
+let ui = uiIlk();
+let konum = {};       // Axi'nin patikada durduğu durak (ders başına)
+let yuzuyor = false;
 
 const PATS = Object.keys(AXI_PATTERNS);
-const gun = () => Math.floor((Date.now() - new Date().getTimezoneOffset() * 60000) / 86400000);
-const bugun = String(gun());
 const $ = (s) => document.querySelector(s);
 const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const karistir = (a) => { const b = a.slice(); for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
-// Axotoken: altın para + ortasında Axi (büyük hâli: axotoken.svg). Küçük boyutta okunsun diye sadeleştirildi.
-const COIN = '<svg class="coin" width="28" height="28" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="33.5" r="29" fill="#C98A0B"/><circle cx="32" cy="31" r="29" fill="#F2A91B"/><circle cx="32" cy="31" r="24.5" fill="#FFC83D"/><path d="M14 22A20 20 0 0 1 26 11.5" stroke="#FFF1B8" stroke-width="3.2" fill="none" stroke-linecap="round"/><g stroke="#FF4F86" stroke-width="4" stroke-linecap="round"><path d="M20.5 28L14.5 22.5M19.5 32.5H12.5M20.5 37L15 41.5M43.5 28L49.5 22.5M44.5 32.5H51.5M43.5 37L49 41.5"/></g><ellipse cx="32" cy="33" rx="13" ry="10.5" fill="#FFB3C7"/><circle cx="27" cy="32" r="2.4" fill="#2A1630"/><circle cx="37" cy="32" r="2.4" fill="#2A1630"/><path d="M28.5 37Q32 39.8 35.5 37" stroke="#5A2440" stroke-width="2" fill="none" stroke-linecap="round"/></svg>';
+// Axotoken: yeşil para, ortasında gülen Axi (büyük hâli: axotoken.svg). Küçük boyutta okunsun diye sadeleştirildi.
+const COIN = '<svg class="coin" width="28" height="28" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="34" r="29" fill="#1F8A5B"/><circle cx="32" cy="31" r="29" fill="#9BEBC0"/><path d="M9 24A24 24 0 0 1 24 8.5" stroke="#E4FFF0" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="32" cy="31" r="22.5" fill="#17694A"/><g fill="#C9F5DB" stroke="#0B3F2B" stroke-width="1.6"><ellipse cx="17.5" cy="26" rx="6" ry="3.1" transform="rotate(28 17.5 26)"/><ellipse cx="15.5" cy="31.5" rx="6.2" ry="3.1"/><ellipse cx="17.5" cy="37" rx="5.6" ry="2.9" transform="rotate(-28 17.5 37)"/><ellipse cx="46.5" cy="26" rx="6" ry="3.1" transform="rotate(-28 46.5 26)"/><ellipse cx="48.5" cy="31.5" rx="6.2" ry="3.1"/><ellipse cx="46.5" cy="37" rx="5.6" ry="2.9" transform="rotate(28 46.5 37)"/><ellipse cx="32" cy="32" rx="12.5" ry="10.5" stroke-width="1.8"/></g><g fill="#FF9DB0" opacity=".7"><ellipse cx="24.5" cy="35.5" rx="2.4" ry="1.4"/><ellipse cx="39.5" cy="35.5" rx="2.4" ry="1.4"/></g><g stroke="#0B3F2B" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M24.6 32.2Q26.8 29.4 29 32.2"/><path d="M35 32.2Q37.2 29.4 39.4 32.2"/><path d="M29.4 35.4Q30.7 37 32 35.6Q33.3 37 34.6 35.4"/></g><g fill="#C9F5DB"><path d="M32 11.2L33 13.8 35.6 14.8 33 15.8 32 18.4 31 15.8 28.4 14.8 31 13.8Z"/><path d="M32 45.4L32.8 47.4 34.8 48.2 32.8 49 32 51 31.2 49 29.2 48.2 31.2 47.4Z"/></g></svg>';
 
 function tokenEkle(n, mesaj) {
   S.token += n; if (n > 0) S.kazanilan += n; kaydet();
   const p = $('#pill'); p.classList.remove('bump'); void p.offsetWidth; p.classList.add('bump');
   if (mesaj) toast(mesaj);
 }
-let tT;
-function toast(t) {
-  clearTimeout(tT);
-  $('#layer').querySelector('.toast')?.remove();
-  const d = document.createElement('div'); d.className = 'toast'; d.textContent = t;
+// Bildirimler sırayla gelir (ör. durak bonusu, ardından görev ödülü)
+const kuyruk = [];
+function toast(t) { kuyruk.push(t); if (!$('#layer .toast')) siradaki(); }
+function siradaki() {
+  const t = kuyruk.shift(); if (!t) return;
+  const d = document.createElement('div'); d.className = 'toast'; d.setAttribute('role', 'status'); d.textContent = t;
   $('#layer').appendChild(d);
-  tT = setTimeout(() => { d.classList.add('out'); setTimeout(() => d.remove(), 220); }, 2400);
+  setTimeout(() => { d.classList.add('out'); setTimeout(() => { d.remove(); siradaki(); }, 220); }, kuyruk.length ? 1600 : 2400);
 }
+
+// ================= günlük görevler ve seri =================
+const gunG = () => (S.gunluk[bugun] = S.gunluk[bugun] || {});
+const GOREVLER = [
+  { id: 'soru', ad: 'Bugün 3 soruyu doğru çöz', odul: 15, ne: (G) => [Math.min(3, G.dogru || 0), 3] },
+  { id: 'kart', ad: 'Günün kelimesini ve deyimini öğren', odul: 10, ne: (G) => [(G.kelime ? 1 : 0) + (G.deyim ? 1 : 0), 2] },
+  { id: 'durak', ad: 'Patikada bir durağı bitir', odul: 20, ne: (G) => [G.durak ? 1 : 0, 1] },
+];
+function gorevKontrol() {
+  const G = gunG(); G.gorev = G.gorev || {};
+  GOREVLER.forEach((g) => { const [a, b] = g.ne(G); if (a >= b && !G.gorev[g.id]) { G.gorev[g.id] = 1; tokenEkle(g.odul, 'Görev tamamlandı: +' + g.odul + ' axotoken'); } });
+}
+// Bugün çalıştıysa seri bir artar; bir gün atlanırsa yeniden başlar
+function seriGuncelle() {
+  const b = gun(), s = S.seri || { gun: null, say: 0 };
+  if (s.gun === b) return;
+  S.seri = { gun: b, say: s.gun === b - 1 ? s.say + 1 : 1 };
+}
+const seriSay = () => (S.seri && S.seri.gun >= gun() - 1 ? S.seri.say : 0);
+const azHareket = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 // ================= Axi =================
 const evre = () => (S.besleme >= 6 ? 2 : S.besleme >= 3 ? 1 : 0);
@@ -404,7 +477,9 @@ function fazlar() {
 function ciz() {
   fazlar();
   const anahtar = ekran.ad + (ekran.ad === 'patika' ? ':' + ders : '') + (ekran.ad === 'soru' ? ':' + soru.unite : '');
-  giris.ekran = anahtar !== son.anahtar; son.anahtar = anahtar;
+  giris.ekran = anahtar !== son.anahtar;
+  giris.dersDegisti = giris.ekran && ekran.ad === 'patika' && son.anahtar.startsWith('patika:');
+  son.anahtar = anahtar;
   const sk = ekran.ad === 'soru' ? soru.unite + ':' + soru.i : '';
   giris.soru = sk !== son.soru; son.soru = sk;
   const sekmeler = [['ana', 'Ana sayfa'], ['patika', 'Dersler'], ['lab', 'Laboratuvar']];
@@ -417,12 +492,10 @@ function ciz() {
   else if (ekran.ad === 'patika') app.innerHTML = patikaEkran();
   else if (ekran.ad === 'soru') app.innerHTML = soruEkran();
   else if (ekran.ad === 'lab') app.innerHTML = labEkran();
+  if (ekran.ad === 'patika') pavYerlestir();
 }
 
 function anaEkran() {
-  const k = KELIMELER[gun() % KELIMELER.length];
-  const d = DEYIMLER[gun() % DEYIMLER.length];
-  const G = S.gunluk[bugun] || {};
   const tok = Math.round(S.tokluk);
   const sozler = ['Selam ' + ilkAd() + '! Bugün hangi dersle başlayalım?', 'Laboratuvarda bana kanat yapabilirsin, biliyor muydun?', 'Aksolotllar kopan kolunu yeniden büyütebilir. Ben de!', 'Gıdıklanıyorum!', 'Her doğru cevap bana yem demek!'];
   let say = ui.say;
@@ -450,11 +523,6 @@ function anaEkran() {
       <p class="sub">Doğru çözdüğün her soru yumurtayı ısıtır. 10 axotokene ulaşınca çatlar!</p>
       <div class="acts"><button class="btn" data-git="patika">Soru çözmeye başla</button></div>
     </div>`;
-
-  const kOpts = G.kelime ? '' : karistir([k, ...karistir(KELIMELER.filter((x) => x !== k)).slice(0, 2)]).map((x) => `<button class="opt" data-act="kelime" data-v="${esc(x.tr)}">${esc(x.tr)}</button>`).join('');
-  const neşe = ['Çok sevinmek'];
-  const dPool = DEYIMLER.filter((x) => x !== d && !(neşe.includes(x.m) && neşe.includes(d.m)));
-  const dOpts = G.deyim ? '' : karistir([d, ...karistir(dPool).slice(0, 2)]).map((x) => `<button class="opt" data-act="deyim" data-v="${esc(x.m)}">${esc(x.m)}</button>`).join('');
 
   const dersler = DERSLER.map((D) => {
     const oy = D.uniteler.filter((u) => u.id);
@@ -487,23 +555,13 @@ function anaEkran() {
   </section>
   <section class="band">
     <div class="grid ${stg}">
-      <div class="daily w">
-        <span class="k">Günün kelimesi · <span lang="en">${esc(k.tema)}</span></span>
-        <button class="speak" data-act="soyle" data-v="${esc(k.w)}" aria-label="Sesli dinle"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="#fff"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg></button>
-        <span class="big">${esc(k.w)}</span>
-        ${G.kelime ? `<p class="ex"><b>${esc(k.tr)}</b><br>“${esc(k.ex)}”<br><span style="opacity:.8">${esc(k.exTr)}</span></p><span class="tag" style="background:#fff;color:#4A2FB0;align-self:flex-start;margin-top:auto">Bugün tamamlandı ✓</span>`
-        : `<p class="ex">Sence ne anlama geliyor? Doğru bilirsen +5 axotoken!</p><div class="opts">${kOpts}</div>`}
-      </div>
-      <div class="daily i">
-        <span class="k">Günün deyimi</span>
-        <span class="big" style="font-size:2.125rem">${esc(d.d)}</span>
-        ${G.deyim ? `<p class="ex"><b>${esc(d.m)}</b><br>“${esc(d.ex)}”</p><span class="tag" style="background:#fff;color:#A82B59;align-self:flex-start;margin-top:auto">Bugün tamamlandı ✓</span>`
-        : `<p class="ex">Bu deyim ne demek? Doğru bilirsen +5 axotoken!</p><div class="opts">${dOpts}</div>`}
-      </div>
-      <div class="card">
-        <h2 class="fd" style="font-size:1.625rem;font-weight:600;margin-bottom:12px">Derslerin</h2>
-        <div class="lessons">${dersler}</div>
-      </div>
+      ${gorevKarti()}
+      ${gununKarti('kelime')}
+      ${gununKarti('deyim')}
+    </div>
+    <div class="card" style="margin-top:18px">
+      <h2 class="fd" style="font-size:1.625rem;font-weight:600;margin-bottom:12px">Derslerin</h2>
+      <div class="lessons">${dersler}</div>
     </div>
     <div class="card" style="margin-top:18px">
       <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:12px"><h2 class="fd" style="font-size:1.625rem;font-weight:600">Axi'nin dolabı</h2><span class="muted">${S.cikti ? 'Tokenlarınla aksesuar al, istediğin zaman tak çıkar.' : 'Yumurta çatlayınca açılır.'}</span></div>
@@ -511,6 +569,58 @@ function anaEkran() {
     </div>
   </section>
   ${demoAlt()}`;
+}
+const FLAME = '<svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C13 6 18 8 18 14A6 6 0 0 1 6 14C6 10 9 9 9 5C11 7 11 9 12 10C13 8 12 5 12 2Z" fill="#FF7A1A"/><path d="M12 12C13 14 15 15 15 17A3 3 0 0 1 9 17C9 15 11 14 12 12Z" fill="#FFC83D"/></svg>';
+const TIK = '<svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3.5 9.5L7.5 13.5L14.5 5" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+function gorevKarti() {
+  const G = S.gunluk[bugun] || {}, ok = G.gorev || {};
+  const seri = seriSay(), bugunVar = S.seri && S.seri.gun === gun();
+  const li = GOREVLER.map((g) => {
+    const [a, b] = g.ne(G), bitti = ok[g.id];
+    return `<li><button class="t ${bitti ? 'done' : ''}" data-act="gorev" data-v="${g.id}" ${bitti ? 'disabled' : ''}><span class="ck">${TIK}</span><span class="tx">${g.ad}<small class="num">${bitti ? 'Tamamlandı' : a + ' / ' + b}</small></span><b class="num">+${g.odul}</b></button></li>`;
+  }).join('');
+  return `<div class="card tasks">
+    <div class="trow"><h2 class="fd">Günün görevleri</h2><b class="cnt num">${Object.keys(ok).length} / 3</b></div>
+    <p class="streak">${FLAME}<span><b class="num">${sayi(seri)}</b> gün seri</span></p>
+    <ul>${li}</ul>
+    <p class="hint">${!seri ? 'Bugün bir soru çöz, serin başlasın!' : bugunVar ? 'Harika, bugün de çalıştın!' : 'Bugün bir soru çöz, serin bozulmasın!'}</p>
+  </div>`;
+}
+// Günün kartı: ön yüzde kelime/deyim ve tahmin, arka yüzde anlamı. Kart dokununca döner.
+function gununKarti(tur) {
+  const kel = tur === 'kelime';
+  const x = kel ? KELIMELER[gun() % KELIMELER.length] : DEYIMLER[gun() % DEYIMLER.length];
+  const G = S.gunluk[bugun] || {};
+  const yuz = ui.yuz[tur] || (G[tur] ? 'arka' : 'on');
+  const fcIn = son[tur] !== undefined && son[tur] !== yuz; son[tur] = yuz;
+  const soz = kel ? x.w : x.d, anlam = kel ? x.tr : x.m;
+  let ic;
+  if (yuz === 'arka') {
+    const sonuc = G['s_' + tur] === 'dogru' ? 'Doğru bildin · +5 axotoken' : G['s_' + tur] === 'yanlis' ? 'Olsun, artık biliyorsun!' : 'Bugün öğrendin ✓';
+    ic = `<span class="big" ${kel ? '' : 'style="font-size:2.125rem"'}>${esc(anlam)}</span>
+      <p class="ex">${kel ? `<span lang="en">${esc(x.w)}</span>: ` : esc(x.d) + ': '}“${esc(x.ex)}”${kel ? `<br><span style="opacity:.8">${esc(x.exTr)}</span>` : ''}</p>
+      <span class="rtag">${sonuc}</span>
+      <button class="turn" data-act="cevir" data-v="${tur}">${kel ? 'Kelimeye' : 'Deyime'} dön</button>`;
+  } else if (G[tur]) {
+    ic = `<span class="big" ${kel ? 'lang="en"' : 'style="font-size:2.125rem"'}>${esc(soz)}</span>
+      <button class="turn" data-act="cevir" data-v="${tur}">Anlamı için dokun</button>`;
+  } else {
+    // Şıklar bir kez karıştırılır; sayfa yeniden çizilince yer değiştirmez
+    if (!ui.secenek[tur]) {
+      const hepsi = kel ? KELIMELER : DEYIMLER, al = (y) => (kel ? y.tr : y.m);
+      const havuz = hepsi.filter((y) => y !== x && al(y) !== anlam).map(al).filter((v, i, a) => a.indexOf(v) === i);
+      ui.secenek[tur] = karistir([anlam, ...karistir(havuz).slice(0, 2)]);
+    }
+    ic = `<span class="big" ${kel ? 'lang="en"' : 'style="font-size:2.125rem"'}>${esc(soz)}</span>
+      <p class="ex">${kel ? 'Sence ne anlama geliyor?' : 'Bu deyim ne demek?'} Doğru bilirsen +5 axotoken!</p>
+      <div class="opts">${ui.secenek[tur].map((v) => `<button class="opt" data-act="${tur}" data-v="${esc(v)}">${esc(v)}</button>`).join('')}</div>
+      <button class="linkbtn" data-act="cevir" data-v="${tur}">Bilmiyorum, anlamını göster</button>`;
+  }
+  return `<div class="daily ${kel ? 'w' : 'i'}">
+    <span class="k">${kel ? `Günün kelimesi · <span lang="en">${esc(x.tema)}</span>` : 'Günün deyimi · Türkçe'}</span>
+    ${kel ? `<button class="speak" data-act="soyle" data-v="${esc(x.w)}" aria-label="Sesli dinle"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="#fff"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg></button>` : ''}
+    <div class="fc ${fcIn ? 'in' : ''}">${ic}</div>
+  </div>`;
 }
 const AXI_NAMES = { 'pembe': 'Pembe', 'vahşi': 'Vahşi', 'altın': 'Altın', 'albino': 'Albino', 'siyah': 'Siyah', 'bakır': 'Bakır', 'mozaik': 'Mozaik', 'benekli': 'Benekli', 'lavanta': 'Lavanta', 'parlayan': 'Parlayan' };
 function ikonAks(id) {
@@ -523,8 +633,10 @@ function ikonAks(id) {
 
 function patikaEkran() {
   const D = DERSLER.find((x) => x.id === ders);
-  const oy = D.uniteler.filter((u) => u.id);
+  const oy = D.uniteler.filter((u) => u.id), W = DUNYALAR[D.id];
   let simdiId = (oy.find((u) => !S.biten[u.id]) || {}).id;
+  if (konum[ders] == null) { const i = D.uniteler.findIndex((u) => u.id === (simdiId || oy[oy.length - 1].id)); konum[ders] = Math.max(0, i); }
+  const sw = giris.dersDegisti, gir = giris.ekran && !sw;
   const tabs = DERSLER.map((x) => `<button class="ptab ${x.id === ders ? 'on' : ''}" style="${x.id === ders ? 'background:' + x.renk : ''}" data-ders="${x.id}">${x.ad}</button>`).join('');
   const duraklar = D.uniteler.map((u, i) => {
     const oynanir = !!u.id;
@@ -536,10 +648,15 @@ function patikaEkran() {
   }).join('');
   return `<div class="wrap">
     <div class="ptop">${tabs}</div>
-    <section class="world ${giris.ekran ? 'in' : ''}" style="background:linear-gradient(160deg,${D.renk},${D.koyu})">
-      <h1 class="fd">${D.ad}</h1>
-      <p class="wsub">${D.dunya} · Üniteler okuldaki sırayla (MEB 2026-2027 çerçeve planı)</p>
-      <div class="trail ${giris.ekran ? 'stg' : ''}">${duraklar}</div>
+    <section class="world ${gir ? 'in' : ''} ${sw ? 'sw' : ''}" style="background:linear-gradient(${W.top},${W.deep})">
+      <div class="scene">
+        <svg class="deco" viewBox="0 0 800 860" preserveAspectRatio="xMidYMax slice" aria-hidden="true">${W.deco}</svg>
+        <p class="biome" style="color:${W.c}">${W.biome}</p>
+        <h1 class="fd">${D.ad}</h1>
+        <p class="wsub">Üniteler okuldaki sırayla (MEB 2026-2027 çerçeve planı)</p>
+        <div class="trail ${gir ? 'stg' : ''}">${duraklar}${S.cikti ? `<div class="pav" aria-hidden="true"><div class="float">${axi()}</div></div>` : ''}</div>
+      </div>
+      ${sw ? '<span class="curtain"></span>' : ''}
     </section>
   </div>${demoAlt()}`;
 }
@@ -577,6 +694,31 @@ function soruEkran() {
       <div style="margin-top:16px;display:flex;justify-content:flex-end"><button class="btn" data-act="devam">${soru.i + 1 < n ? 'Devam' : 'Bitir'}</button></div>` : ''}
     </div>
   </div></div>`;
+}
+// Axi düğümün solunda durur; solda yer yoksa düğümün arkasından üstten bakar
+function pavHedef(i) {
+  const tr = $('.trail'), nd = tr && tr.querySelectorAll('.node')[i]; if (!nd) return null;
+  const a = tr.getBoundingClientRect(), n = nd.getBoundingClientRect();
+  const x = n.left - a.left, y = n.top - a.top;
+  return x >= 76 ? [x - 74, y + 6] : [Math.max(-8, x - 26), y - 42];
+}
+function pavYerlestir() {
+  const p = $('.pav'), h = pavHedef(konum[ders]); if (!p || !h) return;
+  p.style.transition = 'none'; p.style.transform = `translate(${h[0]}px,${h[1]}px)`; void p.offsetWidth; p.style.transition = '';
+}
+addEventListener('resize', () => { if (ekran.ad === 'patika') pavYerlestir(); });
+// Durağa tıklanınca Axi oraya yüzer, varınca sorular açılır (uzaklığa göre 380-1000 ms)
+function yuzVeAc(b) {
+  const id = b.dataset.unite, nodes = [...document.querySelectorAll('.trail .node')], i = nodes.indexOf(b), p = $('.pav');
+  const ac = () => { soru = { unite: id, i: 0, secilen: null, dogruSay: 0, kazanc: 0 }; ekran = { ad: 'soru' }; ciz(); window.scrollTo(0, 0); };
+  if (yuzuyor) return;
+  const from = konum[ders]; konum[ders] = i;
+  if (!p || i === from || azHareket()) { ac(); return; }
+  const h = pavHedef(i), eski = pavHedef(from), ms = Math.min(1000, 380 + 160 * Math.abs(i - from));
+  yuzuyor = true;
+  p.classList.toggle('fl', h[0] < eski[0]); p.classList.add('mv');
+  p.style.transitionDuration = ms + 'ms'; p.style.transform = `translate(${h[0]}px,${h[1]}px)`;
+  setTimeout(() => { yuzuyor = false; if (p.isConnected) ac(); }, ms + 120);
 }
 function soruBul(id) {
   for (const D of DERSLER) for (const U of D.uniteler) if (U.id === id) return { D, U };
@@ -632,7 +774,7 @@ document.addEventListener('click', (e) => {
   const b = e.target.closest('button'); if (!b || b.disabled) return;
   if (b.dataset.git) { ekran = { ad: b.dataset.git }; lab.son = null; ui.say = null; ciz(); window.scrollTo(0, 0); return; }
   if (b.dataset.ders) { ders = b.dataset.ders; ekran = { ad: 'patika' }; ciz(); return; }
-  if (b.dataset.unite) { soru = { unite: b.dataset.unite, i: 0, secilen: null, dogruSay: 0, kazanc: 0 }; ekran = { ad: 'soru' }; ciz(); window.scrollTo(0, 0); return; }
+  if (b.dataset.unite) { yuzVeAc(b); return; }
   const v = b.dataset.v;
   switch (b.dataset.act) {
     case 'cevap': {
@@ -642,6 +784,7 @@ document.addEventListener('click', (e) => {
         soru.dogruSay++;
         const qid = soru.unite + ':' + soru.i;
         if (!S.cozulen[qid]) { S.cozulen[qid] = 1; soru.kazanc += 5; soru.sonKazanc = true; tokenEkle(5); }
+        const G = gunG(); G.dogru = (G.dogru || 0) + 1; seriGuncelle(); gorevKontrol();
       }
       kaydet(); ciz(); break;
     }
@@ -650,6 +793,7 @@ document.addEventListener('click', (e) => {
       const U = soruBul(soru.unite).U;
       if (soru.i >= U.sorular.length) {
         if (!S.biten[soru.unite]) { S.biten[soru.unite] = 1; soru.kazanc += 10; tokenEkle(10, 'Durak bonusu: +10 axotoken!'); }
+        gunG().durak = 1; gorevKontrol();
         S.tokluk = Math.max(0, S.tokluk - 15);
         kaydet();
       }
@@ -688,14 +832,25 @@ document.addEventListener('click', (e) => {
       break;
     }
     case 'kelime': case 'deyim': {
-      const k = KELIMELER[gun() % KELIMELER.length], d = DEYIMLER[gun() % DEYIMLER.length];
-      const dogru = b.dataset.act === 'kelime' ? k.tr : d.m;
-      const G = S.gunluk[bugun] = S.gunluk[bugun] || {};
-      const kart = b.closest('.daily');
-      kart.querySelectorAll('.opt').forEach((o) => { o.disabled = true; if (o.dataset.v === dogru) o.classList.add('ok'); else if (o === b) o.classList.add('no'); });
-      G[b.dataset.act] = 1;
+      const tur = b.dataset.act, x = tur === 'kelime' ? KELIMELER[gun() % KELIMELER.length] : DEYIMLER[gun() % DEYIMLER.length];
+      const dogru = tur === 'kelime' ? x.tr : x.m, G = gunG();
+      if (G[tur]) break;
+      b.closest('.daily').querySelectorAll('.opt, .linkbtn').forEach((o) => { o.disabled = true; if (o.dataset.v === dogru) o.classList.add('ok'); else if (o === b) o.classList.add('no'); });
+      G[tur] = 1; G['s_' + tur] = v === dogru ? 'dogru' : 'yanlis';
       if (v === dogru) tokenEkle(5, 'Doğru! +5 axotoken'); else toast('Olsun! Doğrusu: ' + dogru);
-      kaydet(); setTimeout(ciz, 1100); break;
+      seriGuncelle(); gorevKontrol(); kaydet();
+      // Cevap görünsün, sonra kart dönüp anlamı göstersin
+      setTimeout(() => { ui.yuz[tur] = 'arka'; if (ekran.ad === 'ana') ciz(); }, 800); break;
+    }
+    case 'cevir': {
+      const G = gunG(), yuz = ui.yuz[v] || (G[v] ? 'arka' : 'on');
+      if (!G[v]) { G[v] = 1; G['s_' + v] = 'bakti'; seriGuncelle(); gorevKontrol(); kaydet(); }
+      ui.yuz[v] = yuz === 'on' ? 'arka' : 'on'; ciz(); break;
+    }
+    case 'gorev': {
+      if (v === 'kart') { const k = document.querySelector('.daily'); k && k.scrollIntoView({ behavior: azHareket() ? 'auto' : 'smooth', block: 'center' }); }
+      else { ekran = { ad: 'patika' }; ciz(); window.scrollTo(0, 0); }
+      break;
     }
     case 'soyle': {
       try { const u = new SpeechSynthesisUtterance(v); u.lang = 'en-US'; u.rate = 0.85; speechSynthesis.cancel(); speechSynthesis.speak(u); } catch (er) { toast('Bu tarayıcı sesli okumayı desteklemiyor.'); }
@@ -722,7 +877,7 @@ document.addEventListener('click', (e) => {
       kaydet(); ciz(); break;
     }
     case 'demo50': tokenEkle(50, '+50 axotoken eklendi'); ciz(); break;
-    case 'sifirla': if (confirm('Örnek sitedeki tüm ilerleme silinsin mi?')) { S = ilk(); kaydet(); ekran = { ad: 'ana' }; ui = { say: null, yeme: false, yiyor: false, wig: false, egg: '' }; lab = { secili: null, son: null, boom: 0, pop: null }; ciz(); } break;
+    case 'sifirla': if (confirm('Örnek sitedeki tüm ilerleme silinsin mi?')) { S = ilk(); kaydet(); ekran = { ad: 'ana' }; ui = uiIlk(); konum = {}; lab = { secili: null, son: null, boom: 0, pop: null }; ciz(); } break;
     case 'kapat': modalKapat(); break;
     case 'zor': { const u = new URL(location.href); if (ZOR) u.searchParams.delete('veri'); else u.searchParams.set('veri', 'zor'); location.href = u.toString(); break; }
   }
