@@ -1,0 +1,659 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>axostudy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ease-out:cubic-bezier(0.23,1,0.32,1);--ease-in-out:cubic-bezier(0.77,0,0.175,1);
+  --sea:#1F8F98;--deep:#0B4A5B;--deeper:#083845;--sand:#FCE7C2;--ink:#0E2F3A;--sun:#FFC83D;--pink:#FF4F86;--mint:#A9E3DD;
+}
+*,*::before,*::after{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{font-family:'Nunito',system-ui,sans-serif;color:var(--ink);background:var(--sand);min-height:100vh;overflow-x:clip}
+.fd{font-family:'Fredoka','Nunito',sans-serif}
+button{font-family:inherit;cursor:pointer;color:inherit;touch-action:manipulation;-webkit-tap-highlight-color:transparent;border:0;background:none;padding:0;font-size:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+h1,h2,h3,p{margin:0}
+
+/* ---------- üst çubuk ---------- */
+.hud{position:sticky;top:0;z-index:20;background:var(--deep);color:#fff}
+.hudin{max-width:1180px;margin:0 auto;padding:10px 16px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}
+.logo{display:flex;align-items:center;gap:8px;font-family:'Fredoka',sans-serif;font-weight:700;font-size:26px;letter-spacing:-.5px}
+.logo b{color:var(--sun);font-weight:700}
+.nav{display:flex;gap:6px;flex:1 1 auto;flex-wrap:wrap}
+.nav button{min-height:42px;padding:0 16px;border-radius:999px;font-weight:800;background:rgba(255,255,255,.12);color:#fff;transition:transform 160ms var(--ease-out),background-color 160ms ease}
+.nav button:active{transform:scale(.97)}
+.nav button.on{background:#fff;color:var(--ink)}
+.pill{display:flex;align-items:center;gap:8px;min-height:42px;padding:0 16px 0 7px;border-radius:999px;background:#fff;color:var(--ink);font-weight:900;font-size:17px}
+.pill.bump{animation:bump 360ms var(--ease-out)}
+@keyframes bump{40%{transform:scale(1.14)}}
+
+/* ---------- ortak ---------- */
+.wrap{max-width:1180px;margin:0 auto;padding:20px 16px 40px}
+.btn{min-height:50px;padding:0 22px;border-radius:16px;font-size:17px;font-weight:900;background:var(--sun);color:#3D2600;box-shadow:0 5px 0 #C9900F;transition:transform 160ms var(--ease-out),box-shadow 160ms var(--ease-out)}
+.btn:active:not(:disabled){transform:translateY(3px) scale(.97);box-shadow:0 2px 0 #C9900F}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn.pink{background:var(--pink);color:#fff;box-shadow:0 5px 0 #B32A5C}
+.btn.pink:active:not(:disabled){box-shadow:0 2px 0 #B32A5C}
+.btn.ghost{background:rgba(255,255,255,.14);color:#fff;box-shadow:none}
+.btn.small{min-height:40px;font-size:15px;padding:0 14px;border-radius:12px}
+.coin{flex:none}
+.card{background:#fff;border-radius:26px;padding:20px;box-shadow:0 8px 0 rgba(14,47,58,.08)}
+.muted{color:#5E7A82;font-weight:700}
+.tag{display:inline-flex;align-items:center;gap:6px;padding:4px 12px;border-radius:999px;font-weight:800;font-size:13px;background:#E6F6F4;color:#0E6F73}
+
+/* ---------- Axi ---------- */
+.axo{display:block;width:100%;height:auto;overflow:visible}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes gl{0%,100%{transform:rotate(0)}50%{transform:rotate(-5deg)}}
+@keyframes gr{0%,100%{transform:rotate(0)}50%{transform:rotate(5deg)}}
+@keyframes tail{0%,100%{transform:rotate(0)}50%{transform:rotate(-4deg)}}
+@keyframes blink{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
+.axo .gl{transform-origin:112px 142px;animation:gl 2.6s ease-in-out infinite}
+.axo .gr{transform-origin:288px 142px;animation:gr 2.6s ease-in-out infinite}
+.axo .tail{transform-origin:300px 240px;animation:tail 3.2s ease-in-out infinite}
+.axo .eyes{transform-origin:200px 150px;animation:blink 5s infinite}
+.axo.glow .gl,.axo.glow .gr{filter:drop-shadow(0 0 6px #B9F5FF) drop-shadow(0 0 14px #7FE3F0)}
+.flapA{transform-origin:304px 220px;animation:fl 1.1s ease-in-out infinite}
+.flapB{transform-origin:288px 216px;animation:fl 1.1s ease-in-out infinite .12s}
+@keyframes fl{0%,100%{transform:rotate(0)}50%{transform:rotate(16deg)}}
+.wingfx{transform-origin:300px 220px;transition:opacity 200ms ease}
+.wingfx.pa{animation:wga 380ms var(--ease-out)}
+@keyframes wga{from{opacity:0;transform:scale(.85)}}
+.starfx path{transform-box:fill-box;transform-origin:center}
+.starfx.pa path{animation:sta 420ms var(--ease-out) both}
+@keyframes sta{from{opacity:0;transform:scale(.5) rotate(-40deg)}}
+.float{animation:bob 4s ease-in-out infinite}
+.grow{transform-origin:50% 95%;transition:transform 600ms var(--ease-out)}
+.axbtn{display:block;width:100%;border-radius:40px}
+.axbtn .sq{transform-origin:50% 92%;transition:transform 160ms var(--ease-out)}
+.axbtn:active .sq{transform:scale(1.04,.94)}
+.axbtn.wig .float{animation:wig 520ms var(--ease-out)}
+@keyframes wig{30%{transform:rotate(-5deg) translateY(-16px)}65%{transform:rotate(3deg) translateY(-4px)}}
+
+/* ---------- ana ekran ---------- */
+.sea{position:relative;overflow:hidden;background:linear-gradient(#2AA3A8,var(--sea) 60%,#17767F);color:#fff}
+.sea .sand{position:absolute;left:0;right:0;bottom:0;height:70px;background:var(--sand);border-radius:50% 50% 0 0/40px 40px 0 0}
+.stage{position:relative;z-index:2;max-width:1180px;margin:0 auto;padding:22px 16px 40px;display:flex;flex-wrap:wrap;align-items:flex-end;gap:16px 32px}
+.hello{flex:1 1 340px;max-width:480px;padding-bottom:50px}
+.hello h1{font-size:clamp(36px,5vw,54px);line-height:1.04;font-weight:600}
+.hello .lead{margin:10px 0 18px;font-size:18px;font-weight:700;color:#E6FBF7}
+.pet{background:var(--deep);border-radius:24px;padding:18px;display:flex;flex-direction:column;gap:8px;box-shadow:0 10px 0 rgba(4,40,50,.35)}
+.pet .top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.pet h2{font-size:30px;font-weight:600;line-height:1}
+.pet .sub{color:var(--mint);font-weight:700;margin-top:4px}
+.badge{flex:none;padding:5px 12px;border-radius:999px;background:#FFE0EA;color:#8A2350;font-weight:900;font-size:13px}
+.meter{display:flex;justify-content:space-between;font-weight:800;font-size:15px}
+.bar{height:14px;border-radius:999px;background:#0F6274;overflow:hidden}
+.bar i{display:block;height:100%;border-radius:999px;transform-origin:left;transition:transform 600ms var(--ease-in-out)}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.tank{position:relative;flex:1.3 1 420px;max-width:620px;margin-left:auto}
+.say{position:absolute;z-index:3;left:0;top:-6px;max-width:290px;padding:12px 16px;background:#fff;color:var(--ink);border-radius:20px 20px 20px 6px;font-family:'Fredoka',sans-serif;font-size:18px;font-weight:500;line-height:1.25;box-shadow:0 6px 0 rgba(4,40,50,.2);transform-origin:12% 100%;animation:pop 240ms var(--ease-out)}
+@keyframes pop{from{opacity:0;transform:translateY(6px) scale(.94)}}
+.bubble{position:absolute;bottom:60px;border-radius:50%;border:2px solid rgba(255,255,255,.7);background:rgba(255,255,255,.15);animation:rise 7s linear infinite;pointer-events:none}
+@keyframes rise{0%{transform:translateY(0);opacity:0}15%{opacity:.9}100%{transform:translateY(-520px);opacity:0}}
+.food{position:absolute;z-index:3;top:40px;width:14px;height:14px;border-radius:50%;background:#B8692E;box-shadow:inset -3px -3px 0 #8A4A1C;animation:drop 800ms var(--ease-out) both}
+@keyframes drop{0%{transform:translateY(-40px);opacity:0}15%{opacity:1}85%{opacity:1}100%{transform:translateY(190px);opacity:0}}
+
+/* yumurta */
+.eggbtn{display:block;margin:0 auto;width:min(100%,300px)}
+.eggbtn svg{display:block;width:100%;height:auto;overflow:visible}
+.egg-ready .eggs{transform-origin:50% 90%;animation:wob 1.4s var(--ease-in-out) infinite}
+@keyframes wob{0%,60%,100%{transform:rotate(0)}70%{transform:rotate(-7deg)}80%{transform:rotate(6deg)}90%{transform:rotate(-3deg)}}
+.egg-hatch .eggs{transform-origin:50% 90%;animation:shake 900ms linear}
+@keyframes shake{0%,100%{transform:none}10%,30%,50%,70%,90%{transform:rotate(-8deg)}20%,40%,60%,80%{transform:rotate(8deg)}}
+.crack{stroke-dasharray:300;stroke-dashoffset:300;transition:stroke-dashoffset 500ms var(--ease-out)}
+.crack.on{stroke-dashoffset:0}
+
+.band{max-width:1180px;margin:0 auto;padding:8px 16px 40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.daily{position:relative;overflow:hidden;border-radius:26px;padding:22px;color:#fff;display:flex;flex-direction:column;gap:8px;min-height:240px}
+.daily.w{background:#6A4BE0}
+.daily.i{background:#E0457B}
+.daily .k{font-weight:900;font-size:14px;letter-spacing:.06em;text-transform:uppercase;opacity:.85}
+.daily .big{font-family:'Fredoka',sans-serif;font-size:40px;font-weight:600;line-height:1.05}
+.daily .ex{font-weight:700;opacity:.92}
+.daily .opts{display:flex;flex-direction:column;gap:8px;margin-top:auto}
+.opt{min-height:44px;padding:8px 14px;border-radius:14px;background:rgba(255,255,255,.16);color:#fff;font-weight:800;text-align:left;transition:transform 160ms var(--ease-out),background-color 160ms ease}
+.opt:active:not(:disabled){transform:scale(.97)}
+@media (hover:hover) and (pointer:fine){.opt:hover:not(:disabled){background:rgba(255,255,255,.26)}}
+.opt.ok{background:#fff;color:#0E7C4A}
+.opt.no{background:rgba(0,0,0,.25);text-decoration:line-through}
+.speak{position:absolute;top:16px;right:16px;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.2);display:grid;place-items:center;transition:transform 160ms var(--ease-out)}
+.speak:active{transform:scale(.92)}
+.lessons{display:flex;flex-direction:column;gap:10px}
+.ls{display:flex;align-items:center;gap:12px;padding:10px;border-radius:18px;background:#F6F1E6;text-align:left;width:100%;transition:transform 160ms var(--ease-out)}
+.ls:active{transform:scale(.98)}
+.ls .ic{flex:none;width:48px;height:48px;border-radius:14px;display:grid;place-items:center;color:#fff;font-family:'Fredoka',sans-serif;font-weight:600;font-size:16px}
+.ls .tx{flex:1}
+.ls .tx b{display:block;font-size:17px}
+.ls .tx span{font-size:14px;color:#5E7A82;font-weight:700}
+.ls .pr{height:8px;border-radius:999px;background:#E5DCC8;overflow:hidden;margin-top:6px}
+.ls .pr i{display:block;height:100%;border-radius:999px}
+.closet{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:10px}
+.item{display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px 8px;border-radius:18px;background:#F6F1E6;font-weight:800;transition:transform 160ms var(--ease-out),background-color 160ms ease}
+.item:active:not(:disabled){transform:scale(.96)}
+.item svg{width:64px;height:48px}
+.item small{font-weight:900;color:#8A6A1E}
+.item.on{background:#FFE7A0}
+.item:disabled{opacity:.5;cursor:not-allowed}
+
+/* ---------- patika ---------- */
+.ptop{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.ptab{min-height:44px;padding:0 16px;border-radius:999px;font-weight:900;background:#fff;color:var(--ink);transition:transform 160ms var(--ease-out)}
+.ptab:active{transform:scale(.97)}
+.ptab.on{color:#fff}
+.world{position:relative;border-radius:30px;padding:28px 16px 40px;color:#fff;overflow:hidden;animation:worldin 420ms var(--ease-out)}
+@keyframes worldin{from{opacity:0;transform:translateY(24px)}}
+.world h1{font-size:clamp(30px,4vw,44px);font-weight:600}
+.world .wsub{font-weight:700;opacity:.9;margin-top:4px}
+.trail{position:relative;margin:24px auto 0;max-width:520px;display:flex;flex-direction:column;gap:18px}
+.stop{display:flex;align-items:center;gap:14px;width:100%}
+.stop:nth-child(4n+2){padding-left:22%}
+.stop:nth-child(4n+3){padding-left:44%}
+.stop:nth-child(4n+4){padding-left:22%}
+.node{position:relative;flex:none;width:76px;height:76px;border-radius:50%;display:grid;place-items:center;font-family:'Fredoka',sans-serif;font-weight:600;font-size:26px;background:#fff;color:var(--ink);box-shadow:0 7px 0 rgba(0,0,0,.25);transition:transform 160ms var(--ease-out)}
+.node:active:not(:disabled){transform:translateY(4px) scale(.96);box-shadow:0 3px 0 rgba(0,0,0,.25)}
+.node.done{background:var(--sun)}
+.node.now::after{content:'';position:absolute;inset:-8px;border-radius:50%;border:4px solid #fff;animation:ring 1.6s var(--ease-out) infinite}
+@keyframes ring{from{transform:scale(.9);opacity:1}to{transform:scale(1.25);opacity:0}}
+.node:disabled{background:rgba(255,255,255,.25);color:rgba(255,255,255,.7);box-shadow:none;cursor:not-allowed}
+.stop .lbl b{display:block;font-size:17px}
+.stop .lbl span{font-size:13px;font-weight:700;opacity:.85}
+
+/* ---------- soru ---------- */
+.quiz{max-width:640px;margin:0 auto}
+.qhead{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.qx{width:44px;height:44px;border-radius:50%;background:#fff;display:grid;place-items:center;font-size:22px;font-weight:900;flex:none}
+.qbar{flex:1;height:16px;border-radius:999px;background:#E5DCC8;overflow:hidden}
+.qbar i{display:block;height:100%;border-radius:999px;transform-origin:left;transition:transform 400ms var(--ease-out)}
+.qcard{background:#fff;border-radius:28px;padding:24px;box-shadow:0 8px 0 rgba(14,47,58,.08);animation:pop 260ms var(--ease-out)}
+.qcard h2{font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(22px,3vw,28px);line-height:1.2;margin:8px 0 18px}
+.ans{display:flex;flex-direction:column;gap:10px}
+.an{min-height:56px;padding:10px 16px;border-radius:16px;background:#F6F1E6;font-weight:800;font-size:17px;text-align:left;border:3px solid transparent;transition:transform 160ms var(--ease-out),background-color 160ms ease,border-color 160ms ease}
+.an:active:not(:disabled){transform:scale(.98)}
+@media (hover:hover) and (pointer:fine){.an:hover:not(:disabled){border-color:#E5DCC8}}
+.an.ok{background:#DDF7E6;border-color:#2BB673}
+.an.no{background:#FFE1E6;border-color:#F0567A}
+.an:disabled{cursor:default}
+.fb{margin-top:16px;padding:14px 16px;border-radius:18px;font-weight:700;display:flex;gap:12px;align-items:center;animation:pop 240ms var(--ease-out)}
+.fb.ok{background:#DDF7E6;color:#0E5A35}
+.fb.no{background:#FFF1D6;color:#6A4A0E}
+.fb .mini{width:70px;flex:none}
+.done-card{text-align:center}
+.done-card .mini{width:220px;margin:0 auto}
+
+/* ---------- laboratuvar ---------- */
+.lab{background:#0D4757;background-image:linear-gradient(rgba(255,255,255,.05) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.05) 2px,transparent 2px);background-size:56px 56px;color:#fff;min-height:calc(100vh - 62px)}
+.lab h1{font-size:clamp(32px,4.5vw,50px);font-weight:600}
+.lab .lsub{font-size:18px;font-weight:700;color:#BDEAE4;max-width:640px;margin-top:8px}
+.bench{display:flex;flex-wrap:wrap;align-items:flex-end;gap:24px;margin-top:20px}
+.jars{flex:1 1 300px;max-width:400px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;background:#0A3B49;border-radius:24px;padding:16px 10px}
+.jar{display:flex;flex-direction:column;align-items:center;gap:4px;padding:6px 4px 10px;border-radius:16px;color:#fff;text-align:center;transition:background-color 160ms ease}
+.jar svg{width:72px;height:88px;transition:transform 220ms var(--ease-out)}
+@media (hover:hover) and (pointer:fine){.jar:not(:disabled):hover svg{transform:translateY(-6px) rotate(-3deg)}}
+.jar:not(:disabled):active svg{transform:translateY(-4px) scale(.96)}
+.jar.on{background:rgba(255,200,61,.18)}
+.jar.on svg{transform:translateY(-10px) rotate(-6deg)}
+.jar b{font-size:15px}
+.jar span{font-size:12px;font-weight:700;color:#9CCFC8;line-height:1.2}
+.jar:disabled{cursor:not-allowed}
+.tube{position:relative;flex:1 1 280px;max-width:340px;margin:0 auto;aspect-ratio:360/520}
+.tube>svg{position:absolute;inset:0;width:100%;height:100%}
+.liq{transition:fill 400ms ease}
+.inside{position:absolute;left:16%;right:12%;top:38%}
+.boom{position:absolute;left:50%;top:55%;width:40px;height:40px;margin:-20px;border-radius:50%;border:8px solid #fff;animation:boom 520ms var(--ease-out) both;pointer-events:none}
+@keyframes boom{0%{transform:scale(.6);opacity:.9}100%{transform:scale(7);opacity:0}}
+.console{flex:1 1 280px;max-width:360px;display:flex;flex-direction:column;gap:14px}
+.mix{align-self:center;width:160px;height:160px;border-radius:50%;border:10px solid #0A3B49;background:var(--pink);box-shadow:0 10px 0 #B32A5C;font-family:'Fredoka',sans-serif;font-size:28px;font-weight:600;color:#fff;transition:transform 160ms var(--ease-out),background-color 200ms ease}
+.mix:not(:disabled):active{transform:translateY(7px) scale(.97);box-shadow:0 3px 0 #B32A5C}
+.mix:disabled{background:#5C7D86;box-shadow:0 10px 0 #3C5A62;cursor:not-allowed}
+.res{background:#FFF4DD;color:var(--ink);border-radius:20px;padding:14px 16px;animation:pop 260ms var(--ease-out)}
+.res b{font-family:'Fredoka',sans-serif;font-size:21px;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:40px;padding:0 14px;border-radius:999px;font-weight:800;background:rgba(255,255,255,.12);color:#fff;transition:transform 160ms var(--ease-out)}
+.chip:active{transform:scale(.96)}
+.chip.on{background:#fff;color:var(--ink)}
+
+/* ---------- modal & toast ---------- */
+.veil{position:fixed;inset:0;z-index:50;background:rgba(6,40,50,.6);display:grid;place-items:center;padding:16px;animation:fade 200ms ease}
+@keyframes fade{from{opacity:0}}
+.modal{width:min(100%,460px);background:#fff;border-radius:30px;padding:24px;text-align:center;animation:mpop 300ms var(--ease-out)}
+@keyframes mpop{from{opacity:0;transform:scale(.92) translateY(10px)}}
+.modal h2{font-family:'Fredoka',sans-serif;font-weight:600;font-size:30px;line-height:1.1}
+.modal .mini{width:250px;margin:4px auto}
+.pats{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:12px 0 16px}
+.pats div{border-radius:12px;padding:2px;background:#F6F1E6;opacity:.35}
+.pats div.me{opacity:1;background:#FFE7A0;outline:3px solid var(--sun)}
+.toast{position:fixed;left:50%;bottom:20px;z-index:60;transform:translateX(-50%);background:var(--ink);color:#fff;font-weight:800;padding:12px 18px;border-radius:16px;box-shadow:0 8px 20px rgba(0,0,0,.25);animation:tin 260ms var(--ease-out);max-width:calc(100% - 32px);text-align:center}
+@keyframes tin{from{opacity:0;transform:translate(-50%,12px)}}
+.foot{max-width:1180px;margin:0 auto;padding:0 16px 30px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;color:#8A7A5A;font-weight:700;font-size:14px}
+.foot button{min-height:36px;padding:0 12px;border-radius:10px;background:#EFE2C4;font-weight:800;color:#5D4A2A}
+
+@media (max-width:640px){
+  .hudin{gap:8px 10px;padding:8px 12px}
+  .logo{font-size:22px}
+  .pill{margin-left:auto;min-height:38px;font-size:15px}
+  .nav{order:3;flex:1 1 100%;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+  .nav button{flex:none;min-height:38px;padding:0 14px}
+  .hello{padding-bottom:0}
+  .tank{order:-1;flex-basis:100%}
+  .stage{padding-top:12px}
+  .stop:nth-child(4n+2),.stop:nth-child(4n+4){padding-left:14%}
+  .stop:nth-child(4n+3){padding-left:28%}
+  .node{width:64px;height:64px;font-size:22px}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-property:opacity,background-color,color!important}}
+</style>
+</head>
+<body>
+<header class="hud"><div class="hudin">
+  <div class="logo"><svg width="36" height="36" viewBox="0 0 38 38" aria-hidden="true"><circle cx="19" cy="21" r="15" fill="#FFB3C7"/><path d="M6 12L1 6M5 18L-1 16M32 12L37 6M33 18L39 16" stroke="#FF4F86" stroke-width="4" stroke-linecap="round"/><circle cx="13" cy="21" r="2.4" fill="#2A1630"/><circle cx="25" cy="21" r="2.4" fill="#2A1630"/><path d="M13 27Q19 31 25 27" stroke="#5A2440" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg>axo<b>study</b></div>
+  <nav class="nav" id="nav"></nav>
+  <span class="pill" id="pill"></span>
+</div></header>
+<main id="app"></main>
+<div id="layer"></div>
+
+<script src="axi.js"></script>
+<script src="veri.js"></script>
+<script>
+(() => {
+// ================= durum =================
+const KEY = 'axostudy-ornek-v1';
+const ilk = () => ({ ad: 'Ela', token: 0, kazanilan: 0, cikti: false, desen: null, tokluk: 60, besleme: 0,
+  cozulen: {}, biten: {}, sahip: [], takili: [], ozellik: [], acik: [], gunluk: {} });
+let S;
+try { S = Object.assign(ilk(), JSON.parse(localStorage.getItem(KEY) || 'null') || {}); } catch (e) { S = ilk(); }
+const kaydet = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+
+let ekran = { ad: 'ana' };          // ana | patika | soru | lab
+let ders = 'mat';
+let soru = null;                    // {unite, i, secilen, dogruSay, kazanc}
+let lab = { secili: null, son: null, boom: 0, pop: null };
+let ui = { say: null, yeme: false, yiyor: false, wig: false, egg: '' };
+
+const PATS = Object.keys(AXI_PATTERNS);
+const gun = () => Math.floor((Date.now() - new Date().getTimezoneOffset() * 60000) / 86400000);
+const bugun = String(gun());
+const $ = (s) => document.querySelector(s);
+const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const karistir = (a) => { const b = a.slice(); for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
+const COIN = '<svg class="coin" width="26" height="26" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="#FFC83D"/><circle cx="14" cy="14" r="8.5" fill="none" stroke="#D9970F" stroke-width="2.5"/><circle cx="10" cy="9" r="3" fill="#FFE8A3"/></svg>';
+
+function tokenEkle(n, mesaj) {
+  S.token += n; if (n > 0) S.kazanilan += n; kaydet();
+  const p = $('#pill'); p.classList.remove('bump'); void p.offsetWidth; p.classList.add('bump');
+  if (mesaj) toast(mesaj);
+}
+let tT;
+function toast(t) {
+  clearTimeout(tT);
+  $('#layer').querySelector('.toast')?.remove();
+  const d = document.createElement('div'); d.className = 'toast'; d.textContent = t;
+  $('#layer').appendChild(d); tT = setTimeout(() => d.remove(), 2400);
+}
+
+// ================= Axi =================
+const evre = () => (S.besleme >= 6 ? 2 : S.besleme >= 3 ? 1 : 0);
+const EVRE = ['Bebek', 'Genç', 'Yetişkin'];
+const OLCEK = [0.74, 0.87, 1];
+function aksesuar(takili) {
+  let s = '';
+  if (takili.includes('fular')) s += '<path d="M150 214Q200 246 252 214L258 232Q200 268 144 232Z" fill="#FF5A5F"/><path d="M226 236L246 282L222 278L214 240Z" fill="#E0443F"/><path d="M160 222Q200 246 242 222" stroke="#FFD0D2" stroke-width="4" fill="none" stroke-dasharray="6 8"/>';
+  if (takili.includes('gozluk')) s += '<g fill="rgba(255,255,255,.28)" stroke="#1E2A33" stroke-width="6"><circle cx="152" cy="150" r="26"/><circle cx="248" cy="150" r="26"/></g><path d="M178 146Q200 136 222 146" stroke="#1E2A33" stroke-width="6" fill="none"/>';
+  if (takili.includes('sapka')) s += '<g transform="rotate(-12 210 60)"><path d="M210 -18L176 72L244 72Z" fill="#6C8CFF"/><path d="M194 26L226 26L232 42L188 42Z" fill="#FFC83D"/><path d="M184 56L236 56L240 66L180 66Z" fill="#FF4F86"/><circle cx="210" cy="-20" r="10" fill="#FFC83D"/></g>';
+  if (takili.includes('tac')) s += '<path d="M148 84L156 34L180 62L200 22L220 62L244 34L252 84Z" fill="#FFC83D" stroke="#C98A0B" stroke-width="5" stroke-linejoin="round"/><circle cx="200" cy="58" r="7" fill="#FF4F86"/><circle cx="168" cy="70" r="5" fill="#6C8CFF"/><circle cx="232" cy="70" r="5" fill="#6C8CFF"/>';
+  return s;
+}
+function axi(o) {
+  o = o || {};
+  const oz = S.ozellik.filter((x) => S.acik.includes(x));
+  return axiSVG(S.desen || 'pembe', {
+    wings: oz.includes('wings'), stars: oz.includes('stars'), glow: oz.includes('glow') || S.desen === 'parlayan',
+    eating: o.eating, pop: o.pop, acc: aksesuar(S.takili)
+  });
+}
+function axiMini(key) { return axiSVG(key, {}); }
+
+function yumurta(durum) {
+  const n = Math.min(10, S.kazanilan);
+  return `<svg viewBox="0 0 240 280" aria-hidden="true"><ellipse cx="120" cy="262" rx="80" ry="9" fill="#06303A" opacity=".22"/>
+  <g class="eggs"><path d="M120 18C178 18 214 112 214 170C214 228 172 262 120 262C68 262 26 228 26 170C26 112 62 18 120 18Z" fill="#FFF3DC"/>
+  <path d="M120 18C178 18 214 112 214 170C214 228 172 262 120 262C150 240 176 200 172 150C168 90 146 40 120 18Z" fill="#F7DDB8" opacity=".7"/>
+  <g fill="#FFB3C7"><circle cx="84" cy="98" r="14"/><circle cx="150" cy="150" r="18"/><circle cx="92" cy="200" r="11"/><circle cx="170" cy="96" r="8"/></g>
+  <g fill="#C8B7F3"><circle cx="120" cy="66" r="8"/><circle cx="62" cy="160" r="9"/><circle cx="160" cy="216" r="9"/></g>
+  <path class="crack ${n >= 5 ? 'on' : ''}" d="M60 140L84 128L96 146L118 126L132 144L154 128L178 142" stroke="#8A5A3A" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="crack ${durum === 'hatch' ? 'on' : ''}" d="M50 176L76 164L90 184L114 162L132 182L156 166L190 178" stroke="#8A5A3A" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></svg>`;
+}
+
+// ================= çizim =================
+function ciz() {
+  const sekmeler = [['ana', 'Ana sayfa'], ['patika', 'Dersler'], ['lab', 'Fen laboratuvarı']];
+  const aktif = ekran.ad === 'soru' ? 'patika' : ekran.ad;
+  $('#nav').innerHTML = sekmeler.map(([k, t]) => `<button data-git="${k}" class="${aktif === k ? 'on' : ''}">${t}</button>`).join('');
+  $('#pill').innerHTML = `${COIN}<span>${S.token} token</span>`;
+  const app = $('#app');
+  if (ekran.ad === 'ana') app.innerHTML = anaEkran();
+  else if (ekran.ad === 'patika') app.innerHTML = patikaEkran();
+  else if (ekran.ad === 'soru') app.innerHTML = soruEkran();
+  else if (ekran.ad === 'lab') app.innerHTML = labEkran();
+}
+
+function anaEkran() {
+  const k = KELIMELER[gun() % KELIMELER.length];
+  const d = DEYIMLER[gun() % DEYIMLER.length];
+  const G = S.gunluk[bugun] || {};
+  const tok = Math.round(S.tokluk);
+  const sozler = ['Selam ' + S.ad + '! Bugün hangi dersle başlayalım?', 'Laboratuvarda bana kanat yapabilirsin, biliyor muydun?', 'Aksolotllar kopan kolunu yeniden büyütebilir. Ben de!', 'Gıdıklanıyorum!', 'Her doğru cevap bana yem demek!'];
+  let say = ui.say;
+  if (!say) say = !S.cikti ? (S.kazanilan >= 10 ? 'Yumurta kıpırdıyor! Dokun bakalım!' : 'Soru çözdükçe yumurtan ısınacak...') : tok < 40 ? 'Karnım biraz acıktı, ' + S.ad + '...' : sozler[0];
+
+  const tank = S.cikti
+    ? `<button class="axbtn ${ui.wig ? 'wig' : ''}" data-act="dokun" aria-label="Axi'ye dokun"><div class="float"><div class="sq"><div class="grow" style="transform:scale(${OLCEK[evre()]})">${axi({ eating: ui.yiyor })}</div></div></div></button>`
+    : `<button class="eggbtn ${S.kazanilan >= 10 ? 'egg-ready' : ''} ${ui.egg === 'hatch' ? 'egg-hatch' : ''}" data-act="yumurta" aria-label="Yumurta">${yumurta(ui.egg)}</button>`;
+
+  const petKart = S.cikti ? `
+    <div class="pet">
+      <div class="top"><div><h2 class="fd">Axi</h2><p class="sub">${AXI_NAMES[S.desen]} aksolotl · ${EVRE[evre()]}</p></div><span class="badge">${S.besleme} kez beslendi</span></div>
+      <div class="meter"><span>Tokluk</span><span>${tok >= 80 ? 'Tıka basa tok' : tok >= 40 ? 'Tok' : 'Biraz acıktı'}</span></div>
+      <div class="bar"><i style="background:#FFC83D;transform:scaleX(${tok / 100})"></i></div>
+      <div class="meter" style="margin-top:4px"><span>Büyüme</span><span>${evre() < 2 ? (evre() === 0 ? 3 - S.besleme : 6 - S.besleme) + ' besleme sonra ' + EVRE[evre() + 1].toLowerCase() : 'Tam boy!'}</span></div>
+      <div class="bar"><i style="background:#FF8FB1;transform:scaleX(${Math.min(1, S.besleme / 6)})"></i></div>
+      <div class="acts"><button class="btn pink" data-act="besle" ${S.token < 10 || ui.yeme ? 'disabled' : ''}>Besle · 10 ${COIN}</button><button class="btn ghost" data-git="lab">Laboratuvar</button></div>
+    </div>` : `
+    <div class="pet">
+      <div class="top"><div><h2 class="fd">Yumurtan</h2><p class="sub">İçinde 10 desenden biri saklı</p></div><span class="badge">${Math.min(10, S.kazanilan)}/10 sıcaklık</span></div>
+      <div class="bar"><i style="background:#FFC83D;transform:scaleX(${Math.min(1, S.kazanilan / 10)})"></i></div>
+      <p class="sub">Doğru çözdüğün her soru yumurtayı ısıtır. 10 tokena ulaşınca çatlar!</p>
+      <div class="acts"><button class="btn" data-git="patika">Soru çözmeye başla</button></div>
+    </div>`;
+
+  const kOpts = G.kelime ? '' : karistir([k, ...karistir(KELIMELER.filter((x) => x !== k)).slice(0, 2)]).map((x) => `<button class="opt" data-act="kelime" data-v="${esc(x.tr)}">${esc(x.tr)}</button>`).join('');
+  const neşe = ['Çok sevinmek'];
+  const dPool = DEYIMLER.filter((x) => x !== d && !(neşe.includes(x.m) && neşe.includes(d.m)));
+  const dOpts = G.deyim ? '' : karistir([d, ...karistir(dPool).slice(0, 2)]).map((x) => `<button class="opt" data-act="deyim" data-v="${esc(x.m)}">${esc(x.m)}</button>`).join('');
+
+  const dersler = DERSLER.map((D) => {
+    const oy = D.uniteler.filter((u) => u.id);
+    const bit = oy.filter((u) => S.biten[u.id]).length;
+    const simdi = oy.find((u) => !S.biten[u.id]) || oy[oy.length - 1];
+    return `<button class="ls" data-ders="${D.id}"><span class="ic" style="background:${D.renk}">${D.ikon}</span><span class="tx"><b>${D.ad}</b><span>${esc(simdi.ad)} · ${bit}/${oy.length} durak</span><div class="pr"><i style="width:${(bit / oy.length) * 100}%;background:${D.renk}"></i></div></span></button>`;
+  }).join('');
+
+  const dolap = DOLAP.map((it) => {
+    const var_ = S.sahip.includes(it.id), on = S.takili.includes(it.id);
+    return `<button class="item ${on ? 'on' : ''}" data-act="dolap" data-v="${it.id}" ${!S.cikti || (!var_ && S.token < it.fiyat) ? 'disabled' : ''}>${ikonAks(it.id)}<span>${it.ad}</span><small>${var_ ? (on ? 'Takılı' : 'Tak') : it.fiyat + ' token'}</small></button>`;
+  }).join('');
+
+  return `
+  <section class="sea">
+    ${[8, 22, 47, 63, 81, 92].map((x, i) => `<span class="bubble" style="left:${x}%;width:${10 + (i % 3) * 8}px;height:${10 + (i % 3) * 8}px;animation-delay:${i * 1.1}s"></span>`).join('')}
+    <div class="stage">
+      <div class="hello">
+        <h1 class="fd">Merhaba ${esc(S.ad)}!</h1>
+        <p class="lead">${S.cikti ? 'Axi seni bekliyordu. Bugün birlikte biraz çalışalım mı?' : 'Bir yumurtan var. Soru çözdükçe ısınacak ve içinden aksolotlun çıkacak.'}</p>
+        ${petKart}
+      </div>
+      <div class="tank">
+        <p class="say" ${S.cikti ? '' : 'style="left:auto;right:0"'}>${esc(say)}</p>
+        <div style="padding-top:70px">${tank}</div>
+        ${ui.yeme ? '<span class="food" style="left:46%"></span><span class="food" style="left:52%;animation-delay:120ms"></span><span class="food" style="left:49%;animation-delay:240ms"></span>' : ''}
+      </div>
+    </div>
+    <div class="sand"></div>
+  </section>
+  <section class="band">
+    <div class="grid">
+      <div class="daily w">
+        <span class="k">Günün kelimesi · <span lang="en">${esc(k.tema)}</span></span>
+        <button class="speak" data-act="soyle" data-v="${esc(k.w)}" aria-label="Sesli dinle"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="#fff"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg></button>
+        <span class="big">${esc(k.w)}</span>
+        ${G.kelime ? `<p class="ex"><b>${esc(k.tr)}</b><br>“${esc(k.ex)}”<br><span style="opacity:.8">${esc(k.exTr)}</span></p><span class="tag" style="background:#fff;color:#4A2FB0;align-self:flex-start;margin-top:auto">Bugün tamamlandı ✓</span>`
+        : `<p class="ex">Sence ne anlama geliyor? Doğru bilirsen +5 token!</p><div class="opts">${kOpts}</div>`}
+      </div>
+      <div class="daily i">
+        <span class="k">Günün deyimi</span>
+        <span class="big" style="font-size:34px">${esc(d.d)}</span>
+        ${G.deyim ? `<p class="ex"><b>${esc(d.m)}</b><br>“${esc(d.ex)}”</p><span class="tag" style="background:#fff;color:#A82B59;align-self:flex-start;margin-top:auto">Bugün tamamlandı ✓</span>`
+        : `<p class="ex">Bu deyim ne demek? Doğru bilirsen +5 token!</p><div class="opts">${dOpts}</div>`}
+      </div>
+      <div class="card">
+        <h2 class="fd" style="font-size:26px;font-weight:600;margin-bottom:12px">Derslerin</h2>
+        <div class="lessons">${dersler}</div>
+      </div>
+    </div>
+    <div class="card" style="margin-top:18px">
+      <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:12px"><h2 class="fd" style="font-size:26px;font-weight:600">Axi'nin dolabı</h2><span class="muted">${S.cikti ? 'Tokenlarınla aksesuar al, istediğin zaman tak çıkar.' : 'Yumurta çatlayınca açılır.'}</span></div>
+      <div class="closet">${dolap}</div>
+    </div>
+  </section>
+  ${demoAlt()}`;
+}
+const AXI_NAMES = { 'pembe': 'Pembe', 'vahşi': 'Vahşi', 'altın': 'Altın', 'albino': 'Albino', 'siyah': 'Siyah', 'bakır': 'Bakır', 'mozaik': 'Mozaik', 'benekli': 'Benekli', 'lavanta': 'Lavanta', 'parlayan': 'Parlayan' };
+function ikonAks(id) {
+  const t = { sapka: '<path d="M32 2L18 44H46Z" fill="#6C8CFF"/><path d="M25 22H39L42 30H22Z" fill="#FFC83D"/><circle cx="32" cy="3" r="5" fill="#FFC83D"/>',
+    tac: '<path d="M10 42L14 12L24 28L32 6L40 28L50 12L54 42Z" fill="#FFC83D" stroke="#C98A0B" stroke-width="3" stroke-linejoin="round"/><circle cx="32" cy="30" r="4" fill="#FF4F86"/>',
+    gozluk: '<g fill="rgba(108,140,255,.2)" stroke="#1E2A33" stroke-width="4"><circle cx="20" cy="26" r="12"/><circle cx="44" cy="26" r="12"/></g><path d="M32 24Q32 20 32 24" stroke="#1E2A33" stroke-width="4"/><path d="M28 22Q32 18 36 22" stroke="#1E2A33" stroke-width="4" fill="none"/>',
+    fular: '<path d="M6 14Q32 34 58 14L60 24Q32 46 4 24Z" fill="#FF5A5F"/><path d="M40 30L48 46L38 44L34 32Z" fill="#E0443F"/>' };
+  return `<svg viewBox="0 0 64 48" aria-hidden="true">${t[id]}</svg>`;
+}
+
+function patikaEkran() {
+  const D = DERSLER.find((x) => x.id === ders);
+  const oy = D.uniteler.filter((u) => u.id);
+  let simdiId = (oy.find((u) => !S.biten[u.id]) || {}).id;
+  const tabs = DERSLER.map((x) => `<button class="ptab ${x.id === ders ? 'on' : ''}" style="${x.id === ders ? 'background:' + x.renk : ''}" data-ders="${x.id}">${x.ad}</button>`).join('');
+  const duraklar = D.uniteler.map((u, i) => {
+    const oynanir = !!u.id;
+    const bitti = oynanir && S.biten[u.id];
+    const simdi = oynanir && u.id === simdiId;
+    const kilit = !oynanir || (!bitti && !simdi);
+    return `<div class="stop"><button class="node ${bitti ? 'done' : ''} ${simdi ? 'now' : ''}" ${kilit ? 'disabled' : ''} data-unite="${u.id || ''}" aria-label="${esc(u.ad)}">${bitti ? '★' : i + 1}</button>
+      <span class="lbl"><b>${esc(u.ad)}</b><span>${!oynanir ? 'Örnek sitede yok · yakında' : bitti ? 'Tamamlandı · tekrar çözebilirsin' : simdi ? 'Sıradaki durak · 2 soru' : 'Önceki durağı bitir'}</span></span></div>`;
+  }).join('');
+  return `<div class="wrap">
+    <div class="ptop">${tabs}</div>
+    <section class="world" style="background:linear-gradient(160deg,${D.renk},${D.koyu})">
+      <h1 class="fd">${D.ad}</h1>
+      <p class="wsub">${D.dunya} · Üniteler okuldaki sırayla (MEB 2026-2027 çerçeve planı)</p>
+      <div class="trail">${duraklar}</div>
+    </section>
+  </div>${demoAlt()}`;
+}
+
+function soruEkran() {
+  const { D, U } = soruBul(soru.unite);
+  const n = U.sorular.length;
+  if (soru.i >= n) {
+    return `<div class="wrap"><div class="quiz"><div class="qcard done-card">
+      <span class="tag" style="background:${D.renk};color:#fff">${D.ad} · ${esc(U.ad)}</span>
+      <h2>Durak tamamlandı!</h2>
+      <div class="mini">${S.cikti ? axi() : yumurta('')}</div>
+      <p class="muted" style="font-size:18px">${soru.dogruSay}/${n} doğru · <b style="color:#0E2F3A">+${soru.kazanc} token</b> kazandın${soru.kazanc === 0 ? ' (bu soruları daha önce çözmüştün, token bir kez verilir)' : ''}.</p>
+      ${D.id === 'fen' && KAVANOZLAR.find((j) => j.unite === U.id) && S.cikti ? `<p style="margin-top:10px;font-weight:800">🧪 Laboratuvarda yeni bir kavanoz açıldı: ${KAVANOZLAR.find((j) => j.unite === U.id).ad}!</p>` : ''}
+      <div class="acts" style="justify-content:center;margin-top:18px"><button class="btn" data-git="patika">Patikaya dön</button><button class="btn pink" data-git="ana">${S.cikti ? "Axi'ye git" : 'Yumurtaya bak'}</button></div>
+    </div></div></div>`;
+  }
+  const Q = U.sorular[soru.i];
+  if (!soru.sirali || soru.sirali.i !== soru.i) soru.sirali = { i: soru.i, c: karistir(Q.c) };
+  const cevaplandi = soru.secilen != null;
+  const opts = soru.sirali.c.map((c) => {
+    let cls = '';
+    if (cevaplandi && c === Q.a) cls = 'ok';
+    else if (cevaplandi && c === soru.secilen) cls = 'no';
+    return `<button class="an ${cls}" data-act="cevap" data-v="${esc(c)}" ${cevaplandi ? 'disabled' : ''}>${esc(c)}</button>`;
+  }).join('');
+  const dogru = soru.secilen === Q.a;
+  return `<div class="wrap"><div class="quiz">
+    <div class="qhead"><button class="qx" data-git="patika" aria-label="Kapat">×</button><div class="qbar"><i style="background:${D.renk};transform:scaleX(${(soru.i + (cevaplandi ? 1 : 0)) / n})"></i></div><b>${soru.i + 1}/${n}</b></div>
+    <div class="qcard" ${cevaplandi ? 'style="animation:none"' : ''}>
+      <span class="tag" style="background:${D.renk};color:#fff">${D.ad} · ${esc(U.tema)}</span>
+      <h2>${esc(Q.s)}</h2>
+      <div class="ans">${opts}</div>
+      ${cevaplandi ? `<div class="fb ${dogru ? 'ok' : 'no'}"><div class="mini">${S.cikti ? axi() : yumurta('')}</div><div><b style="font-size:18px">${dogru ? (soru.sonKazanc ? 'Harika! +5 token' : 'Doğru!') : 'Olsun, birlikte öğrenelim!'}</b><br>${esc(Q.x)}</div></div>
+      <div style="margin-top:16px;display:flex;justify-content:flex-end"><button class="btn" data-act="devam">${soru.i + 1 < n ? 'Devam' : 'Bitir'}</button></div>` : ''}
+    </div>
+  </div></div>`;
+}
+function soruBul(id) {
+  for (const D of DERSLER) for (const U of D.uniteler) if (U.id === id) return { D, U };
+}
+
+function labEkran() {
+  if (!S.cikti) return `<section class="lab"><div class="wrap" style="text-align:center;padding-top:60px">
+    <h1 class="fd">Fen laboratuvarı</h1><p class="lsub" style="margin:10px auto 20px">Laboratuvar, yumurtan çatlayınca açılıyor. Önce birkaç soru çöz!</p>
+    <div style="width:220px;margin:0 auto">${yumurta('')}</div><button class="btn" data-git="patika" style="margin-top:20px">Soru çözmeye git</button></div></section>`;
+  const sec = KAVANOZLAR.find((j) => j.id === lab.secili);
+  const sivi = sec ? sec.sivi : '#5FC8C0';
+  const jars = KAVANOZLAR.map((j) => {
+    const acik = S.biten[j.unite];
+    const var_ = S.acik.includes(j.id);
+    const U = soruBul(j.unite).U;
+    return `<button class="jar ${lab.secili === j.id ? 'on' : ''}" data-act="kavanoz" data-v="${j.id}" ${acik ? '' : 'disabled'}>
+      <svg viewBox="0 0 80 96" aria-hidden="true"><rect x="18" y="4" width="44" height="12" rx="4" fill="#C98049"/><path d="M14 18H66V82Q66 92 56 92H24Q14 92 14 82Z" fill="${acik ? j.renk : '#2F6672'}" opacity="${acik ? 1 : .6}"/><path d="M14 18H66V40H14Z" fill="#fff" opacity=".25"/>${acik ? '' : '<g transform="translate(28 44)"><rect x="2" y="10" width="20" height="16" rx="4" fill="#9CCFC8"/><path d="M6 10V7a6 6 0 0 1 12 0v3" stroke="#9CCFC8" stroke-width="4" fill="none"/></g>'}</svg>
+      <b>${j.ad}</b><span>${acik ? (var_ ? 'Özellik açık ✓' : j.ozellik) : esc(U.ad) + ' durağını bitir'}</span></button>`;
+  }).join('');
+  const acilan = KAVANOZLAR.filter((j) => S.acik.includes(j.id));
+  const chips = acilan.length ? acilan.map((j) => `<button class="chip ${S.ozellik.includes(j.id) ? 'on' : ''}" data-act="ozellik" data-v="${j.id}">${j.ozellik}</button>`).join('') : '<span style="color:#9CCFC8;font-weight:700">Henüz özellik yok. Bir kavanoz seç ve karıştır!</span>';
+  return `<section class="lab"><div class="wrap">
+    <h1 class="fd">Fen laboratuvarı</h1>
+    <p class="lsub">Fen'de bir durağı bitirdikçe raftaki kavanozun kilidi açılır. Kavanozu tüpe dök, karıştır, Axi yeni bir özellik kazansın!</p>
+    <div class="bench">
+      <div class="jars">${jars}</div>
+      <div class="tube">
+        <svg viewBox="0 0 360 520" aria-hidden="true"><rect x="40" y="10" width="280" height="40" rx="14" fill="#C98049"/><path d="M60 50H300V440Q300 506 234 506H126Q60 506 60 440Z" fill="rgba(255,255,255,.12)" stroke="#BFE6EA" stroke-width="8"/><path class="liq" d="M68 230Q180 206 292 230V440Q292 498 234 498H126Q68 498 68 440Z" fill="${sivi}" opacity=".85"/><path d="M84 70V420" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".3"/></svg>
+        <div class="inside"><div class="float">${axi({ pop: lab.pop })}</div></div>
+        ${lab.boom ? `<span class="boom" style="border-color:${sivi}"></span>` : ''}
+      </div>
+      <div class="console">
+        <p style="font-size:18px;font-weight:700;color:#BDEAE4">${sec ? `Tüpte: <b style="color:#fff">${sec.ad}</b>` : 'Raftan bir kavanoz seç.'}</p>
+        <button class="mix" data-act="karistir" ${!sec || S.token < 10 || S.acik.includes(sec.id) ? 'disabled' : ''}>Karıştır<br><span style="font-size:16px">10 token</span></button>
+        ${sec && S.acik.includes(sec.id) ? '<p style="text-align:center;font-weight:700;color:#BDEAE4">Bu özellik zaten açık. Başka bir kavanoz dene!</p>' : ''}
+        ${lab.son ? `<div class="res"><b>Yeni özellik: ${lab.son.ozellik}!</b><p style="margin-top:4px;font-weight:700;color:#5D4A2A">${lab.son.aciklama}</p></div>` : ''}
+        <div><p style="font-weight:900;margin-bottom:8px">Axi'nin özellikleri</p><div class="chips">${chips}</div></div>
+      </div>
+    </div>
+  </div></section>`;
+}
+
+function demoAlt() {
+  return `<div class="foot"><span>Örnek site: veriler sadece bu tarayıcıda saklanır.</span><button data-act="demo50">+50 token (sunum için)</button><button data-act="sifirla">Baştan başla</button></div>`;
+}
+
+// ================= olaylar =================
+document.addEventListener('click', (e) => {
+  const b = e.target.closest('button'); if (!b || b.disabled) return;
+  if (b.dataset.git) { ekran = { ad: b.dataset.git }; lab.son = null; ui.say = null; ciz(); window.scrollTo(0, 0); return; }
+  if (b.dataset.ders) { ders = b.dataset.ders; ekran = { ad: 'patika' }; ciz(); return; }
+  if (b.dataset.unite) { soru = { unite: b.dataset.unite, i: 0, secilen: null, dogruSay: 0, kazanc: 0 }; ekran = { ad: 'soru' }; ciz(); window.scrollTo(0, 0); return; }
+  const v = b.dataset.v;
+  switch (b.dataset.act) {
+    case 'cevap': {
+      const Q = soruBul(soru.unite).U.sorular[soru.i];
+      soru.secilen = v; soru.sonKazanc = false;
+      if (v === Q.a) {
+        soru.dogruSay++;
+        const qid = soru.unite + ':' + soru.i;
+        if (!S.cozulen[qid]) { S.cozulen[qid] = 1; soru.kazanc += 5; soru.sonKazanc = true; tokenEkle(5); }
+      }
+      kaydet(); ciz(); break;
+    }
+    case 'devam': {
+      soru.i++; soru.secilen = null;
+      const U = soruBul(soru.unite).U;
+      if (soru.i >= U.sorular.length) {
+        if (!S.biten[soru.unite]) { S.biten[soru.unite] = 1; soru.kazanc += 10; tokenEkle(10, 'Durak bonusu: +10 token!'); }
+        S.tokluk = Math.max(0, S.tokluk - 15);
+        kaydet();
+      }
+      ciz(); window.scrollTo(0, 0); break;
+    }
+    case 'yumurta': {
+      if (S.kazanilan < 10) { ui.say = 'Daha biraz ısınması lazım. ' + (10 - S.kazanilan) + ' token daha kazan!'; ciz(); break; }
+      if (ui.egg === 'hatch') break;
+      ui.egg = 'hatch'; ui.say = 'Çatlıyor!!'; ciz();
+      setTimeout(() => {
+        S.cikti = true; S.desen = PATS[Math.floor(Math.random() * PATS.length)]; kaydet();
+        ui.egg = ''; ui.say = 'Merhaba ' + S.ad + '! Ben Axi!'; ciz();
+        modal(`<h2>Yumurtan çatladı!</h2><div class="mini">${axi()}</div><p style="font-size:18px;font-weight:800">Senin aksolotlun: <span style="color:#E0457B">${AXI_NAMES[S.desen]}</span></p>
+          <p class="muted" style="margin-top:4px">10 desenden biri çıktı. Her öğrencinin Axi'si farklı!</p>
+          <div class="pats">${PATS.map((p) => `<div class="${p === S.desen ? 'me' : ''}" title="${AXI_NAMES[p]}">${axiMini(p)}</div>`).join('')}</div>
+          <button class="btn pink" data-act="kapat">Tanıştığıma memnun oldum!</button>`);
+      }, 950);
+      break;
+    }
+    case 'dokun': {
+      const sozler = ['Gıdıklanıyorum!', 'Aksolotllar kopan kolunu yeniden büyütebilir. Ben de!', 'Laboratuvarda bana kanat yapabilirsin, biliyor muydun?', 'Her doğru cevap bana yem demek!', 'Solungaçlarımla suyun içinde nefes alırım.'];
+      ui.say = sozler[Math.floor(Math.random() * sozler.length)]; ui.wig = true; ciz();
+      setTimeout(() => { ui.wig = false; ciz(); }, 600); break;
+    }
+    case 'besle': {
+      if (S.token < 10 || ui.yeme) break;
+      const once = evre();
+      tokenEkle(-10); ui.yeme = true; ui.say = 'Yem geliyor!'; ciz();
+      setTimeout(() => { ui.yiyor = true; ui.say = 'Ham! Ham!'; ciz(); }, 650);
+      setTimeout(() => {
+        ui.yeme = false; ui.yiyor = false; S.tokluk = Math.min(100, S.tokluk + 25); S.besleme++; kaydet();
+        ui.say = evre() > once ? 'Büyüdüm! Artık ' + EVRE[evre()].toLowerCase() + ' bir aksolotlum!' : 'Teşekkürler! Çok lezzetliydi.';
+        if (evre() > once) toast('Axi büyüdü: ' + EVRE[evre()] + '!');
+        ciz();
+      }, 1500);
+      break;
+    }
+    case 'kelime': case 'deyim': {
+      const k = KELIMELER[gun() % KELIMELER.length], d = DEYIMLER[gun() % DEYIMLER.length];
+      const dogru = b.dataset.act === 'kelime' ? k.tr : d.m;
+      const G = S.gunluk[bugun] = S.gunluk[bugun] || {};
+      const kart = b.closest('.daily');
+      kart.querySelectorAll('.opt').forEach((o) => { o.disabled = true; if (o.dataset.v === dogru) o.classList.add('ok'); else if (o === b) o.classList.add('no'); });
+      G[b.dataset.act] = 1;
+      if (v === dogru) tokenEkle(5, 'Doğru! +5 token'); else toast('Olsun! Doğrusu: ' + dogru);
+      kaydet(); setTimeout(ciz, 1100); break;
+    }
+    case 'soyle': {
+      try { const u = new SpeechSynthesisUtterance(v); u.lang = 'en-US'; u.rate = 0.85; speechSynthesis.cancel(); speechSynthesis.speak(u); } catch (er) { toast('Bu tarayıcı sesli okumayı desteklemiyor.'); }
+      break;
+    }
+    case 'dolap': {
+      const it = DOLAP.find((x) => x.id === v);
+      if (!S.sahip.includes(v)) { if (S.token < it.fiyat) break; S.sahip.push(v); tokenEkle(-it.fiyat, it.ad + ' alındı!'); }
+      if (S.takili.includes(v)) S.takili = S.takili.filter((x) => x !== v);
+      else { S.takili = S.takili.filter((x) => DOLAP.find((y) => y.id === x).yer !== it.yer); S.takili.push(v); ui.say = 'Nasıl oldum? Çok yakıştı bence!'; }
+      kaydet(); ciz(); break;
+    }
+    case 'kavanoz': lab.secili = v; lab.son = null; ciz(); break;
+    case 'karistir': {
+      const j = KAVANOZLAR.find((x) => x.id === lab.secili);
+      if (!j || S.token < 10 || S.acik.includes(j.id)) break;
+      tokenEkle(-10); S.acik.push(j.id); S.ozellik.push(j.id); kaydet();
+      lab.boom = 1; lab.pop = j.id; lab.son = j; ciz();
+      setTimeout(() => { lab.boom = 0; lab.pop = null; }, 600);
+      break;
+    }
+    case 'ozellik': {
+      if (S.ozellik.includes(v)) S.ozellik = S.ozellik.filter((x) => x !== v); else { S.ozellik.push(v); lab.pop = v; setTimeout(() => (lab.pop = null), 500); }
+      kaydet(); ciz(); break;
+    }
+    case 'demo50': tokenEkle(50, '+50 token eklendi'); ciz(); break;
+    case 'sifirla': if (confirm('Örnek sitedeki tüm ilerleme silinsin mi?')) { S = ilk(); kaydet(); ekran = { ad: 'ana' }; ui = { say: null, yeme: false, yiyor: false, wig: false, egg: '' }; lab = { secili: null, son: null, boom: 0, pop: null }; ciz(); } break;
+    case 'kapat': $('#layer').querySelector('.veil')?.remove(); break;
+  }
+});
+function modal(html) {
+  const d = document.createElement('div'); d.className = 'veil';
+  d.innerHTML = `<div class="modal" role="dialog" aria-modal="true">${html}</div>`;
+  d.addEventListener('click', (e) => { if (e.target === d) d.remove(); });
+  $('#layer').appendChild(d);
+}
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') $('#layer').querySelector('.veil')?.remove(); });
+
+ciz();
+})();
+</script>
+</body>
+</html>
