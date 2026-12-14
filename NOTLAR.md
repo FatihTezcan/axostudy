@@ -30,6 +30,7 @@ Başlangıç: 14 Aralık 2026
 | MCP 1: Claude Code'a GitHub + veritabanı MCP'si | Ekip | MVP (bu hafta) | Geliştirmeyi hızlandırır, issue #7 |
 | MCP 2: İçerik üretimi MCP sunucusu (soru/kelime/deyim) | Ekip / içerik | MVP adayı | İnsan onayı şart, issue #8 |
 | MCP 3: "Axi'ye sor" yapay zekâ asistanı | Öğrenci | Sonra | Çocuk güvenliği + KVKK hazırlığı gerekli, issue #9 |
+| Öğretmen paneli: grup açma, kodla katılım, ilerleme takibi | Öğretmen | Karar bekliyor | Asgari hâli (grup aç + kodla katıl + öğrenci listesi) MVP'ye alınabilir, issue #10 |
 
 ### 4.1 Maskot Sistemi
 Ana fikir: Öğrenci çalıştıkça token kazanıyor, bu tokenlarla maskotunu besliyor ve özelleştiriyor.
