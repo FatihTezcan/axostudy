@@ -27,6 +27,9 @@ Başlangıç: 14 Aralık 2026
 | Günün kelimesi (İngilizce) | Öğrenci | MVP adayı | Ana ekranda, bkz. 4.2 |
 | Günün deyimi (Türkçe) | Öğrenci | MVP adayı | Ana ekranda, bkz. 4.3 |
 | Fen laboratuvarı: deney tüpüyle maskota özellik ekleme | Öğrenci | MVP adayı | Özelleştirmenin Fen'e bağlı kısmı, bkz. 4.4 |
+| MCP 1: Claude Code'a GitHub + veritabanı MCP'si | Ekip | MVP (bu hafta) | Geliştirmeyi hızlandırır, issue #7 |
+| MCP 2: İçerik üretimi MCP sunucusu (soru/kelime/deyim) | Ekip / içerik | MVP adayı | İnsan onayı şart, issue #8 |
+| MCP 3: "Axi'ye sor" yapay zekâ asistanı | Öğrenci | Sonra | Çocuk güvenliği + KVKK hazırlığı gerekli, issue #9 |
 
 ### 4.1 Maskot Sistemi
 Ana fikir: Öğrenci çalıştıkça token kazanıyor, bu tokenlarla maskotunu besliyor ve özelleştiriyor.
