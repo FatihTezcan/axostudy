@@ -2,7 +2,7 @@
 
 İkinci sürüm: bütün uygulama Axi'nin yaşadığı **su altı dünyasında** geçiyor. Hâlâ tartışmak için, kesin tasarım değil.
 
-**Axi yeniden çizildi:** geniş kafa, tüylü solungaçlar, ışık ve gölge, göz kırpma ve solungaç dalgalanması. Tuvaldeki "desen" ayarıyla 10 desenin hepsi denenebilir: pembe, vahşi, altın, albino, siyah, bakır, mozaik, benekli, lavanta, parlayan (issue #6).
+**Axi yeni tarzda (örnek görsele göre):** tombul yuvarlak kafa, kapalı gülen gözler, pembe yanaklar, "w" ağız, kalın koyu kontur, yaprak gibi solungaçlar, kısa kollar, kıvrık kuyruk. Logo ve token parası da aynı tarzda (yeşil axotoken). Çizim `site/axi.js` ile aynı. Aşağıdaki ekran görüntüleri eski çizimden kalma. Tuvaldeki "desen" ayarıyla 10 desenin hepsi denenebilir: pembe, vahşi, altın, albino, siyah, bakır, mozaik, benekli, lavanta, parlayan (issue #6).
 
 - **Düzenlenebilir hâli (Claude tasarım tuvali, 3 ekran yan yana):** https://claude.ai/artifact/BoWJ1pJBRo89HYanurQmi1
 - **Tarayıcıda denemek için:** klasörü indirip `.html` dosyalarına çift tıklayın (`axo-runtime.js` aynı klasörde olmalı). Üç ekran da tıklanabilir.
