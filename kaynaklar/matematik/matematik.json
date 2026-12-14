@@ -1,0 +1,5383 @@
+{
+ "ders": "matematik",
+ "ad": "Matematik",
+ "sinif": 5,
+ "kaynak": "MEB Türkiye Yüzyılı Maarif Modeli, Ortaokul Matematik Dersi 5. sınıf tema sayfaları (tymm.meb.gov.tr)",
+ "seviyeBelirleme": {
+  "aciklama": "Öğrenci uygulamaya ilk girdiğinde bir kez çözer. 7 temanın her birinden 3 soru (kolay, orta, zor), toplam 21 soru. Sorular okuldaki sırayla gelir, cevaplar sınav bitene kadar gösterilmez. Öğrenciye \"Bilmiyorsan boş bırak.\" denir; boş ve yanlış aynı sayılır.\n\n**Konu sonucu (her tema için 3 sorudan doğru sayısı):**\n- **0 veya 1 doğru → Eksik:** Önce çalışma notu, sonra Test 1'den başlanır. Ana ekranda \"Önce bunlara bakalım\" listesinde en üstte gösterilir.\n- **2 doğru → Tekrar:** Çalışma notu önerilir, Test 2'den başlanabilir.\n- **3 doğru → Tamam:** Konu sona bırakılır, doğrudan Test 4 önerilir.\n\n**Önerilen konu sırası**\n1. Okulda işlenmiş temalardan **Eksik** olanlar. Doğru sayısı az olan önce gelir. Eşitse kolay soruyu yanlış yapılan tema, yine eşitse okuldaki sıra önce gelir.\n2. Okulda işlenmiş temalardan **Tekrar** olanlar\n3. Okulda henüz işlenmemiş temalar, okuldaki sırayla (\"Yakında okulda\" etiketiyle)\n\nOkulda henüz işlenmemiş bir temada 0 doğru beklenen bir durumdur. O tema \"eksik\" diye gösterilmez, \"henüz işlenmedi\" diye gösterilir.\n\nTestlerde 12 sorudan 9 veya daha fazlasını doğru yapan öğrencinin o temadaki durumu bir üst seviyeye çıkar (Eksik → Tekrar → Tamam). Tema başına 3 soru yalnızca ilk tahmindir.",
+  "puanlama": {
+   "konuBasinaSoru": 3,
+   "durumlar": {
+    "0": "eksik",
+    "1": "eksik",
+    "2": "tekrar",
+    "3": "tamam"
+   },
+   "baslangicTesti": {
+    "eksik": 1,
+    "tekrar": 2,
+    "tamam": 4
+   },
+   "oneriSirasi": [
+    "islenmis-eksik",
+    "islenmis-tekrar",
+    "islenmemis"
+   ],
+   "seviyeAtlamaTestEsigi": 9
+  },
+  "sorular": [
+   {
+    "s": "Ölçüsü 90°'den küçük olan açıya ne ad verilir?",
+    "c": [
+     "Dik açı",
+     "Doğru açı",
+     "Dar açı",
+     "Geniş açı"
+    ],
+    "a": "Dar açı",
+    "x": "Dar açının ölçüsü 0° ile 90° arasındadır.",
+    "zorluk": "kolay",
+    "id": "seviye-01",
+    "konu": "mat-1",
+    "kod": "MAT.5.3.3"
+   },
+   {
+    "s": "Bir üçgenin iki iç açısı 80° ve 45°'dir. Üçüncü iç açısı kaç derecedir?",
+    "c": [
+     "55°",
+     "65°",
+     "45°",
+     "125°"
+    ],
+    "a": "55°",
+    "x": "180° − (80° + 45°) = 55°.",
+    "zorluk": "orta",
+    "id": "seviye-02",
+    "konu": "mat-1",
+    "kod": "MAT.5.3.6"
+   },
+   {
+    "s": "Kesişen iki caddenin oluşturduğu açılardan biri 105°'dir. Bu kavşaktaki **dar** açılardan biri kaç derecedir?",
+    "c": [
+     "105°",
+     "15°",
+     "75°",
+     "85°"
+    ],
+    "a": "75°",
+    "x": "Komşu bütünler açıların toplamı 180°'dir: 180° − 105° = 75°.",
+    "zorluk": "zor",
+    "id": "seviye-03",
+    "konu": "mat-1",
+    "kod": "MAT.5.3.4"
+   },
+   {
+    "s": "Bir okulda 1 245 öğrenci vardır. Yıl içinde 178 öğrenci daha gelirse öğrenci sayısı kaç olur?",
+    "c": [
+     "1 413",
+     "1 067",
+     "1 423",
+     "1 323"
+    ],
+    "a": "1 423",
+    "x": "1 245 + 178 = 1 423.",
+    "zorluk": "kolay",
+    "id": "seviye-04",
+    "konu": "mat-2",
+    "kod": "MAT.5.1.2"
+   },
+   {
+    "s": "\"Yedi milyon kırk bin altı\" sayısı rakamla nasıl yazılır?",
+    "c": [
+     "7 040 600",
+     "7 040 006",
+     "7 400 006",
+     "7 004 006"
+    ],
+    "a": "7 040 006",
+    "x": "Milyonlar 7, binler 040, birler 006'dır.",
+    "zorluk": "orta",
+    "id": "seviye-05",
+    "konu": "mat-2",
+    "kod": "MAT.5.1.1"
+   },
+   {
+    "s": "170 kişi, her seferinde en çok 12 kişi taşıyan bir teleferikle tepeye çıkacaktır. Herkesin çıkması için **en az** kaç sefer gerekir?",
+    "c": [
+     "16",
+     "15",
+     "14",
+     "12"
+    ],
+    "a": "15",
+    "x": "170 ÷ 12 → bölüm 14, kalan 2. Kalan 2 kişi için bir sefer daha gerekir.",
+    "zorluk": "zor",
+    "id": "seviye-06",
+    "konu": "mat-2",
+    "kod": "MAT.5.1.2"
+   },
+   {
+    "s": "Kenar uzunlukları 9 cm ve 4 cm olan dikdörtgenin çevresi kaç cm'dir?",
+    "c": [
+     "13",
+     "22",
+     "36",
+     "26"
+    ],
+    "a": "26",
+    "x": "2 × (9 + 4) = 26 cm.",
+    "zorluk": "kolay",
+    "id": "seviye-07",
+    "konu": "mat-3",
+    "kod": "MAT.5.4.1"
+   },
+   {
+    "s": "Kenar uzunlukları 7 m ve 6 m olan dikdörtgen bir odanın tabanı kaç m²'dir?",
+    "c": [
+     "42",
+     "13",
+     "48",
+     "26"
+    ],
+    "a": "42",
+    "x": "7 × 6 = 42 m².",
+    "zorluk": "orta",
+    "id": "seviye-08",
+    "konu": "mat-3",
+    "kod": "MAT.5.4.2"
+   },
+   {
+    "s": "Alanı 20 birimkare olan bir dikdörtgenin kısa kenarı 4 birimdir. Çevresi kaç birimdir?",
+    "c": [
+     "20",
+     "9",
+     "18",
+     "24"
+    ],
+    "a": "18",
+    "x": "Uzun kenar 20 ÷ 4 = 5 birim. Çevre 2 × (5 + 4) = 18 birim.",
+    "zorluk": "zor",
+    "id": "seviye-09",
+    "konu": "mat-3",
+    "kod": "MAT.5.4.3"
+   },
+   {
+    "s": "Bir çikolata 8 eş parçaya bölünmüş, 3 parçası yenmiştir. Yenen kısım hangi kesirle gösterilir?",
+    "c": [
+     "3/8",
+     "3/5",
+     "5/8",
+     "8/3"
+    ],
+    "a": "3/8",
+    "x": "Bütün 8 eş parçadır, 3'ü yenmiştir.",
+    "zorluk": "kolay",
+    "id": "seviye-10",
+    "konu": "mat-4",
+    "kod": "MAT.5.1.3"
+   },
+   {
+    "s": "2/5 kesri yüzdeyle nasıl gösterilir?",
+    "c": [
+     "%20",
+     "%25",
+     "%52",
+     "%40"
+    ],
+    "a": "%40",
+    "x": "2/5 = 40/100 = %40.",
+    "zorluk": "orta",
+    "id": "seviye-11",
+    "konu": "mat-4",
+    "kod": "MAT.5.1.3"
+   },
+   {
+    "s": "Üç bardağın doluluğu 0,7 – 3/4 – %72'dir. Doluluğun **büyükten küçüğe** sıralanışı hangisidir?",
+    "c": [
+     "3/4 > %72 > 0,7",
+     "0,7 > %72 > 3/4",
+     "3/4 > 0,7 > %72",
+     "%72 > 3/4 > 0,7"
+    ],
+    "a": "3/4 > %72 > 0,7",
+    "x": "Yüzde olarak %75, %72 ve %70'tir.",
+    "zorluk": "zor",
+    "id": "seviye-12",
+    "konu": "mat-4",
+    "kod": "MAT.5.1.4"
+   },
+   {
+    "s": "Bir sınıfta en sevilen mevsimler: Yaz 11, Kış 7, İlkbahar 6, Sonbahar 3. Yazı seçenler kışı seçenlerden kaç kişi fazladır?",
+    "c": [
+     "8",
+     "4",
+     "18",
+     "5"
+    ],
+    "a": "4",
+    "x": "11 − 7 = 4.",
+    "zorluk": "kolay",
+    "id": "seviye-13",
+    "konu": "mat-5",
+    "kod": "MAT.5.5.1"
+   },
+   {
+    "s": "Bir bütünün parçalara nasıl ayrıldığını, yani parça-bütün ilişkisini en iyi gösteren grafik hangisidir?",
+    "c": [
+     "Çetele tablosu",
+     "Daire grafiği",
+     "Nokta grafiği",
+     "Sütun grafiği"
+    ],
+    "a": "Daire grafiği",
+    "x": "Daire bütünü, dilimler parçaları gösterir.",
+    "zorluk": "orta",
+    "id": "seviye-14",
+    "konu": "mat-5",
+    "kod": "MAT.5.5.1"
+   },
+   {
+    "s": "\"Herkes okula bisikletle gelmek istiyor.\" diyen Tuna, anketi yalnız bisiklet kulübüne yapmıştır. Bu sonuç neden güvenilir değildir?",
+    "c": [
+     "Bisiklet kategorik bir veri değildir.",
+     "Anket sonuçları grafikle gösterilmelidir.",
+     "Bisiklet kulübü yeni kurulmuştur.",
+     "Sorulan grup bütün okulu temsil etmez."
+    ],
+    "a": "Sorulan grup bütün okulu temsil etmez.",
+    "x": "Bisiklet kulübündekiler bisikleti zaten seviyor. Her sınıftan öğrenciye sorulmalıdır.",
+    "zorluk": "zor",
+    "id": "seviye-15",
+    "konu": "mat-5",
+    "kod": "MAT.5.5.2"
+   },
+   {
+    "s": "15 + 8 = 8 + ■ eşitliğinde ■ yerine hangi sayı gelmelidir?",
+    "c": [
+     "7",
+     "23",
+     "15",
+     "8"
+    ],
+    "a": "15",
+    "x": "Toplamada sayıların yeri değişirse sonuç değişmez.",
+    "zorluk": "kolay",
+    "id": "seviye-16",
+    "konu": "mat-6",
+    "kod": "MAT.5.2.1"
+   },
+   {
+    "s": "20 − 3 × 4 işleminin sonucu kaçtır?",
+    "c": [
+     "8",
+     "68",
+     "13",
+     "32"
+    ],
+    "a": "8",
+    "x": "Önce çarpma: 3 × 4 = 12. 20 − 12 = 8.",
+    "zorluk": "orta",
+    "id": "seviye-17",
+    "konu": "mat-6",
+    "kod": "MAT.5.2.2"
+   },
+   {
+    "s": "5, 8, 11, 14, … örüntüsünün 30. terimi kaçtır?",
+    "c": [
+     "92",
+     "90",
+     "95",
+     "87"
+    ],
+    "a": "92",
+    "x": "Kural 3 × adım + 2: 3 × 30 + 2 = 92.",
+    "zorluk": "zor",
+    "id": "seviye-18",
+    "konu": "mat-6",
+    "kod": "MAT.5.2.3"
+   },
+   {
+    "s": "\"Cumadan sonraki günün cumartesi olması\" nasıl bir olaydır?",
+    "c": [
+     "Az olasılıklı",
+     "Kesin",
+     "İmkânsız",
+     "Yarı yarıya olasılıklı"
+    ],
+    "a": "Kesin",
+    "x": "Günlerin sırası değişmez.",
+    "zorluk": "kolay",
+    "id": "seviye-19",
+    "konu": "mat-7",
+    "kod": "MAT.5.6.1"
+   },
+   {
+    "s": "Torbada özdeş 7 sarı ve 3 mor top vardır. Bakmadan çekilen top için hangisi doğrudur?",
+    "c": [
+     "Mor gelmesi imkânsızdır.",
+     "Mor gelmesi daha olasılıklıdır.",
+     "Sarı gelmesi kesindir.",
+     "Sarı gelmesi daha olasılıklıdır."
+    ],
+    "a": "Sarı gelmesi daha olasılıklıdır.",
+    "x": "Sarı toplar daha fazladır ama mor da gelebilir.",
+    "zorluk": "orta",
+    "id": "seviye-20",
+    "konu": "mat-7",
+    "kod": "MAT.5.6.2"
+   },
+   {
+    "s": "Hangisi bir olayın olasılığı **olamaz**?",
+    "c": [
+     "%0",
+     "9/10",
+     "0,45",
+     "%110"
+    ],
+    "a": "%110",
+    "x": "Olasılık en çok 1, yani %100 olabilir.",
+    "zorluk": "zor",
+    "id": "seviye-21",
+    "konu": "mat-7",
+    "kod": "MAT.5.6.1"
+   }
+  ]
+ },
+ "konular": [
+  {
+   "id": "mat-1",
+   "ad": "Geometrik Şekiller",
+   "unite": 1,
+   "uniteAd": "Geometrik Şekiller",
+   "kodlar": [
+    "MAT.5.3.1",
+    "MAT.5.3.2",
+    "MAT.5.3.3",
+    "MAT.5.3.4",
+    "MAT.5.3.5",
+    "MAT.5.3.6",
+    "MAT.5.3.7"
+   ],
+   "haftalar": null,
+   "not": "### 1. Temel çizimler\n\n| Kavram | Ne demek? | Çevremizden örnek |\n|---|---|---|\n| Nokta | Yer belirtir, boyutu yoktur | Haritada bir şehrin işareti |\n| Doğru | İki yönde de sonsuza uzar, ucu yoktur | Hiç bitmediği düşünülen düz bir yol |\n| Işın | Bir başlangıç noktası vardır, öbür yönde sonsuza uzar | El fenerinin ışığı |\n| Doğru parçası | İki ucu da bellidir, uzunluğu ölçülür | Cetvelin kenarı |\n| Açı | Başlangıç noktası ortak iki ışının oluşturduğu şekil | Makasın ağzı |\n| Çember | Bir noktaya (merkeze) eşit uzaklıktaki tüm noktalar | Yüzük |\n| Daire | Çember ve iç bölgesi | Madeni paranın yüzü |\n\n- **Araçlar:** Düz çizgi için ölçüsüz cetvel, dik çizmek için gönye, çember için pergel, açı ölçmek için açıölçer kullanılır.\n- İki farklı noktadan **yalnız bir** doğru geçer. Tek bir noktadan ise **sonsuz** doğru geçer.\n- **Yarıçap**, merkezden çembere olan uzaklıktır. **Çap**, yarıçapın 2 katıdır.\n- Bir noktanın bir doğruya en kısa uzaklığı **dikme** boyuncadır.\n\n**Semboller:**\n\n- `AB` ya da `d`: doğru\n- `[AB]`: doğru parçası, `|AB|`: doğru parçasının uzunluğu\n- `[AB`: A'dan başlayan ışın\n- `m(Â)`: A açısının ölçüsü, `°`: derece\n- `⊥`: diktir, `//`: paraleldir\n- `r`: yarıçap, `R`: çap\n\n### 2. Açılar\n\n| Açı | Ölçüsü |\n|---|---|\n| Dar açı | 0° ile 90° arasında |\n| Dik açı | 90° |\n| Geniş açı | 90° ile 180° arasında |\n| Doğru açı | 180° |\n| Tam açı | 360° |\n\n- **Tümler açılar:** Ölçüleri toplamı 90°. **Bütünler açılar:** Ölçüleri toplamı 180°.\n- **Komşu açılar:** Köşeleri ve birer kolları ortaktır, iç bölgeleri çakışmaz.\n- **Ters açılar:** İki doğru kesişince karşılıklı oluşur, ölçüleri **eşittir**.\n\n**İki doğrunun durumu:** Tek ortak nokta varsa *kesişen*, 90° ile kesişiyorsa *dik*, ortak nokta yoksa *paralel*, bütün noktaları ortaksa *çakışık*.\n\n> **Örnek:** Kesişen iki doğrunun oluşturduğu açılardan biri 40° ise ters açısı da 40°, yanındaki komşu açılar 180° − 40° = 140° olur.\n\n### 3. Çokgenler ve üçgenler\n\n- Çokgen, en az **üç** doğrunun sırayla kesişip kapattığı şekildir. Kaç doğru kullanıldıysa o kadar kenarı vardır.\n- **Köşegen**, ardışık olmayan iki köşeyi birleştirir.\n- **Düzgün çokgen:** Bütün kenarları ve bütün iç açıları eşittir.\n- Bir köşedeki iç açı ile dış açının toplamı 180°'dir.\n- **Üçgenin iç açıları toplamı 180°'dir.** Bu yüzden bir üçgende iki dik ya da iki geniş açı olamaz.\n- **Kenarlarına göre:** eşkenar (3 kenar eşit, açılar 60°), ikizkenar (2 kenar eşit, eşit kenarların karşısındaki açılar da eşit), çeşitkenar.\n- **Açılarına göre:** dar açılı, dik, geniş açılı.\n\n> **Örnek:** İki açısı 50° ve 70° olan üçgenin üçüncü açısı 180° − (50° + 70°) = 60°'dir.\n\n### 4. Çemberlerle üçgen yapma\n\nİki noktada kesişen iki çemberin merkezlerini ve kesişim noktalarından birini birleştirirsen bir üçgen oluşur. Kenarları: **1. yarıçap, 2. yarıçap, merkezler arası uzaklık.**\n\n| Üçü de eşitse | Yalnız ikisi eşitse | Hepsi farklıysa |\n|---|---|---|\n| Eşkenar | İkizkenar | Çeşitkenar |\n\n### Sık yapılan hatalar\n\n- Çember ile daireyi karıştırmak: Çember yalnızca çizgidir, dairenin içi de vardır.\n- Açıölçerde yanlış sayı dizisini okumak: Önce açının dar mı geniş mi olduğuna bak.\n- Tümler (90°) ile bütünleri (180°) karıştırmak.",
+   "testler": [
+    {
+     "no": 1,
+     "sorular": [
+      {
+       "s": "Doğrular sırayla birbirini kesecek, son doğru da ilk doğruyu kesip şekli kapatacaktır. Bir çokgen oluşturmak için **en az** kaç doğru gerekir?",
+       "c": [
+        "2",
+        "3",
+        "4",
+        "5"
+       ],
+       "a": "3",
+       "x": "En az kenarlı çokgen üçgendir, üç doğruyla oluşur.",
+       "zorluk": "kolay",
+       "id": "mat-1-t1-01",
+       "kod": "MAT.5.3.5"
+      },
+      {
+       "s": "Elif defterine bir nokta koyuyor. Bu noktadan başlayıp tek yönde sonsuza kadar uzadığını düşündüğü düz bir çizgi çiziyor. Elif'in çizdiği şeklin adı nedir?",
+       "c": [
+        "Işın",
+        "Dikme",
+        "Doğru parçası",
+        "Doğru"
+       ],
+       "a": "Işın",
+       "x": "Başlangıç noktası olan ve tek yönde sonsuza uzayan şekil ışındır.",
+       "zorluk": "kolay",
+       "id": "mat-1-t1-02",
+       "kod": "MAT.5.3.1"
+      },
+      {
+       "s": "Tahtada birbirinden farklı K ve L noktaları işaretlenmiştir. Hem K'den hem L'den geçen kaç farklı doğru çizilebilir?",
+       "c": [
+        "4",
+        "Sonsuz",
+        "1",
+        "2"
+       ],
+       "a": "1",
+       "x": "İki farklı noktadan yalnız bir doğru geçer.",
+       "zorluk": "kolay",
+       "id": "mat-1-t1-03",
+       "kod": "MAT.5.3.2"
+      },
+      {
+       "s": "Aşağıdakilerden hangisi açı ölçmekte kullanılan araç ile açı ölçme birimini doğru verir?",
+       "c": [
+        "Açıölçer – derece",
+        "Pergel – derece",
+        "Cetvel – santimetre",
+        "Gönye – metre"
+       ],
+       "a": "Açıölçer – derece",
+       "x": "Açılar açıölçerle ölçülür, birimi derecedir.",
+       "zorluk": "kolay",
+       "id": "mat-1-t1-04",
+       "kod": "MAT.5.3.3"
+      },
+      {
+       "s": "Ölçüsü 35° olan açının **tümlerinin** ölçüsü kaç derecedir?",
+       "c": [
+        "45°",
+        "55°",
+        "145°",
+        "65°"
+       ],
+       "a": "55°",
+       "x": "Tümler açıların toplamı 90°'dir: 90° − 35° = 55°.",
+       "zorluk": "kolay",
+       "id": "mat-1-t1-05",
+       "kod": "MAT.5.3.4"
+      },
+      {
+       "s": "Yarıçapları 5'er cm olan iki çemberin merkezleri arasındaki uzaklık da 5 cm'dir. Merkezler ve çemberlerin kesişim noktalarından biri birleştiriliyor. Oluşan üçgen hangisidir?",
+       "c": [
+        "Dik üçgen",
+        "Eşkenar üçgen",
+        "Geniş açılı üçgen",
+        "Çeşitkenar üçgen"
+       ],
+       "a": "Eşkenar üçgen",
+       "x": "Üçgenin kenarları 5 cm, 5 cm ve 5 cm olur.",
+       "zorluk": "kolay",
+       "id": "mat-1-t1-06",
+       "kod": "MAT.5.3.7"
+      },
+      {
+       "s": "Bir çokgende ardışık **olmayan** iki köşeyi birleştiren doğru parçasına ne denir?",
+       "c": [
+        "Yarıçap",
+        "Kenar",
+        "Dikme",
+        "Köşegen"
+       ],
+       "a": "Köşegen",
+       "x": "Tanım köşegene aittir. Ardışık iki köşeyi birleştiren doğru parçası ise kenardır.",
+       "zorluk": "kolay",
+       "id": "mat-1-t1-07",
+       "kod": "MAT.5.3.6"
+      },
+      {
+       "s": "Altı doğru sırayla kesişip kapalı bir şekil oluşturuyor. Her doğru şeklin bir kenarını veriyor. Oluşan çokgen hangisidir?",
+       "c": [
+        "Altıgen",
+        "Beşgen",
+        "Üçgen",
+        "Dörtgen"
+       ],
+       "a": "Altıgen",
+       "x": "Çokgenin kenar sayısı, kullanılan doğru sayısına eşittir.",
+       "zorluk": "kolay",
+       "id": "mat-1-t1-08",
+       "kod": "MAT.5.3.5"
+      },
+      {
+       "s": "Kerem, bir noktaya eşit uzaklıktaki bütün noktaların oluşturduğu şekli çizmek istiyor. Bunun için en uygun araç hangisidir?",
+       "c": [
+        "Gönye",
+        "Açıölçer",
+        "Pergel",
+        "Ölçüsüz cetvel"
+       ],
+       "a": "Pergel",
+       "x": "Bir noktaya eşit uzaklıktaki noktalar çember oluşturur, çember pergelle çizilir.",
+       "zorluk": "kolay",
+       "id": "mat-1-t1-09",
+       "kod": "MAT.5.3.1"
+      },
+      {
+       "s": "Yarıçapının uzunluğu 7 cm olan bir çemberin çapı kaç cm'dir?",
+       "c": [
+        "7",
+        "21",
+        "14",
+        "49"
+       ],
+       "a": "14",
+       "x": "Çap, yarıçapın 2 katıdır: 2 × 7 = 14 cm.",
+       "zorluk": "kolay",
+       "id": "mat-1-t1-10",
+       "kod": "MAT.5.3.2"
+      },
+      {
+       "s": "Ölçüsü 127° olan açı ne tür bir açıdır?",
+       "c": [
+        "Dar açı",
+        "Dik açı",
+        "Doğru açı",
+        "Geniş açı"
+       ],
+       "a": "Geniş açı",
+       "x": "127°, 90° ile 180° arasındadır. Bu açı geniş açıdır.",
+       "zorluk": "kolay",
+       "id": "mat-1-t1-11",
+       "kod": "MAT.5.3.3"
+      },
+      {
+       "s": "Ölçüsü 48° olan açının **bütünlerinin** ölçüsü kaç derecedir?",
+       "c": [
+        "122°",
+        "142°",
+        "42°",
+        "132°"
+       ],
+       "a": "132°",
+       "x": "Bütünler açıların toplamı 180°'dir: 180° − 48° = 132°.",
+       "zorluk": "kolay",
+       "id": "mat-1-t1-12",
+       "kod": "MAT.5.3.4"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "sorular": [
+      {
+       "s": "Zeynep pergelini 5 cm açıp sivri ucunu O noktasına koyarak bir çember çiziyor. Çemberin üzerine A, B ve C noktalarını işaretliyor. O noktasının bu noktalara uzaklıkları için hangisi doğrudur?",
+       "c": [
+        "Üçü de 10 cm'dir.",
+        "Üçü de 5 cm'dir.",
+        "Noktaların yeri bilinmeden bir şey söylenemez.",
+        "Üçü de birbirinden farklıdır."
+       ],
+       "a": "Üçü de 5 cm'dir.",
+       "x": "Çember üzerindeki her noktanın merkeze uzaklığı yarıçap kadardır, yani 5 cm'dir.",
+       "zorluk": "orta",
+       "id": "mat-1-t2-01",
+       "kod": "MAT.5.3.2"
+      },
+      {
+       "s": "Saat tam 03.00'ü gösterirken akrep ile yelkovanın oluşturduğu küçük açı kaç derecedir?",
+       "c": [
+        "30°",
+        "90°",
+        "60°",
+        "120°"
+       ],
+       "a": "90°",
+       "x": "Saat 12 eş parçaya bölünmüştür, her parça 360° ÷ 12 = 30°'dir. 3 parça 90° eder.",
+       "zorluk": "orta",
+       "id": "mat-1-t2-02",
+       "kod": "MAT.5.3.3"
+      },
+      {
+       "s": "Bir makas açıldığında iki bıçağının arasında 65°'lik bir açı oluşuyor. Bıçakları iki doğru gibi düşünürsek, bu açının **komşu bütünler** açısı kaç derecedir?",
+       "c": [
+        "125°",
+        "65°",
+        "115°",
+        "25°"
+       ],
+       "a": "115°",
+       "x": "Komşu bütünler açıların toplamı 180°'dir: 180° − 65° = 115°.",
+       "zorluk": "orta",
+       "id": "mat-1-t2-03",
+       "kod": "MAT.5.3.4"
+      },
+      {
+       "s": "Kenarları 4 cm, 5 cm ve 7 cm olan bir üçgen, kesişen iki çemberle çizilecektir. Merkezler arası 7 cm alınırsa çemberlerin yarıçapları ne olmalıdır?",
+       "c": [
+        "4 cm ve 5 cm",
+        "5 cm ve 7 cm",
+        "4 cm ve 7 cm",
+        "7 cm ve 7 cm"
+       ],
+       "a": "4 cm ve 5 cm",
+       "x": "Üçgenin bir kenarı merkezler arası uzaklık (7 cm), diğer ikisi yarıçaplardır (4 cm ve 5 cm).",
+       "zorluk": "orta",
+       "id": "mat-1-t2-04",
+       "kod": "MAT.5.3.7"
+      },
+      {
+       "s": "Bir dik üçgenin dar açılarından biri 35°'dir. Diğer dar açısı kaç derecedir?",
+       "c": [
+        "45°",
+        "145°",
+        "65°",
+        "55°"
+       ],
+       "a": "55°",
+       "x": "180° − (90° + 35°) = 55°.",
+       "zorluk": "orta",
+       "id": "mat-1-t2-05",
+       "kod": "MAT.5.3.6"
+      },
+      {
+       "s": "Bir çiftçi, kuyudan düz bir yola su borusu döşeyecektir. En az boru kullanmak için boruyu nasıl döşemelidir?",
+       "c": [
+        "Yola dik olacak biçimde",
+        "Yolun başlangıcına doğru",
+        "Yola paralel olacak biçimde",
+        "Yolla 45° açı yapacak biçimde"
+       ],
+       "a": "Yola dik olacak biçimde",
+       "x": "Bir noktadan bir doğruya çizilebilecek en kısa doğru parçası dikmedir.",
+       "zorluk": "orta",
+       "id": "mat-1-t2-06",
+       "kod": "MAT.5.3.2"
+      },
+      {
+       "s": "Bir robot süpürge olduğu yerde önce 50° sağa, sonra 40° daha sağa dönüyor. Toplam dönme miktarı hangi açıya eşittir?",
+       "c": [
+        "Geniş açı",
+        "Dar açı",
+        "Doğru açı",
+        "Dik açı"
+       ],
+       "a": "Dik açı",
+       "x": "50° + 40° = 90°, bu da dik açıdır.",
+       "zorluk": "orta",
+       "id": "mat-1-t2-07",
+       "kod": "MAT.5.3.3"
+      },
+      {
+       "s": "Aynı düzlemdeki iki doğrunun hiç ortak noktası yoktur ve bu iki doğru açı oluşturmaz. Bu doğrular için hangisi söylenir?",
+       "c": [
+        "Tek noktada kesişir.",
+        "Diktir.",
+        "Paraleldir.",
+        "Çakışıktır."
+       ],
+       "a": "Paraleldir.",
+       "x": "Düzlemde ortak noktası olmayan doğrular paraleldir.",
+       "zorluk": "orta",
+       "id": "mat-1-t2-08",
+       "kod": "MAT.5.3.4"
+      },
+      {
+       "s": "Yarıçapları 7'şer cm olan iki çember iki noktada kesişiyor. Merkezleri arası 10 cm'dir. Merkezler ile bir kesişim noktasının oluşturduğu üçgenin çevresi kaç cm'dir?",
+       "c": [
+        "34",
+        "27",
+        "24",
+        "17"
+       ],
+       "a": "24",
+       "x": "Kenarlar 7, 7 ve 10 cm'dir: 7 + 7 + 10 = 24 cm.",
+       "zorluk": "orta",
+       "id": "mat-1-t2-09",
+       "kod": "MAT.5.3.7"
+      },
+      {
+       "s": "Bir çatının ön yüzü ikizkenar üçgen biçimindedir. Eşit kenarların arasındaki tepe açısı 40° olduğuna göre taban açılarından her biri kaç derecedir?",
+       "c": [
+        "70°",
+        "40°",
+        "60°",
+        "140°"
+       ],
+       "a": "70°",
+       "x": "Taban açıları eşittir: (180° − 40°) ÷ 2 = 70°.",
+       "zorluk": "orta",
+       "id": "mat-1-t2-10",
+       "kod": "MAT.5.3.6"
+      },
+      {
+       "s": "Öğretmen tahtaya yalnız bir nokta koyup \"Bu noktadan kaç farklı doğru geçer?\" diye soruyor. Doğru cevabı hangi öğrenci vermiştir?",
+       "c": [
+        "Cem: \"En çok iki tane geçer.\"",
+        "Bora: \"Yalnız bir tane geçer.\"",
+        "Defne: \"En çok dört tane geçer.\"",
+        "Asya: \"Sonsuz tane geçer.\""
+       ],
+       "a": "Asya: \"Sonsuz tane geçer.\"",
+       "x": "Bir noktadan her yöne doğru çizilebilir, sayısı sonsuzdur.",
+       "zorluk": "orta",
+       "id": "mat-1-t2-11",
+       "kod": "MAT.5.3.2"
+      },
+      {
+       "s": "Ece, uzunluğu 8 cm olan AB doğru parçasını kenar kabul edip pergelle eşkenar üçgen çizecektir. A ve B merkezli çemberleri çizerken pergelini kaç cm açmalıdır?",
+       "c": [
+        "16",
+        "8",
+        "2",
+        "4"
+       ],
+       "a": "8",
+       "x": "Eşkenar üçgenin bütün kenarları eşittir. İki yarıçap da AB kadar, yani 8 cm olmalıdır.",
+       "zorluk": "orta",
+       "id": "mat-1-t2-12",
+       "kod": "MAT.5.3.7"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "sorular": [
+      {
+       "s": "Bir pergelin sivri ucu cetvelde 3'ün, kalem takılı ucu 10'un üzerindedir. Açıklık değiştirilmeden bir çember çiziliyor. Bu çemberin çapı kaç cm'dir?",
+       "c": [
+        "20",
+        "13",
+        "14",
+        "7"
+       ],
+       "a": "14",
+       "x": "Pergelin açıklığı 10 − 3 = 7 cm, yani yarıçaptır. Çap 2 × 7 = 14 cm.",
+       "zorluk": "orta",
+       "id": "mat-1-t3-01",
+       "kod": "MAT.5.3.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Kareli kâğıtta O noktasından başlanarak dört nokta işaretleniyor: K, O'nun 5 birim sağında; L, 3 birim yukarısında; M, 4 birim solunda; N, 5 birim aşağısındadır. O merkezli çember K'den geçecektir. Bu çember başka hangi noktadan da geçer?",
+       "c": [
+        "L",
+        "N",
+        "Hiçbirinden",
+        "M"
+       ],
+       "a": "N",
+       "x": "Yarıçap 5 birimdir. O'ya uzaklığı 5 birim olan diğer nokta N'dir.",
+       "zorluk": "orta",
+       "id": "mat-1-t3-02",
+       "kod": "MAT.5.3.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Aşağıdakilerden hangisi çokgen **değildir**?",
+       "c": [
+        "Geniş açılı üçgen",
+        "Kare",
+        "Beşgen",
+        "Daire"
+       ],
+       "a": "Daire",
+       "x": "Çokgenlerin kenarları doğru parçasıdır. Dairenin doğru parçasından oluşan kenarı yoktur.",
+       "zorluk": "orta",
+       "id": "mat-1-t3-03",
+       "kod": "MAT.5.3.5"
+      },
+      {
+       "s": "Aşağıdaki nesnelerden hangisi **daireye** örnektir?",
+       "c": [
+        "İnce bir bilezik",
+        "Madeni paranın yüzü",
+        "Hulahop",
+        "Basket potasının demir halkası"
+       ],
+       "a": "Madeni paranın yüzü",
+       "x": "Dairenin iç bölgesi de vardır. Diğer üç nesnenin içi boştur, çembere örnektir.",
+       "zorluk": "orta",
+       "id": "mat-1-t3-04",
+       "kod": "MAT.5.3.1"
+      },
+      {
+       "s": "Açıölçerin merkezi O noktasına yerleştirilmiştir. Aynı sayı dizisinde OA ışını 35°'yi, OB ışını 110°'yi gösteriyor. AOB açısı için hangisi doğrudur?",
+       "c": [
+        "75°'dir ve dar açıdır.",
+        "145°'dir ve geniş açıdır.",
+        "75°'dir ve geniş açıdır.",
+        "110°'dir ve geniş açıdır."
+       ],
+       "a": "75°'dir ve dar açıdır.",
+       "x": "İki değerin farkı alınır: 110° − 35° = 75°. 90°'den küçük olduğu için dar açıdır.",
+       "zorluk": "zor",
+       "id": "mat-1-t3-05",
+       "kod": "MAT.5.3.3",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Aynı düzlemdeki a, b, c ve d doğruları için a ⊥ b, b // c ve c ⊥ d olduğu biliniyor. Hangisi **yanlıştır**?",
+       "c": [
+        "b ⊥ d",
+        "a ⊥ c",
+        "a ⊥ d",
+        "a // d"
+       ],
+       "a": "a ⊥ d",
+       "x": "a doğrusu b'ye dik olduğu için c'ye de diktir. d de c'ye diktir. O hâlde a ile d paraleldir.",
+       "zorluk": "zor",
+       "id": "mat-1-t3-06",
+       "kod": "MAT.5.3.4",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "ABCDEF altıgeninin köşeleri sırayla adlandırılmıştır. Hangisi bu altıgenin köşegeni **değildir**?",
+       "c": [
+        "[AF]",
+        "[DF]",
+        "[AC]",
+        "[BE]"
+       ],
+       "a": "[AF]",
+       "x": "F ile A ardışık köşelerdir. [AF] köşegen değil kenardır.",
+       "zorluk": "zor",
+       "id": "mat-1-t3-07",
+       "kod": "MAT.5.3.6",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Yarıçapı 5 cm olan çember ile yarıçapı 8 cm olan çemberin merkezleri arası 8 cm'dir. Merkezler ile bir kesişim noktasının oluşturduğu üçgen için hangisi doğrudur?",
+       "c": [
+        "İkizkenardır çünkü iki kenarı 8 cm'dir.",
+        "Üçgen oluşmaz çünkü yarıçaplar farklıdır.",
+        "Eşkenardır çünkü çemberler kesişir.",
+        "Çeşitkenardır çünkü yarıçaplar farklıdır."
+       ],
+       "a": "İkizkenardır çünkü iki kenarı 8 cm'dir.",
+       "x": "Kenarlar 5, 8 ve 8 cm'dir. Yarıçaplar farklı olsa da merkezler arası uzaklık yarıçaplardan birine eşittir.",
+       "zorluk": "zor",
+       "id": "mat-1-t3-08",
+       "kod": "MAT.5.3.7"
+      },
+      {
+       "s": "İki iç açısı 45°'şer olan üçgen için hangisi doğrudur?",
+       "c": [
+        "Çeşitkenar dik üçgendir.",
+        "İkizkenar geniş açılı üçgendir.",
+        "Eşkenar üçgendir.",
+        "İkizkenar dik üçgendir."
+       ],
+       "a": "İkizkenar dik üçgendir.",
+       "x": "Üçüncü açı 180° − 90° = 90°'dir. İki açısı eşit olduğu için iki kenarı da eşittir.",
+       "zorluk": "zor",
+       "id": "mat-1-t3-09",
+       "kod": "MAT.5.3.6"
+      },
+      {
+       "s": "Bir logoda iki eş çember vardır ve her çember diğerinin merkezinden geçmektedir. Merkezler arası 12 cm'dir. Merkezler ile bir kesişim noktasının oluşturduğu üçgenin çevresi kaç cm'dir?",
+       "c": [
+        "30",
+        "36",
+        "48",
+        "24"
+       ],
+       "a": "36",
+       "x": "Çember diğerinin merkezinden geçtiği için yarıçap da 12 cm'dir. Üçgen eşkenardır: 3 × 12 = 36 cm.",
+       "zorluk": "zor",
+       "id": "mat-1-t3-10",
+       "kod": "MAT.5.3.7"
+      },
+      {
+       "s": "Bir çokgenin bir köşesindeki iç açı 120°'dir. Aynı köşedeki dış açı kaç derecedir?",
+       "c": [
+        "240°",
+        "120°",
+        "60°",
+        "30°"
+       ],
+       "a": "60°",
+       "x": "İç açı ile dış açı bütünlerdir: 180° − 120° = 60°.",
+       "zorluk": "zor",
+       "id": "mat-1-t3-11",
+       "kod": "MAT.5.3.6"
+      },
+      {
+       "s": "Bir dik üçgenin dar açılarından biri diğerinin 2 katıdır. Üçgenin **en küçük** açısı kaç derecedir?",
+       "c": [
+        "45°",
+        "60°",
+        "15°",
+        "30°"
+       ],
+       "a": "30°",
+       "x": "Dar açıların toplamı 90°'dir: 90° ÷ 3 = 30°. Açılar 30°, 60° ve 90° olur.",
+       "zorluk": "zor",
+       "id": "mat-1-t3-12",
+       "kod": "MAT.5.3.6"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "sorular": [
+      {
+       "s": "Ali bir ışın çiziyor. Pergelini 3 cm açıp açıklığı hiç bozmadan ışının başlangıç noktasından itibaren art arda 5 kez işaret koyuyor. Başlangıç noktası ile son işaret arasındaki uzaklık kaç cm'dir?",
+       "c": [
+        "18",
+        "12",
+        "8",
+        "15"
+       ],
+       "a": "15",
+       "x": "Her işaret bir öncekinden 3 cm uzaktadır: 5 × 3 = 15 cm.",
+       "zorluk": "zor",
+       "id": "mat-1-t4-01",
+       "kod": "MAT.5.3.2"
+      },
+      {
+       "s": "Tümler iki açıdan büyük olanın ölçüsü, küçük olanın ölçüsünün 2 katıdır. Büyük açı kaç derecedir?",
+       "c": [
+        "60°",
+        "30°",
+        "120°",
+        "45°"
+       ],
+       "a": "60°",
+       "x": "Toplam 90° üç eş parçaya ayrılır: 90° ÷ 3 = 30°. Büyük açı 2 × 30° = 60°'dir.",
+       "zorluk": "zor",
+       "id": "mat-1-t4-02",
+       "kod": "MAT.5.3.4"
+      },
+      {
+       "s": "Mert, çizdiği **dar** bir açıyı açıölçerle ölçüp \"150°\" diye okuyor. Açıölçerin iki sayı dizisinden yanlış olanını okuduğunu fark ediyor. Açının gerçek ölçüsü kaç derecedir?",
+       "c": [
+        "30°",
+        "50°",
+        "150°",
+        "60°"
+       ],
+       "a": "30°",
+       "x": "Açıölçerde aynı yerdeki iki sayının toplamı 180°'dir: 180° − 150° = 30°. Bu da dar açıdır.",
+       "zorluk": "zor",
+       "id": "mat-1-t4-03",
+       "kod": "MAT.5.3.3"
+      },
+      {
+       "s": "A ve B merkezli, yarıçapları eşit iki çember K noktasında kesişiyor. AK ile BK'nin uzunluklarının eşit olduğu **ölçüm yapmadan** nasıl açıklanır?",
+       "c": [
+        "AK ve BK birbirine paraleldir.",
+        "AK ve BK çemberlerin çaplarıdır.",
+        "AK ve BK birbirine diktir.",
+        "AK ve BK, eş çemberlerin yarıçaplarıdır."
+       ],
+       "a": "AK ve BK, eş çemberlerin yarıçaplarıdır.",
+       "x": "K iki çemberin de üzerindedir. Merkezden çembere olan uzaklık yarıçaptır, yarıçaplar da eşittir.",
+       "zorluk": "zor",
+       "id": "mat-1-t4-04",
+       "kod": "MAT.5.3.7"
+      },
+      {
+       "s": "Birbirine paralel iki doğruyu üçüncü bir doğru **dik** olarak kesiyor. Şekilde toplam kaç dik açı oluşur?",
+       "c": [
+        "4",
+        "6",
+        "2",
+        "8"
+       ],
+       "a": "8",
+       "x": "Kesen, her paralel doğruyla 4 dik açı oluşturur: 2 × 4 = 8.",
+       "zorluk": "zor",
+       "id": "mat-1-t4-05",
+       "kod": "MAT.5.3.4"
+      },
+      {
+       "s": "Kare biçimindeki bir kâğıt köşegeni boyunca katlanıyor. Oluşan üçgen, eşit kenarları üst üste gelecek biçimde bir kez daha katlanıyor. Son oluşan üçgenin iç açıları hangisidir?",
+       "c": [
+        "30°, 60°, 90°",
+        "45°, 45°, 90°",
+        "60°, 60°, 60°",
+        "22°, 68°, 90°"
+       ],
+       "a": "45°, 45°, 90°",
+       "x": "İlk katlamada 45°, 45°, 90° açılı üçgen oluşur. İkinci katlamada 90°'lik açı ikiye bölünür (45°), taban açısı 45° kalır, üçüncü açı 90° olur.",
+       "zorluk": "çok zor",
+       "id": "mat-1-t4-06",
+       "kod": "MAT.5.3.6",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "K merkezli çemberin yarıçapı 6 cm'dir. L merkezli, yarıçapı 9 cm olan çember K noktasından geçiyor ve ilk çemberi A noktasında kesiyor. AKL üçgeninin çevresi kaç cm'dir?",
+       "c": [
+        "21",
+        "15",
+        "24",
+        "27"
+       ],
+       "a": "24",
+       "x": "L merkezli çember K'den geçtiği için KL = 9 cm. LA = 9 cm, KA = 6 cm. Çevre 9 + 9 + 6 = 24 cm.",
+       "zorluk": "çok zor",
+       "id": "mat-1-t4-07",
+       "kod": "MAT.5.3.7",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Paralel iki caddeyi düz bir sokak kesiyor. Bir kavşakta oluşan açılardan biri 64°'dir. İki kavşakta oluşan toplam 8 açıdan kaç tanesi 116°'dir?",
+       "c": [
+        "6",
+        "8",
+        "4",
+        "2"
+       ],
+       "a": "4",
+       "x": "Her kavşakta iki tane 64°, iki tane 180° − 64° = 116°'lik açı oluşur. İki kavşakta 4 tane 116°'lik açı vardır.",
+       "zorluk": "çok zor",
+       "id": "mat-1-t4-08",
+       "kod": "MAT.5.3.4",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Bir dönme dolapta eşit aralıklarla yerleştirilmiş 12 kabin vardır. Dolap dönünce 1 numaralı kabin, ilk konumundan 5 kabin sonraki konuma geliyor. Dolap kaç derece dönmüştür?",
+       "c": [
+        "180°",
+        "150°",
+        "60°",
+        "30°"
+       ],
+       "a": "150°",
+       "x": "İki kabin arası 360° ÷ 12 = 30°'dir. 5 × 30° = 150°.",
+       "zorluk": "çok zor",
+       "id": "mat-1-t4-09",
+       "kod": "MAT.5.3.3",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Yarıçapları 5'er cm olan A, B ve C merkezli üç çemberin her biri, diğer ikisinin merkezinden geçiyor. ABC üçgeninin çevresi ve bir iç açısı hangisidir?",
+       "c": [
+        "30 cm ve 60°",
+        "15 cm ve 90°",
+        "15 cm ve 60°",
+        "10 cm ve 45°"
+       ],
+       "a": "15 cm ve 60°",
+       "x": "Merkezler arası uzaklıkların hepsi 5 cm'dir. Üçgen eşkenardır: çevre 3 × 5 = 15 cm, açılar 60°.",
+       "zorluk": "çok zor",
+       "id": "mat-1-t4-10",
+       "kod": "MAT.5.3.7",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Bir ikizkenar üçgenin iç açılarından biri 100°'dir. Bu üçgenin en küçük açısı kaç derecedir?",
+       "c": [
+        "50°",
+        "40°",
+        "80°",
+        "20°"
+       ],
+       "a": "40°",
+       "x": "100°'lik açıdan iki tane olamaz, o hâlde tepe açısıdır: (180° − 100°) ÷ 2 = 40°.",
+       "zorluk": "çok zor",
+       "id": "mat-1-t4-11",
+       "kod": "MAT.5.3.6",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Bir üçgende A açısı B açısının 2 katı, C açısı ise B açısından 20° büyüktür. Bu üçgenin **en büyük** açısı kaç derecedir?",
+       "c": [
+        "80°",
+        "100°",
+        "60°",
+        "40°"
+       ],
+       "a": "80°",
+       "x": "B'ye bir parça dersek açılar 2 parça, 1 parça ve 1 parça + 20°'dir. 4 parça 160°, 1 parça 40° eder. Açılar 80°, 40° ve 60°'dir.",
+       "zorluk": "çok zor",
+       "id": "mat-1-t4-12",
+       "kod": "MAT.5.3.6",
+       "cikmisTarzi": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mat-2",
+   "ad": "Sayılar ve Nicelikler (1)",
+   "unite": 2,
+   "uniteAd": "Sayılar ve Nicelikler (1)",
+   "kodlar": [
+    "MAT.5.1.1",
+    "MAT.5.1.2"
+   ],
+   "haftalar": null,
+   "not": "### 1. Çok basamaklı sayıları okuma ve yazma\n\nSayılar sağdan sola doğru **üçerli bölüklere** ayrılır. Her bölükteki sayı okunur, sonra bölüğün adı söylenir. Birler bölüğünün adı söylenmez.\n\n| Milyarlar | Milyonlar | Binler | Birler |\n|---|---|---|---|\n| 4 | 060 | 300 | 025 |\n\n4 060 300 025 → *dört milyar altmış milyon üç yüz bin yirmi beş*\n\n- Tamamı 0 olan bölük **okunmaz** ama yazarken üç sıfırla **yeri tutulur**: \"üç milyon seksen beş\" → 3 000 085\n- **Basamak değeri**, rakamın bulunduğu basamağa göre aldığı değerdir. 72 458 130 sayısında 5'in basamak değeri 50 000'dir.\n- **Çözümleme:** 8 060 407 = 8 000 000 + 60 000 + 400 + 7\n- **Karşılaştırma:** Basamak sayısı fazla olan büyüktür. Basamak sayıları eşitse en soldan başlanıp rakamlar karşılaştırılır.\n\n### 2. Problem çözme adımları\n\n1. **Anla:** Verilenleri ve isteneni yaz.\n2. **Planla:** Hangi işlemler gerekli? Gerekirse şekil ya da tablo çiz.\n3. **Tahmin et:** Sayıları yuvarla, sonucu yaklaşık bul.\n4. **Çöz** ve **kontrol et:** Sonuç tahminine yakın mı?\n\n| İpucu | Genellikle |\n|---|---|\n| Birleşme, toplam | Toplama |\n| Kalan, fark, ne kadar fazla | Çıkarma |\n| Eşit gruplar, tanesi … | Çarpma |\n| Eşit paylaşma, kaç grup | Bölme |\n\nİpucu sözcüklere körü körüne güvenme. Önce olayı gözünde canlandır.\n\n### 3. Kalanı yorumlama\n\n**Bölünen = Bölen × Bölüm + Kalan**\n\n> **Örnek:** 250 kişi 45 kişilik otobüslerle taşınacak. 250 ÷ 45 → bölüm 5, kalan 25. Kalan 25 kişi de taşınmalı, o hâlde **6** otobüs gerekir.\n\n### 4. Zaman ve birim fiyat\n\n- 1 saat = 60 dakika, 1 dakika = 60 saniye, 1 hafta = 7 gün, 1 yıl = 12 ay\n- Süre hesaplarken saat başına tamamlamak kolaylık sağlar: 22.40 → 23.00 (20 dk) → 06.00 (7 saat) → 06.15 (15 dk) = 7 saat 35 dk\n- **Birim fiyat = Toplam fiyat ÷ Miktar.** Birim fiyatı küçük olan daha hesaplıdır.\n\n### Sık yapılan hatalar\n\n- Okunmayan bölüğü yazmayı unutmak: \"altı milyon kırk bir\" 6 041 değil, 6 000 041'dir.\n- Bölmede bölüme 0 yazmayı unutmak: 1 236 ÷ 12 = 13 değil, 103'tür.\n- Saat hesabında 1 saati 100 dakika gibi düşünmek.",
+   "testler": [
+    {
+     "no": 1,
+     "sorular": [
+      {
+       "s": "4 305 072 sayısının okunuşu hangisidir?",
+       "c": [
+        "Dört milyon üç yüz beş bin yedi yüz iki",
+        "Dört milyon üç yüz beş bin yetmiş iki",
+        "Dört milyon otuz beş bin yetmiş iki",
+        "Dört yüz otuz beş bin yetmiş iki"
+       ],
+       "a": "Dört milyon üç yüz beş bin yetmiş iki",
+       "x": "Milyonlar 4, binler 305, birler 072'dir.",
+       "zorluk": "kolay",
+       "id": "mat-2-t1-01",
+       "kod": "MAT.5.1.1"
+      },
+      {
+       "s": "Bir kütüphanede 12 450 kitap vardır. Bağış kampanyasıyla 3 785 kitap daha geliyor. Kütüphanedeki kitap sayısı kaç olur?",
+       "c": [
+        "16 135",
+        "8 665",
+        "16 235",
+        "15 235"
+       ],
+       "a": "16 235",
+       "x": "12 450 + 3 785 = 16 235.",
+       "zorluk": "kolay",
+       "id": "mat-2-t1-02",
+       "kod": "MAT.5.1.2"
+      },
+      {
+       "s": "\"Yirmi altı milyon dört yüz bin on beş\" sayısı rakamla nasıl yazılır?",
+       "c": [
+        "26 400 015",
+        "2 640 015",
+        "26 400 150",
+        "26 040 015"
+       ],
+       "a": "26 400 015",
+       "x": "Milyonlar 26, binler 400, birler 015'tir.",
+       "zorluk": "kolay",
+       "id": "mat-2-t1-03",
+       "kod": "MAT.5.1.1"
+      },
+      {
+       "s": "Yeni bir bilgisayar için 25 000 TL gerekiyor. Duru ailesiyle birlikte 18 640 TL biriktirmiştir. Daha kaç TL biriktirmeleri gerekir?",
+       "c": [
+        "7 640",
+        "6 360",
+        "7 360",
+        "6 460"
+       ],
+       "a": "6 360",
+       "x": "25 000 − 18 640 = 6 360 TL.",
+       "zorluk": "kolay",
+       "id": "mat-2-t1-04",
+       "kod": "MAT.5.1.2"
+      },
+      {
+       "s": "583 214 906 sayısının **binler bölüğündeki** sayı hangisidir?",
+       "c": [
+        "214",
+        "149",
+        "583",
+        "906"
+       ],
+       "a": "214",
+       "x": "Bölükler soldan sağa milyonlar (583), binler (214), birlerdir (906).",
+       "zorluk": "kolay",
+       "id": "mat-2-t1-05",
+       "kod": "MAT.5.1.1"
+      },
+      {
+       "s": "19 870 ile 30 120 sayıları en yakın binliğe yuvarlanıp toplanıyor. Tahmini toplam kaçtır?",
+       "c": [
+        "51 000",
+        "49 000",
+        "50 000",
+        "60 000"
+       ],
+       "a": "50 000",
+       "x": "19 870 → 20 000 ve 30 120 → 30 000. Toplam 50 000.",
+       "zorluk": "kolay",
+       "id": "mat-2-t1-06",
+       "kod": "MAT.5.1.2"
+      },
+      {
+       "s": "8 000 000 + 60 000 + 400 + 7 biçiminde çözümlenen sayı hangisidir?",
+       "c": [
+        "8 064 007",
+        "8 006 407",
+        "8 060 407",
+        "8 600 407"
+       ],
+       "a": "8 060 407",
+       "x": "Yüz binler, binler ve onlar basamağında 0 vardır.",
+       "zorluk": "kolay",
+       "id": "mat-2-t1-07",
+       "kod": "MAT.5.1.1"
+      },
+      {
+       "s": "Saat 14.35'te başlayan bir film 1 saat 50 dakika sürüyor. Film saat kaçta biter?",
+       "c": [
+        "16.15",
+        "15.85",
+        "16.35",
+        "16.25"
+       ],
+       "a": "16.25",
+       "x": "14.35'ten 1 saat sonra 15.35, 50 dakika sonra 16.25 olur.",
+       "zorluk": "kolay",
+       "id": "mat-2-t1-08",
+       "kod": "MAT.5.1.2"
+      },
+      {
+       "s": "Dünya'nın Güneş'e uzaklığı yaklaşık yüz elli milyon kilometredir. Bu sayı rakamla nasıl yazılır?",
+       "c": [
+        "15 000 000",
+        "150 000 000",
+        "150 000",
+        "1 500 000 000"
+       ],
+       "a": "150 000 000",
+       "x": "Milyonlar bölüğünde 150 vardır, diğer iki bölük sıfırdır.",
+       "zorluk": "kolay",
+       "id": "mat-2-t1-09",
+       "kod": "MAT.5.1.1"
+      },
+      {
+       "s": "Bir bitki deneyi 5 hafta 3 gün sürmüştür. Deney kaç gün sürmüştür?",
+       "c": [
+        "38",
+        "53",
+        "35",
+        "56"
+       ],
+       "a": "38",
+       "x": "5 × 7 + 3 = 38 gün.",
+       "zorluk": "kolay",
+       "id": "mat-2-t1-10",
+       "kod": "MAT.5.1.2"
+      },
+      {
+       "s": "Bir kolide 125 silgi vardır. 24 kolide kaç silgi bulunur?",
+       "c": [
+        "3 125",
+        "2 500",
+        "2 900",
+        "3 000"
+       ],
+       "a": "3 000",
+       "x": "125 × 24 = 3 000.",
+       "zorluk": "kolay",
+       "id": "mat-2-t1-11",
+       "kod": "MAT.5.1.2"
+      },
+      {
+       "s": "1 248 fidan, 24 sınıfa eşit olarak dağıtılıyor. Bir sınıfa kaç fidan düşer?",
+       "c": [
+        "62",
+        "42",
+        "50",
+        "52"
+       ],
+       "a": "52",
+       "x": "1 248 ÷ 24 = 52.",
+       "zorluk": "kolay",
+       "id": "mat-2-t1-12",
+       "kod": "MAT.5.1.2"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "sorular": [
+      {
+       "s": "4 060 300 000 sayısının okunuşu hangisidir?",
+       "c": [
+        "Dört milyar altmış milyon üç yüz bin",
+        "Dört milyar altı yüz milyon üç yüz bin",
+        "Dört milyon altmış bin üç yüz",
+        "Dört milyar altı milyon üç yüz bin"
+       ],
+       "a": "Dört milyar altmış milyon üç yüz bin",
+       "x": "Milyarlar 4, milyonlar 060, binler 300'dür. Birler bölüğü okunmaz.",
+       "zorluk": "orta",
+       "id": "mat-2-t2-01",
+       "kod": "MAT.5.1.1"
+      },
+      {
+       "s": "Saat 22.40'ta yola çıkan bir otobüs ertesi sabah 06.15'te varıyor. Yolculuk ne kadar sürmüştür?",
+       "c": [
+        "8 saat 35 dakika",
+        "7 saat 35 dakika",
+        "16 saat 25 dakika",
+        "7 saat 25 dakika"
+       ],
+       "a": "7 saat 35 dakika",
+       "x": "22.40–23.00 arası 20 dk, 23.00–06.00 arası 7 saat, 06.00–06.15 arası 15 dk. Toplam 7 saat 35 dakika.",
+       "zorluk": "orta",
+       "id": "mat-2-t2-02",
+       "kod": "MAT.5.1.2"
+      },
+      {
+       "s": "5 ■42 100 > 5 742 090 karşılaştırmasının doğru olması için ■ yerine yazılabilecek **en küçük** rakam kaçtır?",
+       "c": [
+        "7",
+        "9",
+        "8",
+        "6"
+       ],
+       "a": "7",
+       "x": "■ = 7 olursa 5 742 100 > 5 742 090 doğrudur. 6 yazılırsa sayı küçük kalır.",
+       "zorluk": "orta",
+       "id": "mat-2-t2-03",
+       "kod": "MAT.5.1.1"
+      },
+      {
+       "s": "Bir fidan 12 Mart 2024'te dikilmiştir. 12 Haziran 2026'da bu fidan dikileli ne kadar olmuştur?",
+       "c": [
+        "3 yıl 3 ay",
+        "2 yıl 4 ay",
+        "2 yıl 2 ay",
+        "2 yıl 3 ay"
+       ],
+       "a": "2 yıl 3 ay",
+       "x": "12 Mart 2024'ten 12 Mart 2026'ya 2 yıl, oradan 12 Haziran'a 3 ay vardır.",
+       "zorluk": "orta",
+       "id": "mat-2-t2-04",
+       "kod": "MAT.5.1.2"
+      },
+      {
+       "s": "Üç şehrin nüfusu şöyledir: Mavikent 2 351 060, Yeşilkent 2 315 600, Sarıkent 2 351 006. Nüfusların **büyükten küçüğe** sıralanışı hangisidir?",
+       "c": [
+        "Mavikent – Yeşilkent – Sarıkent",
+        "Mavikent – Sarıkent – Yeşilkent",
+        "Sarıkent – Mavikent – Yeşilkent",
+        "Yeşilkent – Mavikent – Sarıkent"
+       ],
+       "a": "Mavikent – Sarıkent – Yeşilkent",
+       "x": "2 351 060 > 2 351 006 > 2 315 600.",
+       "zorluk": "orta",
+       "id": "mat-2-t2-05",
+       "kod": "MAT.5.1.1"
+      },
+      {
+       "s": "Hangi sayıdan 4 275 çıkarılırsa 8 960 kalır?",
+       "c": [
+        "13 135",
+        "13 235",
+        "12 235",
+        "4 685"
+       ],
+       "a": "13 235",
+       "x": "Eksilen = çıkan + fark: 4 275 + 8 960 = 13 235.",
+       "zorluk": "orta",
+       "id": "mat-2-t2-06",
+       "kod": "MAT.5.1.2"
+      },
+      {
+       "s": "Hesap makinesinde 250 000 × 4 000 işlemi yapılınca ekranda 1 000 000 000 görünüyor. Bu sayı nasıl okunur?",
+       "c": [
+        "Bir milyar",
+        "Yüz milyon",
+        "Bir milyon",
+        "On milyar"
+       ],
+       "a": "Bir milyar",
+       "x": "Sayı on basamaklıdır. 1'den sonra üç tane sıfır bölüğü vardır: bir milyar.",
+       "zorluk": "orta",
+       "id": "mat-2-t2-07",
+       "kod": "MAT.5.1.1"
+      },
+      {
+       "s": "Bir evin su sayacı bu ayın başında 10 485, sonunda 10 932 litreyi gösteriyor. Ev geçen ay 512 litre su kullanmıştır. Bu ay geçen aya göre kaç litre **tasarruf** edilmiştir?",
+       "c": [
+        "75",
+        "447",
+        "65",
+        "959"
+       ],
+       "a": "65",
+       "x": "Bu ay: 10 932 − 10 485 = 447 litre. Tasarruf: 512 − 447 = 65 litre.",
+       "zorluk": "orta",
+       "id": "mat-2-t2-08",
+       "kod": "MAT.5.1.2"
+      },
+      {
+       "s": "1557 yılında yapılan bir köprü 2026 yılında kaç yaşındadır?",
+       "c": [
+        "479",
+        "459",
+        "469",
+        "569"
+       ],
+       "a": "469",
+       "x": "2026 − 1557 = 469.",
+       "zorluk": "orta",
+       "id": "mat-2-t2-09",
+       "kod": "MAT.5.1.2"
+      },
+      {
+       "s": "250 öğrenci, her biri 45 kişilik otobüslerle geziye gidecektir. Herkesin gidebilmesi için **en az** kaç otobüs gerekir?",
+       "c": [
+        "25",
+        "7",
+        "5",
+        "6"
+       ],
+       "a": "6",
+       "x": "250 ÷ 45 → bölüm 5, kalan 25. Kalan 25 öğrenci için bir otobüs daha gerekir.",
+       "zorluk": "orta",
+       "id": "mat-2-t2-10",
+       "kod": "MAT.5.1.2"
+      },
+      {
+       "s": "500 yumurta, 30'luk kutulara doldurulacaktır. Tam dolan kutulardan sonra kaç yumurta artar?",
+       "c": [
+        "30",
+        "16",
+        "10",
+        "20"
+       ],
+       "a": "20",
+       "x": "500 ÷ 30 → bölüm 16, kalan 20. 16 kutu dolar, 20 yumurta artar.",
+       "zorluk": "orta",
+       "id": "mat-2-t2-11",
+       "kod": "MAT.5.1.2"
+      },
+      {
+       "s": "125 × 36 işleminin sonucunu bilen Arda, 125 × 37'yi kısa yoldan bulmak istiyor. Bildiği sonuca kaç eklemelidir?",
+       "c": [
+        "1",
+        "36",
+        "125",
+        "37"
+       ],
+       "a": "125",
+       "x": "37 tane 125, 36 tane 125'ten bir tane 125 fazladır.",
+       "zorluk": "orta",
+       "id": "mat-2-t2-12",
+       "kod": "MAT.5.1.2"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "sorular": [
+      {
+       "s": "Yedi basamaklı bir sayının basamaklarındaki boncuk sayıları verilmiştir. On binler basamağından 2 boncuk alınıp yüz binler basamağına takılırsa hangi sayı oluşur?\n\n| Milyonlar | Yüz binler | On binler | Binler | Yüzler | Onlar | Birler |\n|---|---|---|---|---|---|---|\n| 3 | 0 | 5 | 2 | 0 | 7 | 1 |",
+       "c": [
+        "3 250 071",
+        "5 032 071",
+        "3 232 071",
+        "3 052 071"
+       ],
+       "a": "3 232 071",
+       "x": "On binler 5 − 2 = 3, yüz binler 0 + 2 = 2 olur.",
+       "zorluk": "orta",
+       "id": "mat-2-t3-01",
+       "kod": "MAT.5.1.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Bir atölyedeki bütün üç tekerlekli bisikletlerin tekerlek sayısı 1 275'tir. Her bisikletin 2 pedalı olduğuna göre toplam kaç pedal vardır?",
+       "c": [
+        "2 550",
+        "425",
+        "850",
+        "637"
+       ],
+       "a": "850",
+       "x": "Bisiklet sayısı 1 275 ÷ 3 = 425. Pedal sayısı 425 × 2 = 850.",
+       "zorluk": "orta",
+       "id": "mat-2-t3-02",
+       "kod": "MAT.5.1.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "72 458 130 sayısında 5 rakamının basamak değeri kaçtır?",
+       "c": [
+        "50 000",
+        "5 000",
+        "500 000",
+        "5 000 000"
+       ],
+       "a": "50 000",
+       "x": "5 rakamı on binler basamağındadır: 5 × 10 000 = 50 000.",
+       "zorluk": "orta",
+       "id": "mat-2-t3-03",
+       "kod": "MAT.5.1.1"
+      },
+      {
+       "s": "Dört videonun izlenme sayıları aşağıda verilmiştir. En çok izlenen video hangisidir?\n\n| Video | İzlenme |\n|---|---|\n| Uzay | 9 870 120 |\n| Deniz | 10 045 003 |\n| Orman | 9 999 999 |\n| Çöl | 10 054 000 |",
+       "c": [
+        "Çöl",
+        "Deniz",
+        "Orman",
+        "Uzay"
+       ],
+       "a": "Çöl",
+       "x": "Sekiz basamaklı iki sayı vardır. 10 054 000'ın on binler basamağı 5, diğerininki 4'tür.",
+       "zorluk": "orta",
+       "id": "mat-2-t3-04",
+       "kod": "MAT.5.1.1"
+      },
+      {
+       "s": "34 750 kişilik bir stadyuma ev sahibi takımdan 21 380, misafir takımdan 9 465 taraftar geliyor. Kaç koltuk boş kalır?",
+       "c": [
+        "30 845",
+        "3 905",
+        "4 005",
+        "13 370"
+       ],
+       "a": "3 905",
+       "x": "Gelenler: 21 380 + 9 465 = 30 845. Boş koltuk: 34 750 − 30 845 = 3 905.",
+       "zorluk": "orta",
+       "id": "mat-2-t3-05",
+       "kod": "MAT.5.1.2"
+      },
+      {
+       "s": "Hangi sayı okunurken \"milyon\" sözcüğü söylenir ama \"bin\" sözcüğü **söylenmez**?",
+       "c": [
+        "6 041 000",
+        "641 000",
+        "6 000 041",
+        "6 410 041"
+       ],
+       "a": "6 000 041",
+       "x": "Binler bölüğü 000 olduğu için okunmaz: altı milyon kırk bir.",
+       "zorluk": "orta",
+       "id": "mat-2-t3-06",
+       "kod": "MAT.5.1.1"
+      },
+      {
+       "s": "Üzerinde 530, 305, 503 ve 350 yazan dört karttan üçü yan yana konularak dokuz basamaklı sayılar oluşturuluyor. Oluşturulabilecek **en küçük** sayı hangisidir?",
+       "c": [
+        "305 503 350",
+        "305 350 530",
+        "350 305 503",
+        "305 350 503"
+       ],
+       "a": "305 350 503",
+       "x": "En soldaki bölüğe en küçük kart, sonra sırayla diğer küçük kartlar konur.",
+       "zorluk": "zor",
+       "id": "mat-2-t3-07",
+       "kod": "MAT.5.1.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Selin'in 720 TL'si vardır. A ya da B mağazasından birer çanta, kalemlik ve matara alacaktır. Hangisi **yanlıştır**?\n\n| | Çanta | Kalemlik | Matara |\n|---|---|---|---|\n| A mağazası | 450 TL | 120 TL | 180 TL |\n| B mağazası | 420 TL | 150 TL | 160 TL |",
+       "c": [
+        "Üç ürüne en az 700 TL öder.",
+        "Hepsini A'dan alırsa parası yeter.",
+        "Çantayı B'den, diğerlerini A'dan alırsa parası tam yeter.",
+        "Hepsini B'den alırsa parası yetmez."
+       ],
+       "a": "Hepsini A'dan alırsa parası yeter.",
+       "x": "A toplamı 750, B toplamı 730 TL'dir. En ucuzlar 420 + 120 + 160 = 700, çanta B'den olursa 420 + 120 + 180 = 720 TL'dir.",
+       "zorluk": "zor",
+       "id": "mat-2-t3-08",
+       "kod": "MAT.5.1.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Ada bir sayıyı deftere yazarken milyonlar basamağındaki rakamı 4 fazla, binler basamağındaki rakamı 2 eksik yazmış ve 47 316 208 sayısını elde etmiştir. Doğru sayı hangisidir?",
+       "c": [
+        "43 318 208",
+        "43 314 208",
+        "47 318 208",
+        "51 314 208"
+       ],
+       "a": "43 318 208",
+       "x": "Hatalar geri alınır: milyonlar 7 − 4 = 3, binler 6 + 2 = 8.",
+       "zorluk": "zor",
+       "id": "mat-2-t3-09",
+       "kod": "MAT.5.1.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Deniz, 1 236 ÷ 12 işleminin sonucunu 13 bulmuştur. Doğru değerlendirme hangisidir?",
+       "c": [
+        "Doğrudur. 12 × 13 işleminin sonucu 1 236'dır.",
+        "Yanlıştır. Bölümün onlar basamağına 0 yazmamıştır, sonuç 103'tür.",
+        "Yanlıştır. Bölümün sonuna 0 yazmamıştır, sonuç 130'dur.",
+        "Yanlıştır. Kalanı yazmamıştır, sonuç 12'dir."
+       ],
+       "a": "Yanlıştır. Bölümün onlar basamağına 0 yazmamıştır, sonuç 103'tür.",
+       "x": "12 × 103 = 1 236. Deniz sonucu çarpmayla kontrol etseydi hatayı görürdü.",
+       "zorluk": "zor",
+       "id": "mat-2-t3-10",
+       "kod": "MAT.5.1.2"
+      },
+      {
+       "s": "Bir tren 09.20'de kalkıp 13.05'te varıyor. Yol boyunca istasyonlarda toplam 25 dakika bekliyor. Tren ne kadar süre **hareket hâlinde** kalmıştır?",
+       "c": [
+        "3 saat 45 dakika",
+        "4 saat 20 dakika",
+        "4 saat 10 dakika",
+        "3 saat 20 dakika"
+       ],
+       "a": "3 saat 20 dakika",
+       "x": "09.20–13.05 arası 3 saat 45 dakikadır. 25 dakika bekleme çıkarılınca 3 saat 20 dakika kalır.",
+       "zorluk": "zor",
+       "id": "mat-2-t3-11",
+       "kod": "MAT.5.1.2"
+      },
+      {
+       "s": "Bir kırtasiyeci, içinde 24'er kalem bulunan 20 kutuyu toplam 4 800 TL'ye alıyor. Kalemlerin tanesini 15 TL'den satıyor. Hepsini satınca kaç TL kâr eder?",
+       "c": [
+        "7 200",
+        "300",
+        "4 500",
+        "2 400"
+       ],
+       "a": "2 400",
+       "x": "Kalem sayısı 20 × 24 = 480. Gelir 480 × 15 = 7 200 TL. Kâr 7 200 − 4 800 = 2 400 TL.",
+       "zorluk": "zor",
+       "id": "mat-2-t3-12",
+       "kod": "MAT.5.1.2"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "sorular": [
+      {
+       "s": "0, 1, 3, 5, 7, 8 ve 9 rakamlarının her biri bir kez kullanılarak yedi basamaklı sayılar yazılıyor. Yazılabilecek **en küçük** sayı hangisidir?",
+       "c": [
+        "1 350 789",
+        "135 789",
+        "1 305 789",
+        "1 035 789"
+       ],
+       "a": "1 035 789",
+       "x": "Sayı 0 ile başlayamaz. Başa 1, ardından 0 ve küçükten büyüğe diğer rakamlar yazılır.",
+       "zorluk": "zor",
+       "id": "mat-2-t4-01",
+       "kod": "MAT.5.1.1"
+      },
+      {
+       "s": "Bir öğrenci ilk gün 8 450 adım atıyor. İkinci gün, ilk günden 1 275 adım fazla; üçüncü gün, ikinci günden 980 adım az yürüyor. Üç günde toplam kaç adım atmıştır?",
+       "c": [
+        "26 920",
+        "18 175",
+        "24 370",
+        "27 900"
+       ],
+       "a": "26 920",
+       "x": "2. gün 9 725, 3. gün 8 745 adım. Toplam: 8 450 + 9 725 + 8 745 = 26 920.",
+       "zorluk": "zor",
+       "id": "mat-2-t4-02",
+       "kod": "MAT.5.1.2"
+      },
+      {
+       "s": "24 640 000 sayısında iki tane 4 rakamı vardır. Bu iki rakamın basamak değerleri arasındaki fark kaçtır?",
+       "c": [
+        "3 600 000",
+        "0",
+        "3 960 000",
+        "4 040 000"
+       ],
+       "a": "3 960 000",
+       "x": "Soldaki 4'ün basamak değeri 4 000 000, sağdakinin 40 000'dir: 4 000 000 − 40 000 = 3 960 000.",
+       "zorluk": "zor",
+       "id": "mat-2-t4-03",
+       "kod": "MAT.5.1.1"
+      },
+      {
+       "s": "Aynı elma, dört farklı pakette satılıyor. Kilogram fiyatına göre en hesaplı paket hangisidir?\n\n| Paket | Fiyat |\n|---|---|\n| 2 kg | 96 TL |\n| 3 kg | 135 TL |\n| 4 kg | 172 TL |\n| 5 kg | 210 TL |",
+       "c": [
+        "4 kg'lık paket",
+        "5 kg'lık paket",
+        "2 kg'lık paket",
+        "3 kg'lık paket"
+       ],
+       "a": "5 kg'lık paket",
+       "x": "Kilogram fiyatları sırayla 48, 45, 43 ve 42 TL'dir. En küçüğü 5 kg'lık pakettedir.",
+       "zorluk": "zor",
+       "id": "mat-2-t4-04",
+       "kod": "MAT.5.1.2"
+      },
+      {
+       "s": "Hangi problem (36 × 15) − 120 işlemiyle çözülür?",
+       "c": [
+        "Her rafında 36 kitap olan 15 rafa 120 kitap daha kondu. Kaç kitap oldu?",
+        "36 kitabın 15'i satıldı, 120 kitap daha geldi. Kaç kitap oldu?",
+        "Her rafında 36 kitap olan 15 raftan 120 kitap ödünç verildi. Kaç kitap kaldı?",
+        "120 kitap, 36 rafa 15'er 15'er dizildi. Kaç kitap arttı?"
+       ],
+       "a": "Her rafında 36 kitap olan 15 raftan 120 kitap ödünç verildi. Kaç kitap kaldı?",
+       "x": "36 × 15 raflardaki toplam kitaptır, 120 kitap bu toplamdan çıkarılır.",
+       "zorluk": "zor",
+       "id": "mat-2-t4-05",
+       "kod": "MAT.5.1.2"
+      },
+      {
+       "s": "1'den 7'ye kadar olan rakamların her biri bir kez kullanılarak yedi basamaklı bir sayı yazılacaktır. Birler bölüğünde bu rakamlarla yazılabilen en büyük çift sayı olacak, 5 rakamının basamak değeri 50 000 olacaktır. Bu kurallara uyan **en küçük** sayı hangisidir?",
+       "c": [
+        "1 253 764",
+        "1 253 756",
+        "2 153 764",
+        "1 352 764"
+       ],
+       "a": "1 253 764",
+       "x": "Birler bölüğü 764 olur. 5 on binler basamağındadır. Kalan 1, 2 ve 3 en soldan küçükten büyüğe yerleştirilir.",
+       "zorluk": "çok zor",
+       "id": "mat-2-t4-06",
+       "kod": "MAT.5.1.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Bir yüzme havuzunda tek giriş 45 TL, sınırsız aylık kart 640 TL'dir. Aylık kartın tek tek ödemekten **daha ucuz** olması için ayda en az kaç kez havuza gidilmelidir?",
+       "c": [
+        "15",
+        "14",
+        "16",
+        "13"
+       ],
+       "a": "15",
+       "x": "14 × 45 = 630 TL, kart daha pahalıdır. 15 × 45 = 675 TL, kart daha ucuzdur.",
+       "zorluk": "çok zor",
+       "id": "mat-2-t4-07",
+       "kod": "MAT.5.1.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "2 448 ÷ 48 işleminin sonucu bulunuyor. Sonra bölünen ve bölen en yakın onluğa yuvarlanıp yeniden bölünüyor. İki bölümün farkı kaçtır?",
+       "c": [
+        "10",
+        "3",
+        "2",
+        "1"
+       ],
+       "a": "2",
+       "x": "2 448 ÷ 48 = 51. Yuvarlanınca 2 450 ÷ 50 = 49. Fark 2'dir.",
+       "zorluk": "çok zor",
+       "id": "mat-2-t4-08",
+       "kod": "MAT.5.1.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Bir okul, tanesi 36 TL'den 85 defter ve tanesi 14 TL'den 90 silgi alıyor. Bu ikisine ödenen toplam para, tanesi 24 TL olan boya kalemlerine ödenen paraya eşittir. Kaç boya kalemi alınmıştır?",
+       "c": [
+        "125",
+        "180",
+        "175",
+        "250"
+       ],
+       "a": "180",
+       "x": "85 × 36 = 3 060 ve 90 × 14 = 1 260. Toplam 4 320 TL. 4 320 ÷ 24 = 180.",
+       "zorluk": "çok zor",
+       "id": "mat-2-t4-09",
+       "kod": "MAT.5.1.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Sekiz raftaki kitap sayıları 14, 9, 22, 6, 17, 11, 8 ve 5'tir. Bu raflardan toplam 40 kitap alınacaktır. İçinde kitap **kalmayan** raf sayısı en fazla kaç olur?",
+       "c": [
+        "4",
+        "6",
+        "3",
+        "5"
+       ],
+       "a": "5",
+       "x": "En az kitabı olan raflardan başlanır: 5 + 6 + 8 + 9 + 11 = 39. Kalan 1 kitap başka raftan alınır, o raf boşalmaz.",
+       "zorluk": "çok zor",
+       "id": "mat-2-t4-10",
+       "kod": "MAT.5.1.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "2★ 405 − 8 ▲67 = 14 838 işleminde ★ ve ▲ birer rakamdır. ★ + ▲ kaçtır?",
+       "c": [
+        "5",
+        "8",
+        "9",
+        "7"
+       ],
+       "a": "8",
+       "x": "Eksilen 14 838 + 8 ▲67'dir. ▲ = 5 için 14 838 + 8 567 = 23 405 olur. ★ = 3, toplam 8'dir.",
+       "zorluk": "çok zor",
+       "id": "mat-2-t4-11",
+       "kod": "MAT.5.1.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Bir sinemada ilk seans 13.15'te başlıyor. Film 1 saat 45 dakika sürüyor, her filmden sonra salon 20 dakika temizleniyor ve hemen yeni seans başlıyor. Üçüncü seans saat kaçta **biter**?",
+       "c": [
+        "19.30",
+        "17.25",
+        "18.50",
+        "19.10"
+       ],
+       "a": "19.10",
+       "x": "Seans başlangıçları 13.15, 15.20 ve 17.25'tir. 17.25'ten 1 saat 45 dakika sonra 19.10 olur.",
+       "zorluk": "çok zor",
+       "id": "mat-2-t4-12",
+       "kod": "MAT.5.1.2",
+       "cikmisTarzi": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mat-3",
+   "ad": "Geometrik Nicelikler",
+   "unite": 3,
+   "uniteAd": "Geometrik Nicelikler",
+   "kodlar": [
+    "MAT.5.4.1",
+    "MAT.5.4.2",
+    "MAT.5.4.3",
+    "MAT.5.4.4"
+   ],
+   "haftalar": null,
+   "not": "### 1. Çevre uzunluğu\n\nÇevre, şeklin etrafını bir kez dolaşınca gidilen yoldur. Dikdörtgenin karşılıklı kenarları eşit olduğundan:\n\n**Çevre = 2 × (uzun kenar + kısa kenar)**\n\n- Kare, bütün kenarları eşit olan özel bir dikdörtgendir: **Çevre = 4 × kenar**\n- Çevre biliniyorsa yarısı, iki ardışık kenarın toplamını verir.\n\n> **Örnek:** Çevresi 16 birim olan ve kenarları doğal sayı olan dikdörtgenlerde iki kenarın toplamı 8'dir. Kenarlar 1–7, 2–6, 3–5 ya da 4–4 olabilir. Yani **aynı çevreye sahip birden çok dikdörtgen** vardır.\n\nÇevre kısaca **Ç(ABCD)**, alan **A(ABCD)** biçiminde gösterilir.\n\n### 2. Alan\n\nAlan, şeklin kapladığı yüzeyi birim karelerle ölçer. Bir sıradaki kare sayısını sıra sayısıyla çarparsak bütün kareleri bulmuş oluruz:\n\n**Alan = uzun kenar × kısa kenar**\n\n- Kenarı 1 cm olan karenin alanı 1 cm², kenarı 1 m olan karenin alanı 1 m²'dir.\n- Defter gibi küçük yüzeylerde cm², sınıf gibi büyük yüzeylerde m² kullanışlıdır.\n- Bir dikdörtgeni kesip parçalarını boşluksuz ve üst üste binmeden birleştirirsen **alan değişmez**.\n\n### 3. Çevre ile alan arasındaki ilişki\n\n| Kenarlar | Çevre | Alan |\n|---|---|---|\n| 1 ve 6 | 14 | 6 |\n| 2 ve 5 | 14 | 10 |\n| 3 ve 4 | 14 | 12 |\n\n| Kenarlar | Alan | Çevre |\n|---|---|---|\n| 1 ve 12 | 12 | 26 |\n| 2 ve 6 | 12 | 16 |\n| 3 ve 4 | 12 | 14 |\n\n- Çevre aynıyken alan farklı olabilir. Alan aynıyken çevre farklı olabilir.\n- Kenarlar birbirine yaklaştıkça: çevre sabitse alan büyür, alan sabitse çevre küçülür.\n\n### 4. Problem çözerken\n\n- *Etrafını çevirmek, çit, çerçeve, tur atmak* → **çevre**\n- *Kaplamak, boyamak, halı, döşemek* → **alan**\n- Mutlaka bir şekil çiz ve ölçüleri üzerine yaz.\n\n### Sık yapılan hatalar\n\n- Çevre için yalnız iki kenarı toplamak.\n- Alanı cm, çevreyi cm² ile yazmak.\n- \"Çevresi büyük olanın alanı da büyüktür\" sanmak.",
+   "testler": [
+    {
+     "no": 1,
+     "sorular": [
+      {
+       "s": "Bir dikdörtgen, her sırasında 4 birim kare olan 6 sıra ile boşluksuz kaplanıyor. Dikdörtgenin alanı kaç birim karedir?",
+       "c": [
+        "28",
+        "20",
+        "24",
+        "10"
+       ],
+       "a": "24",
+       "x": "6 × 4 = 24 birim kare.",
+       "zorluk": "kolay",
+       "id": "mat-3-t1-01",
+       "kod": "MAT.5.4.2"
+      },
+      {
+       "s": "Kenar uzunlukları 8 cm ve 5 cm olan bir dikdörtgenin çevresi kaç cm'dir?",
+       "c": [
+        "21",
+        "13",
+        "26",
+        "40"
+       ],
+       "a": "26",
+       "x": "2 × (8 + 5) = 26 cm.",
+       "zorluk": "kolay",
+       "id": "mat-3-t1-02",
+       "kod": "MAT.5.4.1"
+      },
+      {
+       "s": "Alanı 24 birimkare olan bir dikdörtgenin kısa kenarı 4 birimdir. Çevresi kaç birimdir?",
+       "c": [
+        "20",
+        "10",
+        "24",
+        "28"
+       ],
+       "a": "20",
+       "x": "Uzun kenar 24 ÷ 4 = 6 birim. Çevre 2 × (6 + 4) = 20 birim.",
+       "zorluk": "kolay",
+       "id": "mat-3-t1-03",
+       "kod": "MAT.5.4.3"
+      },
+      {
+       "s": "Kenarları 25 m ve 18 m olan dikdörtgen bir bahçenin etrafı 2 sıra telle çevrilecektir. Kaç metre tel gerekir?",
+       "c": [
+        "450",
+        "172",
+        "86",
+        "129"
+       ],
+       "a": "172",
+       "x": "Çevre 2 × (25 + 18) = 86 m. İki sıra için 2 × 86 = 172 m.",
+       "zorluk": "kolay",
+       "id": "mat-3-t1-04",
+       "kod": "MAT.5.4.4"
+      },
+      {
+       "s": "Kenar uzunlukları 9 cm ve 7 cm olan bir dikdörtgenin alanı kaç cm²'dir?",
+       "c": [
+        "16",
+        "32",
+        "63",
+        "56"
+       ],
+       "a": "63",
+       "x": "9 × 7 = 63 cm².",
+       "zorluk": "kolay",
+       "id": "mat-3-t1-05",
+       "kod": "MAT.5.4.2"
+      },
+      {
+       "s": "Çevresi 30 cm olan bir dikdörtgenin kısa kenarı 6 cm'dir. Uzun kenarı kaç cm'dir?",
+       "c": [
+        "24",
+        "18",
+        "12",
+        "9"
+       ],
+       "a": "9",
+       "x": "İki ardışık kenarın toplamı 30 ÷ 2 = 15 cm'dir: 15 − 6 = 9 cm.",
+       "zorluk": "kolay",
+       "id": "mat-3-t1-06",
+       "kod": "MAT.5.4.1"
+      },
+      {
+       "s": "Aşağıdaki ifadelerden hangisi doğrudur?",
+       "c": [
+        "Çevreleri eşit olan iki dikdörtgenin alanları da eşittir.",
+        "Alanları eşit olan iki dikdörtgenin çevreleri de eşittir.",
+        "Çevresi büyük olan dikdörtgenin alanı da büyüktür.",
+        "Alanları eşit olan iki dikdörtgenin çevreleri farklı olabilir."
+       ],
+       "a": "Alanları eşit olan iki dikdörtgenin çevreleri farklı olabilir.",
+       "x": "Örneğin 2×6 ve 3×4 dikdörtgenlerinin alanları 12'dir ama çevreleri 16 ve 14'tür.",
+       "zorluk": "kolay",
+       "id": "mat-3-t1-07",
+       "kod": "MAT.5.4.3"
+      },
+      {
+       "s": "Efe, kenarları 45 m ve 30 m olan dikdörtgen sahanın etrafında 4 tur koşuyor. Toplam kaç metre koşmuştur?",
+       "c": [
+        "600",
+        "150",
+        "300",
+        "450"
+       ],
+       "a": "600",
+       "x": "Bir tur 2 × (45 + 30) = 150 m. 4 tur 600 m.",
+       "zorluk": "kolay",
+       "id": "mat-3-t1-08",
+       "kod": "MAT.5.4.4"
+      },
+      {
+       "s": "Alanı 48 cm² olan bir dikdörtgenin kısa kenarı 6 cm'dir. Uzun kenarı kaç cm'dir?",
+       "c": [
+        "7",
+        "8",
+        "18",
+        "42"
+       ],
+       "a": "8",
+       "x": "48 ÷ 6 = 8 cm.",
+       "zorluk": "kolay",
+       "id": "mat-3-t1-09",
+       "kod": "MAT.5.4.2"
+      },
+      {
+       "s": "Çevresi 36 cm olan karenin bir kenarı kaç cm'dir?",
+       "c": [
+        "18",
+        "12",
+        "6",
+        "9"
+       ],
+       "a": "9",
+       "x": "36 ÷ 4 = 9 cm.",
+       "zorluk": "kolay",
+       "id": "mat-3-t1-10",
+       "kod": "MAT.5.4.1"
+      },
+      {
+       "s": "Bir kenarı 11 cm olan karenin alanı kaç cm²'dir?",
+       "c": [
+        "121",
+        "111",
+        "22",
+        "44"
+       ],
+       "a": "121",
+       "x": "11 × 11 = 121 cm².",
+       "zorluk": "kolay",
+       "id": "mat-3-t1-11",
+       "kod": "MAT.5.4.2"
+      },
+      {
+       "s": "Bir dikdörtgenin iki ardışık kenarının toplamı 17 cm'dir. Çevresi kaç cm'dir?",
+       "c": [
+        "68",
+        "34",
+        "51",
+        "17"
+       ],
+       "a": "34",
+       "x": "Çevrede bu toplamdan iki tane vardır: 2 × 17 = 34 cm.",
+       "zorluk": "kolay",
+       "id": "mat-3-t1-12",
+       "kod": "MAT.5.4.1"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "sorular": [
+      {
+       "s": "Kenarları 8 ve 5 birim olan kareli bir bahçe planında 12 birim kareye çiçek, 7 birim kareye yürüyüş yolu çizilmiştir. Boş kalan bölgenin alanı kaç birimkaredir?",
+       "c": [
+        "19",
+        "40",
+        "21",
+        "28"
+       ],
+       "a": "21",
+       "x": "8 × 5 = 40. 40 − (12 + 7) = 21.",
+       "zorluk": "orta",
+       "id": "mat-3-t2-01",
+       "kod": "MAT.5.4.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Kenar uzunlukları verilen dikdörtgenlerden hangisinin çevresi 34 cm'dir?",
+       "c": [
+        "12 cm ve 5 cm",
+        "17 cm ve 2 cm",
+        "30 cm ve 4 cm",
+        "24 cm ve 10 cm"
+       ],
+       "a": "12 cm ve 5 cm",
+       "x": "İki kenarın toplamı 34 ÷ 2 = 17 cm olmalıdır: 12 + 5 = 17.",
+       "zorluk": "orta",
+       "id": "mat-3-t2-02",
+       "kod": "MAT.5.4.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Alanı 36 birimkare olan ve kenarları doğal sayı olan dikdörtgenlerden çevresi **en küçük** olanın çevresi kaç birimdir?",
+       "c": [
+        "36",
+        "30",
+        "26",
+        "24"
+       ],
+       "a": "24",
+       "x": "1×36, 2×18, 3×12, 4×9 ve 6×6 dikdörtgenlerinden 6×6'nın çevresi 24 ile en küçüktür.",
+       "zorluk": "orta",
+       "id": "mat-3-t2-03",
+       "kod": "MAT.5.4.3"
+      },
+      {
+       "s": "Kenarları 12 m ve 8 m olan bir salona, kenarları 5 m ve 4 m olan bir halı seriliyor. Salonun kaç m²'si açıkta kalır?",
+       "c": [
+        "96",
+        "76",
+        "20",
+        "86"
+       ],
+       "a": "76",
+       "x": "12 × 8 = 96 ve 5 × 4 = 20. Açıkta kalan 96 − 20 = 76 m².",
+       "zorluk": "orta",
+       "id": "mat-3-t2-04",
+       "kod": "MAT.5.4.4"
+      },
+      {
+       "s": "Kenarları 12 m ve 5 m olan dikdörtgen bir balkon, alanı 1 m² olan kare taşlarla boşluksuz kaplanacaktır. Kaç taş gerekir?",
+       "c": [
+        "17",
+        "34",
+        "60",
+        "50"
+       ],
+       "a": "60",
+       "x": "12 × 5 = 60 m², yani 60 taş.",
+       "zorluk": "orta",
+       "id": "mat-3-t2-05",
+       "kod": "MAT.5.4.2"
+      },
+      {
+       "s": "Çevresi 20 birim olan ve kenarları doğal sayı olan dikdörtgenlerden alanı **en büyük** olanın alanı kaç birimkaredir?",
+       "c": [
+        "20",
+        "24",
+        "21",
+        "25"
+       ],
+       "a": "25",
+       "x": "Kenarlar toplamı 10'dur. 5 × 5 = 25 en büyük alandır.",
+       "zorluk": "orta",
+       "id": "mat-3-t2-06",
+       "kod": "MAT.5.4.3"
+      },
+      {
+       "s": "Hangisi, çevresi 20 birim olan bir dikdörtgenin kenar uzunlukları **olamaz**?",
+       "c": [
+        "3 birim ve 7 birim",
+        "4 birim ve 8 birim",
+        "1 birim ve 9 birim",
+        "4 birim ve 6 birim"
+       ],
+       "a": "4 birim ve 8 birim",
+       "x": "İki kenarın toplamı 10 olmalıdır. 4 + 8 = 12'dir.",
+       "zorluk": "orta",
+       "id": "mat-3-t2-07",
+       "kod": "MAT.5.4.1"
+      },
+      {
+       "s": "Kenarları 6 m ve 4 m olan bir mutfağın tabanı, 1 m²'si 180 TL olan karoyla kaplanacaktır. Karo için kaç TL ödenir?",
+       "c": [
+        "4 320",
+        "4 220",
+        "3 600",
+        "1 800"
+       ],
+       "a": "4 320",
+       "x": "Alan 6 × 4 = 24 m². 24 × 180 = 4 320 TL.",
+       "zorluk": "orta",
+       "id": "mat-3-t2-08",
+       "kod": "MAT.5.4.4"
+      },
+      {
+       "s": "Bir dikdörtgen karton ortasından kesiliyor. İki parça, üst üste gelmeden yan yana konularak yeni bir dikdörtgen oluşturuluyor. Yeni dikdörtgenin alanı için hangisi doğrudur?",
+       "c": [
+        "Kenarlar bilinmeden karşılaştırılamaz.",
+        "İlk dikdörtgenin alanının 2 katıdır.",
+        "İlk dikdörtgenin alanının yarısıdır.",
+        "İlk dikdörtgenin alanına eşittir."
+       ],
+       "a": "İlk dikdörtgenin alanına eşittir.",
+       "x": "Kartonun hiçbir parçası eksilmemiş, eklenmemiştir. Alan korunur.",
+       "zorluk": "orta",
+       "id": "mat-3-t2-09",
+       "kod": "MAT.5.4.2"
+      },
+      {
+       "s": "Alanı 18 birimkare olan ve kenarları doğal sayı olan dikdörtgenlerden çevresi **en büyük** olanın çevresi kaç birimdir?",
+       "c": [
+        "38",
+        "22",
+        "36",
+        "18"
+       ],
+       "a": "38",
+       "x": "1×18 dikdörtgeninin çevresi 2 × (1 + 18) = 38 birimdir.",
+       "zorluk": "orta",
+       "id": "mat-3-t2-10",
+       "kod": "MAT.5.4.3"
+      },
+      {
+       "s": "Ali ve Ece'nin 28'er cm uzunluğunda birer teli vardır. Ali telin tamamıyla 10 cm'ye 4 cm'lik, Ece 8 cm'ye 6 cm'lik bir dikdörtgen yapıyor. Hangi yorum doğrudur?",
+       "c": [
+        "Ece'nin dikdörtgeninin çevresi daha uzundur.",
+        "Ali'nin dikdörtgeninin çevresi daha uzundur.",
+        "Çevreleri aynı olan farklı dikdörtgenler yapılabilir.",
+        "İkisinden biri telin bir kısmını kullanmamıştır."
+       ],
+       "a": "Çevreleri aynı olan farklı dikdörtgenler yapılabilir.",
+       "x": "2 × (10 + 4) = 28 ve 2 × (8 + 6) = 28. Çevreler eşit, dikdörtgenler farklıdır.",
+       "zorluk": "orta",
+       "id": "mat-3-t2-11",
+       "kod": "MAT.5.4.1"
+      },
+      {
+       "s": "Bir kenarı 6 cm olan iki eş kare yan yana birleştirilip bir dikdörtgen yapılıyor. Dikdörtgenin çevresi kaç cm'dir?",
+       "c": [
+        "24",
+        "36",
+        "42",
+        "48"
+       ],
+       "a": "36",
+       "x": "Kenarlar 12 cm ve 6 cm olur: 2 × (12 + 6) = 36 cm. Birleşen kenarlar çevreye katılmaz.",
+       "zorluk": "orta",
+       "id": "mat-3-t2-12",
+       "kod": "MAT.5.4.4"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "sorular": [
+      {
+       "s": "Bir kenarı 4 cm olan 6 eş kare, üst üste gelmeden ve boşluk bırakmadan birleştirilerek \"L\" harfi yapılıyor. \"L\" harfinin alanı kaç cm²'dir?",
+       "c": [
+        "64",
+        "96",
+        "100",
+        "24"
+       ],
+       "a": "96",
+       "x": "Bir karenin alanı 4 × 4 = 16 cm²'dir. 6 × 16 = 96 cm².",
+       "zorluk": "zor",
+       "id": "mat-3-t3-01",
+       "kod": "MAT.5.4.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Kenarları 60 cm ve 40 cm olan dikdörtgen bir tepsinin tabanı, bir kenarı 5 cm olan eş karelerle boşluksuz kaplanacaktır. Kaç kare gerekir?",
+       "c": [
+        "96",
+        "48",
+        "480",
+        "20"
+       ],
+       "a": "96",
+       "x": "Bir sıraya 60 ÷ 5 = 12 kare sığar, 40 ÷ 5 = 8 sıra olur: 12 × 8 = 96.",
+       "zorluk": "zor",
+       "id": "mat-3-t3-02",
+       "kod": "MAT.5.4.4",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Çevresi 18 birim olan ve kenarları doğal sayı olan bir dikdörtgenin alanı hangisi **olamaz**?",
+       "c": [
+        "16 birimkare",
+        "14 birimkare",
+        "8 birimkare",
+        "20 birimkare"
+       ],
+       "a": "16 birimkare",
+       "x": "Kenarlar toplamı 9'dur: 1×8 = 8, 2×7 = 14, 3×6 = 18, 4×5 = 20.",
+       "zorluk": "zor",
+       "id": "mat-3-t3-03",
+       "kod": "MAT.5.4.3"
+      },
+      {
+       "s": "Bir dikdörtgenin uzun kenarı, kısa kenarından 4 cm fazladır. Çevresi 32 cm olduğuna göre uzun kenarı kaç cm'dir?",
+       "c": [
+        "14",
+        "6",
+        "10",
+        "12"
+       ],
+       "a": "10",
+       "x": "Kenarlar toplamı 16 cm'dir. (16 − 4) ÷ 2 = 6 cm kısa kenar, 6 + 4 = 10 cm uzun kenardır.",
+       "zorluk": "zor",
+       "id": "mat-3-t3-04",
+       "kod": "MAT.5.4.1"
+      },
+      {
+       "s": "Dikdörtgen bir arsanın etrafı iki sıra telle çevrilmiş ve toplam 200 metre tel kullanılmıştır. Arsanın kenar uzunlukları hangisi olabilir?",
+       "c": [
+        "70 m ve 30 m",
+        "60 m ve 40 m",
+        "150 m ve 50 m",
+        "30 m ve 20 m"
+       ],
+       "a": "30 m ve 20 m",
+       "x": "Bir sıra tel 100 m'dir, iki kenarın toplamı 50 m olmalıdır.",
+       "zorluk": "zor",
+       "id": "mat-3-t3-05",
+       "kod": "MAT.5.4.4",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Alanı 30 birimkare, çevresi 22 birim olan dikdörtgenin uzun kenarı kaç birimdir? (Kenarlar doğal sayıdır.)",
+       "c": [
+        "5",
+        "11",
+        "10",
+        "6"
+       ],
+       "a": "6",
+       "x": "Çarpımı 30, toplamı 11 olan iki sayı 5 ve 6'dır.",
+       "zorluk": "zor",
+       "id": "mat-3-t3-06",
+       "kod": "MAT.5.4.3"
+      },
+      {
+       "s": "Kenar uzunlukları cm cinsinden doğal sayı olan bir dikdörtgenin çevresi hangisi **olamaz**?",
+       "c": [
+        "14 cm",
+        "15 cm",
+        "22 cm",
+        "18 cm"
+       ],
+       "a": "15 cm",
+       "x": "Çevre, iki kenar toplamının 2 katıdır. Kenarlar doğal sayı olduğundan çevre çift sayı olur.",
+       "zorluk": "zor",
+       "id": "mat-3-t3-07",
+       "kod": "MAT.5.4.1"
+      },
+      {
+       "s": "Çevresi 120 m olan dikdörtgen bir parkın etrafına, köşelerden başlanarak 4 m arayla ağaç dikilecektir. Kaç ağaç gerekir?",
+       "c": [
+        "29",
+        "31",
+        "30",
+        "480"
+       ],
+       "a": "30",
+       "x": "Kapalı bir yol üzerinde ağaç sayısı aralık sayısına eşittir: 120 ÷ 4 = 30.",
+       "zorluk": "zor",
+       "id": "mat-3-t3-08",
+       "kod": "MAT.5.4.4"
+      },
+      {
+       "s": "Çevresi 22 birim, alanı 28 birimkare olan dikdörtgenin kenarları doğal sayıdır. Uzun kenar kısa kenardan kaç birim fazladır?",
+       "c": [
+        "7",
+        "3",
+        "5",
+        "1"
+       ],
+       "a": "3",
+       "x": "Toplamı 11, çarpımı 28 olan sayılar 4 ve 7'dir: 7 − 4 = 3.",
+       "zorluk": "zor",
+       "id": "mat-3-t3-09",
+       "kod": "MAT.5.4.3"
+      },
+      {
+       "s": "Alanı 16 birimkare olan bir kare ile kısa kenarı 2 birim olan bir dikdörtgenin alanları eşittir. Dikdörtgenin çevresi karenin çevresinden kaç birim fazladır?",
+       "c": [
+        "4",
+        "8",
+        "0",
+        "2"
+       ],
+       "a": "4",
+       "x": "Karenin kenarı 4, çevresi 16 birimdir. Dikdörtgenin uzun kenarı 8, çevresi 20 birimdir. Fark 4 birimdir.",
+       "zorluk": "zor",
+       "id": "mat-3-t3-10",
+       "kod": "MAT.5.4.3"
+      },
+      {
+       "s": "Kenarları 30 cm ve 20 cm olan bir resmin her yanına 5 cm genişliğinde çerçeve ekleniyor. Çerçevenin **dış** çevresi kaç cm'dir?",
+       "c": [
+        "120",
+        "100",
+        "140",
+        "110"
+       ],
+       "a": "140",
+       "x": "Her kenar iki ucundan 5'er cm uzar: 40 cm ve 30 cm. Çevre 2 × (40 + 30) = 140 cm.",
+       "zorluk": "zor",
+       "id": "mat-3-t3-11",
+       "kod": "MAT.5.4.4"
+      },
+      {
+       "s": "Kenarları 10 cm ve 8 cm olan dikdörtgen bir kartonun bir köşesinden, kenarları 4 cm ve 3 cm olan bir dikdörtgen kesilip çıkarılıyor. Kalan şeklin **çevresi** kaç cm'dir?",
+       "c": [
+        "29",
+        "22",
+        "43",
+        "36"
+       ],
+       "a": "36",
+       "x": "Kesilen köşede kaybolan 4 cm ve 3 cm'lik kenarların yerine aynı uzunlukta iki kenar oluşur. Çevre değişmez: 2 × (10 + 8) = 36 cm.",
+       "zorluk": "zor",
+       "id": "mat-3-t3-12",
+       "kod": "MAT.5.4.4"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "sorular": [
+      {
+       "s": "Çevresi 16 birim ve kenar uzunlukları doğal sayı olan kaç farklı dikdörtgen çizilebilir? (Kare de bir dikdörtgendir.)",
+       "c": [
+        "2",
+        "3",
+        "4",
+        "8"
+       ],
+       "a": "4",
+       "x": "Kenarlar toplamı 8'dir: 1–7, 2–6, 3–5 ve 4–4.",
+       "zorluk": "zor",
+       "id": "mat-3-t4-01",
+       "kod": "MAT.5.4.1"
+      },
+      {
+       "s": "Uzun kenarına 7, kısa kenarına 5 birim kare sığan bir dikdörtgenin yalnız üst sırası ve sol sütunu birim karelerle döşenmiştir. Dikdörtgeni tamamen kaplamak için kaç birim kare daha gerekir?",
+       "c": [
+        "24",
+        "23",
+        "35",
+        "28"
+       ],
+       "a": "24",
+       "x": "Toplam 7 × 5 = 35 kare gerekir. Köşedeki kare ortak olduğundan döşenen kare sayısı 7 + 5 − 1 = 11'dir. 35 − 11 = 24.",
+       "zorluk": "zor",
+       "id": "mat-3-t4-02",
+       "kod": "MAT.5.4.2"
+      },
+      {
+       "s": "Alanı 12 birimkare olan ve kenarları doğal sayı olan bir dikdörtgenin çevresi hangisi **olamaz**?",
+       "c": [
+        "24 birim",
+        "16 birim",
+        "26 birim",
+        "14 birim"
+       ],
+       "a": "24 birim",
+       "x": "3×4 → 14, 2×6 → 16, 1×12 → 26 birim.",
+       "zorluk": "zor",
+       "id": "mat-3-t4-03",
+       "kod": "MAT.5.4.3"
+      },
+      {
+       "s": "Kenar uzunlukları doğal sayı olan bir dikdörtgenin çevresi 24 cm'dir. Uzun kenar **en çok** kaç cm olabilir?",
+       "c": [
+        "12",
+        "11",
+        "23",
+        "6"
+       ],
+       "a": "11",
+       "x": "Kenarlar toplamı 12'dir. Kısa kenar en az 1 cm olabilir: 12 − 1 = 11 cm.",
+       "zorluk": "zor",
+       "id": "mat-3-t4-04",
+       "kod": "MAT.5.4.1"
+      },
+      {
+       "s": "Bir dikdörtgenin uzun kenarı, kısa kenarının 2 katıdır. Çevresi 42 cm olduğuna göre kısa kenarı kaç cm'dir?",
+       "c": [
+        "6",
+        "7",
+        "14",
+        "21"
+       ],
+       "a": "7",
+       "x": "Kısa kenara 1 parça dersek iki kenarın toplamı 3 parçadır: 21 ÷ 3 = 7 cm.",
+       "zorluk": "zor",
+       "id": "mat-3-t4-05",
+       "kod": "MAT.5.4.1"
+      },
+      {
+       "s": "Kenarları 12 m ve 9 m olan bir bahçeye, kenarları bahçenin kenarlarına paralel, kenar uzunlukları doğal sayı ve alanı 40 m² olan dikdörtgen bir havuz yapılacaktır. Havuzun çevresi **en çok** kaç metre olabilir?",
+       "c": [
+        "44",
+        "26",
+        "82",
+        "28"
+       ],
+       "a": "28",
+       "x": "1 × 40 ve 2 × 20 bahçeye sığmaz. 4 × 10 sığar, çevresi 28 m'dir. 5 × 8'in çevresi 26 m'dir.",
+       "zorluk": "çok zor",
+       "id": "mat-3-t4-06",
+       "kod": "MAT.5.4.4",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Kenarları 8 cm ve 6 cm olan bir dikdörtgenin kısa kenarı 2 cm kısaltılıyor. Alanının **değişmemesi** için uzun kenarı kaç cm uzatılmalıdır?",
+       "c": [
+        "4",
+        "2",
+        "6",
+        "12"
+       ],
+       "a": "4",
+       "x": "Alan 48 cm²'dir. Kısa kenar 4 cm olunca uzun kenar 48 ÷ 4 = 12 cm olmalıdır: 12 − 8 = 4 cm.",
+       "zorluk": "çok zor",
+       "id": "mat-3-t4-07",
+       "kod": "MAT.5.4.3",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Alanı 18 m² ve kenarları metre cinsinden doğal sayı olan dikdörtgen halıların hiçbir kenarı 2 m'den kısa değildir. Kenarlarına metresi 90 TL olan şerit dikiliyor. En pahalı şerit ile en ucuz şerit arasındaki fark kaç TL'dir?",
+       "c": [
+        "720",
+        "1 440",
+        "180",
+        "360"
+       ],
+       "a": "360",
+       "x": "2 × 9'un çevresi 22 m, 3 × 6'nın çevresi 18 m'dir. Fark 4 m: 4 × 90 = 360 TL.",
+       "zorluk": "çok zor",
+       "id": "mat-3-t4-08",
+       "kod": "MAT.5.4.4",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Üç eş dikdörtgen, uzun kenarları boyunca yan yana birleştirilerek çevresi 36 cm olan bir **kare** elde ediliyor. Dikdörtgenlerden birinin çevresi kaç cm'dir?",
+       "c": [
+        "36",
+        "18",
+        "24",
+        "12"
+       ],
+       "a": "24",
+       "x": "Karenin kenarı 9 cm'dir. Her dikdörtgenin kenarları 9 cm ve 9 ÷ 3 = 3 cm olur: 2 × (9 + 3) = 24 cm.",
+       "zorluk": "çok zor",
+       "id": "mat-3-t4-09",
+       "kod": "MAT.5.4.4",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Bir kenarı 12 cm olan kare kartonun dört köşesinden, kenarı 2 cm olan birer kare kesilip atılıyor. Kalan şeklin alanı ve çevresi hangisidir?",
+       "c": [
+        "144 cm² ve 40 cm",
+        "128 cm² ve 32 cm",
+        "128 cm² ve 48 cm",
+        "140 cm² ve 48 cm"
+       ],
+       "a": "128 cm² ve 48 cm",
+       "x": "Alan 144 − 4 × 4 = 128 cm²'dir. Köşelerde kaybolan kenarların yerine eşit uzunlukta kenarlar geldiği için çevre 4 × 12 = 48 cm kalır.",
+       "zorluk": "çok zor",
+       "id": "mat-3-t4-10",
+       "kod": "MAT.5.4.4",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Kenarları 10 cm ve 4 cm olan iki eş dikdörtgen kâğıt, \"+\" işareti oluşturacak biçimde dik olarak üst üste konuyor. Oluşan şeklin kapladığı alan kaç cm²'dir?",
+       "c": [
+        "80",
+        "40",
+        "72",
+        "64"
+       ],
+       "a": "64",
+       "x": "İki kâğıt 40 + 40 = 80 cm²'dir. Üst üste gelen 4 × 4 = 16 cm²'lik bölge bir kez sayılır: 80 − 16 = 64 cm².",
+       "zorluk": "çok zor",
+       "id": "mat-3-t4-11",
+       "kod": "MAT.5.4.4",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Kenarları 24 m ve 15 m olan bir tarlanın içine, tarlanın her kenarından 2 m içeride kalacak biçimde dikdörtgen bir çit çekiliyor. Çitin uzunluğu kaç metredir?",
+       "c": [
+        "74",
+        "62",
+        "78",
+        "70"
+       ],
+       "a": "62",
+       "x": "İçteki dikdörtgenin kenarları 24 − 4 = 20 m ve 15 − 4 = 11 m'dir: 2 × (20 + 11) = 62 m.",
+       "zorluk": "çok zor",
+       "id": "mat-3-t4-12",
+       "kod": "MAT.5.4.4",
+       "cikmisTarzi": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mat-4",
+   "ad": "Sayılar ve Nicelikler (2): Kesirler",
+   "unite": 4,
+   "uniteAd": "Sayılar ve Nicelikler (2): Kesirler",
+   "kodlar": [
+    "MAT.5.1.3",
+    "MAT.5.1.4"
+   ],
+   "haftalar": null,
+   "not": "### 1. Kesrin farklı yazılışları\n\nBütün kesirler **birim kesirlerden** (payı 1 olan kesirlerden) oluşur. 5/3 demek, 5 tane 1/3 demektir.\n\n| Gösterim | Örnek | Anlamı |\n|---|---|---|\n| Basit kesir | 3/4 | 1'den küçük |\n| Bileşik kesir | 7/4 | 1'e eşit ya da 1'den büyük |\n| Tam sayılı kesir | 1 tam 3/4 | 1 bütün ve 3/4 |\n| Ondalık gösterim | 0,7 | 7/10 |\n| Yüzde | %35 | 35/100 |\n\n- **Bileşik → tam sayılı:** 7 ÷ 4 → bölüm 1, kalan 3 → 1 tam 3/4\n- **Tam sayılı → bileşik:** 2 tam 2/5 → (2 × 5 + 2)/5 = 12/5\n\n### 2. Denk kesirler\n\nPayı ve paydayı 0 dışında **aynı sayıyla** çarpar (genişletme) ya da bölersen (sadeleştirme) kesrin değeri değişmez.\n\n2/3 = 4/6 = 8/12\n\n**Ondalık ve yüzdeye geçiş:** Paydayı 10 ya da 100 yap.\n\n> **Örnek:** 3/5 = 6/10 = 0,6 ve 3/5 = 60/100 = %60\n\nEzberlemeye değer olanlar:\n\n| Kesir | 1/2 | 1/4 | 3/4 | 1/5 | 1/10 |\n|---|---|---|---|---|---|\n| Ondalık | 0,5 | 0,25 | 0,75 | 0,2 | 0,1 |\n| Yüzde | %50 | %25 | %75 | %20 | %10 |\n\n### 3. Karşılaştırma yolları\n\n1. **Paydalar eşitse** payı büyük olan büyüktür: 5/8 > 3/8\n2. **Paylar eşitse** paydası küçük olan büyüktür: 3/7 > 3/10 (parçalar daha büyük)\n3. **Yarıma bak:** 5/11 yarımdan küçük, 8/15 yarımdan büyük. O hâlde 5/11 < 8/15\n4. **Bütüne bak:** 9/10'un bütüne eksiği 1/10, 7/8'in eksiği 1/8'dir. Eksiği az olan 9/10 daha büyüktür.\n5. **Aynı gösterime çevir:** 0,6 ile %55 → 60/100 > 55/100\n\nSayı doğrusunda sağda olan daha büyüktür.\n\n### Sık yapılan hatalar\n\n- \"45, 5'ten büyüktür, öyleyse 0,45 > 0,5\" demek. 0,5 = 50/100 olduğu için 0,5 daha büyüktür.\n- 0,08 ile 0,8'i karıştırmak: 8/100 ve 8/10.\n- \"Payda büyükse kesir büyüktür\" sanmak: 1/8, 1/3'ten küçüktür.\n- 2,3 ile 2,30'u farklı sanmak: 3/10 = 30/100 olduğu için eşittir.",
+   "testler": [
+    {
+     "no": 1,
+     "sorular": [
+      {
+       "s": "7/4 kesrinin tam sayılı kesir olarak yazılışı hangisidir?",
+       "c": [
+        "2 tam 1/4",
+        "1 tam 1/4",
+        "3 tam 1/4",
+        "1 tam 3/4"
+       ],
+       "a": "1 tam 3/4",
+       "x": "7 ÷ 4 → bölüm 1, kalan 3.",
+       "zorluk": "kolay",
+       "id": "mat-4-t1-01",
+       "kod": "MAT.5.1.3"
+      },
+      {
+       "s": "Hangi karşılaştırma doğrudur?",
+       "c": [
+        "2/8 > 3/8",
+        "5/8 > 3/8",
+        "5/8 < 3/8",
+        "3/8 > 7/8"
+       ],
+       "a": "5/8 > 3/8",
+       "x": "Paydalar eşitken payı büyük olan kesir büyüktür.",
+       "zorluk": "kolay",
+       "id": "mat-4-t1-02",
+       "kod": "MAT.5.1.4"
+      },
+      {
+       "s": "2 tam 2/5 kesrinin bileşik kesir olarak yazılışı hangisidir?",
+       "c": [
+        "10/5",
+        "22/5",
+        "12/5",
+        "9/5"
+       ],
+       "a": "12/5",
+       "x": "2 bütün 10/5 eder. 10/5 ile 2/5 birlikte 12/5 olur.",
+       "zorluk": "kolay",
+       "id": "mat-4-t1-03",
+       "kod": "MAT.5.1.3"
+      },
+      {
+       "s": "1/5, 1/3, 1/8 ve 1/6 birim kesirlerinden en büyüğü hangisidir?",
+       "c": [
+        "1/6",
+        "1/8",
+        "1/3",
+        "1/5"
+       ],
+       "a": "1/3",
+       "x": "Bütün ne kadar az parçaya bölünürse parçalar o kadar büyük olur.",
+       "zorluk": "kolay",
+       "id": "mat-4-t1-04",
+       "kod": "MAT.5.1.4"
+      },
+      {
+       "s": "100 eş kareden oluşan yüzlük kartta 35 kare boyanmıştır. Boyalı kısım hangi yüzdeyle gösterilir?",
+       "c": [
+        "%35",
+        "%3,5",
+        "%135",
+        "%65"
+       ],
+       "a": "%35",
+       "x": "35/100 = %35.",
+       "zorluk": "kolay",
+       "id": "mat-4-t1-05",
+       "kod": "MAT.5.1.3"
+      },
+      {
+       "s": "7/10 kesrinin ondalık gösterimi hangisidir?",
+       "c": [
+        "7,10",
+        "0,7",
+        "0,07",
+        "7,1"
+       ],
+       "a": "0,7",
+       "x": "Paydası 10 olan 7/10, sıfır tam onda yedi olarak okunur.",
+       "zorluk": "kolay",
+       "id": "mat-4-t1-06",
+       "kod": "MAT.5.1.3"
+      },
+      {
+       "s": "Bir pastanın 1/4'ü yenmiştir. Yenen kısım yüzde kaçtır?",
+       "c": [
+        "%4",
+        "%14",
+        "%25",
+        "%40"
+       ],
+       "a": "%25",
+       "x": "1/4 = 25/100 = %25.",
+       "zorluk": "kolay",
+       "id": "mat-4-t1-07",
+       "kod": "MAT.5.1.3"
+      },
+      {
+       "s": "Hangi kesir 2/3'e denktir?",
+       "c": [
+        "8/12",
+        "6/8",
+        "4/9",
+        "5/6"
+       ],
+       "a": "8/12",
+       "x": "2/3'ün payı ve paydası 4 ile çarpılırsa 8/12 olur.",
+       "zorluk": "kolay",
+       "id": "mat-4-t1-08",
+       "kod": "MAT.5.1.3"
+      },
+      {
+       "s": "5/3 kesri kaç tane 1/3'ten oluşur?",
+       "c": [
+        "3",
+        "8",
+        "2",
+        "5"
+       ],
+       "a": "5",
+       "x": "1/3 + 1/3 + 1/3 + 1/3 + 1/3 = 5/3.",
+       "zorluk": "kolay",
+       "id": "mat-4-t1-09",
+       "kod": "MAT.5.1.3"
+      },
+      {
+       "s": "Bir telefonun şarj göstergesinde %20 yazmaktadır. Pilin ne kadarı doludur?",
+       "c": [
+        "2/5",
+        "1/5",
+        "1/2",
+        "1/20"
+       ],
+       "a": "1/5",
+       "x": "20/100 = 1/5.",
+       "zorluk": "kolay",
+       "id": "mat-4-t1-10",
+       "kod": "MAT.5.1.3"
+      },
+      {
+       "s": "Bir şişenin üzerinde \"1,5 litre\" yazıyor. Bu miktar kesirle nasıl gösterilir?",
+       "c": [
+        "1 tam 1/2 litre",
+        "1 tam 1/5 litre",
+        "1/5 litre",
+        "5 tam 1/2 litre"
+       ],
+       "a": "1 tam 1/2 litre",
+       "x": "1,5 = 1 tam 5/10 = 1 tam 1/2.",
+       "zorluk": "kolay",
+       "id": "mat-4-t1-11",
+       "kod": "MAT.5.1.3"
+      },
+      {
+       "s": "Bir kumbaranın 3/4'ü doludur. Boş olan kısım yüzde kaçtır?",
+       "c": [
+        "%75",
+        "%34",
+        "%30",
+        "%25"
+       ],
+       "a": "%25",
+       "x": "Boş kısım 1/4'tür: 25/100 = %25.",
+       "zorluk": "kolay",
+       "id": "mat-4-t1-12",
+       "kod": "MAT.5.1.3"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "sorular": [
+      {
+       "s": "Hangi kesir yarımdan büyüktür?",
+       "c": [
+        "2/5",
+        "4/7",
+        "3/8",
+        "5/12"
+       ],
+       "a": "4/7",
+       "x": "7'nin yarısı 3,5'tir ve 4 bundan büyüktür. Diğerlerinde pay, paydanın yarısından küçüktür.",
+       "zorluk": "orta",
+       "id": "mat-4-t2-01",
+       "kod": "MAT.5.1.4"
+      },
+      {
+       "s": "0,08 ondalık gösteriminin kesir olarak yazılışı hangisidir?",
+       "c": [
+        "8/10",
+        "8/100",
+        "1/8",
+        "80/100"
+       ],
+       "a": "8/100",
+       "x": "0,08 sıfır tam yüzde sekizdir: 8/100.",
+       "zorluk": "orta",
+       "id": "mat-4-t2-02",
+       "kod": "MAT.5.1.3"
+      },
+      {
+       "s": "Hangi kesir 1'e **en yakındır**?",
+       "c": [
+        "9/10",
+        "3/4",
+        "5/6",
+        "7/8"
+       ],
+       "a": "9/10",
+       "x": "Bütüne eksikler 1/10, 1/4, 1/6 ve 1/8'dir. En küçük eksik 1/10'dur.",
+       "zorluk": "orta",
+       "id": "mat-4-t2-03",
+       "kod": "MAT.5.1.4"
+      },
+      {
+       "s": "Bir sayı doğrusunda 0 ile 1 arası 5 eş parçaya bölünmüştür. 0'dan sonraki 3. çizginin gösterdiği sayı hangi yüzdedir?",
+       "c": [
+        "%30",
+        "%3",
+        "%35",
+        "%60"
+       ],
+       "a": "%60",
+       "x": "3. çizgi 3/5'i gösterir. 3/5 = 60/100 = %60.",
+       "zorluk": "orta",
+       "id": "mat-4-t2-04",
+       "kod": "MAT.5.1.3"
+      },
+      {
+       "s": "Hangisi doğrudur?",
+       "c": [
+        "2,30 < 2,03",
+        "2,3 < 2,30",
+        "2,3 = 2,30",
+        "2,3 = 2,03"
+       ],
+       "a": "2,3 = 2,30",
+       "x": "3/10 ile 30/100 denk kesirlerdir.",
+       "zorluk": "orta",
+       "id": "mat-4-t2-05",
+       "kod": "MAT.5.1.4"
+      },
+      {
+       "s": "8 eş dilime ayrılmış pizzalardan toplam 11 dilim yeniyor. Yenen miktar bir pizzaya göre hangi kesirle gösterilir?",
+       "c": [
+        "1 tam 3/11",
+        "8/11",
+        "1 tam 3/8",
+        "1 tam 1/8"
+       ],
+       "a": "1 tam 3/8",
+       "x": "11/8 = 1 tam 3/8.",
+       "zorluk": "orta",
+       "id": "mat-4-t2-06",
+       "kod": "MAT.5.1.3"
+      },
+      {
+       "s": "0,6 – %55 – 1/2 sayılarının **büyükten küçüğe** sıralanışı hangisidir?",
+       "c": [
+        "0,6 > %55 > 1/2",
+        "0,6 > 1/2 > %55",
+        "%55 > 0,6 > 1/2",
+        "1/2 > %55 > 0,6"
+       ],
+       "a": "0,6 > %55 > 1/2",
+       "x": "Yüzde olarak %60, %55 ve %50'dir.",
+       "zorluk": "orta",
+       "id": "mat-4-t2-07",
+       "kod": "MAT.5.1.4"
+      },
+      {
+       "s": "25 kişilik bir sınıfta 10 öğrenci gözlük takıyor. Gözlük takanlar sınıfın yüzde kaçıdır?",
+       "c": [
+        "%10",
+        "%60",
+        "%25",
+        "%40"
+       ],
+       "a": "%40",
+       "x": "10/25 = 40/100 = %40.",
+       "zorluk": "orta",
+       "id": "mat-4-t2-08",
+       "kod": "MAT.5.1.3"
+      },
+      {
+       "s": "Sayı doğrusunda 2,32 ile 2,4 arasında hangi sayı bulunur?",
+       "c": [
+        "2,45",
+        "2,04",
+        "2,36",
+        "2,3"
+       ],
+       "a": "2,36",
+       "x": "2,4 = 2,40'tır. 2,32 < 2,36 < 2,40.",
+       "zorluk": "orta",
+       "id": "mat-4-t2-09",
+       "kod": "MAT.5.1.4"
+      },
+      {
+       "s": "50 soruluk bir sınavda 45 soruyu doğru yapan öğrencinin doğru cevap yüzdesi kaçtır?",
+       "c": [
+        "%90",
+        "%95",
+        "%85",
+        "%45"
+       ],
+       "a": "%90",
+       "x": "45/50 = 90/100 = %90.",
+       "zorluk": "orta",
+       "id": "mat-4-t2-10",
+       "kod": "MAT.5.1.3"
+      },
+      {
+       "s": "Selin, 3/7'nin 3/10'dan büyük olduğunu söylüyor. Hangi gerekçe doğrudur?",
+       "c": [
+        "3/10 bir ondalık gösterim olduğu için her kesirden küçüktür.",
+        "İki kesir de yarımdan büyük olduğu için birinci yazılan büyüktür.",
+        "7, 10'dan küçük olduğu için yedide birlik parçalar da küçüktür.",
+        "Paylar eşit, yedide birlik parçalar onda birlik parçalardan büyüktür."
+       ],
+       "a": "Paylar eşit, yedide birlik parçalar onda birlik parçalardan büyüktür.",
+       "x": "İki kesirde de 3 parça vardır. Parçaları büyük olan kesir daha büyüktür.",
+       "zorluk": "orta",
+       "id": "mat-4-t2-11",
+       "kod": "MAT.5.1.4"
+      },
+      {
+       "s": "Bir mağazada bütün ürünlerde %25 indirim vardır. Müşteri, etiket fiyatının ne kadarını öder?",
+       "c": [
+        "1/2",
+        "3/4",
+        "4/5",
+        "1/4"
+       ],
+       "a": "3/4",
+       "x": "Fiyatın %25'i düşer, %75'i ödenir: 75/100 = 3/4.",
+       "zorluk": "orta",
+       "id": "mat-4-t2-12",
+       "kod": "MAT.5.1.3"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "sorular": [
+      {
+       "s": "Bir duvar 20 eş kareye ayrılmıştır. Duvarın 3/4'ü mavi, kalanı beyaz boyanacaktır. Kaç kare **beyaz** olur?",
+       "c": [
+        "4",
+        "5",
+        "15",
+        "10"
+       ],
+       "a": "5",
+       "x": "3/4 = 15/20'dir. Mavi 15 kare, beyaz 20 − 15 = 5 karedir.",
+       "zorluk": "orta",
+       "id": "mat-4-t3-01",
+       "kod": "MAT.5.1.3",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Bir alışveriş fişinde defter 42,50 TL, silgi 24,75 TL yazıyor. Fiyatların kesirle gösterimi sırasıyla hangisidir?",
+       "c": [
+        "42 tam 5/1 ve 24 tam 7/5",
+        "42 tam 1/5 ve 24 tam 3/4",
+        "42 tam 1/2 ve 24 tam 1/4",
+        "42 tam 1/2 ve 24 tam 3/4"
+       ],
+       "a": "42 tam 1/2 ve 24 tam 3/4",
+       "x": "0,50 = 50/100 = 1/2 ve 0,75 = 75/100 = 3/4.",
+       "zorluk": "orta",
+       "id": "mat-4-t3-02",
+       "kod": "MAT.5.1.3",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "3/5 kesrinin ondalık gösterimi hangisidir?",
+       "c": [
+        "0,6",
+        "3,5",
+        "0,35",
+        "0,3"
+       ],
+       "a": "0,6",
+       "x": "3/5 = 6/10 = 0,6.",
+       "zorluk": "orta",
+       "id": "mat-4-t3-03",
+       "kod": "MAT.5.1.3"
+      },
+      {
+       "s": "24/36 kesrinin en sade hâli hangisidir?",
+       "c": [
+        "4/9",
+        "3/4",
+        "2/3",
+        "12/18"
+       ],
+       "a": "2/3",
+       "x": "Pay ve payda 12'ye bölünür: 2/3. (12/18 denktir ama hâlâ sadeleşir.)",
+       "zorluk": "orta",
+       "id": "mat-4-t3-04",
+       "kod": "MAT.5.1.3"
+      },
+      {
+       "s": "Üç bisikletli aynı yolda aynı anda yola çıkıyor. Bir süre sonra Kaya yolun %45'ini, Lale 2/5'ini, Mete 0,5'ini gitmiştir. Hangisi doğrudur?",
+       "c": [
+        "En geride Lale vardır.",
+        "Kaya, Mete'nin önündedir.",
+        "En önde Kaya vardır.",
+        "Mete, Lale'nin gerisindedir."
+       ],
+       "a": "En geride Lale vardır.",
+       "x": "Yüzde olarak Kaya %45, Lale %40, Mete %50'dir.",
+       "zorluk": "zor",
+       "id": "mat-4-t3-05",
+       "kod": "MAT.5.1.4",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "10 eş şeride ayrılmış bir kartın 7 şeridi boyalıdır. Aynı büyüklükte, 100 eş kareye ayrılmış bir kartta ise 48 kare boyalıdır. İki kartın boyalı kısımlarının eşit olması için yüzlük kartta kaç kare daha boyanmalıdır?",
+       "c": [
+        "41",
+        "70",
+        "22",
+        "12"
+       ],
+       "a": "22",
+       "x": "7/10 = 70/100. 70 − 48 = 22.",
+       "zorluk": "zor",
+       "id": "mat-4-t3-06",
+       "kod": "MAT.5.1.3",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Bir kitaplıktaki kitapların dağılımı tablodadır. Hangisi **yanlıştır**?\n\n| Tür | Kitapların ne kadarı? |\n|---|---|\n| Roman | 0,3 |\n| Şiir | %22 |\n| Masal | 1/5 |\n| Bilim | 0,28 |",
+       "c": [
+        "Masal kitapları bütün kitapların %20'sidir.",
+        "En çok kitap roman türündedir.",
+        "Bilim kitapları şiir kitaplarından çoktur.",
+        "En az kitap şiir türündedir."
+       ],
+       "a": "En az kitap şiir türündedir.",
+       "x": "Yüzde olarak Roman %30, Şiir %22, Masal %20, Bilim %28'dir. En az olan masaldır.",
+       "zorluk": "zor",
+       "id": "mat-4-t3-07",
+       "kod": "MAT.5.1.4",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Sayı doğrusunda 1 ile 2 arası 10 eş parçaya bölünmüştür. 1'den sonraki 4. çizginin gösterdiği sayı hangi kesre eşittir?",
+       "c": [
+        "4/10",
+        "7/5",
+        "14/100",
+        "5/4"
+       ],
+       "a": "7/5",
+       "x": "1 tam 4/10 = 14/10 = 7/5.",
+       "zorluk": "zor",
+       "id": "mat-4-t3-08",
+       "kod": "MAT.5.1.3"
+      },
+      {
+       "s": "1 tam 1/5 – 1,25 – %115 sayılarının **küçükten büyüğe** sıralanışı hangisidir?",
+       "c": [
+        "1,25 < 1 tam 1/5 < %115",
+        "%115 < 1 tam 1/5 < 1,25",
+        "1 tam 1/5 < %115 < 1,25",
+        "%115 < 1,25 < 1 tam 1/5"
+       ],
+       "a": "%115 < 1 tam 1/5 < 1,25",
+       "x": "Yüzde olarak %115, %120 ve %125'tir.",
+       "zorluk": "zor",
+       "id": "mat-4-t3-09",
+       "kod": "MAT.5.1.4"
+      },
+      {
+       "s": "Mert, \"45, 5'ten büyüktür. O hâlde 0,45 de 0,5'ten büyüktür.\" diyor. Mert'e hangi açıklama yapılmalıdır?",
+       "c": [
+        "Ondalık gösterimler karşılaştırılamaz.",
+        "Haklısın, virgülden sonraki basamak sayısı çok olan büyüktür.",
+        "0,45 ile 0,5 birbirine eşittir.",
+        "0,5 = 50/100'dür, bu yüzden 0,5 daha büyüktür."
+       ],
+       "a": "0,5 = 50/100'dür, bu yüzden 0,5 daha büyüktür.",
+       "x": "45/100 < 50/100 olduğundan 0,45 < 0,5'tir.",
+       "zorluk": "zor",
+       "id": "mat-4-t3-10",
+       "kod": "MAT.5.1.4"
+      },
+      {
+       "s": "5/11 ile 8/15 kesirlerini **payda eşitlemeden** karşılaştırmak isteyen bir öğrenci hangi düşünceyle doğru sonuca ulaşır?",
+       "c": [
+        "5/11 yarımdan küçük, 8/15 yarımdan büyük. O hâlde 5/11 < 8/15.",
+        "11, 15'ten küçük. O hâlde 5/11 > 8/15.",
+        "İkisi de yarımdan küçük. O hâlde 5/11 = 8/15.",
+        "5/11 bütüne daha yakın. O hâlde 5/11 > 8/15."
+       ],
+       "a": "5/11 yarımdan küçük, 8/15 yarımdan büyük. O hâlde 5/11 < 8/15.",
+       "x": "11'in yarısı 5,5 ve 15'in yarısı 7,5'tir.",
+       "zorluk": "zor",
+       "id": "mat-4-t3-11",
+       "kod": "MAT.5.1.4"
+      },
+      {
+       "s": "3/5 < %■ < 0,64 sıralamasında ■ yerine kaç farklı doğal sayı yazılabilir?",
+       "c": [
+        "4",
+        "2",
+        "3",
+        "5"
+       ],
+       "a": "3",
+       "x": "%60 ile %64 arasında %61, %62 ve %63 vardır.",
+       "zorluk": "zor",
+       "id": "mat-4-t3-12",
+       "kod": "MAT.5.1.4"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "sorular": [
+      {
+       "s": "%140'ın ondalık gösterimi hangisidir?",
+       "c": [
+        "1,4",
+        "1,04",
+        "14,0",
+        "0,14"
+       ],
+       "a": "1,4",
+       "x": "140/100 = 1 tam 40/100 = 1,40 = 1,4.",
+       "zorluk": "zor",
+       "id": "mat-4-t4-01",
+       "kod": "MAT.5.1.3"
+      },
+      {
+       "s": "Hangi sayı 0,19'a **en yakındır**?",
+       "c": [
+        "0,21",
+        "0,2",
+        "0,1",
+        "0,9"
+       ],
+       "a": "0,2",
+       "x": "0,2 = 20/100'dür, 19/100'den farkı 1/100'dür. 0,21'in farkı ise 2/100'dür.",
+       "zorluk": "zor",
+       "id": "mat-4-t4-02",
+       "kod": "MAT.5.1.4"
+      },
+      {
+       "s": "Bir bahçe planı yüzlük karta çizilmiştir. 40 kareye domates, 25 kareye biber, kalan karelerin tamamına salatalık ekilecektir. Salatalık ekilecek kısım hangisidir?",
+       "c": [
+        "0,25",
+        "0,45",
+        "0,65",
+        "0,35"
+       ],
+       "a": "0,35",
+       "x": "100 − (40 + 25) = 35 kare: 35/100 = 0,35.",
+       "zorluk": "zor",
+       "id": "mat-4-t4-03",
+       "kod": "MAT.5.1.3"
+      },
+      {
+       "s": "Bir ödev 2 saat 15 dakika sürmüştür. Bu süre saat cinsinden hangi kesirle gösterilir?",
+       "c": [
+        "215/100",
+        "2/15",
+        "9/4",
+        "5/2"
+       ],
+       "a": "9/4",
+       "x": "15 dakika saatin 1/4'üdür. 2 tam 1/4 = 9/4 saat.",
+       "zorluk": "zor",
+       "id": "mat-4-t4-04",
+       "kod": "MAT.5.1.3"
+      },
+      {
+       "s": "Hangi kesir en büyüktür?",
+       "c": [
+        "8/5",
+        "7/4",
+        "3/2",
+        "5/3"
+       ],
+       "a": "7/4",
+       "x": "Hepsi 1'den büyüktür. Bütünden fazlalıkları 3/4, 1/2, 2/3 ve 3/5'tir. 3/4, 2'ye en yakın olandır.",
+       "zorluk": "zor",
+       "id": "mat-4-t4-05",
+       "kod": "MAT.5.1.4"
+      },
+      {
+       "s": "Bir sayı doğrusunda 3 ile 4 arası 20 eş parçaya bölünmüştür. 3'ten sonraki 9. çizginin ondalık gösterimi hangisidir?",
+       "c": [
+        "3,95",
+        "3,09",
+        "3,45",
+        "3,9"
+       ],
+       "a": "3,45",
+       "x": "Her parça 1/20 = 5/100'dür. 9 parça 45/100 eder: 3,45.",
+       "zorluk": "çok zor",
+       "id": "mat-4-t4-06",
+       "kod": "MAT.5.1.3",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Bir manavdan alınan meyvelerin kütleleri tabloda verilmiştir. Hangisi **yanlıştır**?\n\n| Meyve | Kütle (kg) |\n|---|---|\n| Elma | 7/3 |\n| Armut | 11/4 |\n| Kiraz | 9/5 |\n| Üzüm | 17/4 |",
+       "c": [
+        "Armut 3 kg'dan azdır.",
+        "Kiraz 2 kg'dan fazladır.",
+        "Üzüm 4 kg'dan fazladır.",
+        "Elma 2 kg'dan fazladır."
+       ],
+       "a": "Kiraz 2 kg'dan fazladır.",
+       "x": "Tam sayılı yazılırsa 2 tam 1/3, 2 tam 3/4, 1 tam 4/5 ve 4 tam 1/4 olur. Kiraz 2 kg'dan azdır.",
+       "zorluk": "çok zor",
+       "id": "mat-4-t4-07",
+       "kod": "MAT.5.1.4",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Her santimetresi 10 eş parçaya bölünmüş bir cetvelde bir şeridin sol ucu 1,5'in, sağ ucu 4,2'nin üzerindedir. Şeridin uzunluğu kaç cm'dir?",
+       "c": [
+        "2,3",
+        "3,7",
+        "2,7",
+        "4,2"
+       ],
+       "a": "2,7",
+       "x": "1,5 ile 4,2 arasında 27 küçük parça vardır. Her biri 1/10 cm olduğundan uzunluk 27/10 = 2,7 cm'dir.",
+       "zorluk": "çok zor",
+       "id": "mat-4-t4-08",
+       "kod": "MAT.5.1.3",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "2,6 < 2,■5 < 2,9 sıralamasının doğru olması için ■ yerine kaç farklı rakam yazılabilir?",
+       "c": [
+        "3",
+        "4",
+        "5",
+        "2"
+       ],
+       "a": "3",
+       "x": "2,65 – 2,75 – 2,85 uygundur: 6, 7 ve 8. 2,55 küçük, 2,95 büyük kalır.",
+       "zorluk": "çok zor",
+       "id": "mat-4-t4-09",
+       "kod": "MAT.5.1.4",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "100 eş karelik bir kartın 1/4'ü mavi, %35'i sarı, 0,15'i yeşil boyanıyor, kalanı beyaz bırakılıyor. Beyaz kısım için hangisi doğrudur?",
+       "c": [
+        "Yeşil kısma eşittir.",
+        "Sarı kısımdan fazladır.",
+        "Kartın yarısından fazladır.",
+        "Mavi kısma eşittir."
+       ],
+       "a": "Mavi kısma eşittir.",
+       "x": "Mavi 25, sarı 35, yeşil 15 karedir. Beyaz 100 − 75 = 25 karedir.",
+       "zorluk": "çok zor",
+       "id": "mat-4-t4-10",
+       "kod": "MAT.5.1.3",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Üzerinde 2, 3, 4 ve 5 yazan kartlardan ikisi seçilip biri paya, biri paydaya konularak **1'den küçük** kesirler yazılıyor. Yazılabilecek en büyük kesir yüzde kaçtır?",
+       "c": [
+        "%80",
+        "%45",
+        "%60",
+        "%75"
+       ],
+       "a": "%80",
+       "x": "1'den küçük en büyük kesir 4/5'tir (3/4 = %75'ten büyüktür). 4/5 = 80/100 = %80.",
+       "zorluk": "çok zor",
+       "id": "mat-4-t4-11",
+       "kod": "MAT.5.1.4",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Dört su deposundan A'nın 3/5'i **doludur**, B'nin %45'i **boştur**, C'nin 0,38'i **boştur**, D'nin yarısı **doludur**. En çok su hangi depodadır? (Depolar eştir.)",
+       "c": [
+        "A",
+        "D",
+        "B",
+        "C"
+       ],
+       "a": "C",
+       "x": "Dolu kısımlar A %60, B %55, C %62, D %50'dir.",
+       "zorluk": "çok zor",
+       "id": "mat-4-t4-12",
+       "kod": "MAT.5.1.4",
+       "cikmisTarzi": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mat-5",
+   "ad": "İstatistiksel Araştırma Süreci",
+   "unite": 5,
+   "uniteAd": "İstatistiksel Araştırma Süreci",
+   "kodlar": [
+    "MAT.5.5.1",
+    "MAT.5.5.2"
+   ],
+   "haftalar": null,
+   "not": "### 1. Kategorik veri nedir?\n\nCevapları sayı değil **grup (kategori)** olan veriye kategorik veri denir.\n\n| Kategorik veri | Kategorik olmayan veri |\n|---|---|\n| Göz rengi, sevilen spor, ulaşım şekli | Boy uzunluğu, sıcaklık, kütle |\n\n### 2. Araştırma sürecinin adımları\n\n1. **Soru sor:** Veri toplayarak cevaplanabilecek açık bir soru yaz.\n2. **Plan yap:** Kime, neyi, nasıl soracaksın?\n3. **Veri topla:** Anket yap ya da güvenilir hazır veri kullan.\n4. **Düzenle ve görselleştir:** Sıklık tablosu ya da grafik hazırla.\n5. **Yorumla:** Sonuç, sorunun cevabını veriyor mu? Vermiyorsa uygun olmayan adıma geri dön.\n\n**İyi bir araştırma sorusu** farklı kişilerden farklı cevaplar alır: \"5. sınıflar en çok hangi kulübü seçiyor?\" İyidir. \"Bir hafta kaç gündür?\" Araştırma sorusu değildir, tek cevabı vardır.\n\n**İyi bir anket sorusu** kısa ve açıktır, cevabı yönlendirmez, gereksiz kişisel bilgi (adres, telefon gibi) istemez.\n\n### 3. Sıklık ve grafikler\n\n**Sıklık**, bir kategorinin kaç kez görüldüğüdür.\n\n| Araç | Ne zaman kullanışlı? |\n|---|---|\n| Sıklık tablosu | Sayıları düzenli görmek için |\n| Nokta grafiği | Az sayıda veri için, her nokta bir veridir |\n| Sütun grafiği | Kategorileri birbiriyle karşılaştırmak için |\n| Daire grafiği | Parçaların **bütün içindeki yerini** görmek için |\n\n- **Değişebilirlik:** Aynı soruyu başka bir sınıfa sorarsan farklı sonuç çıkabilir. Bu doğaldır.\n- **Dağılımı yorumlarken** en büyük ve en küçük sıklığa, verinin nerede yoğunlaştığına bak.\n\n> **Örnek:** 40 kişilik bir grubun daire grafiğinde çay dilimi dairenin yarısıysa 20 kişi çayı seçmiştir.\n\n### 4. Başkasının sonucunu sorgulama\n\nBir grafik ya da haber gördüğünde şunları sor:\n\n- Kaç kişiye sorulmuş? Bu kişiler bütün grubu temsil ediyor mu?\n- Anket sorusu cevabı yönlendiriyor mu?\n- Sütun grafiğinin ekseni **0'dan** başlıyor mu? Başlamıyorsa farklar olduğundan büyük görünür.\n- Yapılan yorum gerçekten verilerden çıkıyor mu?\n\n### Sık yapılan hatalar\n\n- Küçük bir gruptan çıkan sonucu herkese genellemek.\n- \"En çok seçilen\" ile \"yarısından fazlası\" ifadelerini karıştırmak.\n- Şekil grafiğinde bir şeklin kaç veri gösterdiğine bakmamak.",
+   "testler": [
+    {
+     "no": 1,
+     "sorular": [
+      {
+       "s": "Hangisi kategorik veridir?",
+       "c": [
+        "Sınıfın günlük sıcaklığı",
+        "Öğrencilerin kütlesi",
+        "Öğrencilerin göz rengi",
+        "Öğrencilerin boy uzunluğu"
+       ],
+       "a": "Öğrencilerin göz rengi",
+       "x": "Göz rengi sayı değil grup belirtir: kahverengi, yeşil, mavi gibi.",
+       "zorluk": "kolay",
+       "id": "mat-5-t1-01",
+       "kod": "MAT.5.5.1"
+      },
+      {
+       "s": "Çetele tablosunda bir kategorinin karşısında iki tane beşli grup ve üç tek çizgi vardır. Bu kategorinin sıklığı kaçtır?",
+       "c": [
+        "23",
+        "5",
+        "13",
+        "8"
+       ],
+       "a": "13",
+       "x": "2 × 5 + 3 = 13.",
+       "zorluk": "kolay",
+       "id": "mat-5-t1-02",
+       "kod": "MAT.5.5.1"
+      },
+      {
+       "s": "28 kişilik bir sınıfta 11 öğrenci servisle, 9 öğrenci yürüyerek, 5 öğrenci otobüsle, kalanlar bisikletle okula geliyor. Bisikletle gelenlerin sıklığı kaçtır?",
+       "c": [
+        "2",
+        "3",
+        "25",
+        "4"
+       ],
+       "a": "3",
+       "x": "28 − (11 + 9 + 5) = 3.",
+       "zorluk": "kolay",
+       "id": "mat-5-t1-03",
+       "kod": "MAT.5.5.1"
+      },
+      {
+       "s": "Tabloda öğrencilerin en sevdiği kitap türleri verilmiştir. Ankete kaç öğrenci katılmıştır? (Her öğrenci bir tür seçmiştir.)\n\n| Tür | Sıklık |\n|---|---|\n| Macera | 12 |\n| Bilim | 8 |\n| Masal | 5 |\n| Şiir | 3 |",
+       "c": [
+        "25",
+        "4",
+        "12",
+        "28"
+       ],
+       "a": "28",
+       "x": "12 + 8 + 5 + 3 = 28.",
+       "zorluk": "kolay",
+       "id": "mat-5-t1-04",
+       "kod": "MAT.5.5.1"
+      },
+      {
+       "s": "Bir hafta boyunca toplanan atıkların kutu sayıları verilmiştir. En çok ile en az toplanan atık arasındaki fark kaç kutudur?\n\n| Atık | Kutu |\n|---|---|\n| Kâğıt | 24 |\n| Plastik | 31 |\n| Cam | 9 |\n| Metal | 14 |",
+       "c": [
+        "17",
+        "7",
+        "40",
+        "22"
+       ],
+       "a": "22",
+       "x": "En çok plastik (31), en az cam (9): 31 − 9 = 22.",
+       "zorluk": "kolay",
+       "id": "mat-5-t1-05",
+       "kod": "MAT.5.5.1"
+      },
+      {
+       "s": "Bir ankette sonuçlar şöyledir: Yaz 14, İlkbahar 9, Kış 6, Sonbahar 4. Bu verinin sütun grafiğinde en uzun sütun hangi mevsime aittir?",
+       "c": [
+        "Kış",
+        "Yaz",
+        "İlkbahar",
+        "Sonbahar"
+       ],
+       "a": "Yaz",
+       "x": "En uzun sütun, sıklığı en büyük olan kategoriye aittir.",
+       "zorluk": "kolay",
+       "id": "mat-5-t1-06",
+       "kod": "MAT.5.5.1"
+      },
+      {
+       "s": "Üç sınıfın topladığı kapak sayıları şöyledir: 5-A 120, 5-B 95, 5-C 135. Üç sınıf toplam kaç kapak toplamıştır?",
+       "c": [
+        "350",
+        "250",
+        "215",
+        "340"
+       ],
+       "a": "350",
+       "x": "120 + 95 + 135 = 350.",
+       "zorluk": "kolay",
+       "id": "mat-5-t1-07",
+       "kod": "MAT.5.5.1"
+      },
+      {
+       "s": "Bir anket sonucu şöyledir: Mavi 8, Kırmızı 7, Yeşil 7, Sarı 6. \"Sınıfın **çoğunluğu** maviyi seviyor.\" yorumu için ne söylenir?",
+       "c": [
+        "Doğrudur. Mavi bütün diğer renklerin toplamından fazladır.",
+        "Doğrudur. Sınıfın yarısından fazlası maviyi seçmiştir.",
+        "Yanlıştır. En çok seçilen renk mavi değildir.",
+        "Yanlıştır. Mavi en çok seçilendir ama sınıfın yarısından azdır."
+       ],
+       "a": "Yanlıştır. Mavi en çok seçilendir ama sınıfın yarısından azdır.",
+       "x": "Toplam 28 kişidir, yarısı 14'tür. Mavi 8 kişiyle yalnızca en çok seçilendir.",
+       "zorluk": "orta",
+       "id": "mat-5-t1-08",
+       "kod": "MAT.5.5.2"
+      },
+      {
+       "s": "Sosyal medyada kaynağı yazılmamış bir grafik gören Lina'nın yapması gereken en doğru davranış hangisidir?",
+       "c": [
+        "Çok beğeni aldıysa doğru kabul etmek",
+        "Verinin kaynağını araştırıp sonra karar vermek",
+        "Grafiği güzel göründüğü için doğru saymak",
+        "Hemen arkadaşlarıyla paylaşmak"
+       ],
+       "a": "Verinin kaynağını araştırıp sonra karar vermek",
+       "x": "Veriye dayalı sonuçlar, kaynağı ve toplanma yöntemi bilinmeden kabul edilmemelidir.",
+       "zorluk": "orta",
+       "id": "mat-5-t1-09",
+       "kod": "MAT.5.5.2"
+      },
+      {
+       "s": "Aşağıdaki nokta grafiğinde her ● bir öğrenciyi gösterir. Hangi hayvanı seçenlerin sayısı, kuşu seçenlerin 2 katıdır?\n\n| Hayvan | Öğrenciler |\n|---|---|\n| Kedi | ● ● ● ● ● ● |\n| Köpek | ● ● ● ● ● ● ● ● |\n| Kuş | ● ● ● |\n| Balık | ● ● ● ● ● |",
+       "c": [
+        "Kedi",
+        "Balık",
+        "Hiçbiri",
+        "Köpek"
+       ],
+       "a": "Kedi",
+       "x": "Kuş 3, kedi 6 öğrencidir: 2 × 3 = 6.",
+       "zorluk": "orta",
+       "id": "mat-5-t1-10",
+       "kod": "MAT.5.5.1"
+      },
+      {
+       "s": "Öğrencilerin %60'ının kantinden su aldığını gösteren bir araştırmaya karşı çıkan Ege, hangi gerekçeyle **haklı** olabilir?",
+       "c": [
+        "Grafik mavi renkle çizilmiştir.",
+        "Su yazılması kolay bir sözcüktür.",
+        "Anket yalnız çok sıcak bir günde yapılmıştır.",
+        "Ege'nin kendisi su almamıştır."
+       ],
+       "a": "Anket yalnız çok sıcak bir günde yapılmıştır.",
+       "x": "Sıcak günde su alanlar artar. Sonuç her günü temsil etmeyebilir.",
+       "zorluk": "orta",
+       "id": "mat-5-t1-11",
+       "kod": "MAT.5.5.2"
+      },
+      {
+       "s": "Bir öğrenci, araştırmasında hoşuna gitmeyen 4 cevabı silip grafiğini öyle çiziyor. Bu davranış için hangisi doğrudur?",
+       "c": [
+        "Dürüst değildir, sonuç gerçek veriyi yansıtmaz.",
+        "Doğrudur, az sayıda veri silinebilir.",
+        "Önemsizdir, sonuç hiç değişmez.",
+        "Doğrudur, grafik daha güzel görünür."
+       ],
+       "a": "Dürüst değildir, sonuç gerçek veriyi yansıtmaz.",
+       "x": "Veriler olduğu gibi kullanılmalıdır. Seçerek silmek sonucu yanlı yapar.",
+       "zorluk": "orta",
+       "id": "mat-5-t1-12",
+       "kod": "MAT.5.5.2"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "sorular": [
+      {
+       "s": "Hangi anket sorusu kişileri belli bir cevaba **yönlendirir**?",
+       "c": [
+        "En çok hangi sporu seversiniz?",
+        "Spor salonuna hangi gün gelirsiniz?",
+        "Haftada kaç gün spor yaparsınız?",
+        "Sporların en güzeli olan futbolu sever misiniz?"
+       ],
+       "a": "Sporların en güzeli olan futbolu sever misiniz?",
+       "x": "\"Sporların en güzeli\" sözü, cevap verenin \"evet\" demesine yol açabilir.",
+       "zorluk": "orta",
+       "id": "mat-5-t2-01",
+       "kod": "MAT.5.5.2"
+      },
+      {
+       "s": "Hangisi veri toplanarak cevaplanabilecek bir araştırma sorusudur?",
+       "c": [
+        "12 × 5 işleminin sonucu kaçtır?",
+        "Bir hafta kaç gündür?",
+        "Okulumuzdaki 5. sınıflar en çok hangi kulübü seçiyor?",
+        "Türkiye'nin başkenti neresidir?"
+       ],
+       "a": "Okulumuzdaki 5. sınıflar en çok hangi kulübü seçiyor?",
+       "x": "Diğer soruların tek ve belli bir cevabı vardır, veri toplamaya gerek yoktur.",
+       "zorluk": "orta",
+       "id": "mat-5-t2-02",
+       "kod": "MAT.5.5.1"
+      },
+      {
+       "s": "Bir dergi yalnız 5 kişiye sorup \"Halkın çoğu tatilde dağa gidiyor.\" başlığını atıyor. Bu sonucun en önemli sorunu nedir?",
+       "c": [
+        "Çok az kişiye sorulup herkese genellenmiştir.",
+        "Dağ kategorik bir veri değildir.",
+        "Sonuç tabloyla verilmemiştir.",
+        "Başlık çok kısadır."
+       ],
+       "a": "Çok az kişiye sorulup herkese genellenmiştir.",
+       "x": "5 kişinin görüşü bütün halkı temsil etmez.",
+       "zorluk": "orta",
+       "id": "mat-5-t2-03",
+       "kod": "MAT.5.5.2"
+      },
+      {
+       "s": "Bir araştırmanın adımları karışık verilmiştir:\n\nI. Verileri grafikle göster.\nII. Araştırma sorusunu yaz.\nIII. Sonuçları yorumla.\nIV. Anket yapıp veri topla.\n\nDoğru sıra hangisidir?",
+       "c": [
+        "IV – II – III – I",
+        "II – I – IV – III",
+        "II – IV – I – III",
+        "I – II – III – IV"
+       ],
+       "a": "II – IV – I – III",
+       "x": "Önce soru yazılır, sonra veri toplanır, düzenlenir ve yorumlanır.",
+       "zorluk": "orta",
+       "id": "mat-5-t2-04",
+       "kod": "MAT.5.5.1"
+      },
+      {
+       "s": "Tablodaki veriye göre hangi yorum **yanlıştır**?\n\n| Ulaşım | Öğrenci |\n|---|---|\n| Servis | 16 |\n| Yürüyerek | 10 |\n| Otobüs | 6 |",
+       "c": [
+        "Öğrencilerin yarısından fazlası servisle gelir.",
+        "Ankete 32 öğrenci katılmıştır.",
+        "Yürüyenler, otobüsle gelenlerden 4 fazladır.",
+        "En çok kullanılan ulaşım servistir."
+       ],
+       "a": "Öğrencilerin yarısından fazlası servisle gelir.",
+       "x": "Toplam 32 öğrenci vardır, yarısı 16'dır. Servisle gelenler yarısıdır, yarısından fazlası değildir.",
+       "zorluk": "orta",
+       "id": "mat-5-t2-05",
+       "kod": "MAT.5.5.2"
+      },
+      {
+       "s": "\"Sınıfımız en çok hangi meyveyi seviyor?\" araştırması için en uygun anket sorusu hangisidir?",
+       "c": [
+        "Çok lezzetli olan çileği sever misiniz?",
+        "Meyve sever misiniz?",
+        "Dün kaç meyve yediniz?",
+        "En sevdiğiniz meyve hangisidir?"
+       ],
+       "a": "En sevdiğiniz meyve hangisidir?",
+       "x": "Araştırma sorusunu doğrudan cevaplayan, yönlendirmeyen soru budur.",
+       "zorluk": "orta",
+       "id": "mat-5-t2-06",
+       "kod": "MAT.5.5.1"
+      },
+      {
+       "s": "\"Okulumuzda en çok basketbol seviliyor.\" sonucuna varan Emir, anketi yalnız basketbol takımına uygulamıştır. Bu sonuç için ne söylenir?",
+       "c": [
+        "Yanlıdır çünkü basketbol bir okul sporu değildir.",
+        "Yanlıdır çünkü sorulan grup basketbolu zaten seviyor.",
+        "Güvenilirdir çünkü takım sporu iyi biliyor.",
+        "Güvenilirdir çünkü takımdaki herkese sorulmuştur."
+       ],
+       "a": "Yanlıdır çünkü sorulan grup basketbolu zaten seviyor.",
+       "x": "Katılımcılar bütün okulu temsil etmiyor, sonuç baştan bellidir.",
+       "zorluk": "orta",
+       "id": "mat-5-t2-07",
+       "kod": "MAT.5.5.2"
+      },
+      {
+       "s": "Okuldaki bütün öğrencilerin en sevdiği ders araştırılacaktır. Anket kimlere uygulanırsa sonuç okulu **en iyi** temsil eder?",
+       "c": [
+        "Her sınıftan seçilen öğrencilere",
+        "Yalnız satranç kulübüne",
+        "Yalnız 5. sınıflara",
+        "Yalnız öğretmenlere"
+       ],
+       "a": "Her sınıftan seçilen öğrencilere",
+       "x": "Bütün sınıflardan öğrenci olması, okuldaki farklı görüşlerin yer almasını sağlar.",
+       "zorluk": "orta",
+       "id": "mat-5-t2-08",
+       "kod": "MAT.5.5.1"
+      },
+      {
+       "s": "Bir afişte \"10 kişiden 9'u bu diş macununu seçti!\" yazıyor. Bu bilginin güvenilirliğini anlamak için **en önce** ne sorulmalıdır?",
+       "c": [
+        "Macunun kapağı nasıl açılıyor?",
+        "Afiş kaç yere asıldı?",
+        "Afiş hangi renkte basıldı?",
+        "Bu kişiler nasıl seçildi?"
+       ],
+       "a": "Bu kişiler nasıl seçildi?",
+       "x": "Kişiler macunu üreten firmadan seçildiyse sonuç yanlı olabilir.",
+       "zorluk": "orta",
+       "id": "mat-5-t2-09",
+       "kod": "MAT.5.5.2"
+      },
+      {
+       "s": "\"Öğrenciler okula nasıl geliyor?\" konulu bir ankette hangi bilginin istenmesi **gereksizdir** ve gizliliğe aykırıdır?",
+       "c": [
+        "Öğrencinin sınıf düzeyi",
+        "Öğrencinin ev adresi",
+        "Öğrencinin servis kullanıp kullanmadığı",
+        "Öğrencinin okula geliş şekli"
+       ],
+       "a": "Öğrencinin ev adresi",
+       "x": "Adres kişisel bir bilgidir ve bu araştırma için gerekli değildir.",
+       "zorluk": "orta",
+       "id": "mat-5-t2-10",
+       "kod": "MAT.5.5.1"
+      },
+      {
+       "s": "Bir haberde aynı sonucu gösteren bir tablo ve bir sütun grafiği vardır. Tabloda \"Kedi 12, Köpek 18\" yazarken grafikte iki sütun eşit boydadır. Ne söylenebilir?",
+       "c": [
+        "Grafik doğrudur, sütunlar hep eşit çizilir.",
+        "Grafik hatalıdır, köpek sütunu daha uzun olmalıdır.",
+        "Grafik ile tablo birbirine uymak zorunda değildir.",
+        "Grafik hatalıdır, kedi sütunu daha uzun olmalıdır."
+       ],
+       "a": "Grafik hatalıdır, köpek sütunu daha uzun olmalıdır.",
+       "x": "Sütun boyu sıklığı gösterir. 18, 12'den büyüktür.",
+       "zorluk": "orta",
+       "id": "mat-5-t2-11",
+       "kod": "MAT.5.5.2"
+      },
+      {
+       "s": "Hangi soruyu cevaplamak için anket yapmaya **gerek yoktur**?",
+       "c": [
+        "Sınıfımız geziye nereye gitmek istiyor?",
+        "Komşularımız hangi atıkları ayrı topluyor?",
+        "Bir yılda kaç ay vardır?",
+        "Arkadaşlarım boş zamanlarında ne yapıyor?"
+       ],
+       "a": "Bir yılda kaç ay vardır?",
+       "x": "Bu sorunun cevabı herkes için aynıdır: 12.",
+       "zorluk": "orta",
+       "id": "mat-5-t2-12",
+       "kod": "MAT.5.5.1"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "sorular": [
+      {
+       "s": "Bir kütüphaneden mart ve nisan aylarında alınan kitap sayıları tablodadır. Hangileri doğrudur?\n\n| Tür | Mart | Nisan |\n|---|---|---|\n| Roman | 20 | 25 |\n| Şiir | 10 | 15 |\n| Bilim | 30 | 30 |\n\nI. Nisanda alınan toplam kitap sayısı marttan fazladır.\nII. Alınan bilim kitabı sayısı değişmemiştir.\nIII. İki ayda da en az alınan tür şiirdir.",
+       "c": [
+        "I ve II",
+        "II ve III",
+        "I, II ve III",
+        "Yalnız I"
+       ],
+       "a": "I, II ve III",
+       "x": "Mart toplamı 60, nisan toplamı 70'tir. Bilim iki ayda da 30'dur. Şiir iki ayda da en azdır.",
+       "zorluk": "orta",
+       "id": "mat-5-t3-01",
+       "kod": "MAT.5.5.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Bir okuldaki kulüplere katılan 5. ve 6. sınıf öğrencilerinin sayısı verilmiştir. Hangisi **yanlıştır**?\n\n| Kulüp | 5. sınıf | 6. sınıf |\n|---|---|---|\n| Satranç | 12 | 18 |\n| Robotik | 15 | 10 |\n| Müzik | 9 | 14 |",
+       "c": [
+        "5. sınıflar en çok robotiği seçmiştir.",
+        "Robotik kulübünde 6. sınıflar daha çoktur.",
+        "Toplam en çok öğrenci satranç kulübündedir.",
+        "Müzik kulübünde toplam 23 öğrenci vardır."
+       ],
+       "a": "Robotik kulübünde 6. sınıflar daha çoktur.",
+       "x": "Robotikte 15 beşinci, 10 altıncı sınıf öğrencisi vardır. Toplamlar 30, 25 ve 23'tür.",
+       "zorluk": "orta",
+       "id": "mat-5-t3-02",
+       "kod": "MAT.5.5.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Bir okulda 500 öğrenci vardır. \"Öğle yemeğini beğeniyor musunuz?\" araştırması için üç plan öneriliyor:\n\nI. Her sınıftan 10'ar öğrenciye sormak\nII. Yalnız yemekhaneden memnun ayrılan öğrencilere sormak\nIII. Yalnız evinden yemek getirenlere sormak\n\nHangi plan ya da planlar okulun görüşünü daha iyi yansıtır?",
+       "c": [
+        "II ve III",
+        "Yalnız II",
+        "Yalnız I",
+        "I ve II"
+       ],
+       "a": "Yalnız I",
+       "x": "II ve III'te yalnız belli bir görüşteki öğrencilere sorulmaktadır, sonuç yanlı olur.",
+       "zorluk": "zor",
+       "id": "mat-5-t3-03",
+       "kod": "MAT.5.5.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "40 kişilik bir ankette dört renk sorulmuştur. Mavi 14, yeşil 8 kişi tarafından seçilmiştir. Kırmızı ve sarıyı seçenlerin sayısı eşittir. Kırmızıyı kaç kişi seçmiştir?",
+       "c": [
+        "9",
+        "18",
+        "11",
+        "8"
+       ],
+       "a": "9",
+       "x": "40 − (14 + 8) = 18 kişi kırmızı ya da sarıyı seçmiştir: 18 ÷ 2 = 9.",
+       "zorluk": "zor",
+       "id": "mat-5-t3-04",
+       "kod": "MAT.5.5.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Aynı anketin sonuçları iki sınıf için verilmiştir. İki sınıf **birlikte** düşünülünce en çok seçilen gezi yeri hangisidir?\n\n| Yer | 5-A | 5-B |\n|---|---|---|\n| Müze | 11 | 6 |\n| Hayvanat bahçesi | 8 | 10 |\n| Bilim merkezi | 7 | 12 |",
+       "c": [
+        "Hayvanat bahçesi",
+        "Müze",
+        "Üçü eşittir",
+        "Bilim merkezi"
+       ],
+       "a": "Bilim merkezi",
+       "x": "Toplamlar müze 17, hayvanat bahçesi 18, bilim merkezi 19'dur.",
+       "zorluk": "zor",
+       "id": "mat-5-t3-05",
+       "kod": "MAT.5.5.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Bir şirket, \"Uygulamamızı puanlayanların %90'ı 5 yıldız verdi.\" diyor. Uygulama yalnızca memnun olanlara puanlama ekranını göstermektedir. Bu sonuç için ne söylenir?",
+       "c": [
+        "Güvenilirdir çünkü yıldızlar kategoriktir.",
+        "Yanlıdır çünkü memnun olmayanların görüşü alınmamıştır.",
+        "Güvenilirdir çünkü %90 büyük bir yüzdedir.",
+        "Yanlıdır çünkü %90'lık bir sonuç hiçbir zaman çıkmaz."
+       ],
+       "a": "Yanlıdır çünkü memnun olmayanların görüşü alınmamıştır.",
+       "x": "Yalnız bir grubun görüşü alındığı için sonuç bütün kullanıcıları yansıtmaz.",
+       "zorluk": "zor",
+       "id": "mat-5-t3-06",
+       "kod": "MAT.5.5.2"
+      },
+      {
+       "s": "Nehir, \"Mahallemizde en çok hangi evcil hayvan besleniyor?\" sorusunu araştırıyor. Anketi yalnız veteriner kliniğinin önünde kedisini bekleyen 6 kişiye yapıyor. Araştırmasında hangi adımı yeniden planlamalıdır?",
+       "c": [
+        "Araştırma sorusunun konusunu",
+        "Grafiğin rengini",
+        "Anketin yapılacağı günün adını",
+        "Anketi kimlere uygulayacağını"
+       ],
+       "a": "Anketi kimlere uygulayacağını",
+       "x": "Kedi sahibi 6 kişi bütün mahalleyi temsil etmez. Farklı evlerden daha çok kişiye sorulmalıdır.",
+       "zorluk": "zor",
+       "id": "mat-5-t3-07",
+       "kod": "MAT.5.5.1"
+      },
+      {
+       "s": "50 öğrencinin katıldığı ankette sütun grafiğinin bir sütunu silinmiştir. Tabloya göre silinen \"Müzik\" sütunu kaçı göstermelidir?\n\n| Kulüp | Öğrenci |\n|---|---|\n| Spor | 18 |\n| Resim | 11 |\n| Müzik | ? |\n| Robotik | 12 |",
+       "c": [
+        "41",
+        "9",
+        "8",
+        "11"
+       ],
+       "a": "9",
+       "x": "50 − (18 + 11 + 12) = 50 − 41 = 9.",
+       "zorluk": "zor",
+       "id": "mat-5-t3-08",
+       "kod": "MAT.5.5.1"
+      },
+      {
+       "s": "30 öğrencinin izlediği film türleri tabloda verilmiştir. Verinin en çok **yoğunlaştığı** iki türü toplam kaç öğrenci seçmiştir?\n\n| Tür | Öğrenci |\n|---|---|\n| Animasyon | 13 |\n| Komedi | 9 |\n| Belgesel | 5 |\n| Bilim kurgu | 3 |",
+       "c": [
+        "13",
+        "27",
+        "22",
+        "18"
+       ],
+       "a": "22",
+       "x": "En büyük iki sıklık 13 ve 9'dur: 13 + 9 = 22.",
+       "zorluk": "zor",
+       "id": "mat-5-t3-09",
+       "kod": "MAT.5.5.1"
+      },
+      {
+       "s": "Şekil grafiğinde her ■ 10 öğrenciyi, her yarım kare 5 öğrenciyi gösteriyor. \"Yüzme\"nin karşısında 3 tam ve 1 yarım kare vardır. Yüzmeyi seçen kaç öğrencidir?",
+       "c": [
+        "4",
+        "31",
+        "40",
+        "35"
+       ],
+       "a": "35",
+       "x": "3 × 10 + 5 = 35.",
+       "zorluk": "zor",
+       "id": "mat-5-t3-10",
+       "kod": "MAT.5.5.1"
+      },
+      {
+       "s": "Önceki yıl kantinde 80 öğrenci sütü, 40 öğrenci ayranı seçmiştir. Bu yıl 60 öğrenci sütü, 60 öğrenci ayranı seçmiştir. Hangi yorum doğrudur?",
+       "c": [
+        "Ayranı seçenler artmış, toplam katılımcı değişmemiştir.",
+        "Ayranı seçenler 2 katına çıkmıştır.",
+        "İki yılda da süt ve ayran eşit seçilmiştir.",
+        "Sütü seçenler artmış, toplam katılımcı azalmıştır."
+       ],
+       "a": "Ayranı seçenler artmış, toplam katılımcı değişmemiştir.",
+       "x": "Toplam iki yılda da 120'dir. Ayran 40'tan 60'a çıkmıştır.",
+       "zorluk": "zor",
+       "id": "mat-5-t3-11",
+       "kod": "MAT.5.5.1"
+      },
+      {
+       "s": "Toplam 36 kişilik bir ankette çayı seçenler kahveyi seçenlerin 2 katıdır. Yalnız bu iki içecek sorulmuş ve herkes birini seçmiştir. Çayı kaç kişi seçmiştir?",
+       "c": [
+        "24",
+        "18",
+        "34",
+        "12"
+       ],
+       "a": "24",
+       "x": "36 kişi 3 eş parçaya ayrılır: 12. Çay 2 × 12 = 24 kişidir.",
+       "zorluk": "zor",
+       "id": "mat-5-t3-12",
+       "kod": "MAT.5.5.1"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "sorular": [
+      {
+       "s": "İki marka satış sayıları 95 ve 100'dür. Marka B'nin reklamındaki sütun grafiğinin ekseni 90'dan başlatılmıştır. Bu grafik okuyucuyu nasıl yanıltabilir?",
+       "c": [
+        "Aradaki küçük farkı olduğundan çok büyük gösterir.",
+        "Satış sayılarını gerçekte değiştirir.",
+        "İki markanın satışını eşit gösterir.",
+        "Aradaki farkı olduğundan küçük gösterir."
+       ],
+       "a": "Aradaki küçük farkı olduğundan çok büyük gösterir.",
+       "x": "Eksen 90'dan başlayınca sütun boyları 5 ve 10 birim görünür. Biri diğerinin 2 katı gibi durur.",
+       "zorluk": "zor",
+       "id": "mat-5-t4-01",
+       "kod": "MAT.5.5.2"
+      },
+      {
+       "s": "Aynı \"En sevdiğin renk nedir?\" anketi 5-A ve 5-B sınıflarına uygulanıyor. 5-A'da en çok mavi, 5-B'de en çok yeşil çıkıyor. Bu durum için en doğru yorum hangisidir?",
+       "c": [
+        "Anket sorusu kesinlikle hatalıdır.",
+        "Verilerin gruptan gruba değişmesi doğaldır.",
+        "İki sınıfın sonuçları aynı olmalıydı, anket geçersizdir.",
+        "Sınıflardan biri mutlaka yanlış cevap vermiştir."
+       ],
+       "a": "Verilerin gruptan gruba değişmesi doğaldır.",
+       "x": "Farklı kişilerin tercihleri farklı olabilir. Buna verinin değişebilirliği denir.",
+       "zorluk": "zor",
+       "id": "mat-5-t4-02",
+       "kod": "MAT.5.5.1"
+      },
+      {
+       "s": "Aşağıdaki tabloya bakan dört öğrenciden hangisinin yorumu **verilerden çıkar**?\n\n| Meyve suyu | Seçen |\n|---|---|\n| Portakal | 14 |\n| Elma | 9 |\n| Vişne | 7 |",
+       "c": [
+        "Baran: \"Portakalı seçenler bunu sağlıklı olduğu için seçti.\"",
+        "Ada: \"Portakalı seçenler, vişneyi seçenlerin 2 katıdır.\"",
+        "Ceren: \"Elma suyunu kimse sevmiyor.\"",
+        "Doruk: \"Seneye de en çok portakal seçilecek.\""
+       ],
+       "a": "Ada: \"Portakalı seçenler, vişneyi seçenlerin 2 katıdır.\"",
+       "x": "14 = 2 × 7. Tablo nedenleri ya da geleceği göstermez.",
+       "zorluk": "zor",
+       "id": "mat-5-t4-03",
+       "kod": "MAT.5.5.2"
+      },
+      {
+       "s": "Bir daire grafiğinde dilimler %50, %30 ve %30 olarak yazılmıştır. Bu grafik için ne söylenir?",
+       "c": [
+        "Hatalıdır çünkü yüzdelerin toplamı %100'ü geçer.",
+        "Hatalıdır çünkü iki dilim eşit olamaz.",
+        "Doğrudur çünkü üç dilim vardır.",
+        "Doğrudur çünkü en büyük dilim yarımdır."
+       ],
+       "a": "Hatalıdır çünkü yüzdelerin toplamı %100'ü geçer.",
+       "x": "%50 + %30 + %30 = %110. Bütün %100 olmalıdır.",
+       "zorluk": "zor",
+       "id": "mat-5-t4-04",
+       "kod": "MAT.5.5.2"
+      },
+      {
+       "s": "5-A'da 20 öğrenciden 10'u, 5-B'de 30 öğrenciden 12'si satrancı seçmiştir. Okul gazetesi \"Satranç 5-B'de daha yaygın.\" yazıyor. Bu yorum nasıl değerlendirilir?",
+       "c": [
+        "Yanıltıcıdır. 5-A'nın %50'si, 5-B'nin %40'ı satrancı seçmiştir.",
+        "Doğrudur. 12 sayısı 10'dan büyüktür.",
+        "Doğrudur. 5-B'nin yarısından fazlası satrancı seçmiştir.",
+        "Yanıltıcıdır. İki sınıfın yüzdeleri birbirine eşittir."
+       ],
+       "a": "Yanıltıcıdır. 5-A'nın %50'si, 5-B'nin %40'ı satrancı seçmiştir.",
+       "x": "Grupların büyüklüğü farklı olduğunda sayı yerine bütün içindeki yere bakılır: 10/20 = %50, 12/30 = %40.",
+       "zorluk": "zor",
+       "id": "mat-5-t4-05",
+       "kod": "MAT.5.5.2"
+      },
+      {
+       "s": "Bir sütun grafiğinde yatay çizgiler 0'dan başlayarak 4'er artmaktadır. \"Kitap\" sütunu 6. çizgide, \"Film\" sütunu 6. ile 7. çizginin tam ortasında bitiyor. (0 çizgisi sayılmamıştır.) Filmi seçenler kitabı seçenlerden kaç kişi fazladır?",
+       "c": [
+        "26",
+        "4",
+        "1",
+        "2"
+       ],
+       "a": "2",
+       "x": "Kitap 6 × 4 = 24, film 24 ile 28'in ortası olan 26'dır. Fark 2'dir.",
+       "zorluk": "çok zor",
+       "id": "mat-5-t4-06",
+       "kod": "MAT.5.5.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Bir belediyenin \"Geri dönüşüm 2 katına çıktı!\" başlıklı haberinde şu veriler vardır: geçen yıl 300 ton, bu yıl 360 ton. Grafikteki sütunlardan biri diğerinin tam 2 katı boyundadır. Doğru değerlendirme hangisidir?",
+       "c": [
+        "Başlık doğrudur, sütunların boyu bunu kanıtlar.",
+        "Başlık yanlıştır, geri dönüşüm bu yıl azalmıştır.",
+        "Başlık yanlıştır, grafiğin ekseni de 0'dan başlamıyor olabilir.",
+        "Başlık doğrudur, 360 sayısı 300'ün 2 katıdır."
+       ],
+       "a": "Başlık yanlıştır, grafiğin ekseni de 0'dan başlamıyor olabilir.",
+       "x": "300'ün 2 katı 600'dür. Eksen örneğin 240'tan başlarsa sütunlar 60 ve 120 birim görünür.",
+       "zorluk": "çok zor",
+       "id": "mat-5-t4-07",
+       "kod": "MAT.5.5.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "80 kişiye en sevdiği mevsim sorulmuştur. Daire grafiğinde yaz dairenin yarısını, ilkbahar dörtte birini kaplıyor. Kalan bölge sonbahar ile kış arasında **eşit** paylaşılıyor. Kışı kaç kişi seçmiştir?",
+       "c": [
+        "20",
+        "40",
+        "10",
+        "5"
+       ],
+       "a": "10",
+       "x": "Yaz 40, ilkbahar 20 kişidir. Kalan 20 kişi ikiye bölünür: 10.",
+       "zorluk": "çok zor",
+       "id": "mat-5-t4-08",
+       "kod": "MAT.5.5.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "100 öğrencili A okulunda 60, 200 öğrencili B okulunda 90 öğrenci servis kullanıyor. Bu veriye göre hangisi doğrudur?",
+       "c": [
+        "Servis kullananların hem sayısı hem yüzdesi A'da büyüktür.",
+        "Servis kullananların hem sayısı hem yüzdesi B'de büyüktür.",
+        "Servis kullananların sayısı A'da, yüzdesi B'de daha büyüktür.",
+        "Servis kullananların sayısı B'de, yüzdesi A'da daha büyüktür."
+       ],
+       "a": "Servis kullananların sayısı B'de, yüzdesi A'da daha büyüktür.",
+       "x": "A'da 60/100 = %60, B'de 90/200 = 45/100 = %45. Sayılar ise 60 ve 90'dır.",
+       "zorluk": "çok zor",
+       "id": "mat-5-t4-09",
+       "kod": "MAT.5.5.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Bir şekil grafiğinde her ♦ eşit sayıda öğrenciyi gösteriyor. Elma için 5 ♦, armut için 3 ♦ çizilmiştir. Elmayı seçenler armudu seçenlerden 12 kişi fazladır. İki meyveyi **toplam** kaç öğrenci seçmiştir?",
+       "c": [
+        "24",
+        "36",
+        "48",
+        "96"
+       ],
+       "a": "48",
+       "x": "2 ♦ 12 öğrenci eder, 1 ♦ 6 öğrencidir. Toplam 8 ♦ = 48 öğrenci.",
+       "zorluk": "çok zor",
+       "id": "mat-5-t4-10",
+       "kod": "MAT.5.5.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Bir oylamada A önerisi 17, B önerisi 11 oy almıştır. A'ya oy verenlerden bazıları fikrini değiştirip B'ye geçince iki önerinin oyları **eşitleniyor**. Kaç kişi fikrini değiştirmiştir?",
+       "c": [
+        "6",
+        "5",
+        "2",
+        "3"
+       ],
+       "a": "3",
+       "x": "Toplam 28 oydur, eşitlenince 14'er olur: 17 − 14 = 3.",
+       "zorluk": "çok zor",
+       "id": "mat-5-t4-11",
+       "kod": "MAT.5.5.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Bir kantin, hem çok satılan hem de en az çöp çıkaran ürünü öne çıkaracaktır. \"Günde en az 40 tane satılmalı\" koşulu vardır. Veriye göre hangi ürün seçilmelidir?\n\n| Ürün | Günlük satış | Tanesinden çıkan çöp (g) |\n|---|---|---|\n| Simit | 62 | 2 |\n| Paketli kek | 75 | 9 |\n| Meyve | 35 | 1 |\n| Tost | 48 | 4 |",
+       "c": [
+        "Tost",
+        "Simit",
+        "Paketli kek",
+        "Meyve"
+       ],
+       "a": "Simit",
+       "x": "Meyve 40'tan az satıldığı için elenir. Kalanlar içinde en az çöp simitten çıkar.",
+       "zorluk": "çok zor",
+       "id": "mat-5-t4-12",
+       "kod": "MAT.5.5.1",
+       "cikmisTarzi": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mat-6",
+   "ad": "İşlemlerle Cebirsel Düşünme",
+   "unite": 6,
+   "uniteAd": "İşlemlerle Cebirsel Düşünme",
+   "kodlar": [
+    "MAT.5.2.1",
+    "MAT.5.2.2",
+    "MAT.5.2.3",
+    "MAT.5.2.4"
+   ],
+   "haftalar": null,
+   "not": "### 1. Eşitliğin korunumu\n\nEşitlik, dengede duran bir terazi gibidir. Bir tarafa ne yaparsan öbür tarafa da aynısını yaparsan denge bozulmaz:\n\n- İki tarafa aynı sayıyı **ekleyebilir** ya da iki taraftan aynı sayıyı **çıkarabilirsin**.\n- İki tarafı aynı sayıyla **çarpabilir** ya da 0 dışında aynı sayıya **bölebilirsin**.\n\n> **Örnek:** 2 + 3 = 7 − 2 ise 2 + 3 + 4 = 7 − 2 + 4 de doğrudur.\n\n### 2. İşlem özellikleri\n\n| Özellik | Toplama | Çarpma |\n|---|---|---|\n| Değişme | 25 + 48 = 48 + 25 | 6 × 9 = 9 × 6 |\n| Birleşme | (17 + 8) + 2 = 17 + (8 + 2) | (7 × 5) × 2 = 7 × (5 × 2) |\n\n**Dağılma özelliği:** Çarpma, toplama ve çıkarma üzerine dağılır.\n\n- 8 × 103 = 8 × (100 + 3) = 8 × 100 + 8 × 3 = 824\n- 6 × 99 = 6 × (100 − 1) = 600 − 6 = 594\n\nÇıkarma ve bölmede değişme özelliği **yoktur**: 10 − 4 ile 4 − 10 aynı değildir.\n\n### 3. Üslü ifade ve işlem önceliği\n\n- **Karesi:** 5² = 5 × 5 = 25 **Küpü:** 2³ = 2 × 2 × 2 = 8\n\n**İşlem sırası:**\n\n1. Parantez içi\n2. Üslü ifade\n3. Çarpma ve bölme (soldan sağa)\n4. Toplama ve çıkarma (soldan sağa)\n\n> **Örnek:** 20 − 2 × (3 + 1)² ÷ 4 → 20 − 2 × 4² ÷ 4 → 20 − 2 × 16 ÷ 4 → 20 − 32 ÷ 4 → 20 − 8 = **12**\n\n### 4. Örüntüler\n\nSabit artan bir örüntüde uzak adımları tek tek saymadan bulmak için kural yazılır.\n\n| Adım | 1 | 2 | 3 | 4 |\n|---|---|---|---|---|\n| Terim | 4 | 7 | 10 | 13 |\n\n- Artış miktarı 3 → kural \"adım sayısının 3 katı\" ile başlar.\n- 1. adımda 3 × 1 = 3, terim 4. Demek ki **1 fazlası**.\n- **Kural:** Terim = 3 × adım sayısı + 1. 50. terim = 3 × 50 + 1 = 151\n\n### 5. Algoritma\n\nBir işi yapmak için sırayla izlenen adımlardır. Adı, bilim insanı **Harizmi**'den gelir. *Başla, gir, hesapla, yazdır, bitir* gibi sözcüklerle ya da akış şemasıyla gösterilir.\n\n- Adımların sırası değişirse sonuç da değişebilir.\n- \"Eğer … ise\" bir **karar**, \"… olana kadar tekrarla\" bir **döngü** bildirir.\n\n### Sık yapılan hatalar\n\n- 5²'yi 5 × 2 = 10 sanmak.\n- İşlemleri hep soldan sağa yapmak: 4 + 6 × 5 = 50 değil, 34'tür.\n- Dağılmada ikinci sayıyı unutmak: 8 × (100 + 3) = 800 + 3 değildir.\n- Örüntüde kuralı yalnız artış miktarından yazmak: 4, 7, 10, … için 50. terim 3 × 50 değildir.",
+   "testler": [
+    {
+     "no": 1,
+     "sorular": [
+      {
+       "s": "Bir işi yapmak için sırayla izlenen adımlara ne ad verilir?",
+       "c": [
+        "Örüntü",
+        "Eşitlik",
+        "Üslü ifade",
+        "Algoritma"
+       ],
+       "a": "Algoritma",
+       "x": "Algoritma sözcüğü bilim insanı Harizmi'nin adından gelir.",
+       "zorluk": "kolay",
+       "id": "mat-6-t1-01",
+       "kod": "MAT.5.2.4"
+      },
+      {
+       "s": "5² ifadesinin değeri kaçtır?",
+       "c": [
+        "52",
+        "7",
+        "25",
+        "10"
+       ],
+       "a": "25",
+       "x": "5² = 5 × 5 = 25.",
+       "zorluk": "kolay",
+       "id": "mat-6-t1-02",
+       "kod": "MAT.5.2.2"
+      },
+      {
+       "s": "5, 9, 13, 17, … örüntüsünde sıradaki terim kaçtır?",
+       "c": [
+        "22",
+        "21",
+        "20",
+        "19"
+       ],
+       "a": "21",
+       "x": "Terimler 4'er artar: 17 + 4 = 21.",
+       "zorluk": "kolay",
+       "id": "mat-6-t1-03",
+       "kod": "MAT.5.2.3"
+      },
+      {
+       "s": "8 + 5 = 13 eşitliğinin iki tarafına da 6 eklenirse hangi eşitlik elde edilir?",
+       "c": [
+        "8 + 5 = 13 + 6",
+        "8 + 5 + 6 = 13 × 6",
+        "8 + 5 + 6 = 13",
+        "8 + 5 + 6 = 13 + 6"
+       ],
+       "a": "8 + 5 + 6 = 13 + 6",
+       "x": "Eşitliğin korunması için iki tarafa da aynı sayı eklenir.",
+       "zorluk": "kolay",
+       "id": "mat-6-t1-04",
+       "kod": "MAT.5.2.1"
+      },
+      {
+       "s": "Aşağıdaki algoritmada sayı olarak 6 girilirse ne yazdırılır?\n\n1. Başla\n2. Sayıyı gir\n3. Sayıyı 4 ile çarp\n4. Sonuca 5 ekle\n5. Sonucu yazdır\n6. Bitir",
+       "c": [
+        "29",
+        "44",
+        "15",
+        "24"
+       ],
+       "a": "29",
+       "x": "6 × 4 = 24 ve 24 + 5 = 29.",
+       "zorluk": "kolay",
+       "id": "mat-6-t1-05",
+       "kod": "MAT.5.2.4"
+      },
+      {
+       "s": "4 × 4 × 4 çarpımının üslü ifade olarak yazılışı hangisidir?",
+       "c": [
+        "4³",
+        "4 × 3",
+        "4²",
+        "3⁴"
+       ],
+       "a": "4³",
+       "x": "3 tane 4 çarpılmıştır: 4'ün küpü.",
+       "zorluk": "kolay",
+       "id": "mat-6-t1-06",
+       "kod": "MAT.5.2.2"
+      },
+      {
+       "s": "Kuralı \"adım sayısının 2 katı\" olan bir örüntünün 50. terimi kaçtır?",
+       "c": [
+        "102",
+        "52",
+        "100",
+        "25"
+       ],
+       "a": "100",
+       "x": "2 × 50 = 100.",
+       "zorluk": "kolay",
+       "id": "mat-6-t1-07",
+       "kod": "MAT.5.2.3"
+      },
+      {
+       "s": "47 + 36 = 36 + ■ eşitliğinde ■ yerine hangi sayı gelmelidir?",
+       "c": [
+        "36",
+        "11",
+        "47",
+        "83"
+       ],
+       "a": "47",
+       "x": "Toplamada sayıların yeri değişirse sonuç değişmez (değişme özelliği).",
+       "zorluk": "kolay",
+       "id": "mat-6-t1-08",
+       "kod": "MAT.5.2.1"
+      },
+      {
+       "s": "4 + 6 × 5 işleminin sonucu kaçtır?",
+       "c": [
+        "120",
+        "34",
+        "15",
+        "50"
+       ],
+       "a": "34",
+       "x": "Önce çarpma: 6 × 5 = 30. Sonra 4 + 30 = 34.",
+       "zorluk": "kolay",
+       "id": "mat-6-t1-09",
+       "kod": "MAT.5.2.2"
+      },
+      {
+       "s": "Ela kumbarasına ilk gün 10 TL, sonraki her gün de 5 TL atıyor. 4. günün sonunda kumbarada kaç TL olur?",
+       "c": [
+        "25",
+        "20",
+        "40",
+        "30"
+       ],
+       "a": "25",
+       "x": "10, 15, 20, 25.",
+       "zorluk": "kolay",
+       "id": "mat-6-t1-10",
+       "kod": "MAT.5.2.3"
+      },
+      {
+       "s": "(7 × 5) × 2 = 7 × (5 × 2) eşitliği hangi özelliği gösterir?",
+       "c": [
+        "Toplamanın birleşme özelliği",
+        "Çarpmanın değişme özelliği",
+        "Çarpmanın toplama üzerine dağılma özelliği",
+        "Çarpmanın birleşme özelliği"
+       ],
+       "a": "Çarpmanın birleşme özelliği",
+       "x": "Sayıların yeri değişmemiş, yalnız gruplama değişmiştir.",
+       "zorluk": "kolay",
+       "id": "mat-6-t1-11",
+       "kod": "MAT.5.2.1"
+      },
+      {
+       "s": "(9 + 3) ÷ 4 işleminin sonucu kaçtır?",
+       "c": [
+        "4",
+        "3",
+        "9",
+        "16"
+       ],
+       "a": "3",
+       "x": "Önce parantez: 12 ÷ 4 = 3.",
+       "zorluk": "kolay",
+       "id": "mat-6-t1-12",
+       "kod": "MAT.5.2.2"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "sorular": [
+      {
+       "s": "Bir şekil örüntüsünün her adımında 1 daire ve adım sayısının 2 katı kadar yıldız vardır. Kaçıncı adımda toplam 15 şekil bulunur?",
+       "c": [
+        "14",
+        "8",
+        "7",
+        "6"
+       ],
+       "a": "7",
+       "x": "Toplam 2 × adım + 1'dir. 15 − 1 = 14 ve 14 ÷ 2 = 7.",
+       "zorluk": "orta",
+       "id": "mat-6-t2-01",
+       "kod": "MAT.5.2.3",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "(84 ÷ 4) − 2³ işleminin sonucu kaçtır?",
+       "c": [
+        "15",
+        "29",
+        "12",
+        "13"
+       ],
+       "a": "13",
+       "x": "84 ÷ 4 = 21 ve 2³ = 8. 21 − 8 = 13.",
+       "zorluk": "orta",
+       "id": "mat-6-t2-02",
+       "kod": "MAT.5.2.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Aşağıdaki algoritma 5 sayısı için çalıştırılıyor. Yazdırılan sayı kaçtır?\n\n1. Başla\n2. Sayıyı gir\n3. Sayıya 3 ekle\n4. Sonucun karesini hesapla\n5. Sonucu yazdır\n6. Bitir",
+       "c": [
+        "64",
+        "34",
+        "28",
+        "16"
+       ],
+       "a": "64",
+       "x": "5 + 3 = 8 ve 8² = 64.",
+       "zorluk": "orta",
+       "id": "mat-6-t2-03",
+       "kod": "MAT.5.2.4"
+      },
+      {
+       "s": "8 × 103 işlemini zihinden yapmak isteyen Nehir hangi ifadeyi kullanabilir?",
+       "c": [
+        "8 × 100 + 8 × 3",
+        "8 × 100 × 3",
+        "8 + 100 × 3",
+        "8 × 100 + 3"
+       ],
+       "a": "8 × 100 + 8 × 3",
+       "x": "103 = 100 + 3 yazılır, 8 iki sayıyla da çarpılır.",
+       "zorluk": "orta",
+       "id": "mat-6-t2-04",
+       "kod": "MAT.5.2.1"
+      },
+      {
+       "s": "4, 7, 10, 13, … örüntüsünün kuralı hangisidir?",
+       "c": [
+        "Adım sayısının 4 katı",
+        "Adım sayısının 3 fazlası",
+        "Adım sayısının 3 katı",
+        "Adım sayısının 3 katının 1 fazlası"
+       ],
+       "a": "Adım sayısının 3 katının 1 fazlası",
+       "x": "1. adım 3 × 1 + 1 = 4, 2. adım 3 × 2 + 1 = 7.",
+       "zorluk": "orta",
+       "id": "mat-6-t2-05",
+       "kod": "MAT.5.2.3"
+      },
+      {
+       "s": "Bir algoritma girilen sayıyı önce 2 ile çarpıyor, sonra 7 çıkarıyor ve sonucu yazdırıyor. Ekrana 13 yazdırılmışsa girilen sayı kaçtır?",
+       "c": [
+        "3",
+        "10",
+        "20",
+        "19"
+       ],
+       "a": "10",
+       "x": "Geriye doğru gidilir: 13 + 7 = 20 ve 20 ÷ 2 = 10.",
+       "zorluk": "orta",
+       "id": "mat-6-t2-06",
+       "kod": "MAT.5.2.4"
+      },
+      {
+       "s": "Dengede olan bir terazinin sol kefesinde 3 eş paket ve 2 kg'lık ağırlık, sağ kefesinde 14 kg vardır. İki kefeden de 2 kg alınıyor. Bir paket kaç kg'dır?",
+       "c": [
+        "12",
+        "4",
+        "3",
+        "6"
+       ],
+       "a": "4",
+       "x": "Sol kefede 3 paket, sağ kefede 12 kg kalır. 12 ÷ 3 = 4 kg.",
+       "zorluk": "orta",
+       "id": "mat-6-t2-07",
+       "kod": "MAT.5.2.1"
+      },
+      {
+       "s": "24 ÷ 4 × 2 işleminin sonucu kaçtır?",
+       "c": [
+        "12",
+        "24",
+        "3",
+        "8"
+       ],
+       "a": "12",
+       "x": "Çarpma ve bölme aynı önceliktedir, soldan sağa yapılır: 24 ÷ 4 = 6 ve 6 × 2 = 12.",
+       "zorluk": "orta",
+       "id": "mat-6-t2-08",
+       "kod": "MAT.5.2.2"
+      },
+      {
+       "s": "Aşağıdaki algoritmada 17 girilirse ne yazdırılır?\n\n1. Sayıyı gir\n2. Eğer sayı 10'dan büyükse sayıdan 10 çıkar, değilse sayıya 10 ekle\n3. Sonucu yazdır",
+       "c": [
+        "17",
+        "27",
+        "7",
+        "10"
+       ],
+       "a": "7",
+       "x": "17 > 10 olduğundan 10 çıkarılır: 7.",
+       "zorluk": "orta",
+       "id": "mat-6-t2-09",
+       "kod": "MAT.5.2.4"
+      },
+      {
+       "s": "6, 11, 16, 21, … örüntüsünün 20. terimi kaçtır?",
+       "c": [
+        "106",
+        "101",
+        "100",
+        "96"
+       ],
+       "a": "101",
+       "x": "Kural 5 × adım + 1: 5 × 20 + 1 = 101.",
+       "zorluk": "orta",
+       "id": "mat-6-t2-10",
+       "kod": "MAT.5.2.3"
+      },
+      {
+       "s": "Hesap yapmadan düşün: 56 + 29 = 55 + ■ eşitliğinde ■ kaçtır?",
+       "c": [
+        "31",
+        "28",
+        "30",
+        "29"
+       ],
+       "a": "30",
+       "x": "Birinci sayı 1 azalmış, eşitlik için ikinci sayı 1 artmalıdır: 29 + 1 = 30.",
+       "zorluk": "orta",
+       "id": "mat-6-t2-11",
+       "kod": "MAT.5.2.1"
+      },
+      {
+       "s": "30 − 2 × 3² işleminin sonucu kaçtır?",
+       "c": [
+        "84",
+        "252",
+        "18",
+        "12"
+       ],
+       "a": "12",
+       "x": "3² = 9, 2 × 9 = 18, 30 − 18 = 12.",
+       "zorluk": "orta",
+       "id": "mat-6-t2-12",
+       "kod": "MAT.5.2.2"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "sorular": [
+      {
+       "s": "Aşağıdaki algoritma çalıştırılınca ne yazdırılır?\n\n1. Sayı = 3 ile başla\n2. Sayıyı 2 ile çarp\n3. Sayı 50'den büyük değilse 2. adıma dön\n4. Sayıyı yazdır",
+       "c": [
+        "50",
+        "54",
+        "48",
+        "96"
+       ],
+       "a": "96",
+       "x": "6, 12, 24, 48, 96. 50'den büyük olan ilk sayı 96'dır.",
+       "zorluk": "zor",
+       "id": "mat-6-t3-01",
+       "kod": "MAT.5.2.4",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "3 defterin fiyatı 2 kitabın fiyatına eşittir. Bir kitap 45 TL ise bir defter kaç TL'dir?",
+       "c": [
+        "30",
+        "90",
+        "15",
+        "43"
+       ],
+       "a": "30",
+       "x": "2 kitap 90 TL'dir. 3 defter de 90 TL eder: 90 ÷ 3 = 30 TL.",
+       "zorluk": "zor",
+       "id": "mat-6-t3-02",
+       "kod": "MAT.5.2.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Yan yana birleştirilen masalardan 1 masaya 6, 2 masaya 10, 3 masaya 14 kişi oturabiliyor. 50 kişinin oturabilmesi için kaç masa birleştirilmelidir?",
+       "c": [
+        "12",
+        "8",
+        "13",
+        "11"
+       ],
+       "a": "12",
+       "x": "Kural 4 × masa + 2'dir. 50 − 2 = 48 ve 48 ÷ 4 = 12.",
+       "zorluk": "zor",
+       "id": "mat-6-t3-03",
+       "kod": "MAT.5.2.3",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "6 + 4 × 5 − 2 sayı cümlesinde parantez nereye konulursa sonuç 48 olur?",
+       "c": [
+        "(6 + 4 × 5) − 2",
+        "(6 + 4) × 5 − 2",
+        "6 + (4 × 5) − 2",
+        "6 + 4 × (5 − 2)"
+       ],
+       "a": "(6 + 4) × 5 − 2",
+       "x": "(6 + 4) × 5 − 2 = 50 − 2 = 48. Diğerleri 24, 18 ve 24'tür.",
+       "zorluk": "zor",
+       "id": "mat-6-t3-04",
+       "kod": "MAT.5.2.2"
+      },
+      {
+       "s": "7 × 18 + 7 × 12 işleminin kısa yoldan yapılışı hangisidir?",
+       "c": [
+        "14 × 30",
+        "7 × 216",
+        "49 × 30",
+        "7 × 30"
+       ],
+       "a": "7 × 30",
+       "x": "Dağılma özelliği tersten kullanılır: 7 × (18 + 12) = 7 × 30 = 210.",
+       "zorluk": "zor",
+       "id": "mat-6-t3-05",
+       "kod": "MAT.5.2.1"
+      },
+      {
+       "s": "Efe, \"7, 10, 13, 16, … örüntüsünün 50. terimi 3 × 50 = 150'dir.\" diyor. Doğru değerlendirme hangisidir?",
+       "c": [
+        "Yanlıştır. Kural 3 × adım + 4'tür, 50. terim 154'tür.",
+        "Yanlıştır. Kural 7 × adım'dır, 50. terim 350'dir.",
+        "Doğrudur. Örüntü 3'er arttığı için 3 × 50 yapılır.",
+        "Yanlıştır. Kural 3 × adım + 7'dir, 50. terim 157'dir."
+       ],
+       "a": "Yanlıştır. Kural 3 × adım + 4'tür, 50. terim 154'tür.",
+       "x": "Efe kuralını 1. adımda denemeliydi: 3 × 1 = 3, oysa terim 7'dir. 4 eklemek gerekir.",
+       "zorluk": "zor",
+       "id": "mat-6-t3-06",
+       "kod": "MAT.5.2.3"
+      },
+      {
+       "s": "(100 − 4 × 15) ÷ 2 sayı cümlesine uygun problem hangisidir?",
+       "c": [
+        "100 TL'den 4 TL harcandı. Kalan para 15 ile çarpılıp 2'ye bölündü. Sonuç kaç TL'dir?",
+        "100 TL 2 kardeşe paylaştırıldı. Her biri 15 TL'lik 4 defter aldı. Birinin kaç TL'si kaldı?",
+        "100 TL ile 15 TL'lik 4 defter alındı. Kalan para 2 kardeşe eşit paylaştırıldı. Birine kaç TL düştü?",
+        "15 TL'lik 4 defterin fiyatına 100 TL eklendi ve 2'ye bölündü. Sonuç kaç TL'dir?"
+       ],
+       "a": "100 TL ile 15 TL'lik 4 defter alındı. Kalan para 2 kardeşe eşit paylaştırıldı. Birine kaç TL düştü?",
+       "x": "4 × 15 defterlerin parasıdır, 100'den çıkarılır, kalan 2'ye bölünür: 20 TL.",
+       "zorluk": "zor",
+       "id": "mat-6-t3-07",
+       "kod": "MAT.5.2.2"
+      },
+      {
+       "s": "Can'ın algoritması \"Sayıyı gir, 2 ekle, 3 ile çarp, yazdır\"; Eda'nınki \"Sayıyı gir, 3 ile çarp, 2 ekle, yazdır\" biçimindedir. İkisine de 4 girilirse yazdırılan sayıların farkı kaçtır?",
+       "c": [
+        "0",
+        "4",
+        "2",
+        "6"
+       ],
+       "a": "4",
+       "x": "Can: (4 + 2) × 3 = 18. Eda: 4 × 3 + 2 = 14. Fark 4'tür.",
+       "zorluk": "zor",
+       "id": "mat-6-t3-08",
+       "kod": "MAT.5.2.4"
+      },
+      {
+       "s": "Bir çarpma işleminde çarpanlardan biri 2 katına çıkarılıp diğeri yarıya indirilirse çarpım değişmez. Buna göre 25 × 48 işlemi hangisine eşittir?",
+       "c": [
+        "100 × 24",
+        "50 × 96",
+        "50 × 24",
+        "50 × 48"
+       ],
+       "a": "50 × 24",
+       "x": "25'in 2 katı 50, 48'in yarısı 24'tür. İkisinin de sonucu 1 200'dür.",
+       "zorluk": "zor",
+       "id": "mat-6-t3-09",
+       "kod": "MAT.5.2.1"
+      },
+      {
+       "s": "(3 + 2)² − 4 × (9 − 6) işleminin sonucu kaçtır?",
+       "c": [
+        "37",
+        "63",
+        "1",
+        "13"
+       ],
+       "a": "13",
+       "x": "5² = 25 ve 9 − 6 = 3. 25 − 4 × 3 = 25 − 12 = 13.",
+       "zorluk": "zor",
+       "id": "mat-6-t3-10",
+       "kod": "MAT.5.2.2"
+      },
+      {
+       "s": "Noktalarla yapılan örüntünün 1. adımında 3, 2. adımında 6, 3. adımında 9 nokta vardır. Her adıma bir de merkez noktası eklenirse yeni örüntünün 12. adımında kaç nokta olur?",
+       "c": [
+        "39",
+        "48",
+        "37",
+        "36"
+       ],
+       "a": "37",
+       "x": "Yeni kural 3 × adım + 1: 3 × 12 + 1 = 37.",
+       "zorluk": "zor",
+       "id": "mat-6-t3-11",
+       "kod": "MAT.5.2.3"
+      },
+      {
+       "s": "3 × ■ + 4 = 25 eşitliğinde ■ kaçtır?",
+       "c": [
+        "6",
+        "7",
+        "8",
+        "21"
+       ],
+       "a": "7",
+       "x": "İki taraftan 4 çıkar: 3 × ■ = 21. İki tarafı 3'e böl: ■ = 7.",
+       "zorluk": "zor",
+       "id": "mat-6-t3-12",
+       "kod": "MAT.5.2.1"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "sorular": [
+      {
+       "s": "Aşağıdaki algoritmada 23 girilirse ne yazdırılır?\n\n1. Sayıyı gir\n2. Sayı 5'ten küçük olana kadar sayıdan 5 çıkar\n3. Kalan sayıyı yazdır",
+       "c": [
+        "3",
+        "18",
+        "4",
+        "2"
+       ],
+       "a": "3",
+       "x": "23 → 18 → 13 → 8 → 3. Bu, 23'ün 5'e bölümünden kalandır.",
+       "zorluk": "zor",
+       "id": "mat-6-t4-01",
+       "kod": "MAT.5.2.4"
+      },
+      {
+       "s": "Ayşe 18 − 6 ÷ 3 işleminin sonucunu 4 bulmuştur. Hatası nedir?",
+       "c": [
+        "Önce bölme yapmıştır. Doğru sonuç 4'tür.",
+        "Hatası yoktur. Doğru sonuç 4'tür.",
+        "Bölmeyi yanlış yapmıştır. Doğru sonuç 15'tir.",
+        "Önce çıkarma yapmıştır. Doğru sonuç 16'dır."
+       ],
+       "a": "Önce çıkarma yapmıştır. Doğru sonuç 16'dır.",
+       "x": "6 ÷ 3 = 2, 18 − 2 = 16. Ayşe (18 − 6) ÷ 3 işlemini yapmıştır.",
+       "zorluk": "zor",
+       "id": "mat-6-t4-02",
+       "kod": "MAT.5.2.2"
+      },
+      {
+       "s": "▲ = ● + 5 eşitliği doğrudur. Hangisi **her zaman** doğrudur?",
+       "c": [
+        "▲ + 3 = ● + 8",
+        "▲ + 3 = ● + 5",
+        "▲ + 5 = ●",
+        "▲ − 5 = ● + 5"
+       ],
+       "a": "▲ + 3 = ● + 8",
+       "x": "İki tarafa da 3 eklenirse ▲ + 3 = ● + 5 + 3 = ● + 8 olur.",
+       "zorluk": "zor",
+       "id": "mat-6-t4-03",
+       "kod": "MAT.5.2.1"
+      },
+      {
+       "s": "3, 8, 13, 18, … örüntüsünde 98 kaçıncı terimdir?",
+       "c": [
+        "18",
+        "20",
+        "21",
+        "19"
+       ],
+       "a": "20",
+       "x": "Kural 5 × adım − 2. 98 + 2 = 100 ve 100 ÷ 5 = 20. adım.",
+       "zorluk": "zor",
+       "id": "mat-6-t4-04",
+       "kod": "MAT.5.2.3"
+      },
+      {
+       "s": "Girilen sayıdan art arda 6 çıkarıp sayı 0 olunca duran ve **kaç kez çıkardığını** yazdıran bir algoritma hangi işlemi yapar?",
+       "c": [
+        "Sayının 6 fazlasını bulur.",
+        "Sayıdan yalnız 6 çıkarır.",
+        "Sayıyı 6'ya böler.",
+        "Sayıyı 6 ile çarpar."
+       ],
+       "a": "Sayıyı 6'ya böler.",
+       "x": "Bölme, tekrarlı çıkarmadır. 24 girilirse 4 kez çıkarılır: 24 ÷ 6 = 4.",
+       "zorluk": "zor",
+       "id": "mat-6-t4-05",
+       "kod": "MAT.5.2.4"
+      },
+      {
+       "s": "2 × (■ + 3)² = 50 eşitliğinde ■ yerine hangi doğal sayı gelmelidir?",
+       "c": [
+        "1",
+        "2",
+        "5",
+        "22"
+       ],
+       "a": "2",
+       "x": "İki taraf 2'ye bölünür: (■ + 3)² = 25. 5² = 25 olduğundan ■ + 3 = 5 ve ■ = 2.",
+       "zorluk": "çok zor",
+       "id": "mat-6-t4-06",
+       "kod": "MAT.5.2.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Ece'nin kumbarasında ilk hafta 50 TL, Can'ınkinde 8 TL vardır. Her hafta Ece 3 TL, Can 5 TL ekliyor. Kaçıncı haftada kumbaralarındaki para **eşit** olur?",
+       "c": [
+        "42",
+        "20",
+        "21",
+        "22"
+       ],
+       "a": "22",
+       "x": "Aradaki 42 TL'lik fark her hafta 2 TL azalır: 42 ÷ 2 = 21 hafta sonra, yani 22. haftada eşitlenir.",
+       "zorluk": "çok zor",
+       "id": "mat-6-t4-07",
+       "kod": "MAT.5.2.3",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Bir algoritma şöyle çalışıyor: \"Sayı çiftse 2'ye böl, tekse 1 ekle. Sayı 1 olunca dur.\" 20 sayısı girilirse algoritma durana kadar **kaç işlem** yapar?",
+       "c": [
+        "6",
+        "5",
+        "7",
+        "8"
+       ],
+       "a": "7",
+       "x": "20 → 10 → 5 → 6 → 3 → 4 → 2 → 1. Toplam 7 işlem yapılır.",
+       "zorluk": "çok zor",
+       "id": "mat-6-t4-08",
+       "kod": "MAT.5.2.4",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "▲ + ▲ + ● = 26 ve ▲ + ● = 17 eşitlikleri veriliyor. ● kaçtır?",
+       "c": [
+        "8",
+        "9",
+        "13",
+        "7"
+       ],
+       "a": "8",
+       "x": "Birinci eşitlikte ▲ + ● yerine 17 yazılır: ▲ + 17 = 26, ▲ = 9. ● = 17 − 9 = 8.",
+       "zorluk": "çok zor",
+       "id": "mat-6-t4-09",
+       "kod": "MAT.5.2.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Bir yarışmada her doğru cevap 5 puan kazandırıyor, her yanlış cevap 2 puan kaybettiriyor. Yarışma sonunda herkese 3² puan ekleniyor. 12 doğru ve 4 yanlış yapan yarışmacının puanı kaçtır?",
+       "c": [
+        "69",
+        "52",
+        "61",
+        "58"
+       ],
+       "a": "61",
+       "x": "12 × 5 − 4 × 2 + 3² = 60 − 8 + 9 = 61.",
+       "zorluk": "çok zor",
+       "id": "mat-6-t4-10",
+       "kod": "MAT.5.2.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Sabit artan bir sayı örüntüsünün 4. terimi 19, 7. terimi 31'dir. Örüntünün 20. terimi kaçtır?",
+       "c": [
+        "79",
+        "80",
+        "87",
+        "83"
+       ],
+       "a": "83",
+       "x": "3 adımda 12 artmıştır, artış 4'tür. Kural 4 × adım + 3: 4 × 20 + 3 = 83.",
+       "zorluk": "çok zor",
+       "id": "mat-6-t4-11",
+       "kod": "MAT.5.2.3",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "25 × 37 + 25 × 63 − 500 işleminin sonucu kaçtır?",
+       "c": [
+        "1 500",
+        "2 000",
+        "2 400",
+        "2 500"
+       ],
+       "a": "2 000",
+       "x": "Dağılma özelliğiyle 25 × (37 + 63) = 25 × 100 = 2 500. 2 500 − 500 = 2 000.",
+       "zorluk": "çok zor",
+       "id": "mat-6-t4-12",
+       "kod": "MAT.5.2.1",
+       "cikmisTarzi": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mat-7",
+   "ad": "Veriden Olasılığa",
+   "unite": 7,
+   "uniteAd": "Veriden Olasılığa",
+   "kodlar": [
+    "MAT.5.6.1",
+    "MAT.5.6.2"
+   ],
+   "haftalar": null,
+   "not": "### 1. Olasılık nedir?\n\nOlasılık, bir olayın gerçekleşmesini ne kadar beklediğimizi anlatır. Bu yıl olasılığı formülle hesaplamıyoruz. Bildiklerimize ve mantığımıza dayanarak **tahmin ediyoruz**.\n\n### 2. Olasılık 0 ile 1 arasındadır\n\n| | İmkânsız | Az olasılıklı | Yarı yarıya | Çok olasılıklı | Kesin |\n|---|---|---|---|---|---|\n| Sayı | 0 | 0'a yakın | 1/2 | 1'e yakın | 1 |\n| Yüzde | %0 | örneğin %10 | %50 | örneğin %90 | %100 |\n\n- **İmkânsız olay** hiç gerçekleşmez: Sıradan bir zarda 7 gelmesi.\n- **Kesin olay** mutlaka gerçekleşir: Pazartesiden sonra salı gelmesi.\n- Bir olasılık **0'dan küçük, 1'den büyük olamaz**. \"%120 ihtimalle\" demek günlük konuşmada kullanılır ama matematikte doğru değildir.\n- Aynı olasılık kesirle, ondalıkla ya da yüzdeyle yazılabilir: 1/4 = 0,25 = %25\n\n### 3. Az olasılıklı, çok olasılıklı\n\nKarar verirken **neden** göster:\n\n- **Sayıya bak:** Torbada 3 kırmızı, 1 mavi özdeş top varsa kırmızı çekmek daha olasıdır, çünkü kırmızı top daha fazladır.\n- **Alana bak:** Çarkta en büyük bölgenin gelmesi daha olasıdır.\n- **Bilgine bak:** Temmuzda Antalya'da kar yağması az olasılıklıdır.\n\n\"Kırmızı benim şanslı rengim\" bir gerekçe **değildir**. Duygularımız olayın olasılığını değiştirmez.\n\n### 4. Adil oyun\n\nHerkesin kazanma olasılığı eşitse oyun **adildir**.\n\n> **Örnek:** Yarısı mavi, yarısı sarı bir çarkta biri maviyi, öbürü sarıyı seçerse oyun adildir. Çarkın çoğu maviyse adil değildir.\n\n### Sık yapılan hatalar\n\n- \"Az olasılıklı\" ile \"imkânsız\"ı karıştırmak. Az olasılıklı olay da gerçekleşebilir.\n- \"Çok olasılıklı\" ile \"kesin\"i karıştırmak. %90 ihtimalli olay gerçekleşmeyebilir.\n- \"Üç kez yazı geldi, şimdi kesin tura gelir\" demek. Para önceki atışları hatırlamaz.",
+   "testler": [
+    {
+     "no": 1,
+     "sorular": [
+      {
+       "s": "Kesin bir olayın olasılık değeri kaçtır?",
+       "c": [
+        "0",
+        "1/2",
+        "10",
+        "1"
+       ],
+       "a": "1",
+       "x": "Kesin olayın olasılığı 1, yani %100'dür.",
+       "zorluk": "kolay",
+       "id": "mat-7-t1-01",
+       "kod": "MAT.5.6.1"
+      },
+      {
+       "s": "Torbada özdeş 8 kırmızı ve 2 mavi top vardır. Bakmadan çekilen bir top için hangisi doğrudur?",
+       "c": [
+        "Kırmızı gelmesi kesindir.",
+        "İki rengin olasılığı eşittir.",
+        "Kırmızı gelmesi daha olasılıklıdır.",
+        "Mavi gelmesi daha olasılıklıdır."
+       ],
+       "a": "Kırmızı gelmesi daha olasılıklıdır.",
+       "x": "Kırmızı toplar daha fazladır. Ama mavi de gelebileceği için kırmızı kesin değildir.",
+       "zorluk": "kolay",
+       "id": "mat-7-t1-02",
+       "kod": "MAT.5.6.2"
+      },
+      {
+       "s": "Hangisi imkânsız bir olaydır?",
+       "c": [
+        "Sıradan bir zar atınca 7 gelmesi",
+        "Havaya atılan paranın tura gelmesi",
+        "Sıradan bir zar atınca 6 gelmesi",
+        "Yarın havanın bulutlu olması"
+       ],
+       "a": "Sıradan bir zar atınca 7 gelmesi",
+       "x": "Zarın yüzlerinde 1'den 6'ya kadar sayılar vardır, 7 yoktur.",
+       "zorluk": "kolay",
+       "id": "mat-7-t1-03",
+       "kod": "MAT.5.6.1"
+      },
+      {
+       "s": "Hangisi **az olasılıklı** bir olaydır?",
+       "c": [
+        "Akşam havanın kararması",
+        "Bir okulda teneffüs zilinin çalması",
+        "Ocak ayında Erzurum'da kar yağması",
+        "Temmuzda Antalya sahilinde kar yağması"
+       ],
+       "a": "Temmuzda Antalya sahilinde kar yağması",
+       "x": "Antalya sahili temmuzda çok sıcaktır, kar beklenmez.",
+       "zorluk": "kolay",
+       "id": "mat-7-t1-04",
+       "kod": "MAT.5.6.2"
+      },
+      {
+       "s": "Hangisi kesin bir olaydır?",
+       "c": [
+        "Maçı ev sahibi takımın kazanması",
+        "Yarın okulda sınav olması",
+        "Pazartesiden sonraki günün salı olması",
+        "Torbadan mavi top çekilmesi"
+       ],
+       "a": "Pazartesiden sonraki günün salı olması",
+       "x": "Günlerin sırası değişmez. Diğer olayların sonucu önceden bilinmez.",
+       "zorluk": "kolay",
+       "id": "mat-7-t1-05",
+       "kod": "MAT.5.6.1"
+      },
+      {
+       "s": "\"Çok olasılıklı\" bir olay için hangisi doğrudur?",
+       "c": [
+        "Mutlaka gerçekleşir.",
+        "Gerçekleşmesi beklenir ama kesin değildir.",
+        "Olasılığı 1'den büyüktür.",
+        "Hiç gerçekleşmez."
+       ],
+       "a": "Gerçekleşmesi beklenir ama kesin değildir.",
+       "x": "Olasılığı 1'e yakındır ama 1 olmak zorunda değildir.",
+       "zorluk": "kolay",
+       "id": "mat-7-t1-06",
+       "kod": "MAT.5.6.2"
+      },
+      {
+       "s": "İmkânsız bir olayın olasılığı yüzdeyle nasıl gösterilir?",
+       "c": [
+        "%1",
+        "%100",
+        "%50",
+        "%0"
+       ],
+       "a": "%0",
+       "x": "İmkânsız olayın olasılığı 0'dır, 0 da %0'a denktir.",
+       "zorluk": "kolay",
+       "id": "mat-7-t1-07",
+       "kod": "MAT.5.6.1"
+      },
+      {
+       "s": "8 eş dilimli bir çarkın 5 dilimi mavi, 2 dilimi yeşil, 1 dilimi kırmızıdır. Çark çevrildiğinde hangi rengin gelmesi **en az** olasılıklıdır?",
+       "c": [
+        "Hepsi eşittir",
+        "Kırmızı",
+        "Mavi",
+        "Yeşil"
+       ],
+       "a": "Kırmızı",
+       "x": "En az dilim kırmızıya aittir.",
+       "zorluk": "kolay",
+       "id": "mat-7-t1-08",
+       "kod": "MAT.5.6.2"
+      },
+      {
+       "s": "İki kişi yazı tura atarak oyuna kimin başlayacağını seçiyor. Biri yazıyı, diğeri turayı seçmiştir. Bu yöntem için ne söylenir?",
+       "c": [
+        "Adil değildir, tura daha sık gelir.",
+        "Adildir, iki sonucun olasılığı eşittir.",
+        "Adildir, para her zaman dik durur.",
+        "Adil değildir, yazı daha sık gelir."
+       ],
+       "a": "Adildir, iki sonucun olasılığı eşittir.",
+       "x": "Yazı ve tura eşit olasılıklıdır.",
+       "zorluk": "kolay",
+       "id": "mat-7-t1-09",
+       "kod": "MAT.5.6.2"
+      },
+      {
+       "s": "Bir akvaryumda 15 turuncu, 2 siyah balık vardır. Kepçeye rastgele giren bir balığın siyah olması için hangisi uygundur?",
+       "c": [
+        "Az olasılıklı",
+        "İmkânsız",
+        "Çok olasılıklı",
+        "Kesin"
+       ],
+       "a": "Az olasılıklı",
+       "x": "Siyah balıklar azdır ama vardır.",
+       "zorluk": "kolay",
+       "id": "mat-7-t1-10",
+       "kod": "MAT.5.6.2"
+      },
+      {
+       "s": "Olayları olasılığı **küçükten büyüğe** sırala:\n\nI. Yazı tura atınca yazı gelmesi\nII. Sıradan bir zarda 8 gelmesi\nIII. Çarşambadan sonra perşembe gelmesi",
+       "c": [
+        "II – I – III",
+        "III – I – II",
+        "I – II – III",
+        "II – III – I"
+       ],
+       "a": "II – I – III",
+       "x": "II imkânsız (0), I yarı yarıya (1/2), III kesindir (1).",
+       "zorluk": "orta",
+       "id": "mat-7-t1-11",
+       "kod": "MAT.5.6.1"
+      },
+      {
+       "s": "Bir oyunda kazanma olasılıkları dört öğrenciye göre şöyledir: 0,4 – %45 – 1/2 – 2/5. Kazanmaya en çok ihtimal veren öğrencinin tahmini hangisidir?",
+       "c": [
+        "0,4",
+        "2/5",
+        "1/2",
+        "%45"
+       ],
+       "a": "1/2",
+       "x": "Yüzde olarak %40, %45, %50 ve %40'tır.",
+       "zorluk": "orta",
+       "id": "mat-7-t1-12",
+       "kod": "MAT.5.6.1"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "sorular": [
+      {
+       "s": "Dört torbadaki özdeş topların sayıları verilmiştir. Hangi torbadan kırmızı top çekmek **kesindir**?\n\n| Torba | Kırmızı | Mavi |\n|---|---|---|\n| A | 9 | 1 |\n| B | 5 | 5 |\n| C | 3 | 0 |\n| D | 0 | 8 |",
+       "c": [
+        "B",
+        "A",
+        "D",
+        "C"
+       ],
+       "a": "C",
+       "x": "C torbasında yalnız kırmızı top vardır. A'da kırmızı çok olasılıklıdır ama kesin değildir.",
+       "zorluk": "orta",
+       "id": "mat-7-t2-01",
+       "kod": "MAT.5.6.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Hangisi bir olayın olasılık değeri **olamaz**?",
+       "c": [
+        "0",
+        "3/4",
+        "1,2",
+        "0,35"
+       ],
+       "a": "1,2",
+       "x": "Olasılık 0 ile 1 arasındadır (0 ve 1 dâhil). 1,2 ise 1'den büyüktür.",
+       "zorluk": "orta",
+       "id": "mat-7-t2-02",
+       "kod": "MAT.5.6.1"
+      },
+      {
+       "s": "Bir hava durumu sunucusu \"Yarın yağmur yağma olasılığı %50.\" diyor. Bu olasılık olasılık doğrusunda nerede gösterilir?",
+       "c": [
+        "1'in sağında",
+        "1'in üzerinde",
+        "0 ile 1'in tam ortasında",
+        "0'ın üzerinde"
+       ],
+       "a": "0 ile 1'in tam ortasında",
+       "x": "%50 = 1/2'dir, 0 ile 1'in tam ortasıdır.",
+       "zorluk": "orta",
+       "id": "mat-7-t2-03",
+       "kod": "MAT.5.6.1"
+      },
+      {
+       "s": "Bir çarkın yarısından fazlası sarı, kalan kısmı mordur. Çark çevrildiğinde sarı gelme olasılığı için hangisi söylenebilir?",
+       "c": [
+        "%100'dür.",
+        "%50'den küçüktür.",
+        "Tam olarak %50'dir.",
+        "%50'den büyüktür."
+       ],
+       "a": "%50'den büyüktür.",
+       "x": "Sarı bölge çarkın yarısından büyük olduğu için sarı daha olasılıklıdır.",
+       "zorluk": "orta",
+       "id": "mat-7-t2-04",
+       "kod": "MAT.5.6.2"
+      },
+      {
+       "s": "%25 olasılık, kesirle hangi değere eşittir?",
+       "c": [
+        "3/4",
+        "2/5",
+        "1/4",
+        "1/25"
+       ],
+       "a": "1/4",
+       "x": "25/100 = 1/4.",
+       "zorluk": "orta",
+       "id": "mat-7-t2-05",
+       "kod": "MAT.5.6.1"
+      },
+      {
+       "s": "Torbada 3 kırmızı ve 1 mavi özdeş top vardır. Çekilen topun kırmızı olmasını bekleyen dört öğrenciden hangisinin **gerekçesi** doğrudur?",
+       "c": [
+        "Ada: \"Torbada kırmızı top sayısı daha fazla.\"",
+        "Cem: \"Dün de kırmızı çekmiştim.\"",
+        "Duru: \"Kırmızı daha güzel bir renk.\"",
+        "Bora: \"Kırmızı benim şanslı rengim.\""
+       ],
+       "a": "Ada: \"Torbada kırmızı top sayısı daha fazla.\"",
+       "x": "Olasılığı etkileyen, torbadaki topların sayısıdır.",
+       "zorluk": "orta",
+       "id": "mat-7-t2-06",
+       "kod": "MAT.5.6.2"
+      },
+      {
+       "s": "Tabloda dört olay için tahmin edilen olasılıklar verilmiştir. Gerçekleşmesi **en çok** beklenen olay hangisidir?\n\n| Olay | Olasılık |\n|---|---|\n| I | %40 |\n| II | 0,9 |\n| III | 1/2 |\n| IV | 0,09 |",
+       "c": [
+        "III",
+        "II",
+        "I",
+        "IV"
+       ],
+       "a": "II",
+       "x": "Yüzde olarak %40, %90, %50 ve %9'dur. 1'e en yakın olan II'dir.",
+       "zorluk": "orta",
+       "id": "mat-7-t2-07",
+       "kod": "MAT.5.6.1"
+      },
+      {
+       "s": "Nisa çoraplarını çekmeceden karanlıkta alıyor. Çekmecede 12 siyah, 5 beyaz, 1 sarı çorap vardır. Aldığı ilk çorabın rengi için olasılıklar **büyükten küçüğe** nasıl sıralanır?",
+       "c": [
+        "Siyah – sarı – beyaz",
+        "Siyah – beyaz – sarı",
+        "Sarı – beyaz – siyah",
+        "Beyaz – siyah – sarı"
+       ],
+       "a": "Siyah – beyaz – sarı",
+       "x": "Sayısı çok olan rengin gelmesi daha olasılıklıdır: 12 > 5 > 1.",
+       "zorluk": "orta",
+       "id": "mat-7-t2-08",
+       "kod": "MAT.5.6.2"
+      },
+      {
+       "s": "Torbada yalnız 5 tane yeşil top vardır. Torbadan bakmadan çekilen topun yeşil olması nasıl bir olaydır?",
+       "c": [
+        "Kesin",
+        "Az olasılıklı",
+        "İmkânsız",
+        "Yarı yarıya olasılıklı"
+       ],
+       "a": "Kesin",
+       "x": "Torbada başka renk yoktur, çekilen top mutlaka yeşildir.",
+       "zorluk": "orta",
+       "id": "mat-7-t2-09",
+       "kod": "MAT.5.6.1"
+      },
+      {
+       "s": "Sıradan bir zar atılıyor. Hangi olay **en çok** olasılıklıdır?",
+       "c": [
+        "5'ten büyük sayı gelmesi",
+        "2'den büyük sayı gelmesi",
+        "6 gelmesi",
+        "3'ten küçük sayı gelmesi"
+       ],
+       "a": "2'den büyük sayı gelmesi",
+       "x": "2'den büyük 4 sayı vardır (3, 4, 5, 6). Diğerlerinde 1, 2 ve 1 sayı vardır.",
+       "zorluk": "orta",
+       "id": "mat-7-t2-10",
+       "kod": "MAT.5.6.2"
+      },
+      {
+       "s": "Torbada yalnız 5 tane yeşil top vardır. Torbadan bakmadan çekilen topun **mavi** olma olasılığı kaçtır?",
+       "c": [
+        "0",
+        "1/2",
+        "1",
+        "1/5"
+       ],
+       "a": "0",
+       "x": "Torbada mavi top olmadığı için bu olay imkânsızdır.",
+       "zorluk": "orta",
+       "id": "mat-7-t2-11",
+       "kod": "MAT.5.6.1"
+      },
+      {
+       "s": "Sabah gökyüzü kapkara bulutlarla kaplıdır ve uzaktan gök gürültüsü duyulmaktadır. Bugün yağmur yağması için en uygun tahmin hangisidir?",
+       "c": [
+        "Olasılığı 0",
+        "Az olasılıklı",
+        "İmkânsız",
+        "Çok olasılıklı"
+       ],
+       "a": "Çok olasılıklı",
+       "x": "Bulut ve gök gürültüsü yağmurun habercisidir.",
+       "zorluk": "orta",
+       "id": "mat-7-t2-12",
+       "kod": "MAT.5.6.2"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "sorular": [
+      {
+       "s": "10 eş dilimli bir çarkın 5 dilimi mavi, 3 dilimi sarı, 2 dilimi yeşildir. Hangileri doğrudur?\n\nI. En az beklenen renk yeşildir.\nII. Mavi gelme olasılığı yarı yarıyadır.\nIII. Sarı gelmesi imkânsızdır.",
+       "c": [
+        "Yalnız I",
+        "II ve III",
+        "I ve II",
+        "I, II ve III"
+       ],
+       "a": "I ve II",
+       "x": "Yeşil en az dilimdedir. Mavi 10 dilimin 5'idir, yani %50. Sarı dilim olduğu için sarı gelebilir.",
+       "zorluk": "orta",
+       "id": "mat-7-t3-01",
+       "kod": "MAT.5.6.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Dört olayın tahmini olasılıkları 0,6 – 1/2 – %65 – 2/5'tir. Olasılık doğrusunda 0'dan 1'e doğru giderken **üçüncü sırada** hangisi yer alır?",
+       "c": [
+        "2/5",
+        "0,6",
+        "1/2",
+        "%65"
+       ],
+       "a": "0,6",
+       "x": "Yüzde olarak %40, %50, %60, %65 sıralanır. Üçüncü 0,6'dır.",
+       "zorluk": "zor",
+       "id": "mat-7-t3-02",
+       "kod": "MAT.5.6.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Sıradan bir zarla iki kişilik üç oyun tasarlanıyor:\n\nI. 1, 2, 3 gelirse Ali; 4, 5, 6 gelirse Ela kazanır.\nII. 6 gelirse Ali, diğerleri gelirse Ela kazanır.\nIII. Çift gelirse Ali, tek gelirse Ela kazanır.\n\nHangi oyunlar **adildir**?",
+       "c": [
+        "II ve III",
+        "Yalnız I",
+        "I ve II",
+        "I ve III"
+       ],
+       "a": "I ve III",
+       "x": "I ve III'te her iki oyuncuya da 3'er sayı kazandırır. II'de Ali'ye 1, Ela'ya 5 sayı kazandırır.",
+       "zorluk": "zor",
+       "id": "mat-7-t3-03",
+       "kod": "MAT.5.6.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Torbada 6 kırmızı ve 5 beyaz özdeş top vardır. Torbadan 2 kırmızı top alınıp dışarıda bırakılıyor. Yeniden bir top çekilirse hangisi doğrudur?",
+       "c": [
+        "Kırmızı gelmesi daha olasılıklıdır.",
+        "Beyaz gelmesi daha olasılıklıdır.",
+        "Kırmızı gelmesi imkânsızdır.",
+        "İki renk eşit olasılıklıdır."
+       ],
+       "a": "Beyaz gelmesi daha olasılıklıdır.",
+       "x": "Torbada 4 kırmızı, 5 beyaz top kalır.",
+       "zorluk": "zor",
+       "id": "mat-7-t3-04",
+       "kod": "MAT.5.6.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Torbada 6 sarı ve 6 turuncu özdeş top vardır. Sarı çekilmesini **daha olasılıklı** yapmak için ne yapılabilir?",
+       "c": [
+        "Torbaya 3 sarı top eklemek",
+        "Torbadan 2 sarı top çıkarmak",
+        "Torbaya 3 turuncu top eklemek",
+        "Torbayı daha uzun süre karıştırmak"
+       ],
+       "a": "Torbaya 3 sarı top eklemek",
+       "x": "Sarı top sayısı turuncudan fazla olursa sarı daha olasılıklı olur.",
+       "zorluk": "zor",
+       "id": "mat-7-t3-05",
+       "kod": "MAT.5.6.2"
+      },
+      {
+       "s": "A torbasında 9 mavi 1 beyaz, B torbasında 5 mavi 5 beyaz özdeş top vardır. Mavi top çekmek isteyen biri hangi torbayı seçmelidir?",
+       "c": [
+        "B torbasını çünkü renkler eşit sayıdadır.",
+        "A torbasını çünkü topların çoğu mavidir.",
+        "Fark etmez çünkü iki torbada da 10 top vardır.",
+        "B torbasını çünkü beyaz top daha çoktur."
+       ],
+       "a": "A torbasını çünkü topların çoğu mavidir.",
+       "x": "A'da 10 toptan 9'u, B'de 10 toptan 5'i mavidir.",
+       "zorluk": "zor",
+       "id": "mat-7-t3-06",
+       "kod": "MAT.5.6.2"
+      },
+      {
+       "s": "Para üç kez atılıyor ve üçünde de yazı geliyor. Dördüncü atış için hangisi doğrudur?",
+       "c": [
+        "Yazı gelmesi imkânsızdır.",
+        "Tura gelmesi kesindir.",
+        "Yazı ve tura yine eşit olasılıklıdır.",
+        "Yazı gelmesi kesindir."
+       ],
+       "a": "Yazı ve tura yine eşit olasılıklıdır.",
+       "x": "Para önceki atışları hatırlamaz. Her atışta olasılıklar aynıdır.",
+       "zorluk": "zor",
+       "id": "mat-7-t3-07",
+       "kod": "MAT.5.6.2"
+      },
+      {
+       "s": "Bir çarkta 4 eş dilim vardır: 2 sarı, 1 mavi, 1 yeşil. Üç arkadaş birer renk seçip oynayacaktır. Oyunun **adil** olması için ne yapılmalıdır?",
+       "c": [
+        "Çark daha hızlı çevrilmelidir.",
+        "Çarka bir sarı dilim daha eklenmelidir.",
+        "Sarıyı seçen kişi oyuna ilk başlamalıdır.",
+        "Bir sarı dilim çıkarılıp çark 3 eş dilime bölünmelidir."
+       ],
+       "a": "Bir sarı dilim çıkarılıp çark 3 eş dilime bölünmelidir.",
+       "x": "Üç rengin de eşit büyüklükte birer dilimi olursa kazanma olasılıkları eşitlenir.",
+       "zorluk": "zor",
+       "id": "mat-7-t3-08",
+       "kod": "MAT.5.6.2"
+      },
+      {
+       "s": "Torbada 4 kırmızı ve 6 mavi özdeş top vardır. İki rengin çekilme olasılığını **eşitlemek** için torbaya hangi toplar eklenmelidir?",
+       "c": [
+        "2 kırmızı",
+        "6 kırmızı",
+        "2 mavi",
+        "1 kırmızı"
+       ],
+       "a": "2 kırmızı",
+       "x": "4 + 2 = 6 kırmızı ve 6 mavi top olur.",
+       "zorluk": "zor",
+       "id": "mat-7-t3-09",
+       "kod": "MAT.5.6.2"
+      },
+      {
+       "s": "Bir sınıfta 12 kız ve 12 erkek öğrenci vardır. Adlar torbaya yazılıp bir ad çekilecektir. Çekilişten hemen önce 4 kız öğrencinin adı torbadan çıkarılıyor. Ne değişir?",
+       "c": [
+        "Hiçbir şey değişmez, olasılıklar eşit kalır.",
+        "Kız adı çıkması imkânsız olur.",
+        "Kız adı çıkması daha olasılıklı olur.",
+        "Erkek adı çıkması daha olasılıklı olur."
+       ],
+       "a": "Erkek adı çıkması daha olasılıklı olur.",
+       "x": "Torbada 8 kız, 12 erkek adı kalır.",
+       "zorluk": "zor",
+       "id": "mat-7-t3-10",
+       "kod": "MAT.5.6.2"
+      },
+      {
+       "s": "Bir bakkalda son bir hafta içinde satılan dondurmalar: 70 çikolatalı, 20 vanilyalı, 10 limonlu. Bakkal bu veriye bakarak bir sonraki müşteri için hangi tahmini yapabilir?",
+       "c": [
+        "Çikolatalı alması daha olasılıklıdır.",
+        "Limonlu alması imkânsızdır.",
+        "Çikolatalı alması kesindir.",
+        "Üç çeşidi alması eşit olasılıklıdır."
+       ],
+       "a": "Çikolatalı alması daha olasılıklıdır.",
+       "x": "Geçmiş veriler çikolatalının çok tercih edildiğini gösterir ama sonucu kesinleştirmez.",
+       "zorluk": "zor",
+       "id": "mat-7-t3-11",
+       "kod": "MAT.5.6.2"
+      },
+      {
+       "s": "Bir oyunda kırmızı gelirse Elif, mavi gelirse Kaan kazanacaktır. Kaan'ın kazanmasının daha olasılıklı olduğu torba hangisidir?",
+       "c": [
+        "8 kırmızı, 5 mavi",
+        "6 kırmızı, 6 mavi",
+        "7 kırmızı, 9 mavi",
+        "10 kırmızı, 9 mavi"
+       ],
+       "a": "7 kırmızı, 9 mavi",
+       "x": "Mavi toplar yalnız bu torbada kırmızılardan fazladır.",
+       "zorluk": "zor",
+       "id": "mat-7-t3-12",
+       "kod": "MAT.5.6.2"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "sorular": [
+      {
+       "s": "Arda, \"Takımım yarın %150 kazanır.\" diyor. Matematik açısından doğru değerlendirme hangisidir?",
+       "c": [
+        "Doğrudur. Çok güçlü takımların olasılığı %100'ü geçer.",
+        "Yanlıştır. Maçlarda olasılık her zaman %50'dir.",
+        "Doğrudur. %150, 0 ile 1 arasında bir sayıdır.",
+        "Yanlıştır. Olasılık en çok %100 olabilir."
+       ],
+       "a": "Yanlıştır. Olasılık en çok %100 olabilir.",
+       "x": "%150 = 1,5'tir ve 1'den büyüktür.",
+       "zorluk": "zor",
+       "id": "mat-7-t4-01",
+       "kod": "MAT.5.6.1"
+      },
+      {
+       "s": "Bir olayın olasılığı 0,05 olarak tahmin ediliyor. Bu olay için en doğru ifade hangisidir?",
+       "c": [
+        "Gerçekleşebilir ama az olasılıklıdır.",
+        "Gerçekleşmesi imkânsızdır.",
+        "Gerçekleşmesi kesindir.",
+        "Gerçekleşmesi çok olasılıklıdır."
+       ],
+       "a": "Gerçekleşebilir ama az olasılıklıdır.",
+       "x": "0,05 sıfıra yakındır ama sıfır değildir.",
+       "zorluk": "zor",
+       "id": "mat-7-t4-02",
+       "kod": "MAT.5.6.1"
+      },
+      {
+       "s": "10 eş dilimli bir çarkın 3 dilimi ödüllüdür. Deniz, ödül gelme olasılığını parça-bütün düşünerek tahmin ediyor. En uygun tahmin hangisidir?",
+       "c": [
+        "%50",
+        "%70",
+        "%30",
+        "%3"
+       ],
+       "a": "%30",
+       "x": "10 dilimden 3'ü: 3/10 = 30/100 = %30.",
+       "zorluk": "zor",
+       "id": "mat-7-t4-03",
+       "kod": "MAT.5.6.1"
+      },
+      {
+       "s": "Bir olayın olasılığı için yapılan tahminlerden hangisi **matematiksel olarak geçersizdir**?",
+       "c": [
+        "7/5",
+        "%1",
+        "0,99",
+        "5/7"
+       ],
+       "a": "7/5",
+       "x": "7/5 = 1 tam 2/5'tir ve 1'den büyüktür.",
+       "zorluk": "zor",
+       "id": "mat-7-t4-04",
+       "kod": "MAT.5.6.1"
+      },
+      {
+       "s": "Dört öğrenci bir olay için şu tahminleri yapıyor: 0,2 – 1/5 – %20 – 2/10. Tahminler için hangisi doğrudur?",
+       "c": [
+        "Yalnız kesirle yazılanlar geçerlidir.",
+        "En küçük tahmin 0,2'dir.",
+        "Hepsi aynı olasılığı gösterir.",
+        "En büyük tahmin %20'dir."
+       ],
+       "a": "Hepsi aynı olasılığı gösterir.",
+       "x": "0,2 = 2/10 = 1/5 = 20/100 = %20.",
+       "zorluk": "zor",
+       "id": "mat-7-t4-05",
+       "kod": "MAT.5.6.1"
+      },
+      {
+       "s": "Bir torbada özdeş 8 kırmızı, 7 mavi ve 5 sarı top vardır. Sarı çekilmesinin **her iki renkten de** daha olasılıklı olması için torbaya en az kaç sarı top eklenmelidir?",
+       "c": [
+        "3",
+        "5",
+        "2",
+        "4"
+       ],
+       "a": "4",
+       "x": "Sarı top sayısı 8'den fazla, yani en az 9 olmalıdır: 9 − 5 = 4.",
+       "zorluk": "çok zor",
+       "id": "mat-7-t4-06",
+       "kod": "MAT.5.6.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Bir hava durumu uygulaması dört gün için yağmur olasılığını veriyor: Pazartesi %0, salı 0,35, çarşamba 3/4, perşembe %100. Uygulamanın tahminlerine göre hangisi **yanlıştır**?",
+       "c": [
+        "Salı günü yağmur yağması yağmamasından daha olasılıklıdır.",
+        "Çarşamba yağmur yağması çok olasılıklıdır.",
+        "Pazartesi yağmur yağması imkânsız görülmektedir.",
+        "Perşembe yağmur yağması kesin görülmektedir."
+       ],
+       "a": "Salı günü yağmur yağması yağmamasından daha olasılıklıdır.",
+       "x": "Salı için olasılık %35'tir ve %50'den küçüktür. Yağmaması daha olasılıklıdır.",
+       "zorluk": "çok zor",
+       "id": "mat-7-t4-07",
+       "kod": "MAT.5.6.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Torbada özdeş 4 kırmızı ve 3 mavi top vardır. Bakmadan toplar tek tek çekilip dışarıda bırakılıyor. Çekilenlerin içinde **en az bir kırmızı** bulunmasının kesin olması için en az kaç top çekilmelidir?",
+       "c": [
+        "5",
+        "1",
+        "4",
+        "3"
+       ],
+       "a": "4",
+       "x": "En kötü durumda ilk 3 top mavi olur. 4. top mutlaka kırmızıdır.",
+       "zorluk": "çok zor",
+       "id": "mat-7-t4-08",
+       "kod": "MAT.5.6.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Yüzlerinde 1, 1, 2, 2, 2 ve 3 yazan özel bir zar atılıyor. Hangi sıralama gelme olasılığı **büyükten küçüğe** doğrudur?",
+       "c": [
+        "3 – 2 – 1",
+        "2 – 1 – 3",
+        "1 – 2 – 3",
+        "2 – 3 – 1"
+       ],
+       "a": "2 – 1 – 3",
+       "x": "2 sayısı üç yüzde, 1 sayısı iki yüzde, 3 sayısı bir yüzdedir.",
+       "zorluk": "çok zor",
+       "id": "mat-7-t4-09",
+       "kod": "MAT.5.6.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "A çekilişinde 25 biletten 10'u, B çekilişinde 20 biletten 9'u kazandırıyor. Birer bilet çekilecektir. Doğru yorum hangisidir?",
+       "c": [
+        "A'yı seçmek daha iyidir, 25 > 20.",
+        "B'yi seçmek daha iyidir, %45 > %40.",
+        "A'yı seçmek daha iyidir, 10 > 9.",
+        "Fark etmez, ikisinde de kazanmayan bilet vardır."
+       ],
+       "a": "B'yi seçmek daha iyidir, %45 > %40.",
+       "x": "10/25 = 40/100 = %40 ve 9/20 = 45/100 = %45.",
+       "zorluk": "çok zor",
+       "id": "mat-7-t4-10",
+       "kod": "MAT.5.6.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Üç arkadaş sıradan bir zarla **adil** bir oyun oynayacaktır. Hangi kural uygundur?",
+       "c": [
+        "1–3 arası gelirse Ada, 4–5 gelirse Bora, 6 gelirse Cem kazanır.",
+        "1 gelirse Ada, 2 gelirse Bora, diğerlerinde Cem kazanır.",
+        "Tek gelirse Ada, çift gelirse Bora, 6 gelirse Cem kazanır.",
+        "1–2 gelirse Ada, 3–4 gelirse Bora, 5–6 gelirse Cem kazanır."
+       ],
+       "a": "1–2 gelirse Ada, 3–4 gelirse Bora, 5–6 gelirse Cem kazanır.",
+       "x": "Altı sayı üç kişiye ikişer ikişer paylaştırılırsa kazanma olasılıkları eşit olur.",
+       "zorluk": "çok zor",
+       "id": "mat-7-t4-11",
+       "kod": "MAT.5.6.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "12 eş dilimli bir çarkta dilimler kırmızı, mavi ve sarıdır. Kırmızı gelmesi en çok, sarı gelmesi en az olasılıklıdır. Her renkten en az 3 dilim bulunduğuna göre kaç dilim **kırmızıdır**?",
+       "c": [
+        "4",
+        "5",
+        "7",
+        "6"
+       ],
+       "a": "5",
+       "x": "Sarı 3, mavi 4, kırmızı 5 olursa toplam 12 olur. Mavi daha fazla olsaydı kırmızı mavi ile eşit ya da ondan az kalırdı.",
+       "zorluk": "çok zor",
+       "id": "mat-7-t4-12",
+       "kod": "MAT.5.6.2",
+       "cikmisTarzi": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -42,3 +42,47 @@ python3 kaynaklar/fen/pdf/kitap.py    # fen.json → soru bankası PDF'i (Chrome
 
 - Kemik çeşitleri (uzun, kısa, yassı) ve geri dönüşüm kutusu renkleri (Sıfır Atık: mavi, sarı, yeşil, gri) ders kitabıyla karşılaştırılmalı.
 - Doğru şık soruların yaklaşık yarısında en uzun şık; yanlış şıklar uzatılmalı.
+
+## Matematik (5. sınıf)
+
+### Resmî kaynaklar (MEB)
+
+- [TYMM Ortaokul Matematik dersi, 5. sınıf tema sayfaları](https://tymm.meb.gov.tr/ortaokul-matematik-dersi/unite/447)
+- Bursluluk sınavı (İOKBS) 5. sınıf kitapçıkları: [2024](https://odsgm.meb.gov.tr/meb_iys_dosyalar/2024_04/22174119_5_sinif_a_24.pdf), [2025](https://odsgm.meb.gov.tr/meb_iys_dosyalar/2025_04/28174038_5_sinif_a_25.pdf). Yalnız soru tarzı için incelendi, soru alınmadı.
+
+### Repodaki içerik
+
+| Dosya | Ne var |
+|---|---|
+| [kaynaklar/matematik/README.md](matematik/README.md) | İçeriğin açıklaması, düzenleme ve derleme talimatı |
+| [kaynaklar/matematik/kaynak/](matematik/kaynak/) | 7 temanın çalışma notları ve 4'er testi (düz metin, düzenlenebilir) |
+| [kaynaklar/matematik/kaynak/seviye.md](matematik/kaynak/seviye.md) | 21 soruluk seviye belirleme sınavı ve puanlama kuralları |
+| [kaynaklar/matematik/matematik.json](matematik/matematik.json) | Uygulamanın kullanacağı derlenmiş veri (336 test sorusu + 21 seviye sorusu) |
+| [kaynaklar/matematik/pdf/matematik-5-soru-bankasi.pdf](matematik/pdf/matematik-5-soru-bankasi.pdf) | Basılabilir konu özetli soru bankası |
+
+### Öğretmen kontrolü bekleyenler
+
+- Soruların ve çalışma notlarının tamamı. Henüz bir öğretmen incelemedi.
+- Geometrik çizim ve ölçme becerileri çoktan seçmeli soruyla tam ölçülemez; bu testler bilgi kısmını yoklar.
+
+## Türkçe (5. sınıf)
+
+### Resmî kaynaklar (MEB)
+
+- [TYMM Ortaokul Türkçe dersi, 5. sınıf tema sayfaları](https://tymm.meb.gov.tr/ortaokul-turkce-dersi/unite/54)
+- Bursluluk sınavı (İOKBS) 5. sınıf kitapçıkları: [2024](https://odsgm.meb.gov.tr/meb_iys_dosyalar/2024_04/22174119_5_sinif_a_24.pdf), [2025](https://odsgm.meb.gov.tr/meb_iys_dosyalar/2025_04/28174038_5_sinif_a_25.pdf). Yalnız soru tarzı için incelendi, soru alınmadı.
+
+### Repodaki içerik
+
+| Dosya | Ne var |
+|---|---|
+| [kaynaklar/turkce/README.md](turkce/README.md) | İçeriğin açıklaması, düzenleme ve derleme talimatı |
+| [kaynaklar/turkce/kaynak/](turkce/kaynak/) | 6 temanın çalışma notları ve 4'er testi (düz metin, düzenlenebilir) |
+| [kaynaklar/turkce/kaynak/seviye.md](turkce/kaynak/seviye.md) | 18 soruluk seviye belirleme sınavı ve puanlama kuralları |
+| [kaynaklar/turkce/turkce.json](turkce/turkce.json) | Uygulamanın kullanacağı derlenmiş veri (288 test sorusu + 18 seviye sorusu) |
+| [kaynaklar/turkce/pdf/turkce-5-soru-bankasi.pdf](turkce/pdf/turkce-5-soru-bankasi.pdf) | Basılabilir konu özetli soru bankası |
+
+### Öğretmen kontrolü bekleyenler
+
+- Soruların ve çalışma notlarının tamamı. Henüz bir öğretmen incelemedi.
+- Dinleme, konuşma, yazma ve akıcı okuma testle ölçülemez; içerik okuduğunu anlama, söz varlığı, dil yapıları, yazım ve noktalamayı yoklar.

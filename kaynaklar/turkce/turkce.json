@@ -1,0 +1,4670 @@
+{
+ "ders": "turkce",
+ "ad": "Türkçe",
+ "sinif": 5,
+ "kaynak": "MEB Türkiye Yüzyılı Maarif Modeli, Ortaokul Türkçe Dersi 5. sınıf tema sayfaları (tymm.meb.gov.tr)",
+ "seviyeBelirleme": {
+  "aciklama": "Öğrenci uygulamaya ilk girdiğinde bir kez çözer. 6 temanın her birinden 3 soru (kolay, orta, zor), toplam 18 soru. Sorular okuldaki sırayla gelir, cevaplar sınav bitene kadar gösterilmez. Öğrenciye \"Bilmiyorsan boş bırak.\" denir; boş ve yanlış aynı sayılır.\n\n**Konu sonucu (her tema için 3 sorudan doğru sayısı):**\n- **0 veya 1 doğru → Eksik:** Önce çalışma notu, sonra Test 1'den başlanır. Ana ekranda \"Önce bunlara bakalım\" listesinde en üstte gösterilir.\n- **2 doğru → Tekrar:** Çalışma notu önerilir, Test 2'den başlanabilir.\n- **3 doğru → Tamam:** Konu sona bırakılır, doğrudan Test 4 önerilir.\n\n**Önerilen konu sırası**\n1. Okulda işlenmiş temalardan **Eksik** olanlar. Doğru sayısı az olan önce gelir. Eşitse kolay soruyu yanlış yapılan tema, yine eşitse okuldaki sıra önce gelir.\n2. Okulda işlenmiş temalardan **Tekrar** olanlar\n3. Okulda henüz işlenmemiş temalar, okuldaki sırayla (\"Yakında okulda\" etiketiyle)\n\nOkulda henüz işlenmemiş bir temada 0 doğru beklenen bir durumdur. O tema \"eksik\" diye gösterilmez, \"henüz işlenmedi\" diye gösterilir.\n\nTestlerde 12 sorudan 9 veya daha fazlasını doğru yapan öğrencinin o temadaki durumu bir üst seviyeye çıkar (Eksik → Tekrar → Tamam). Tema başına 3 soru yalnızca ilk tahmindir.",
+  "puanlama": {
+   "konuBasinaSoru": 3,
+   "durumlar": {
+    "0": "eksik",
+    "1": "eksik",
+    "2": "tekrar",
+    "3": "tamam"
+   },
+   "baslangicTesti": {
+    "eksik": 1,
+    "tekrar": 2,
+    "tamam": 4
+   },
+   "oneriSirasi": [
+    "islenmis-eksik",
+    "islenmis-tekrar",
+    "islenmemis"
+   ],
+   "seviyeAtlamaTestEsigi": 9
+  },
+  "sorular": [
+   {
+    "s": "\"Sınıfımıza yeni bir **öğrenci** geldi.\" cümlesindeki koyu kelimenin eş anlamlısı hangisidir?",
+    "c": [
+     "öğretmen",
+     "okul",
+     "talebe",
+     "arkadaş"
+    ],
+    "a": "talebe",
+    "x": "Öğrenci ve talebe aynı anlamdadır.",
+    "zorluk": "kolay",
+    "id": "seviye-01",
+    "konu": "tr-1",
+    "kod": "T.O.5.20"
+   },
+   {
+    "s": "Hangi cümlede konuşan kişi **tahmin** yürütmektedir?",
+    "c": [
+     "Sokak lambası yanıyor.",
+     "Sokak sessiz, herhâlde herkes uyudu.",
+     "Saat gece on biri gösteriyor.",
+     "Dün erken yattım."
+    ],
+    "a": "Sokak sessiz, herhâlde herkes uyudu.",
+    "x": "\"Herhâlde\" sözü kesin bilinmeyeni tahmin eder.",
+    "zorluk": "orta",
+    "id": "seviye-02",
+    "konu": "tr-1",
+    "kod": "DYS.DO.5.8"
+   },
+   {
+    "s": "\"Yaz\" kelimesi hangisinde diğerlerinden **farklı** anlamda kullanılmıştır?",
+    "c": [
+     "Geçen yaz çok sıcaktı.",
+     "Bu yaz denize gittik.",
+     "Yaz gelince okullar kapanır.",
+     "Adını tahtaya yaz."
+    ],
+    "a": "Adını tahtaya yaz.",
+    "x": "İlk cümlede yazma işi, diğerlerinde mevsim anlatılır. Kelime eş seslidir.",
+    "zorluk": "zor",
+    "id": "seviye-03",
+    "konu": "tr-1",
+    "kod": "T.O.5.20"
+   },
+   {
+    "s": "\"Yıldızlar gece boyunca bize **göz kırptı**.\" cümlesinde hangi söz sanatı vardır?",
+    "c": [
+     "Kişileştirme",
+     "Söz sanatı yoktur",
+     "Benzetme",
+     "Konuşturma"
+    ],
+    "a": "Kişileştirme",
+    "x": "Göz kırpmak insana özgüdür, yıldızlara verilmiştir.",
+    "zorluk": "kolay",
+    "id": "seviye-04",
+    "konu": "tr-2",
+    "kod": "T.O.5.19"
+   },
+   {
+    "s": "Hangi cümlede büyük harfler **doğru** kullanılmıştır?",
+    "c": [
+     "Müdür selma Hanım, Hasan dayıyla konuştu.",
+     "Müdür Selma Hanım, Hasan dayıyla konuştu.",
+     "Müdür Selma Hanım, hasan Dayıyla konuştu.",
+     "Müdür Selma hanım, Hasan Dayı'yla konuştu."
+    ],
+    "a": "Müdür Selma Hanım, Hasan dayıyla konuştu.",
+    "x": "Kişi adı ve adla kullanılan unvan büyük, akrabalık sözü küçük yazılır.",
+    "zorluk": "orta",
+    "id": "seviye-05",
+    "konu": "tr-2",
+    "kod": "T.Y.5.16"
+   },
+   {
+    "s": "Hangi cümlede hem **ikileme** hem **pekiştirme** vardır?",
+    "c": [
+     "Beyaz kar, bütün yolları kapattı.",
+     "Yavaş yavaş yağan kar, her yeri bembeyaz yaptı.",
+     "Kar yavaş yavaş yağıyordu.",
+     "Kar her yeri bembeyaz yaptı."
+    ],
+    "a": "Yavaş yavaş yağan kar, her yeri bembeyaz yaptı.",
+    "x": "\"Yavaş yavaş\" ikileme, \"bembeyaz\" pekiştirmedir.",
+    "zorluk": "zor",
+    "id": "seviye-06",
+    "konu": "tr-2",
+    "kod": "T.O.5.20"
+   },
+   {
+    "s": "Öğle vakti, okulun kütüphanesinde Derya eski bir defter buldu.\n\nBu cümlede **mekân** hangisidir?",
+    "c": [
+     "Okulun kütüphanesi",
+     "Öğle vakti",
+     "Derya",
+     "Eski bir defter"
+    ],
+    "a": "Okulun kütüphanesi",
+    "x": "\"Nerede?\" sorusunun cevabı okulun kütüphanesidir.",
+    "zorluk": "kolay",
+    "id": "seviye-07",
+    "konu": "tr-3",
+    "kod": "T.O.5.13"
+   },
+   {
+    "s": "Hangi cümlede \"için\" sözü **amaç** bildirir?",
+    "c": [
+     "Çok koştuğu için terledi.",
+     "Hasta olduğu için gelmedi.",
+     "Yağmur yağdığı için ıslandık.",
+     "Kuşu korkutmamak için sessizce yürüdü."
+    ],
+    "a": "Kuşu korkutmamak için sessizce yürüdü.",
+    "x": "\"Korkutmamak amacıyla\" denebilir. Diğerleri neden bildirir.",
+    "zorluk": "orta",
+    "id": "seviye-08",
+    "konu": "tr-3",
+    "kod": "DYS.DO.5.7"
+   },
+   {
+    "s": "\"Sabır, zor bir durumda sakin kalabilmektir. Sabırlı insan, usta bir balıkçı gibidir.\" cümlelerinde sırasıyla hangi yollar kullanılmıştır?",
+    "c": [
+     "Tanımlama – benzetme",
+     "Karşılaştırma – örneklendirme",
+     "Benzetme – tanımlama",
+     "Örneklendirme – benzetme"
+    ],
+    "a": "Tanımlama – benzetme",
+    "x": "İlk cümle \"Sabır nedir?\" sorusuna cevap verir, ikincisi \"gibi\" ile benzetir.",
+    "zorluk": "zor",
+    "id": "seviye-09",
+    "konu": "tr-3",
+    "kod": "T.O.5.18"
+   },
+   {
+    "s": "Hangi cümlede sayı **doğru** yazılmıştır?",
+    "c": [
+     "Köyde üç yüz on kişi yaşıyor.",
+     "Köyde üçyüzon kişi yaşıyor.",
+     "Köyde üçyüz on kişi yaşıyor.",
+     "Köyde üç yüzon kişi yaşıyor."
+    ],
+    "a": "Köyde üç yüz on kişi yaşıyor.",
+    "x": "Birden çok kelimeden oluşan sayılar ayrı yazılır.",
+    "zorluk": "kolay",
+    "id": "seviye-10",
+    "konu": "tr-4",
+    "kod": "T.Y.5.16"
+   },
+   {
+    "s": "Annem çiçekleri suladı, perdeleri çekti, valizi kapının önüne koydu. Son kez anahtarı kontrol etti.\n\nBu metinden hangisi **çıkarılabilir**?",
+    "c": [
+     "Aile yeni bir eve taşınmıştır.",
+     "Evde doğum günü kutlanacaktır.",
+     "Aile bir yolculuğa çıkmak üzeredir.",
+     "Aile tatilden yeni dönmüştür."
+    ],
+    "a": "Aile bir yolculuğa çıkmak üzeredir.",
+    "x": "Valiz, çekilen perdeler ve anahtarın kontrolü yolculuğu düşündürür.",
+    "zorluk": "orta",
+    "id": "seviye-11",
+    "konu": "tr-4",
+    "kod": "T.O.5.8"
+   },
+   {
+    "s": "Dedem her sonbahar bahçenin en ucuna bir fidan diker. \"Meyvesini sen yiyemezsin ki!\" dedim bir gün. Elini toprağa vurdu: \"Ben de dikmediğim ağaçların meyvesiyle büyüdüm.\"\n\nDedenin bu sözüyle **anlatmak istediği** hangisidir?",
+    "c": [
+     "İnsan, kendinden sonra gelecekler için de çalışmalıdır.",
+     "Meyve yemek sağlık için yararlıdır.",
+     "Bahçe işleri insanı çok yorar.",
+     "Fidanlar sonbaharda dikilirse meyve vermez."
+    ],
+    "a": "İnsan, kendinden sonra gelecekler için de çalışmalıdır.",
+    "x": "Dede, başkalarının diktiği ağaçlardan yararlandığı gibi o da başkaları için dikmektedir.",
+    "zorluk": "zor",
+    "id": "seviye-12",
+    "konu": "tr-4",
+    "kod": "T.O.5.9"
+   },
+   {
+    "s": "Hangi cümlede **tırnak işareti** kullanılmalıdır?",
+    "c": [
+     "Öğretmen derse geldi.",
+     "Öğretmen, Sessiz olun. dedi.",
+     "Öğretmenim çok sabırlıdır.",
+     "Öğretmen sessiz olmamızı istedi."
+    ],
+    "a": "Öğretmen, Sessiz olun. dedi.",
+    "x": "Öğretmenin sözü aynen aktarılmıştır: \"Sessiz olun.\"",
+    "zorluk": "kolay",
+    "id": "seviye-13",
+    "konu": "tr-5",
+    "kod": "T.Y.5.16"
+   },
+   {
+    "s": "**Ayla:** Sinemaya gelir misin?\n**Mine:** Bu hafta kardeşime ben bakıyorum.\n\nMine'nin cevabı ne anlama gelir?",
+    "c": [
+     "Filmi daha önce izlediği",
+     "Sinemaya kardeşiyle gideceği",
+     "Sinemayı hiç sevmediği",
+     "Sinemaya gelemeyeceği"
+    ],
+    "a": "Sinemaya gelemeyeceği",
+    "x": "Açıkça \"hayır\" dememiş ama gelemeyeceğini sezdirmiştir.",
+    "zorluk": "orta",
+    "id": "seviye-14",
+    "konu": "tr-5",
+    "kod": "T.O.5.8"
+   },
+   {
+    "s": "Hangi cümlede anlamca **çelişen** sözler kullanılmıştır?",
+    "c": [
+     "Belki bu kitabı okumuştur.",
+     "Bu kitabı mutlaka okumalı.",
+     "Mutlaka bu kitabı okumuş olabilir.",
+     "Galiba bu kitabı okumuş."
+    ],
+    "a": "Mutlaka bu kitabı okumuş olabilir.",
+    "x": "\"Mutlaka\" kesinlik, \"olabilir\" olasılık bildirir.",
+    "zorluk": "zor",
+    "id": "seviye-15",
+    "konu": "tr-5",
+    "kod": "T.Y.5.13"
+   },
+   {
+    "s": "\"İlk olarak suyu kaynat. Ardından makarnayı ekle. Son olarak süz.\" tarifinde su kaynadıktan **sonra** ne yapılır?",
+    "c": [
+     "Makarna süzülür.",
+     "Su dökülür.",
+     "Makarna eklenir.",
+     "Sos yapılır."
+    ],
+    "a": "Makarna eklenir.",
+    "x": "\"Ardından\" ikinci adımı gösterir.",
+    "zorluk": "kolay",
+    "id": "seviye-16",
+    "konu": "tr-6",
+    "kod": "T.O.5.14"
+   },
+   {
+    "s": "\"Kışın C vitamini içeren meyveler yemeliyiz, - - - - portakal ve mandalina.\" cümlesinde boşluğa hangisi gelmelidir?",
+    "c": [
+     "ne yazık ki",
+     "örneğin",
+     "buna rağmen",
+     "kısacası"
+    ],
+    "a": "örneğin",
+    "x": "Portakal ve mandalina örnek olarak verilmiştir.",
+    "zorluk": "orta",
+    "id": "seviye-17",
+    "konu": "tr-6",
+    "kod": "T.Y.5.15"
+   },
+   {
+    "s": "I. Ağaç budanınca yeni dallar çıkarır.\nII. Kışın yapraklarını döken ağaç dinlenmeye geçer.\nIII. Bu dallarda baharda çiçekler açar.\nIV. Bu dönemde dalları budanır.\n\nOluş sırasına göre doğru sıralama hangisidir?",
+    "c": [
+     "II – I – IV – III",
+     "IV – III – II – I",
+     "I – II – III – IV",
+     "II – IV – I – III"
+    ],
+    "a": "II – IV – I – III",
+    "x": "\"Bu dönemde\" II'deki kışı, \"bu dallarda\" I'deki yeni dalları gösterir.",
+    "zorluk": "zor",
+    "id": "seviye-18",
+    "konu": "tr-6",
+    "kod": "T.O.5.14"
+   }
+  ]
+ },
+ "konular": [
+  {
+   "id": "tr-1",
+   "ad": "Oyun Dünyası",
+   "unite": 1,
+   "uniteAd": "Oyun Dünyası",
+   "kodlar": [
+    "T.O.5.3",
+    "T.O.5.4",
+    "T.O.5.5",
+    "T.O.5.6",
+    "T.O.5.7",
+    "T.O.5.15",
+    "T.O.5.20",
+    "T.Y.5.16",
+    "DYS.DO.5.1",
+    "DYS.DO.5.8"
+   ],
+   "haftalar": null,
+   "not": "### 1. Metni okumadan önce ve okurken\n\n- **Tahmin etme:** Başlığa, görsele ve ilk cümleye bak. \"Bu metin ne anlatacak?\" diye sor. Okuyunca tahminini kontrol et.\n- **Yüzey anlam:** Metinde **açıkça yazan** bilgidir. Kim, ne, nerede, ne zaman, nasıl, niçin sorularının cevabı metindedir.\n- **Anahtar kelime:** Metnin konusunu en iyi yansıtan kelimelerdir. Onları çıkarırsan metnin neyi anlattığı anlaşılmaz.\n- **Bilmediğin kelime:** Önce cümlenin gelişinden tahmin et, sonra sözlükten kontrol et.\n\n> **Örnek:** \"Yağmur dinince çocuklar yeniden bahçeye çıktı.\" Çocuklar dışarı çıkabildiğine göre \"dinmek\" burada \"durmak\" demektir.\n\n### 2. Kelimeler arasındaki anlam ilişkileri\n\n| İlişki | Ne demek? | Örnek |\n|---|---|---|\n| Eş anlamlı | Yazılışı farklı, anlamı aynı | öğrenci – talebe, cevap – yanıt |\n| Yakın anlamlı | Anlamı benzer ama tam aynı değil | dargın – kırgın |\n| Zıt anlamlı | Anlamca birbirinin tersi | uzun – kısa, kazanmak – kaybetmek |\n| Eş sesli | Yazılışı aynı, anlamları ilgisiz | **yüz**: sayı / surat |\n\nBir kelimenin olumsuzu zıt anlamlısı **değildir**: \"gelmek\" kelimesinin zıddı \"gitmek\"tir, \"gelmemek\" değildir.\n\n### 3. İsim ve fiil\n\n- **İsim:** Varlıkları, kavramları karşılar: top, oyun, sevinç, Elif.\n- **Fiil:** İş, oluş, hareket bildirir. Sonuna **-mak / -mek** getirilebilir: koş(mak), oyna(mak), büyü(mek).\n\n### 4. Tahmin bildiren sözler\n\nbelki, galiba, sanki, muhtemelen, herhâlde, umarım, tahminim, \"-mıştır\", \"-ebilir\", \"-mış olmalı\"\n\n> **Örnek:** \"Işıkları sönük, uyumuş **olmalılar**.\" Konuşan kişi kesin bilmiyor, tahmin ediyor.\n\n### 5. Yazım ve noktalama\n\n- **Hece:** Her hecede bir ünlü vardır: o-yun-cak, sak-lam-baç.\n- **Satır sonu:** Kelime hecelerinden bölünür ve kısa çizgi ( - ) konur. Satır sonunda ya da başında **tek harf bırakılmaz**: \"o-yuncak\" olmaz, \"oyun-cak\" olur.\n- **Nokta ( . ) nerelerde kullanılır?** Cümle sonu · bazı kısaltmalar (Dr., Prof.) · sıra bildiren sayılar (3. sınıf) · tarihler (15.09.2026) · saatler (09.30) · büyük sayıların üçlü grupları (25.000) · genel ağ adresleri · matematikte çarpma (4.5 = 20)\n\n### Sık yapılan hatalar\n\n- Eş sesli kelimeleri eş anlamlıyla karıştırmak: Eş **sesli**de yazılış aynı, anlam farklıdır.\n- Metinde yazmayan bir şeyi \"metinde var\" sanmak: Cevabı satırlarda göster.\n- Birleşik kelimeleri satır sonunda parçalarına ayırmak: \"baş-öğretmen\" değil, \"ba-şöğretmen\" ya da \"başöğ-retmen\".",
+   "testler": [
+    {
+     "no": 1,
+     "sorular": [
+      {
+       "s": "\"Cevap\" kelimesinin eş anlamlısı hangisidir?",
+       "c": [
+        "Haber",
+        "Söz",
+        "Soru",
+        "Yanıt"
+       ],
+       "a": "Yanıt",
+       "x": "Cevap ve yanıt aynı anlama gelir. \"Soru\" ise cevabın karşıtıdır.",
+       "zorluk": "kolay",
+       "id": "tr-1-t1-01",
+       "kod": "T.O.5.20"
+      },
+      {
+       "s": "Aşağıdaki kelimelerden hangisi **fiildir**?",
+       "c": [
+        "Neşe",
+        "Zıpla",
+        "Salıncak",
+        "Bahçe"
+       ],
+       "a": "Zıpla",
+       "x": "\"Zıplamak\" diyebiliriz. Diğerleri varlık ya da kavram karşılayan isimlerdir.",
+       "zorluk": "kolay",
+       "id": "tr-1-t1-02",
+       "kod": "DYS.DO.5.1"
+      },
+      {
+       "s": "\"Oyuncak\" kelimesi kaç hecelidir?",
+       "c": [
+        "7",
+        "4",
+        "3",
+        "2"
+       ],
+       "a": "3",
+       "x": "O-yun-cak: üç ünlü, üç hece.",
+       "zorluk": "kolay",
+       "id": "tr-1-t1-03",
+       "kod": "T.Y.5.16"
+      },
+      {
+       "s": "Mert, öğle arasında üç arkadaşıyla bahçede seksek oynadı. Zil çalınca tebeşirleri toplayıp sınıfa döndü.\n\nMert nerede oyun oynamıştır?",
+       "c": [
+        "Sınıfta",
+        "Evde",
+        "Parkta",
+        "Bahçede"
+       ],
+       "a": "Bahçede",
+       "x": "Metinde \"bahçede seksek oynadı\" diye açıkça yazmaktadır.",
+       "zorluk": "kolay",
+       "id": "tr-1-t1-04",
+       "kod": "T.O.5.6"
+      },
+      {
+       "s": "\"Kazanmak\" kelimesinin zıt anlamlısı hangisidir?",
+       "c": [
+        "Başarmak",
+        "Yarışmak",
+        "Kazanmamak",
+        "Kaybetmek"
+       ],
+       "a": "Kaybetmek",
+       "x": "Kazanmanın karşıtı kaybetmektir. \"Kazanmamak\" zıt anlam değil, olumsuzluktur.",
+       "zorluk": "kolay",
+       "id": "tr-1-t1-05",
+       "kod": "T.O.5.20"
+      },
+      {
+       "s": "\"Ebe Kim Olacak?\" başlıklı bir metnin hangi konuyu anlatması **beklenir**?",
+       "c": [
+        "Bir çocuk oyununu",
+        "Bir yemek tarifini",
+        "Bir spor salonunu",
+        "Bir deniz yolculuğunu"
+       ],
+       "a": "Bir çocuk oyununu",
+       "x": "\"Ebe\" saklambaç, körebe gibi oyunlarda kullanılan bir sözdür.",
+       "zorluk": "kolay",
+       "id": "tr-1-t1-06",
+       "kod": "T.O.5.4"
+      },
+      {
+       "s": "Aşağıdaki cümlelerden hangisinin sonuna **nokta** konur?",
+       "c": [
+        "Nerede saklandın",
+        "Akşam ip atladık",
+        "Topu kim attı",
+        "Oyuna katılır mısın"
+       ],
+       "a": "Akşam ip atladık",
+       "x": "Yalnız bu cümle bir yargı bildirip biter. Diğerleri soru cümlesidir.",
+       "zorluk": "kolay",
+       "id": "tr-1-t1-07",
+       "kod": "T.Y.5.16"
+      },
+      {
+       "s": "\"Çocuklar parkta uçurtma uçurdu.\" cümlesinde fiil hangisidir?",
+       "c": [
+        "uçurtma",
+        "çocuklar",
+        "uçurdu",
+        "parkta"
+       ],
+       "a": "uçurdu",
+       "x": "Cümlede yapılan iş \"uçurmak\"tır. Diğer kelimeler isimdir.",
+       "zorluk": "kolay",
+       "id": "tr-1-t1-08",
+       "kod": "DYS.DO.5.1"
+      },
+      {
+       "s": "\"Oyunun **kurallarını** öğrenmeden başlarsak kim kazandı, bilemeyiz.\" cümlesindeki \"kural\" kelimesinin anlamı hangisidir?",
+       "c": [
+        "Oyunu izleyen kişi",
+        "Oyun oynanan yer",
+        "Uyulması gereken ilke",
+        "Oyunda alınan ödül"
+       ],
+       "a": "Uyulması gereken ilke",
+       "x": "Kimin kazandığını belirleyen şey, herkesin uyduğu ilkelerdir.",
+       "zorluk": "kolay",
+       "id": "tr-1-t1-09",
+       "kod": "T.O.5.5"
+      },
+      {
+       "s": "Bir tabelada, üstü kırmızı çizgiyle çizilmiş bir **top** resmi vardır. Bu tabela ne anlatır?",
+       "c": [
+        "Burada top oynanmaz.",
+        "Top burada unutulmuştur.",
+        "Burada top satılır.",
+        "Burada top oynanır."
+       ],
+       "a": "Burada top oynanmaz.",
+       "x": "Üstü kırmızı çizgiyle çizilmiş resimler yasak bildirir.",
+       "zorluk": "kolay",
+       "id": "tr-1-t1-10",
+       "kod": "T.O.5.7"
+      },
+      {
+       "s": "Uçurtma yapmak için iki ince çıta, kâğıt, ip ve yapıştırıcı gerekir. Çıtalar çapraz bağlanır, üzerine kâğıt gerilir. Kuyruk takılınca uçurtma hazırdır.\n\nBu metnin en önemli **anahtar kelimesi** hangisidir?",
+       "c": [
+        "çapraz",
+        "uçurtma",
+        "kuyruk",
+        "ince"
+       ],
+       "a": "uçurtma",
+       "x": "Bütün metin uçurtma yapımını anlatır. Diğerleri ayrıntıdır.",
+       "zorluk": "kolay",
+       "id": "tr-1-t1-11",
+       "kod": "T.O.5.15"
+      },
+      {
+       "s": "Hangi cümlede **tahmin** vardır?",
+       "c": [
+        "Galiba maç ertelendi.",
+        "Maç saat beşte başladı.",
+        "Hakem düdüğü çaldı.",
+        "Takımda on bir oyuncu var."
+       ],
+       "a": "Galiba maç ertelendi.",
+       "x": "\"Galiba\" sözü, konuşanın kesin bilmediğini ve tahmin ettiğini gösterir.",
+       "zorluk": "kolay",
+       "id": "tr-1-t1-12",
+       "kod": "DYS.DO.5.8"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "sorular": [
+      {
+       "s": "Hangi cümlede \"yüz\" kelimesi \"sayı\" anlamında kullanılmıştır?",
+       "c": [
+        "Sabah yüzünü yıkamayı unuttu.",
+        "Yastığın yüzünü annem dikti.",
+        "Kavanozda tam yüz bilye vardı.",
+        "Kardeşimin yüzü güneşten kızardı."
+       ],
+       "a": "Kavanozda tam yüz bilye vardı.",
+       "x": "Yalnız bu cümlede 100 sayısı anlatılmaktadır.",
+       "zorluk": "orta",
+       "id": "tr-1-t2-01",
+       "kod": "T.O.5.20"
+      },
+      {
+       "s": "\"Oyunda mızıkçılık yapınca arkadaşları onunla bir daha oynamak istemedi.\" cümlesindeki \"mızıkçılık yapmak\" ne demektir?",
+       "c": [
+        "Oyunda herkesten hızlı koşmak",
+        "Kurallara uymayıp oyunu bozmak",
+        "Oyunu uzaktan izlemek",
+        "Oyunu müzik eşliğinde oynamak"
+       ],
+       "a": "Kurallara uymayıp oyunu bozmak",
+       "x": "Arkadaşlarının onunla oynamak istememesi, oyunu bozan bir davranış olduğunu gösterir.",
+       "zorluk": "orta",
+       "id": "tr-1-t2-02",
+       "kod": "T.O.5.5"
+      },
+      {
+       "s": "Hangi kelime satır sonunda **doğru** bölünmüştür?",
+       "c": [
+        "saklamba-ç",
+        "saklam-baç",
+        "sakl-ambaç",
+        "saklamb-aç"
+       ],
+       "a": "saklam-baç",
+       "x": "Kelimeler hecelerinden bölünür: sak-lam-baç.",
+       "zorluk": "orta",
+       "id": "tr-1-t2-03",
+       "kod": "T.Y.5.16"
+      },
+      {
+       "s": "Hangisinde **isim ve fiil** sırayla verilmiştir?",
+       "c": [
+        "say – yakala",
+        "atla – top",
+        "bilye – kale",
+        "düdük – koş"
+       ],
+       "a": "düdük – koş",
+       "x": "Düdük varlık adıdır, koş(mak) hareket bildirir.",
+       "zorluk": "orta",
+       "id": "tr-1-t2-04",
+       "kod": "DYS.DO.5.1"
+      },
+      {
+       "s": "Mangala, iki kişiyle oynanan eski bir zekâ oyunudur. Oyun tahtasında karşılıklı altışar küçük kuyu, iki tane de büyük kuyu bulunur. Her küçük kuyuya dört taş konur. Oyun bitince büyük kuyusunda en çok taş olan kazanır.\n\nMetne göre mangala ile ilgili hangisi **yanlıştır**?",
+       "c": [
+        "Dört kişiyle oynanır.",
+        "En çok taşı toplayan kazanır.",
+        "Taş ve kuyularla oynanır.",
+        "Bir zekâ oyunudur."
+       ],
+       "a": "Dört kişiyle oynanır.",
+       "x": "Metinde iki kişiyle oynandığı yazmaktadır. Dört sayısı, kuyulara konan taşlarla ilgilidir.",
+       "zorluk": "orta",
+       "id": "tr-1-t2-05",
+       "kod": "T.O.5.6"
+      },
+      {
+       "s": "Hangi ikili **eş anlamlıdır**?",
+       "c": [
+        "sıcak – soğuk",
+        "koşmak – yürümek",
+        "armağan – hediye",
+        "oyun – oyuncak"
+       ],
+       "a": "armağan – hediye",
+       "x": "Armağan ve hediye aynı anlamdadır. Koşmak ile yürümek farklı hareketlerdir.",
+       "zorluk": "orta",
+       "id": "tr-1-t2-06",
+       "kod": "T.O.5.20"
+      },
+      {
+       "s": "Hangisinde nokta, **sıra bildirmek** için kullanılmıştır?",
+       "c": [
+        "Bayrak yarışında 2. olduk.",
+        "Stada 12.000 kişi geldi.",
+        "Takımın doktoru Dr. Sevgi Ak'tır.",
+        "Maç 14.30'da başlayacak."
+       ],
+       "a": "Bayrak yarışında 2. olduk.",
+       "x": "\"2.\" ikinci demektir. Diğerlerinde nokta saat, büyük sayı ve kısaltma için de kullanılmıştır.",
+       "zorluk": "orta",
+       "id": "tr-1-t2-07",
+       "kod": "T.Y.5.16"
+      },
+      {
+       "s": "\"Salonun ışıkları kapalı, antrenman bitmiş olmalı.\" cümlesi için hangisi doğrudur?",
+       "c": [
+        "Konuşan kişi gördüğünden yola çıkarak tahmin yürütüyor.",
+        "Konuşan kişi antrenmanın bittiğini kesin olarak biliyor.",
+        "Konuşan kişi ışıkların kapatılmasını istiyor.",
+        "Konuşan kişi antrenmana katılmış, bitince çıkmıştır."
+       ],
+       "a": "Konuşan kişi gördüğünden yola çıkarak tahmin yürütüyor.",
+       "x": "\"-mış olmalı\" yapısı tahmin bildirir. İpucu, ışıkların kapalı olmasıdır.",
+       "zorluk": "orta",
+       "id": "tr-1-t2-08",
+       "kod": "DYS.DO.5.8"
+      },
+      {
+       "s": "Bir sınıfta en sevilen oyunlar sorulmuştur.\n\n| Oyun | Öğrenci sayısı |\n|---|---|\n| Yakar top | 12 |\n| Saklambaç | 9 |\n| Seksek | 5 |\n| Körebe | 2 |\n\nTabloya göre hangisi söylenebilir?",
+       "c": [
+        "Seksek seçen öğrenci yoktur.",
+        "En az öğrenci körebeyi seçmiştir.",
+        "Saklambacı sevenler yakar topu sevenlerden çoktur.",
+        "Her oyunu eşit sayıda öğrenci seçmiştir."
+       ],
+       "a": "En az öğrenci körebeyi seçmiştir.",
+       "x": "Körebeyi 2 öğrenci seçmiştir, en küçük sayı budur.",
+       "zorluk": "orta",
+       "id": "tr-1-t2-09",
+       "kod": "T.O.5.7"
+      },
+      {
+       "s": "Kutu oyunları ailelerin birlikte vakit geçirmesini sağlar. Oyuncular sırasını beklemeyi, kaybedince üzülmemeyi ve plan yapmayı öğrenir. Bu yüzden kutu oyunları hem eğlendirir hem öğretir.\n\nBu metnin anahtar kelimeleri hangisinde **birlikte** verilmiştir?",
+       "c": [
+        "vakit, hem, kaybetmek",
+        "sıra, üzülmek, bu yüzden",
+        "sıra, beklemek, plan",
+        "kutu oyunları, aile, öğrenmek"
+       ],
+       "a": "kutu oyunları, aile, öğrenmek",
+       "x": "Metin kutu oyunlarının aileye ve öğrenmeye katkısını anlatır. Diğerlerinde ayrıntılar ya da bağlantı sözleri vardır.",
+       "zorluk": "orta",
+       "id": "tr-1-t2-10",
+       "kod": "T.O.5.15"
+      },
+      {
+       "s": "Bir dergide yan yana iki fotoğraf vardır: Birinde sokakta çember çeviren çocuklar, diğerinde tabletle oynayan çocuklar görülür. Başlık \"Dünden Bugüne\"dir.\n\nBu yazının konusu büyük olasılıkla hangisidir?",
+       "c": [
+        "Fotoğraf çekmenin incelikleri",
+        "Tabletlerin nasıl tamir edildiği",
+        "Çemberin hangi maddeden yapıldığı",
+        "Oyunların zamanla değişmesi"
+       ],
+       "a": "Oyunların zamanla değişmesi",
+       "x": "Eski ve yeni oyun fotoğrafı ile \"Dünden Bugüne\" başlığı değişimi düşündürür.",
+       "zorluk": "orta",
+       "id": "tr-1-t2-11",
+       "kod": "T.O.5.4"
+      },
+      {
+       "s": "Yarın sınıfta yeni bir oyunu anlatacak olan Elif, oyunun yönergesini okuyacaktır. Adımları **unutmamak** için okurken ne yapması en uygundur?",
+       "c": [
+        "Yalnız başlığı okuyup bırakmak",
+        "Metni olabildiğince hızlı okuyup geçmek",
+        "Önemli adımları kısa notlar hâlinde yazmak",
+        "Yalnız resimlere bakmak"
+       ],
+       "a": "Önemli adımları kısa notlar hâlinde yazmak",
+       "x": "Not alarak okumak, bilgiyi hatırlamayı ve anlatmayı kolaylaştırır.",
+       "zorluk": "orta",
+       "id": "tr-1-t2-12",
+       "kod": "T.O.5.3"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "sorular": [
+      {
+       "s": "Hangi cümlede **zıt anlamlı** kelimeler bir arada kullanılmıştır?",
+       "c": [
+        "Güçlü kuvvetli sporcular sahaya çıktı.",
+        "Yaşlı genç herkes halat çekme yarışına katıldı.",
+        "Bilyeleri torbaya doldurup eve gitti.",
+        "Oyunda mutlu ve neşeli görünüyordu."
+       ],
+       "a": "Yaşlı genç herkes halat çekme yarışına katıldı.",
+       "x": "Yaşlı ve genç zıt anlamlıdır. \"Güçlü kuvvetli\" ve \"mutlu, neşeli\" eş ya da yakın anlamlıdır.",
+       "zorluk": "zor",
+       "id": "tr-1-t3-01",
+       "kod": "T.O.5.20",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "(I) Yakar top iki takımla oynanır. (II) Kenardaki takım, ortadakileri topla vurmaya çalışır. (III) Ortadaki oyuncu topu havada tutarsa bir can kazanır. (IV) Ortada oyuncu kalmayınca takımlar yer değiştirir.\n\nNumaralanmış cümlelerin hangisinde ortadaki oyuncunun nasıl **avantaj** elde ettiği anlatılmıştır?",
+       "c": [
+        "IV",
+        "I",
+        "II",
+        "III"
+       ],
+       "a": "III",
+       "x": "Can kazanmak oyuncunun yararına bir durumdur ve III. cümlede anlatılır.",
+       "zorluk": "zor",
+       "id": "tr-1-t3-02",
+       "kod": "T.O.5.6",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Hangi cümlede noktanın kullanımıyla ilgili bir **yanlışlık** vardır?",
+       "c": [
+        "Maçın ilk yarısı 15.45'te bitti.",
+        "Koşuda 4. olan sporcu da ödül aldı.",
+        "Turnuvanın final maçı 3.Mart günü yapılacak.",
+        "Kurs 01.10.2026 tarihinde başlıyor."
+       ],
+       "a": "Turnuvanın final maçı 3.Mart günü yapılacak.",
+       "x": "Ay adı yazıyla yazılınca araya nokta konmaz: 3 Mart. Rakamla yazılan tarihte nokta doğrudur.",
+       "zorluk": "zor",
+       "id": "tr-1-t3-03",
+       "kod": "T.Y.5.16"
+      },
+      {
+       "s": "\"Boyalı taşları dizdik, kuleyi yıktık, sonra kaçtık.\" cümlesinde kaç **fiil** vardır?",
+       "c": [
+        "4",
+        "2",
+        "1",
+        "3"
+       ],
+       "a": "3",
+       "x": "Diz(mek), yık(mak) ve kaç(mak) fiildir. \"Boyalı\" taşın özelliğini belirtir.",
+       "zorluk": "zor",
+       "id": "tr-1-t3-04",
+       "kod": "DYS.DO.5.1"
+      },
+      {
+       "s": "\"Oyun kızışınca seyirciler ayağa kalktı, kimse gözünü sahadan ayıramadı.\" cümlesinde \"kızışmak\" hangi anlamda kullanılmıştır?",
+       "c": [
+        "Yavaş yavaş sona ermek",
+        "Heyecanlı ve hareketli duruma gelmek",
+        "Öfkelenip birbiriyle kavga etmek",
+        "Havanın ısınmasıyla terlemek"
+       ],
+       "a": "Heyecanlı ve hareketli duruma gelmek",
+       "x": "Seyircilerin ayağa kalkması ve sahadan gözünü ayıramaması oyunun heyecanının arttığını gösterir.",
+       "zorluk": "zor",
+       "id": "tr-1-t3-05",
+       "kod": "T.O.5.5"
+      },
+      {
+       "s": "Hangi dizideki kelimeler **yakın anlamlıdır**, yani anlamları benzer ama tam aynı değildir?",
+       "c": [
+        "okul – mektep – sınıf",
+        "korkmak – çekinmek – ürkmek",
+        "beyaz – ak – siyah",
+        "doktor – hekim – hasta"
+       ],
+       "a": "korkmak – çekinmek – ürkmek",
+       "x": "Korkmak, çekinmek ve ürkmek birbirine yakın ama tam aynı olmayan duygulardır. Diğerlerinde eş anlamlı bir ikilinin yanına farklı anlamlı bir kelime konmuştur.",
+       "zorluk": "zor",
+       "id": "tr-1-t3-06",
+       "kod": "T.O.5.20"
+      },
+      {
+       "s": "I. Umarım yarın yağmur yağmaz.\nII. Maçı 3-2 kazandık.\nIII. Dediğine bakılırsa saha kapanmış.\nIV. Muhtemelen ikinci yarıda oyuna girer.\n\nNumaralanmış cümlelerin hangisinde tahmin ya da kesin olmama anlamı **yoktur**?",
+       "c": [
+        "II",
+        "I",
+        "III",
+        "IV"
+       ],
+       "a": "II",
+       "x": "Skor kesin bir bilgidir. \"Umarım\", \"dediğine bakılırsa\" ve \"muhtemelen\" kesinlik taşımaz.",
+       "zorluk": "zor",
+       "id": "tr-1-t3-07",
+       "kod": "DYS.DO.5.8"
+      },
+      {
+       "s": "Çelik çomak, biri uzun biri kısa iki sopayla oynanır. Uzun sopaya çomak, kısa olana çelik denir. Anadolu'nun birçok köyünde çocuklar uzun yıllar bu oyunu oynamıştır. Oyun, dikkat ve el becerisi ister.\n\nHangisi bu metnin anahtar kelimelerinden biri **değildir**?",
+       "c": [
+        "oyun",
+        "sopa",
+        "uzun",
+        "çelik çomak"
+       ],
+       "a": "uzun",
+       "x": "\"Uzun\" yalnızca sopalardan birini ayırmaya yarar, metnin konusunu yansıtmaz.",
+       "zorluk": "zor",
+       "id": "tr-1-t3-08",
+       "kod": "T.O.5.15"
+      },
+      {
+       "s": "Defterinin son satırına \"ilkokul\" kelimesini sığdıramayan Can, kelimeyi bölecektir. Hangisi **doğrudur**?",
+       "c": [
+        "ilko-kul",
+        "i-lkokul",
+        "ilkok-ul",
+        "ilk-okul"
+       ],
+       "a": "ilko-kul",
+       "x": "Birleşik kelimeler de hecelerine göre bölünür: il-ko-kul. \"İlk-okul\" yaygın bir yanlıştır.",
+       "zorluk": "zor",
+       "id": "tr-1-t3-09",
+       "kod": "T.Y.5.16"
+      },
+      {
+       "s": "Üç öğrencinin bir hafta boyunca oyuna ayırdığı süre (saat) verilmiştir.\n\n| Öğrenci | Açık havada | Ekranda |\n|---|---|---|\n| Aslı | 6 | 4 |\n| Berk | 3 | 9 |\n| Cem | 5 | 5 |\n\nTabloya göre hangisi **yanlıştır**?",
+       "c": [
+        "Toplamda en uzun süre oynayan Berk'tir.",
+        "Berk, ekranda açık havadakinden daha çok oynamıştır.",
+        "Cem, ekranda Aslı'dan daha az oynamıştır.",
+        "Açık havada en çok oynayan Aslı'dır."
+       ],
+       "a": "Cem, ekranda Aslı'dan daha az oynamıştır.",
+       "x": "Cem ekranda 5, Aslı 4 saat oynamıştır. Toplamlar 10, 12 ve 10 saattir.",
+       "zorluk": "zor",
+       "id": "tr-1-t3-10",
+       "kod": "T.O.5.7",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "\"Takımın **başında** deneyimli bir öğretmen var.\" cümlesindeki \"baş\" kelimesi hangisinde **aynı anlamda** kullanılmıştır?",
+       "c": [
+        "Sokağın başında küçük bir fırın vardı.",
+        "Güneşte uzun süre kalınca başı ağrıdı.",
+        "Kitabı en baştan okumaya karar verdi.",
+        "Okulun başında çalışkan bir müdür var."
+       ],
+       "a": "Okulun başında çalışkan bir müdür var.",
+       "x": "İki cümlede de \"yönetici\" anlamı vardır. Diğerlerinde organ, başlangıç ve yer anlatılır.",
+       "zorluk": "zor",
+       "id": "tr-1-t3-11",
+       "kod": "T.O.5.20",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "\"Topu son kez öptü, ayağının ucuna koydu. Koca stat susmuştu.\" cümleleriyle başlayan bir hikâyenin devamında büyük olasılıkla ne anlatılır?",
+       "c": [
+        "Önemli bir vuruş ve sonucu",
+        "Stadın nasıl inşa edildiği",
+        "Bir topun fabrikada üretilmesi",
+        "Seyircilerin eve dönüş yolculuğu"
+       ],
+       "a": "Önemli bir vuruş ve sonucu",
+       "x": "Topun ayak ucuna konması ve sessizlik, önemli bir atışın az sonra yapılacağını düşündürür.",
+       "zorluk": "zor",
+       "id": "tr-1-t3-12",
+       "kod": "T.O.5.4"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "sorular": [
+      {
+       "s": "(I) Satranç, altmış dört kareli bir tahtada oynanır. (II) Oyuna her oyuncu on altı taşla başlar. (III) Bu taşların en sevimlisi attır. (IV) At, diğer taşların üzerinden atlayabilir.\n\nNumaralanmış cümlelerin hangisi kanıtlanabilirlik açısından **farklıdır**?",
+       "c": [
+        "III",
+        "II",
+        "I",
+        "IV"
+       ],
+       "a": "III",
+       "x": "\"En sevimlisi\" kişiden kişiye değişen bir görüştür. Diğerleri doğruluğu denetlenebilen bilgilerdir.",
+       "zorluk": "çok zor",
+       "id": "tr-1-t4-01",
+       "kod": "T.O.5.6",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "\"Kır\" kelimesi hangisinde, \"Pazar günü **kırda** uçurtma uçurduk.\" cümlesindeki anlamıyla kullanılmıştır?",
+       "c": [
+        "Dedemin saçlarına kır düşmüştü.",
+        "Cevizi taşla kır, içini bana ver.",
+        "Çoban, kır bir ata biniyordu.",
+        "Baharda kırlar papatyalarla dolar."
+       ],
+       "a": "Baharda kırlar papatyalarla dolar.",
+       "x": "Cümlede şehir dışındaki açık, geniş alan anlatılır. Diğerlerinde beyazlık, parçalamak ve renk anlamı vardır.",
+       "zorluk": "çok zor",
+       "id": "tr-1-t4-02",
+       "kod": "T.O.5.20",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "I. Ebe, duvara dönüp ona kadar sayar.\nII. Son bulunan oyuncu oyunu kazanır.\nIII. Önce oyuncular arasından bir ebe seçilir.\nIV. Saymayı bitirince saklananları aramaya başlar.\n\nNumaralanmış cümlelerle anlamlı bir metin oluşturulduğunda hangisi **baştan üçüncü** olur?",
+       "c": [
+        "IV",
+        "III",
+        "I",
+        "II"
+       ],
+       "a": "IV",
+       "x": "Sıra şöyledir: ebe seçilir (III), sayar (I), arar (IV), son bulunan kazanır (II).",
+       "zorluk": "çok zor",
+       "id": "tr-1-t4-03",
+       "kod": "T.O.5.6",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Ev sahibi takım maça iyi başlasa da ilk golü yiyince **dağıldı**. Paslar yerini bulmuyor, oyuncular birbirini suçluyordu. Teknik direktör mola alıp herkesi sakinleştirdi.\n\n\"Dağılmak\" kelimesinin metindeki anlamı hangi cümlede vardır?",
+       "c": [
+        "Maç bitince seyirciler sessizce evlerine dağıldı.",
+        "Kaptan sakatlanınca ekip bir anda düzenini yitirdi, dağıldı.",
+        "Broşürler bir günde bütün mahalleye dağıldı.",
+        "Öğleye doğru güneş çıkınca ovayı kaplayan sis dağıldı."
+       ],
+       "a": "Kaptan sakatlanınca ekip bir anda düzenini yitirdi, dağıldı.",
+       "x": "Metinde takımın düzenini ve birliğini kaybetmesi anlatılmaktadır.",
+       "zorluk": "çok zor",
+       "id": "tr-1-t4-04",
+       "kod": "T.O.5.5",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Maç saat 18 (I) 30'da başlayacak. Bu, iki takımın sezondaki 5 (II) karşılaşması olacak. Stada 8 (III) 500 kişinin gelmesi bekleniyor. Biletler tükendi (IV)\n\nNumaralanmış yerlerin hangisine **sıra bildirmek** için nokta konur?",
+       "c": [
+        "III",
+        "IV",
+        "II",
+        "I"
+       ],
+       "a": "II",
+       "x": "5. karşılaşma \"beşinci karşılaşma\" demektir. I'de saat, III'te üçlü gruplama, IV'te cümle sonu için nokta konur.",
+       "zorluk": "çok zor",
+       "id": "tr-1-t4-05",
+       "kod": "T.Y.5.16",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Hangi cümlede koyu yazılmış kelime **fiil** olarak kullanılmıştır?",
+       "c": [
+        "Bu **yaz** bütün gün bahçede oynadık.",
+        "Oyundan sonra peynir **ekmek** yedik.",
+        "Rüzgâr çıkınca uçurtmanın ipini sıkı **tut**.",
+        "Top, üçüncü **kat** penceresine çarptı."
+       ],
+       "a": "Rüzgâr çıkınca uçurtmanın ipini sıkı **tut**.",
+       "x": "\"Tut(mak)\" burada bir iş bildirir. \"Yaz\" mevsim, \"kat\" binanın bölümü, \"ekmek\" yiyecek adıdır.",
+       "zorluk": "çok zor",
+       "id": "tr-1-t4-06",
+       "kod": "DYS.DO.5.1"
+      },
+      {
+       "s": "Açık havada oyun oynayan çocuklar geceleri daha kolay uykuya dalabilir. Bunda gün ışığının ve hareketin payı vardır. Ayrıca bu çocuklar oyun sırasında arkadaşlarıyla daha çok konuşur. Bu yüzden her gün en az bir saat dışarıda oynamak önerilir.\n\nBu metinde hangisine **değinilmemiştir**?",
+       "c": [
+        "Açık havada oynanacak oyunların adlarına",
+        "Dışarıda oynamanın uykuya etkisine",
+        "Oyunun arkadaşlarla iletişime katkısına",
+        "Önerilen günlük oyun süresine"
+       ],
+       "a": "Açık havada oynanacak oyunların adlarına",
+       "x": "Metinde hiçbir oyunun adı geçmez. Diğer bilgiler açıkça yazmaktadır.",
+       "zorluk": "çok zor",
+       "id": "tr-1-t4-07",
+       "kod": "T.O.5.6",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Hangi cümledeki \"-ebil / -abil\" yapısı **tahmin** bildirir?",
+       "c": [
+        "Oyunu bitirdiysen dışarı çıkabilirsin.",
+        "Hava kapalı, maç iptal edilebilir.",
+        "Elif, on dakika durmadan ip atlayabilir.",
+        "Dedem yardım almadan yürüyebilir."
+       ],
+       "a": "Hava kapalı, maç iptal edilebilir.",
+       "x": "Kapalı havaya bakılarak bir olasılık söyleniyor. Elif ve dede için güç yetirme, üçüncü cümlede ise izin anlatılır.",
+       "zorluk": "çok zor",
+       "id": "tr-1-t4-08",
+       "kod": "DYS.DO.5.8"
+      },
+      {
+       "s": "İki mahallede çocuklara en sevdikleri oyun sorulmuştur. Cevap sayıları şöyledir:\n\n| Oyun | Çınar Mahallesi | Göl Mahallesi |\n|---|---|---|\n| Futbol | 20 | 15 |\n| İp atlama | 10 | 20 |\n| Saklambaç | 15 | 10 |\n\nI. Göl Mahallesi'nde en çok ip atlama seçilmiştir.\nII. Saklambacı seçenler Çınar'da daha çoktur.\nIII. İki mahallede verilen toplam cevap sayısı eşittir.\n\nYargılarından hangileri doğrudur?",
+       "c": [
+        "I ve II",
+        "II ve III",
+        "Yalnız I",
+        "I, II ve III"
+       ],
+       "a": "I, II ve III",
+       "x": "Göl'de ip atlama 20 ile birincidir. Saklambaç 15'e 10'dur. Toplamlar 45 ve 45'tir.",
+       "zorluk": "çok zor",
+       "id": "tr-1-t4-09",
+       "kod": "T.O.5.7",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "\"Dün gece güzel bir **düş** gördüm.\" ve \"Ağaca tırmanma, oradan **düş**ersin.\" cümlelerindeki koyu kelimeler için hangisi doğrudur?",
+       "c": [
+        "Anlamları birbirinin tersidir.",
+        "Yazılışları farklı, anlamları aynıdır.",
+        "Yazılışları aynı, anlamları ilgisizdir.",
+        "Anlamları benzer ama aynı değildir."
+       ],
+       "a": "Yazılışları aynı, anlamları ilgisizdir.",
+       "x": "Birinci \"düş\" rüya, ikinci \"düş-\" yere inmek demektir. Bunlar eş seslidir.",
+       "zorluk": "çok zor",
+       "id": "tr-1-t4-10",
+       "kod": "T.O.5.20"
+      },
+      {
+       "s": "Origami, kâğıt katlama sanatıdır. Tek bir kâğıttan turna, kurbağa ya da gemi yapılabilir. Sabırla katlanan kâğıt, sonunda bir oyuncağa dönüşür.\n\nBu metne anahtar kelimelerinden yola çıkılarak bir **başlık** konulacaktır. Hangisi en uygundur?",
+       "c": [
+        "Turnaların Göç Yolları",
+        "Gemi Yapımının Tarihi",
+        "Kâğıt Nasıl Üretilir?",
+        "Katlanan Kâğıttan Oyuncağa"
+       ],
+       "a": "Katlanan Kâğıttan Oyuncağa",
+       "x": "Anahtar kelimeler origami, kâğıt, katlamak ve oyuncaktır. Diğer başlıklar metnin anlatmadığı konulardır.",
+       "zorluk": "çok zor",
+       "id": "tr-1-t4-11",
+       "kod": "T.O.5.15"
+      },
+      {
+       "s": "Bir zamanlar mahallenin en kalabalık yeri burasıydı. Salıncakların sesi akşama kadar susmazdı. Şimdi kaydırağın boyası dökülmüş, kum havuzunu ot bürümüş. Geçen hafta muhtar, elinde bir planla parka geldi ve - - - -\n\nMetnin akışına göre boş bırakılan yere hangisi getirilmelidir?",
+       "c": [
+        "\"Bu park hiçbir zaman sevilmedi.\" dedi.",
+        "\"Burayı yine çocuk sesleriyle dolduracağız.\" dedi.",
+        "mahallede hiç çocuk yaşamadığını anlattı.",
+        "salıncakların o gün de hiç susmadığını söyledi."
+       ],
+       "a": "\"Burayı yine çocuk sesleriyle dolduracağız.\" dedi.",
+       "x": "Elinde planla gelmesi, parkın yenileneceğini düşündürür. Diğerleri metindeki bilgilerle çelişir ya da akışa uymaz.",
+       "zorluk": "çok zor",
+       "id": "tr-1-t4-12",
+       "kod": "T.O.5.4",
+       "cikmisTarzi": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tr-2",
+   "ad": "Atatürk'ü Tanımak",
+   "unite": 2,
+   "uniteAd": "Atatürk'ü Tanımak",
+   "kodlar": [
+    "T.O.5.1",
+    "T.O.5.5",
+    "T.O.5.6",
+    "T.O.5.17",
+    "T.O.5.19",
+    "T.O.5.20",
+    "T.Y.5.15",
+    "T.Y.5.16",
+    "DYS.DO.5.3",
+    "DYS.DO.5.4"
+   ],
+   "haftalar": null,
+   "not": "### 1. Şiirin biçimi\n\n| Kavram | Ne demek? |\n|---|---|\n| Mısra (dize) | Şiirin her bir satırı |\n| Dörtlük | Dört mısradan oluşan bölüm |\n| Uyak (kafiye) | Mısra sonlarındaki ses benzerliği |\n\nŞiir **mısralarla**, düzyazı (hikâye, mektup, anı) **cümle ve paragraflarla** yazılır. Mısralar büyük harfle başlar.\n\n### 2. Söz sanatları\n\n- **Benzetme:** Bir varlığı, ortak özelliğinden dolayı başka bir varlığa benzetmek. \"Gözleri deniz **gibi** maviydi.\"\n- **Kişileştirme:** İnsan dışındaki varlığa insan özelliği vermek. \"Dağlar **gülümsüyordu**.\"\n- **Konuşturma:** İnsan dışındaki varlığı konuşturmak. \"Çınar, 'Gölgemde dinlen.' **dedi**.\" Konuşturulan varlık kişileştirilmiş de olur.\n\n### 3. Söz varlığı\n\n- **İkileme:** Anlamı güçlendirmek için iki kelimeyi yan yana kullanmak: yavaş yavaş, er geç, güle oynaya. Araya noktalama işareti konmaz.\n- **Pekiştirme:** Anlamı güçlendiren bitişik kullanım: bembeyaz, masmavi, dümdüz, sapsarı.\n- **Çağrışım:** Bir kelimenin akla getirdikleri. \"Cumhuriyet\" deyince: halk, seçim, bayrak, 29 Ekim...\n\n### 4. İsimleri niteleyen ve belirten kelimeler\n\n- **Nasıl?** sorusu: **çalışkan** öğrenci, **mavi** göz\n- **Hangi? Kaç?** soruları: **bu** kitap, **üç** gün, **bazı** insanlar\n- **Fiilden türeyip betimleyen kelimeler:** **gülen** yüz, **okunmuş** kitap, **koşarak** geldi\n\n### 5. Ekleme bildiren bağlantı sözleri\n\nayrıca, bir de, bundan başka, hatta, üstelik, ve, ile, hem ... hem ..., ek olarak\n\n### 6. Büyük harf, virgül ve soru işareti\n\n- Büyük harf: cümle başı · mısra başı · kişi ad ve soyadları · adla kullanılan unvan ve lakaplar (**Ali Rıza Efendi**, **Doktor Aslı Hanım**) · hayvanlara verilen özel adlar (**Foks**)\n- **Dikkat:** Akrabalık bildiren sözler küçük yazılır: Fatma **t**eyze, Hasan **d**ayı.\n- Virgül ( , ): eş görevli kelimeler arası · tekrarlanan kelimeler arası · hitaptan sonra (\"Sevgili Öğretmenim,\") · ondalık sayılar (3,5)\n- Soru işareti ( ? ): soru eki ya da soru sözü olan cümleler · soru anlamı taşıyan sözler (\"Adın?\")\n\n> **Örnek:** \"Kim gelirse gelsin bekleriz.\" cümlesinde \"kim\" var ama soru yok, nokta konur.\n\n### Sık yapılan hatalar\n\n- \"Gibi\" geçen her cümleyi benzetme sanmak: \"Dediğim gibi yaptı.\" cümlesinde benzetme yoktur.\n- İkilemelerin arasına virgül koymak: \"yavaş, yavaş\" yanlıştır.",
+   "testler": [
+    {
+     "no": 1,
+     "sorular": [
+      {
+       "s": "Şiirin her bir satırına ne ad verilir?",
+       "c": [
+        "Mısra",
+        "Başlık",
+        "Dörtlük",
+        "Paragraf"
+       ],
+       "a": "Mısra",
+       "x": "Şiir mısralardan (dizelerden) oluşur. Dört mısra bir dörtlük yapar.",
+       "zorluk": "kolay",
+       "id": "tr-2-t1-01",
+       "kod": "T.O.5.17"
+      },
+      {
+       "s": "Hangisi **ikilemedir**?",
+       "c": [
+        "masmavi",
+        "mavi göz",
+        "genç subay",
+        "yavaş yavaş"
+       ],
+       "a": "yavaş yavaş",
+       "x": "İkileme, iki kelimenin anlamı güçlendirmek için yan yana kullanılmasıdır. \"Masmavi\" pekiştirmedir.",
+       "zorluk": "kolay",
+       "id": "tr-2-t1-02",
+       "kod": "T.O.5.20"
+      },
+      {
+       "s": "Hangi cümlenin sonuna **soru işareti** konur?",
+       "c": [
+        "Törende şiir okuduk",
+        "Atatürk hangi yıl doğdu",
+        "Atatürk 1881'de doğdu",
+        "Sınıfça Anıtkabir'e gittik"
+       ],
+       "a": "Atatürk hangi yıl doğdu",
+       "x": "\"Hangi\" sözü bu cümleye soru anlamı katmıştır.",
+       "zorluk": "kolay",
+       "id": "tr-2-t1-03",
+       "kod": "T.Y.5.16"
+      },
+      {
+       "s": "Mustafa Kemal 1881 yılında Selanik'te doğdu. Annesi Zübeyde Hanım, babası Ali Rıza Efendi'dir.\n\nMetne göre Mustafa Kemal nerede doğmuştur?",
+       "c": [
+        "Selanik'te",
+        "Samsun'da",
+        "İstanbul'da",
+        "Ankara'da"
+       ],
+       "a": "Selanik'te",
+       "x": "Metinde açıkça \"Selanik'te doğdu\" yazmaktadır.",
+       "zorluk": "kolay",
+       "id": "tr-2-t1-04",
+       "kod": "T.O.5.6"
+      },
+      {
+       "s": "\"Gözleri gökyüzü **gibi** maviydi.\" cümlesinde hangi söz sanatı vardır?",
+       "c": [
+        "Konuşturma",
+        "Söz sanatı yoktur",
+        "Benzetme",
+        "Kişileştirme"
+       ],
+       "a": "Benzetme",
+       "x": "Gözler, mavilik bakımından gökyüzüne benzetilmiştir.",
+       "zorluk": "kolay",
+       "id": "tr-2-t1-05",
+       "kod": "T.O.5.19"
+      },
+      {
+       "s": "\"**Çalışkan** öğrenci ödevini bitirdi.\" cümlesinde koyu kelime neyi belirtir?",
+       "c": [
+        "Öğrencinin nasıl olduğunu",
+        "Ödevin ne zaman yapıldığını",
+        "Ödevin kaç tane olduğunu",
+        "Öğrencinin adını"
+       ],
+       "a": "Öğrencinin nasıl olduğunu",
+       "x": "\"Nasıl öğrenci?\" sorusunun cevabı \"çalışkan\"dır.",
+       "zorluk": "kolay",
+       "id": "tr-2-t1-06",
+       "kod": "DYS.DO.5.3"
+      },
+      {
+       "s": "Hangi kelimede **pekiştirme** vardır?",
+       "c": [
+        "Beyaz",
+        "Beyazlık",
+        "Bembeyaz",
+        "Beyazca"
+       ],
+       "a": "Bembeyaz",
+       "x": "\"Bembeyaz\" kelimesi \"çok beyaz\" demektir, anlam güçlendirilmiştir.",
+       "zorluk": "kolay",
+       "id": "tr-2-t1-07",
+       "kod": "T.O.5.20"
+      },
+      {
+       "s": "Hangi cümlede büyük harfler **doğru** kullanılmıştır?",
+       "c": [
+        "Zübeyde hanım oğlunu çok severdi.",
+        "Zübeyde Hanım oğlunu çok severdi.",
+        "Zübeyde Hanım Oğlunu çok severdi.",
+        "zübeyde Hanım oğlunu çok severdi."
+       ],
+       "a": "Zübeyde Hanım oğlunu çok severdi.",
+       "x": "Kişi adları ve adla kullanılan saygı sözleri büyük harfle başlar.",
+       "zorluk": "kolay",
+       "id": "tr-2-t1-08",
+       "kod": "T.Y.5.16"
+      },
+      {
+       "s": "\"Mustafa Kemal, vatanı **işgalden** kurtarmak için halkı birleşmeye çağırdı.\" cümlesindeki \"işgal\" ne demektir?",
+       "c": [
+        "Bir yerin baştan süslenmesi",
+        "Bir yerin ziyaret edilmesi",
+        "Bir yerin satın alınması",
+        "Bir yerin zorla ele geçirilmesi"
+       ],
+       "a": "Bir yerin zorla ele geçirilmesi",
+       "x": "Vatanın \"kurtarılması\" gerektiğine göre yer zorla alınmıştır.",
+       "zorluk": "kolay",
+       "id": "tr-2-t1-09",
+       "kod": "T.O.5.5"
+      },
+      {
+       "s": "\"Cumhuriyet\" kelimesi hangisini **çağrıştırmaz**?",
+       "c": [
+        "Halk",
+        "Deniz kabuğu",
+        "29 Ekim",
+        "Seçim"
+       ],
+       "a": "Deniz kabuğu",
+       "x": "Cumhuriyet halkın yönetime katılmasıyla ilgilidir. Deniz kabuğunun bununla ilgisi yoktur.",
+       "zorluk": "kolay",
+       "id": "tr-2-t1-10",
+       "kod": "T.O.5.20"
+      },
+      {
+       "s": "\"Atatürk çok kitap okurdu, - - - - okuduklarının kenarına notlar alırdı.\" cümlesinde boşluğa hangisi gelmelidir?",
+       "c": [
+        "maalesef",
+        "yoksa",
+        "ayrıca",
+        "keşke"
+       ],
+       "a": "ayrıca",
+       "x": "İkinci cümle birinciye bilgi ekliyor. Ekleme için \"ayrıca\" uygundur.",
+       "zorluk": "kolay",
+       "id": "tr-2-t1-11",
+       "kod": "T.Y.5.15"
+      },
+      {
+       "s": "\"Sınıfımız **üç** gün Ankara'da kaldı.\" cümlesinde koyu kelime ismin hangi özelliğini belirtir?",
+       "c": [
+        "Rengini",
+        "Yerini",
+        "Biçimini",
+        "Sayısını"
+       ],
+       "a": "Sayısını",
+       "x": "\"Kaç gün?\" sorusunun cevabı \"üç\"tür.",
+       "zorluk": "kolay",
+       "id": "tr-2-t1-12",
+       "kod": "DYS.DO.5.3"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "sorular": [
+      {
+       "s": "/ Yürüdü önde bir asker,\n/ Elinde ışıklı fener.\n/ Arkasında koca millet,\n/ \"Vatan!\" dedi bütün erler.\n\nBu şiirle ilgili hangisi **yanlıştır**?",
+       "c": [
+        "Bazı mısra sonlarında ses benzerliği vardır.",
+        "Paragraflardan oluşmuştur.",
+        "Dört mısradan oluşmuştur.",
+        "Bir dörtlüktür."
+       ],
+       "a": "Paragraflardan oluşmuştur.",
+       "x": "Şiir paragraflardan değil mısralardan oluşur. \"Asker – fener – erler\" sesleri benzerdir.",
+       "zorluk": "orta",
+       "id": "tr-2-t2-01",
+       "kod": "T.O.5.17"
+      },
+      {
+       "s": "Hangi cümlede **kişileştirme** vardır?",
+       "c": [
+        "Çocuklar törende şiir okudu.",
+        "Bayrak, rüzgârla neşeyle dans ediyordu.",
+        "Köylüler kağnılarla cephane taşıdı.",
+        "Asker, karlı yolda hızla yürüyordu."
+       ],
+       "a": "Bayrak, rüzgârla neşeyle dans ediyordu.",
+       "x": "Neşelenmek ve dans etmek insana özgüdür, burada bayrağa verilmiştir.",
+       "zorluk": "orta",
+       "id": "tr-2-t2-02",
+       "kod": "T.O.5.19"
+      },
+      {
+       "s": "Hangi cümlede **virgül** eş görevli kelimeleri ayırmak için kullanılmıştır?",
+       "c": [
+        "Mustafa tarih, matematik ve edebiyat kitapları okurdu.",
+        "Arkadaşlar, bayrak töreni birazdan bahçede başlıyor.",
+        "Yolun uzunluğu 3,5 kilometredir.",
+        "Sevgili dedeciğim, seni ve köyümüzü çok özledim."
+       ],
+       "a": "Mustafa tarih, matematik ve edebiyat kitapları okurdu.",
+       "x": "Tarih, matematik ve edebiyat kelimeleri aynı görevde sıralanmıştır. Diğerlerinde hitap ve ondalık sayı vardır.",
+       "zorluk": "orta",
+       "id": "tr-2-t2-03",
+       "kod": "T.Y.5.16"
+      },
+      {
+       "s": "Hangi cümlede ikileme **yoktur**?",
+       "c": [
+        "Çocuklar geniş bahçede top oynadı.",
+        "Askerler dağ taş demeden ilerledi.",
+        "Öğretmen konuyu tane tane anlattı.",
+        "Törene koşa koşa yetiştik."
+       ],
+       "a": "Çocuklar geniş bahçede top oynadı.",
+       "x": "\"Geniş bahçe\" ikileme değildir. Dağ taş, tane tane ve koşa koşa ikilemedir.",
+       "zorluk": "orta",
+       "id": "tr-2-t2-04",
+       "kod": "T.O.5.20"
+      },
+      {
+       "s": "Atatürk, Ankara'da bataklık ve çorak bir arazi seçti. Bazı uzmanlar burada bir şey yetişmeyeceğini düşünüyordu. O ise burayı yeşertmekte kararlıydı. Yıllar içinde bu arazi ağaçlarla, tarlalarla dolu bir çiftliğe dönüştü.\n\nMetne göre arazi seçildiğinde nasıldı?",
+       "c": [
+        "Ekili tarlalarla doluydu.",
+        "Ağaçlarla kaplıydı.",
+        "Bataklık ve verimsizdi.",
+        "Üzerinde bir çiftlik vardı."
+       ],
+       "a": "Bataklık ve verimsizdi.",
+       "x": "\"Bataklık ve çorak\" denmektedir. Ağaçlar ve tarlalar sonradan ortaya çıkmıştır.",
+       "zorluk": "orta",
+       "id": "tr-2-t2-05",
+       "kod": "T.O.5.6"
+      },
+      {
+       "s": "\"**Gülümseyen** çocuk, Atatürk'e çiçek uzattı.\" cümlesindeki koyu kelimenin görevi nedir?",
+       "c": [
+        "Çocuğun yerini bildirmek",
+        "Çocuğu betimlemek",
+        "Çiçek sayısını bildirmek",
+        "Çiçeğin rengini bildirmek"
+       ],
+       "a": "Çocuğu betimlemek",
+       "x": "\"Nasıl çocuk?\" sorusuna \"gülümseyen\" cevabı verilir. Kelime \"gülümsemek\" fiilinden gelir.",
+       "zorluk": "orta",
+       "id": "tr-2-t2-06",
+       "kod": "DYS.DO.5.4"
+      },
+      {
+       "s": "Hangi cümlede büyük harf **yanlışı** vardır?",
+       "c": [
+        "Doktor Elif Hanım sınıfımıza geldi.",
+        "Müdür Kemal Bey töreni açtı.",
+        "Atatürk'ün köpeğinin adı Foks'tu.",
+        "Hafta sonu Ayşe Teyze bize geldi."
+       ],
+       "a": "Hafta sonu Ayşe Teyze bize geldi.",
+       "x": "Akrabalık bildiren kelimeler küçük harfle yazılır: Ayşe teyze.",
+       "zorluk": "orta",
+       "id": "tr-2-t2-07",
+       "kod": "T.Y.5.16"
+      },
+      {
+       "s": "Hangi cümlede **ekleme** bildiren bir söz vardır?",
+       "c": [
+        "Hava soğuktu, üstelik kar da başlamıştı.",
+        "Hava soğuk olduğu için evde kaldık.",
+        "Hava soğuktu ama üşümedik.",
+        "Hava ısınırsa geziye çıkarız."
+       ],
+       "a": "Hava soğuktu, üstelik kar da başlamıştı.",
+       "x": "\"Üstelik\" önceki duruma yeni bir durum ekler.",
+       "zorluk": "orta",
+       "id": "tr-2-t2-08",
+       "kod": "T.Y.5.15"
+      },
+      {
+       "s": "\"Mustafa, öğretmeninin verdiği soruları kısa sürede çözer; arkadaşları da onun bu **kavrayışına** hayran kalırdı.\" cümlesinde \"kavrayış\" ne demektir?",
+       "c": [
+        "Yürüyüş biçimi",
+        "El becerisi",
+        "Anlama yeteneği",
+        "Konuşma sesi"
+       ],
+       "a": "Anlama yeteneği",
+       "x": "Soruları kısa sürede çözmesi, çabuk anladığını gösterir.",
+       "zorluk": "orta",
+       "id": "tr-2-t2-09",
+       "kod": "T.O.5.5"
+      },
+      {
+       "s": "\"Yaşlı çınar, 'Ben nice bahar gördüm çocuklar.' dedi.\" cümlesinde çınarın söz söylemesi hangi söz sanatıdır?",
+       "c": [
+        "İkileme",
+        "Pekiştirme",
+        "Konuşturma",
+        "Benzetme"
+       ],
+       "a": "Konuşturma",
+       "x": "İnsan olmayan bir varlık, çınar konuşturulmuştur. Pekiştirme ve ikileme söz sanatı değildir.",
+       "zorluk": "orta",
+       "id": "tr-2-t2-10",
+       "kod": "T.O.5.19"
+      },
+      {
+       "s": "\"Bazı öğrenciler eski mektupları okudu.\" cümlesinde isimleri niteleyen ya da belirten kelimeler hangileridir?",
+       "c": [
+        "eski – okudu",
+        "öğrenciler – mektupları",
+        "bazı – okudu",
+        "bazı – eski"
+       ],
+       "a": "bazı – eski",
+       "x": "\"Hangi öğrenciler?\" bazı, \"nasıl mektuplar?\" eski.",
+       "zorluk": "orta",
+       "id": "tr-2-t2-11",
+       "kod": "DYS.DO.5.3"
+      },
+      {
+       "s": "Atatürk'ün çocukluğu hakkında **güvenilir** bilgi arayan bir öğrenci için en uygun kaynak hangisidir?",
+       "c": [
+        "Bir oyuncak kataloğu",
+        "Yazarı belli olmayan bir ileti",
+        "Hayalî kahramanları olan bir masal kitabı",
+        "Tarihçilerin hazırladığı bir yaşam öyküsü"
+       ],
+       "a": "Tarihçilerin hazırladığı bir yaşam öyküsü",
+       "x": "Yazarı ve dayanağı belli olan bilgilendirici kaynaklar daha güvenilirdir.",
+       "zorluk": "orta",
+       "id": "tr-2-t2-12",
+       "kod": "T.O.5.1"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "sorular": [
+      {
+       "s": "/ Rüzgâr türkü söyler dağda,\n/ Çiçekler dinler onu.\n/ Bir kartal süzülür ok gibi,\n/ Uzar gider yolun sonu.\n\nBu dörtlükte hangi söz sanatları **birlikte** kullanılmıştır?",
+       "c": [
+        "Kişileştirme ve benzetme",
+        "Yalnız kişileştirme",
+        "Yalnız benzetme",
+        "Konuşturma ve benzetme"
+       ],
+       "a": "Kişileştirme ve benzetme",
+       "x": "Rüzgârın türkü söylemesi, çiçeklerin dinlemesi kişileştirmedir. \"Ok gibi\" benzetmedir. Varlıkların ağzından bir söz aktarılmadığı için konuşturma yoktur.",
+       "zorluk": "zor",
+       "id": "tr-2-t3-01",
+       "kod": "T.O.5.19",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Hangi cümlenin sonuna soru işareti **konmaz**?",
+       "c": [
+        "Senin adın ne",
+        "Anıtkabir'i gördün mü",
+        "Hangi kitabı seçerse seçsin okur",
+        "Samsun'a ne zaman çıktılar"
+       ],
+       "a": "Hangi kitabı seçerse seçsin okur",
+       "x": "İlk cümlede \"hangi\" sözü vardır ama cümle soru sormaz.",
+       "zorluk": "zor",
+       "id": "tr-2-t3-02",
+       "kod": "T.Y.5.16"
+      },
+      {
+       "s": "(I) Mustafa askerî okula gitmek istiyordu. (II) Annesi bu isteğe önce karşı çıktı. (III) O ise sınava girdi ve kazandı. (IV) Zübeyde Hanım sonunda oğlunun kararını kabul etti.\n\nNumaralanmış cümlelerin hangisinde Mustafa'nın isteği için **harekete geçtiği** anlatılır?",
+       "c": [
+        "III",
+        "IV",
+        "II",
+        "I"
+       ],
+       "a": "III",
+       "x": "Sınava girmesi bir eylemdir. I. cümlede yalnız istek vardır.",
+       "zorluk": "zor",
+       "id": "tr-2-t3-03",
+       "kod": "T.O.5.6",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "\"Güle oynaya\" ikilemesi hangi cümleye **uygundur**?",
+       "c": [
+        "Yorgun askerler karlı dağı - - - - aştı.",
+        "Acı haberi duyunca - - - - ağladı.",
+        "Dersi uykulu gözlerle - - - - dinledi.",
+        "Çocuklar bayram yerine - - - - gitti."
+       ],
+       "a": "Çocuklar bayram yerine - - - - gitti.",
+       "x": "\"Güle oynaya\" sevinçle, neşeyle demektir. Diğer cümlelerde yorgunluk, üzüntü ve uyku vardır.",
+       "zorluk": "zor",
+       "id": "tr-2-t3-04",
+       "kod": "T.O.5.20"
+      },
+      {
+       "s": "Hangi cümlede **koyu** kelime, eylemin nasıl yapıldığını anlatır?",
+       "c": [
+        "**Yazılmış** mektup masada duruyordu.",
+        "**Bekleyen** halk onu alkışladı.",
+        "**Solan** bayrağı yenisiyle değiştirdik.",
+        "Öğrenciler marşı **coşarak** söyledi."
+       ],
+       "a": "Öğrenciler marşı **coşarak** söyledi.",
+       "x": "\"Nasıl söyledi?\" sorusunun cevabı \"coşarak\"tır. Diğerleri bayrağı, mektubu ve halkı betimler.",
+       "zorluk": "zor",
+       "id": "tr-2-t3-05",
+       "kod": "DYS.DO.5.4"
+      },
+      {
+       "s": "Aynı duyguyu anlatan iki metin verilmiştir.\n\nI. Vatan, üzerinde özgürce yaşadığımız topraktır. Onu korumak hepimizin görevidir.\nII. Vatan sesimdir, nefesim / Onunla dolar hevesim\n\nII. metni şiir yapan özellik hangisidir?",
+       "c": [
+        "Birden çok kelimeden oluşması",
+        "Mısralarla yazılması ve ses benzerliği taşıması",
+        "Vatan sevgisini anlatması ve kısa olması",
+        "Virgül bulundurması ve noktayla bitmemesi"
+       ],
+       "a": "Mısralarla yazılması ve ses benzerliği taşıması",
+       "x": "İki metnin konusu aynıdır. Fark, II'nin mısralarla ve \"nefesim – hevesim\" uyağıyla yazılmasıdır.",
+       "zorluk": "zor",
+       "id": "tr-2-t3-06",
+       "kod": "T.O.5.17",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Sevgili Anneciğim (I)\nBugün okulda tarih (II) coğrafya ve matematik dersimiz vardı. Öğleden sonra 2 (III) 5 kilometre yürüdük. Sen nasılsın (IV)\n\nNumaralanmış yerlerin hangisine virgül **konmaz**?",
+       "c": [
+        "II",
+        "III",
+        "IV",
+        "I"
+       ],
+       "a": "IV",
+       "x": "IV. yere soru işareti gelir. I hitap, II sıralama, III ondalık sayı için virgül alır.",
+       "zorluk": "zor",
+       "id": "tr-2-t3-07",
+       "kod": "T.Y.5.16",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "\"Kurtuluş Savaşı'nda kadınlar, kağnılarla cephane taşırken yağmura, çamura aldırmadı. Onların bu **özverisi** olmasaydı zafer gecikirdi.\" cümlelerindeki \"özveri\" kelimesinin anlamı hangisidir?",
+       "c": [
+        "Zor bir işi başkasına yaptırma",
+        "Bir amaç için kendi rahatından vazgeçme",
+        "Tehlikeden kaçıp saklanma",
+        "Kendini herkesten üstün görme"
+       ],
+       "a": "Bir amaç için kendi rahatından vazgeçme",
+       "x": "Kadınlar zorluğa aldırmadan çalışmış, rahatlarından vazgeçmiştir. Eş anlamlısı fedakârlıktır.",
+       "zorluk": "zor",
+       "id": "tr-2-t3-08",
+       "kod": "T.O.5.5"
+      },
+      {
+       "s": "\"Atatürk - - - - başarılı bir komutan - - - - ileri görüşlü bir devlet adamıydı.\" cümlesindeki boşluklara hangisi getirilmelidir?",
+       "c": [
+        "keşke – bari",
+        "hem – hem de",
+        "ya – ya da",
+        "ne – ne de"
+       ],
+       "a": "hem – hem de",
+       "x": "İki özellik birbirine eklenmektedir. \"Ne – ne de\" iki özelliği de yok sayar.",
+       "zorluk": "zor",
+       "id": "tr-2-t3-09",
+       "kod": "T.Y.5.15"
+      },
+      {
+       "s": "Hangi cümledeki koyu kelimede **pekiştirme** vardır?",
+       "c": [
+        "Tören alanı sabahın erken saatinde **bomboştu**.",
+        "Vaktini **boşuna** geçirme.",
+        "**Boşluklara** doğru kelimeyi yazdık.",
+        "**Boş** sınıfta prova yaptık."
+       ],
+       "a": "Tören alanı sabahın erken saatinde **bomboştu**.",
+       "x": "\"Bomboş\" tamamen boş demektir.",
+       "zorluk": "zor",
+       "id": "tr-2-t3-10",
+       "kod": "T.O.5.20"
+      },
+      {
+       "s": "\"Şu yüksek binanın önünde iki yaşlı adam oturuyor.\" cümlesinde isimleri niteleyen ya da belirten **kaç** kelime vardır?",
+       "c": [
+        "2",
+        "3",
+        "5",
+        "4"
+       ],
+       "a": "4",
+       "x": "Şu, yüksek (bina), iki, yaşlı (adam).",
+       "zorluk": "zor",
+       "id": "tr-2-t3-11",
+       "kod": "DYS.DO.5.3"
+      },
+      {
+       "s": "Hangi cümlede \"gibi\" kelimesi **benzetme** yapmak için **kullanılmamıştır**?",
+       "c": [
+        "Kar, yorgan gibi ovayı örtmüştü.",
+        "Asker, kaya gibi sağlam duruyordu.",
+        "Dediğiniz gibi törene erken geldik.",
+        "Sesi gök gürültüsü gibi yankılandı."
+       ],
+       "a": "Dediğiniz gibi törene erken geldik.",
+       "x": "İlk cümlede \"söylediğiniz şekilde\" anlamı vardır, bir varlık başka varlığa benzetilmemiştir.",
+       "zorluk": "zor",
+       "id": "tr-2-t3-12",
+       "kod": "T.O.5.19",
+       "cikmisTarzi": true
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "sorular": [
+      {
+       "s": "1928'de yeni harfler kabul edilince Atatürk kara tahtanın başına geçti, halka yeni alfabeyi tanıttı. Ardından Millet Mektepleri açıldı; genç yaşlı birçok insan buralarda okuma yazma öğrendi. Atatürk'e \"Başöğretmen\" unvanı verildi.\n\nBu metinde hangisine **değinilmemiştir**?",
+       "c": [
+        "Okullarda kimlerin ders aldığına",
+        "Yeni alfabede kaç harf olduğuna",
+        "Harflerin hangi yıl değiştiğine",
+        "Atatürk'e verilen unvana"
+       ],
+       "a": "Yeni alfabede kaç harf olduğuna",
+       "x": "Metinde harf sayısı verilmemiştir. Yıl, katılanlar ve \"Başöğretmen\" unvanı yazmaktadır.",
+       "zorluk": "çok zor",
+       "id": "tr-2-t4-01",
+       "kod": "T.O.5.6",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "/ Bulut sordu dereye: \"Nereye böyle?\"\n/ Dere dedi: \"Denize, beni bekliyorlar.\"\n/ Bulut dedi: \"Selamımı orada söyle.\"\n\nBu dizelerde hangi söz sanatı **ağır basmaktadır**?",
+       "c": [
+        "Benzetme",
+        "Pekiştirme",
+        "İkileme",
+        "Konuşturma"
+       ],
+       "a": "Konuşturma",
+       "x": "Bulut ve dere karşılıklı konuşturulmuştur. Bir varlık başka bir varlığa benzetilmemiştir.",
+       "zorluk": "çok zor",
+       "id": "tr-2-t4-02",
+       "kod": "T.O.5.19",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "\"Kağnılar yokuşu **ağır ağır** çıkıyordu.\" cümlesindeki ikilemenin anlamına **en yakın** kullanım hangisindedir?",
+       "c": [
+        "Ağır sözleriyle arkadaşını kırdı.",
+        "Yaşlı adam ağır adımlarla törene geldi.",
+        "Komutan ağır bir sorumluluk aldı.",
+        "Bu sandık çok ağır, tek kişi taşıyamaz."
+       ],
+       "a": "Yaşlı adam ağır adımlarla törene geldi.",
+       "x": "\"Ağır ağır\" yavaş yavaş demektir. \"Ağır adımlar\" da yavaş adımlardır.",
+       "zorluk": "çok zor",
+       "id": "tr-2-t4-03",
+       "kod": "T.O.5.20",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "(I) Dün müzede Tarihçi Selim Bey bizi karşıladı. (II) Bize Atatürk'ün atı sakarya'yı anlattı. (III) Sonra Emine nine söz aldı. (IV) Çocukluğunda dinlediği bir anıyı paylaştı.\n\nNumaralanmış cümlelerin hangisinde büyük harf **yanlışı** vardır?",
+       "c": [
+        "IV",
+        "I",
+        "II",
+        "III"
+       ],
+       "a": "II",
+       "x": "Hayvanlara verilen özel adlar büyük harfle başlar: Sakarya. \"Emine nine\"de akrabalık sözü küçük yazılır.",
+       "zorluk": "çok zor",
+       "id": "tr-2-t4-04",
+       "kod": "T.Y.5.16",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "I. Köşkün yanındaki çınarın bir dalı duvara dayanmıştı.\nII. Atatürk ise ağacın kesilmesini istemedi.\nIII. Bunun üzerine köşk, raylar üzerinde birkaç metre kaydırıldı.\nIV. Görevliler bu yüzden dalı kesmeyi düşünüyordu.\n\nBu cümlelerle anlamlı bir metin oluşturulduğunda doğru sıralama hangisidir?",
+       "c": [
+        "I – II – IV – III",
+        "II – I – III – IV",
+        "I – IV – II – III",
+        "III – I – IV – II"
+       ],
+       "a": "I – IV – II – III",
+       "x": "Önce durum (I), sonra görevlilerin düşüncesi (IV), Atatürk'ün karşı çıkması (II) ve çözüm (III) gelir. \"Bu yüzden\", \"ise\" ve \"bunun üzerine\" ipucudur.",
+       "zorluk": "çok zor",
+       "id": "tr-2-t4-05",
+       "kod": "T.O.5.6",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "\"**Yorulan** askerler, **şarkı söyleyerek** köye doğru yürüdü. **Bekleyen** annelerin gözleri yoldaydı.\" cümlelerindeki koyu sözler için hangisi doğrudur?",
+       "c": [
+        "Birinci söz yürüme işini, diğerleri kişileri betimler.",
+        "İkinci söz annelerin nasıl olduğunu betimler.",
+        "Üçü de askerlerin nasıl olduğunu betimler.",
+        "Birinci ve üçüncü söz kişileri, ikinci söz yürüme işini betimler."
+       ],
+       "a": "Birinci ve üçüncü söz kişileri, ikinci söz yürüme işini betimler.",
+       "x": "Nasıl askerler? Yorulan. Nasıl anneler? Bekleyen. Nasıl yürüdü? Şarkı söyleyerek.",
+       "zorluk": "çok zor",
+       "id": "tr-2-t4-06",
+       "kod": "DYS.DO.5.4"
+      },
+      {
+       "s": "/ Bir ışık yandı Samsun'da,\n/ Yayıldı köyden köye.\n/ Genç yaşlı, herkes yolda,\n/ Koştu özgür bir güne.\n\nBu şiirin **konusu** hangisidir?",
+       "c": [
+        "Samsun'un doğal güzellikleri",
+        "Köylere elektrik gelmesi",
+        "Bir çocuğun okul yolculuğu",
+        "Halkın kurtuluş için harekete geçmesi"
+       ],
+       "a": "Halkın kurtuluş için harekete geçmesi",
+       "x": "\"Samsun'da yanan ışık\" Kurtuluş Savaşı'nın başlangıcını, herkesin koşması halkın katılımını anlatır.",
+       "zorluk": "çok zor",
+       "id": "tr-2-t4-07",
+       "kod": "T.O.5.17",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Atatürk, matematikteki anlaşılması zor terimlerin yerine Türkçe karşılıklar kullandı. \"Müselles\" yerine \"üçgen\", \"zaviye\" yerine \"açı\" dedi. Böylece dersler öğrenciler için daha anlaşılır oldu.\n\nMetne göre \"zaviye\" kelimesinin anlamı hangisidir?",
+       "c": [
+        "Açı",
+        "Matematik",
+        "Terim",
+        "Üçgen"
+       ],
+       "a": "Açı",
+       "x": "Metinde \"zaviye yerine açı\" denmektedir. Bilinmeyen kelimenin anlamı metnin içindedir.",
+       "zorluk": "çok zor",
+       "id": "tr-2-t4-08",
+       "kod": "T.O.5.5"
+      },
+      {
+       "s": "\"Ali okula gelirken simit al\" cümlesinde **Ali'ye seslenildiğini** göstermek için noktalama işaretleri nasıl kullanılmalıdır?",
+       "c": [
+        "Ali okula gelirken simit, al.",
+        "Ali okula, gelirken simit al.",
+        "Ali, okula gelirken simit al.",
+        "Ali okula gelirken, simit al."
+       ],
+       "a": "Ali, okula gelirken simit al.",
+       "x": "Hitap sözünden sonra virgül konur.",
+       "zorluk": "çok zor",
+       "id": "tr-2-t4-09",
+       "kod": "T.Y.5.16"
+      },
+      {
+       "s": "\"Halk cepheye yiyecek gönderdi, hatta - - - -\" cümlesi hangisiyle tamamlanırsa \"hatta\" sözü **yerinde** kullanılmış olur?",
+       "c": [
+        "yarın hava güneşli olacak.",
+        "kendi yorganını bile askerlere verdi.",
+        "kimse cepheye bir şey göndermedi.",
+        "askerler bu yüzden aç kaldı."
+       ],
+       "a": "kendi yorganını bile askerlere verdi.",
+       "x": "\"Hatta\", söylenene ondan daha güçlü bir örnek ekler.",
+       "zorluk": "çok zor",
+       "id": "tr-2-t4-10",
+       "kod": "T.Y.5.15"
+      },
+      {
+       "s": "Hangi dizideki kelimelerin **tamamı** \"okul\" kavramını çağrıştırır?",
+       "c": [
+        "zil, tebeşir, öğretmen, sıra",
+        "tebeşir, harman, kalem, saban",
+        "zil, tahta, çoban, sıra",
+        "öğretmen, dalga, defter, yelken"
+       ],
+       "a": "zil, tebeşir, öğretmen, sıra",
+       "x": "Diğerlerinde çoban, dalga, yelken, harman ve saban okulla ilgili değildir.",
+       "zorluk": "çok zor",
+       "id": "tr-2-t4-11",
+       "kod": "T.O.5.20"
+      },
+      {
+       "s": "Atatürk'ün özel kitaplığında binlerce kitap vardı. Kitapları okurken önemli yerlerin altını çizer, kenarlara notlar yazardı. Cephede bile kitap okuduğu bilinir. Bu kitapların bir bölümü bugün Anıtkabir'de korunmaktadır.\n\nBu metinden Atatürk'le ilgili hangisi **çıkarılamaz**?",
+       "c": [
+        "En çok roman okumayı sevdiği",
+        "Kitaba önem verdiği",
+        "Okuduklarını düşünerek değerlendirdiği",
+        "Okumaya zor koşullarda da zaman ayırdığı"
+       ],
+       "a": "En çok roman okumayı sevdiği",
+       "x": "Metinde sevdiği kitap türü geçmez. Cephede okuması ve not alması diğer yargıları destekler.",
+       "zorluk": "çok zor",
+       "id": "tr-2-t4-12",
+       "kod": "T.O.5.6",
+       "cikmisTarzi": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tr-3",
+   "ad": "Duygularımı Tanıyorum",
+   "unite": 3,
+   "uniteAd": "Duygularımı Tanıyorum",
+   "kodlar": [
+    "T.O.5.5",
+    "T.O.5.6",
+    "T.O.5.11",
+    "T.O.5.13",
+    "T.O.5.16",
+    "T.O.5.18",
+    "T.O.5.20",
+    "T.Y.5.15",
+    "T.Y.5.16",
+    "DYS.DO.5.2",
+    "DYS.DO.5.7"
+   ],
+   "haftalar": null,
+   "not": "### 1. Hikâye unsurları\n\n| Unsur | Soru | Örnek |\n|---|---|---|\n| Kişi (varlık kadrosu) | Kim? | Zeynep, dedesi, kedi |\n| Yer (mekân) | Nerede? | köy evi, okul bahçesi |\n| Zaman | Ne zaman? | bir kış akşamı |\n| Olay | Ne oldu? | kedinin kaybolması |\n\n### 2. Metnin bölümleri\n\n| Metin türü | Bölümler |\n|---|---|\n| Hikâye (öyküleyici metin) | **Serim** (kişiler, yer tanıtılır) → **düğüm** (sorun ortaya çıkar, merak artar) → **çözüm** (sorun sonuca bağlanır) |\n| Bilgilendirici metin | **Giriş** (konu tanıtılır) → **gelişme** (açıklanır, örneklenir) → **sonuç** (toparlanır) |\n\nİyi bir giriş cümlesi \"bu yüzden, ayrıca, oysa\" gibi önceki cümleye bağlanan sözlerle **başlamaz**.\n\n### 3. Düşünceyi geliştirme yolları\n\n- **Tanımlama:** \"Bu nedir?\" sorusuna cevap verir. \"Öfke, engellenince duyulan güçlü bir duygu**dur**.\"\n- **Karşılaştırma:** İki şeyin benzer ya da farklı yönünü söyler. \"Korku, kaygıdan **daha** kısa sürer.\"\n- **Benzetme:** Bir şeyi başka bir şeye benzetir. \"Öfke, kabaran deniz **gibi**dir.\"\n- **Örneklendirme:** Örnek verir. \"Bazı duygular, **örneğin** sevinç, yüzümüzden okunur.\"\n\n### 4. Atasözü, deyim, kalıp söz\n\n| Tür | Özelliği | Örnek |\n|---|---|---|\n| Atasözü | Öğüt ya da ders verir, yargı bildirir | Damlaya damlaya göl olur. |\n| Deyim | Bir durumu ya da duyguyu etkili anlatır, öğüt vermez | etekleri zil çalmak (çok sevinmek) |\n| Kalıp söz | Belirli durumlarda söylenir | Geçmiş olsun. Kolay gelsin. |\n\n**Duygu deyimleri:** yüreği ağzına gelmek (çok korkmak), küplere binmek (çok kızmak), ağzı kulaklarına varmak (çok sevinmek), yüzü kızarmak (utanmak), gözü arkada kalmak (bıraktığı şeyi merak etmek)\n\n### 5. İsim çeşitleri\n\n- **Özel isim:** tek varlığın adı (Zeynep, Boncuk) · **Tür ismi:** aynı türden varlıkların ortak adı (çocuk, kedi)\n- **Tekil:** çocuk · **Çoğul:** çocuklar · **Topluluk:** aile, sürü, sınıf (çoğul eki almadan çokluk bildirir)\n- **Somut:** beş duyuyla algılanır (masa, ses) · **Soyut:** duyularla algılanmaz (sevgi, korku)\n\n### 6. Amaç ve duygu bildiren sözler\n\n- **Amaç:** \"Sevindirmek **için** geldi\", \"görmek **amacıyla**\", \"düşmesin **diye**\", \"konuşmak **üzere**\"\n- **İstek / pişmanlık:** keşke, bari · **Memnuniyet:** iyi ki, neyse ki · **Üzüntü:** maalesef, ne yazık ki · **Şüphe / merak:** acaba, yoksa · **Küçümseme:** güya, sanki\n\n### 7. Yazım ve noktalama\n\n- **Büyük harf:** millet (**Türk**), dil (**Türkçe**), devlet (**Türkiye Cumhuriyeti**), gezegen ve yıldız adları (**Mars**). \"Dünya, güneş, ay\" gezegen anlamı dışında küçük yazılır: \"Bütün **dünya** benim oldu.\"\n- **Ünlem ( ! ):** duygu (\"Yaşasın!\"), seslenme, uyarı (\"Dikkat!\")\n- **Uzun çizgi ( — ):** satır başına alınan konuşmalar (\"— Üzülme, birlikte buluruz.\")\n\n### Sık yapılan hatalar\n\n- Amaç ile nedeni karıştırmak: \"Üzüldüğü **için** ağladı.\" cümlesinde neden, \"Sevindirmek **için** geldi.\" cümlesinde amaç vardır. Yerine \"amacıyla\" koyarak dene.",
+   "testler": [
+    {
+     "no": 1,
+     "sorular": [
+      {
+       "s": "Hikâyede olayların geçtiği yere ne denir?",
+       "c": [
+        "Mekân",
+        "Konu",
+        "Kişi",
+        "Zaman"
+       ],
+       "a": "Mekân",
+       "x": "\"Nerede?\" sorusunun cevabı mekândır.",
+       "zorluk": "kolay",
+       "id": "tr-3-t1-01",
+       "kod": "T.O.5.13"
+      },
+      {
+       "s": "\"Çok sevinmek\" anlamına gelen deyim hangisidir?",
+       "c": [
+        "Yüreği ağzına gelmek",
+        "Ağzı kulaklarına varmak",
+        "Kulak misafiri olmak",
+        "Küplere binmek"
+       ],
+       "a": "Ağzı kulaklarına varmak",
+       "x": "Küplere binmek çok kızmak, yüreği ağzına gelmek çok korkmaktır.",
+       "zorluk": "kolay",
+       "id": "tr-3-t1-02",
+       "kod": "T.O.5.20"
+      },
+      {
+       "s": "Hangisi **özel isimdir**?",
+       "c": [
+        "sevinç",
+        "çocuk",
+        "Zeynep",
+        "kediler"
+       ],
+       "a": "Zeynep",
+       "x": "Zeynep tek bir kişinin adıdır. Diğerleri ortak adlardır.",
+       "zorluk": "kolay",
+       "id": "tr-3-t1-03",
+       "kod": "DYS.DO.5.2"
+      },
+      {
+       "s": "Hasta olan birine hangi kalıp söz söylenir?",
+       "c": [
+        "Hayırlı olsun.",
+        "Geçmiş olsun.",
+        "Afiyet olsun.",
+        "Hoş geldin."
+       ],
+       "a": "Geçmiş olsun.",
+       "x": "\"Geçmiş olsun\" iyileşme dileğidir.",
+       "zorluk": "kolay",
+       "id": "tr-3-t1-04",
+       "kod": "T.O.5.20"
+      },
+      {
+       "s": "Hangi cümlenin sonuna **ünlem** konur?",
+       "c": [
+        "Yaşasın, kazandık",
+        "Yarın okula gideceğim",
+        "Kedi uyuyor",
+        "Adın ne"
+       ],
+       "a": "Yaşasın, kazandık",
+       "x": "\"Yaşasın\" güçlü bir sevinç bildirir.",
+       "zorluk": "kolay",
+       "id": "tr-3-t1-05",
+       "kod": "T.Y.5.16"
+      },
+      {
+       "s": "Deniz, en yakın arkadaşı başka şehre taşınınca çok üzüldü. Ona her hafta mektup yazmaya karar verdi.\n\nDeniz niçin üzülmüştür?",
+       "c": [
+        "Mektubu kaybolduğu için",
+        "Arkadaşı ona küstüğü için",
+        "Arkadaşı taşındığı için",
+        "Okulu değiştiği için"
+       ],
+       "a": "Arkadaşı taşındığı için",
+       "x": "Metinde üzüntünün sebebi açıkça arkadaşının taşınması olarak verilmiştir.",
+       "zorluk": "kolay",
+       "id": "tr-3-t1-06",
+       "kod": "T.O.5.6"
+      },
+      {
+       "s": "Hangisi diğerlerinden farklı bir gruptadır?",
+       "c": [
+        "Defter",
+        "Korku",
+        "Sevinç",
+        "Öfke"
+       ],
+       "a": "Defter",
+       "x": "Sevinç, korku ve öfke duygudur. Defter bir eşyadır.",
+       "zorluk": "kolay",
+       "id": "tr-3-t1-07",
+       "kod": "T.O.5.11"
+      },
+      {
+       "s": "Hangi cümlede **amaç** vardır?",
+       "c": [
+        "Yağmur yağdığı için ıslandı.",
+        "Bugün hava çok güzel.",
+        "Kardeşi parkta oynuyor.",
+        "Annesini sevindirmek için çiçek aldı."
+       ],
+       "a": "Annesini sevindirmek için çiçek aldı.",
+       "x": "Çiçek almasının amacı annesini sevindirmektir. \"Yağdığı için\" ise nedendir.",
+       "zorluk": "kolay",
+       "id": "tr-3-t1-08",
+       "kod": "DYS.DO.5.7"
+      },
+      {
+       "s": "Bir hikâyede kişilerin ve yerin tanıtıldığı **ilk** bölüme ne denir?",
+       "c": [
+        "Sonuç",
+        "Düğüm",
+        "Serim",
+        "Çözüm"
+       ],
+       "a": "Serim",
+       "x": "Hikâyenin bölümleri serim, düğüm ve çözümdür.",
+       "zorluk": "kolay",
+       "id": "tr-3-t1-09",
+       "kod": "T.O.5.16"
+      },
+      {
+       "s": "\"- - - - yarın hava güzel olsa da pikniğe gitsek.\" cümlesinde boşluğa hangisi gelmelidir?",
+       "c": [
+        "Çünkü",
+        "Keşke",
+        "Neyse ki",
+        "Maalesef"
+       ],
+       "a": "Keşke",
+       "x": "\"Keşke\" istek bildirir.",
+       "zorluk": "kolay",
+       "id": "tr-3-t1-10",
+       "kod": "T.Y.5.15"
+      },
+      {
+       "s": "\"Sevinç, istediğimiz bir şey olunca duyduğumuz mutluluktur.\" cümlesinde ne yapılmıştır?",
+       "c": [
+        "Karşılaştırma",
+        "Örneklendirme",
+        "Benzetme",
+        "Tanımlama"
+       ],
+       "a": "Tanımlama",
+       "x": "Cümle \"Sevinç nedir?\" sorusuna cevap verir.",
+       "zorluk": "kolay",
+       "id": "tr-3-t1-11",
+       "kod": "T.O.5.18"
+      },
+      {
+       "s": "\"Sınav sonucunu beklerken içi içine sığmıyor, **kaygıyla** saatine bakıyordu.\" cümlesindeki \"kaygı\" ne demektir?",
+       "c": [
+        "Öfke",
+        "Neşe",
+        "Uyku",
+        "Endişe"
+       ],
+       "a": "Endişe",
+       "x": "Sonucu beklerken sürekli saatine bakması endişeli olduğunu gösterir.",
+       "zorluk": "kolay",
+       "id": "tr-3-t1-12",
+       "kod": "T.O.5.5"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "sorular": [
+      {
+       "s": "Soğuk bir kış akşamıydı. Ela, pencerenin önünde oturmuş yolu gözlüyordu. Kapı çalınca yerinden fırladı. Gelen, aylardır görmediği ağabeyiydi.\n\nBu metindeki **zaman** hangisidir?",
+       "c": [
+        "Aylar önce",
+        "Kapının çalınması",
+        "Bir kış akşamı",
+        "Pencerenin önü"
+       ],
+       "a": "Bir kış akşamı",
+       "x": "\"Ne zaman?\" sorusunun cevabı \"soğuk bir kış akşamı\"dır. \"Aylardır\" görüşmedikleri süreyi bildirir.",
+       "zorluk": "orta",
+       "id": "tr-3-t2-01",
+       "kod": "T.O.5.13"
+      },
+      {
+       "s": "Hangisi **atasözüdür**?",
+       "c": [
+        "Damlaya damlaya göl olur.",
+        "Gözü arkada kalmak",
+        "Kolay gelsin.",
+        "Etekleri zil çalmak"
+       ],
+       "a": "Damlaya damlaya göl olur.",
+       "x": "Atasözü bir ders verir ve yargı bildirir. Diğerleri deyim ve kalıp sözdür.",
+       "zorluk": "orta",
+       "id": "tr-3-t2-02",
+       "kod": "T.O.5.20"
+      },
+      {
+       "s": "Hangi cümledeki koyu kelime **topluluk** ismidir?",
+       "c": [
+        "**Sürü** akşam ağıla döndü.",
+        "**Koyunlar** otluyordu.",
+        "**Kuzu** annesini arıyordu.",
+        "**Çoban** kaval çalıyordu."
+       ],
+       "a": "**Sürü** akşam ağıla döndü.",
+       "x": "\"Sürü\" çoğul eki almadan birden çok hayvanı anlatır. \"Koyunlar\" çoğul isimdir.",
+       "zorluk": "orta",
+       "id": "tr-3-t2-03",
+       "kod": "DYS.DO.5.2"
+      },
+      {
+       "s": "Hangi cümlede **amaç yoktur**?",
+       "c": [
+        "Erken kalkmak için saatini kurdu.",
+        "Çok yorulduğu için erken uyudu.",
+        "Barışmak amacıyla yanına gitti.",
+        "Arkadaşı üzülmesin diye sustu."
+       ],
+       "a": "Çok yorulduğu için erken uyudu.",
+       "x": "Yorulmak erken uyumanın amacı değil nedenidir.",
+       "zorluk": "orta",
+       "id": "tr-3-t2-04",
+       "kod": "DYS.DO.5.7"
+      },
+      {
+       "s": "\"Öfke, söndürülmezse her yeri saran bir yangın gibidir.\" cümlesinde düşünceyi geliştirme yollarından hangisi kullanılmıştır?",
+       "c": [
+        "Örneklendirme",
+        "Benzetme",
+        "Tanımlama",
+        "Karşılaştırma"
+       ],
+       "a": "Benzetme",
+       "x": "Öfke, \"gibi\" sözüyle yangına benzetilmiştir.",
+       "zorluk": "orta",
+       "id": "tr-3-t2-05",
+       "kod": "T.O.5.18"
+      },
+      {
+       "s": "Aşağıdakilerden hangisi bir yazının **giriş cümlesi** olabilir?",
+       "c": [
+        "Oysa o, bunu hiç düşünmemişti.",
+        "Ayrıca bunu arkadaşlarımıza da anlatabiliriz.",
+        "Bu yüzden duygularımızı saklamamalıyız.",
+        "Duygular, insanı insan yapan özelliklerdendir."
+       ],
+       "a": "Duygular, insanı insan yapan özelliklerdendir.",
+       "x": "Giriş cümlesi kendinden önce bir cümle gerektirmez. Diğerleri \"bu yüzden, ayrıca, oysa\" ile önceki cümleye bağlanır.",
+       "zorluk": "orta",
+       "id": "tr-3-t2-06",
+       "kod": "T.O.5.16"
+      },
+      {
+       "s": "Hangi cümlede büyük harf **yanlışı** vardır?",
+       "c": [
+        "Sınıfımıza bir Japon öğrenci geldi.",
+        "Türkiye Cumhuriyeti 1923'te kuruldu.",
+        "Kuzenim çok iyi türkçe konuşur.",
+        "Mars, kızıl bir gezegendir."
+       ],
+       "a": "Kuzenim çok iyi türkçe konuşur.",
+       "x": "Dil adları büyük harfle başlar: Türkçe.",
+       "zorluk": "orta",
+       "id": "tr-3-t2-07",
+       "kod": "T.Y.5.16"
+      },
+      {
+       "s": "\"Sınavı kazandığını duyunca **etekleri zil çaldı**.\" cümlesindeki deyim hangi duyguyu anlatır?",
+       "c": [
+        "Sevinç",
+        "Öfke",
+        "Korku",
+        "Utanç"
+       ],
+       "a": "Sevinç",
+       "x": "Etekleri zil çalmak, çok sevinmek demektir.",
+       "zorluk": "orta",
+       "id": "tr-3-t2-08",
+       "kod": "T.O.5.20"
+      },
+      {
+       "s": "Bir öğrenci deyimleri iki gruba ayırıyor:\n\n| 1. grup | 2. grup |\n|---|---|\n| küplere binmek | yüreği ağzına gelmek |\n| tepesi atmak | ödü kopmak |\n\nGruplama neye göre yapılmıştır?",
+       "c": [
+        "Hayvan adı olmasına göre",
+        "Kelime sayısına göre",
+        "Harf sırasına göre",
+        "Anlattıkları duyguya göre"
+       ],
+       "a": "Anlattıkları duyguya göre",
+       "x": "1. gruptakiler öfke, 2. gruptakiler korku anlatır.",
+       "zorluk": "orta",
+       "id": "tr-3-t2-09",
+       "kod": "T.O.5.11"
+      },
+      {
+       "s": "Hangi cümlede **pişmanlık** anlatılmaktadır?",
+       "c": [
+        "İyi ki bugün geldin.",
+        "Acaba kapıyı kim çaldı?",
+        "Neyse ki otobüsü kaçırmadık.",
+        "Keşke ona öyle bağırmasaydım."
+       ],
+       "a": "Keşke ona öyle bağırmasaydım.",
+       "x": "Konuşan kişi geçmişte yaptığı bir davranıştan dolayı üzgündür.",
+       "zorluk": "orta",
+       "id": "tr-3-t2-10",
+       "kod": "T.Y.5.15"
+      },
+      {
+       "s": "Duygularımızı tanımak için gün sonunda kendimize üç soru sorabiliriz: Bugün ne hissettim? Bu duygu ne zaman başladı? Bu duyguyla ne yaptım? Cevapları bir deftere yazmak, zamanla kendimizi daha iyi anlamamızı sağlar.\n\nMetne göre sorular **ne zaman** sorulmalıdır?",
+       "c": [
+        "Hafta sonunda",
+        "Sabah kalkınca",
+        "Gün sonunda",
+        "Üzüldüğümüz anda"
+       ],
+       "a": "Gün sonunda",
+       "x": "Metinde \"gün sonunda\" ifadesi açıkça geçmektedir.",
+       "zorluk": "orta",
+       "id": "tr-3-t2-11",
+       "kod": "T.O.5.6"
+      },
+      {
+       "s": "Dedesi gülümsedi:\n(....) Gel bakalım, anlat.\n\nSatır başına alınan bu konuşmanın önündeki ayraca hangi işaret konur?",
+       "c": [
+        "Ünlem ( ! )",
+        "Uzun çizgi ( — )",
+        "Nokta ( . )",
+        "Virgül ( , )"
+       ],
+       "a": "Uzun çizgi ( — )",
+       "x": "Satır başına alınan konuşmaların önüne uzun çizgi konur.",
+       "zorluk": "orta",
+       "id": "tr-3-t2-12",
+       "kod": "T.Y.5.16"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "sorular": [
+      {
+       "s": "Hangi cümlede \"çok **kızmak**\" anlamında bir deyim kullanılmıştır?",
+       "c": [
+        "Vazonun kırıldığını görünce küplere bindi.",
+        "Yarışı kazanınca ağzı kulaklarına vardı.",
+        "Karanlıkta ses duyunca ödü koptu.",
+        "Arkadaşını beklerken gözü yollarda kaldı."
+       ],
+       "a": "Vazonun kırıldığını görünce küplere bindi.",
+       "x": "Küplere binmek çok kızmaktır. Diğerleri özlemle beklemek, sevinmek ve korkmak anlamındadır.",
+       "zorluk": "zor",
+       "id": "tr-3-t3-01",
+       "kod": "T.O.5.20",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Kerem gözlerini topa dikti. Dizleri titriyordu. Bir an durdu, derin bir nefes aldı, koştu ve vurdu. Arkadaşları sevinçle ona doğru koşmaya başladı.\n\nBu metinde hangi hikâye unsuru **belirtilmemiştir**?",
+       "c": [
+        "Kişinin duygusu",
+        "Kişiler",
+        "Olayın günü ve saati",
+        "Olay"
+       ],
+       "a": "Olayın günü ve saati",
+       "x": "Kerem ve arkadaşları kişi, topa vurulması olaydır. Dizlerinin titremesi heyecanını gösterir. Olayın ne zaman geçtiği belirtilmemiştir.",
+       "zorluk": "zor",
+       "id": "tr-3-t3-02",
+       "kod": "T.O.5.13",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Kaygı ile korku aynı şey değildir. Korku, karşımızda duran bir tehlikeden doğar. Kaygı ise henüz olmamış bir şey için duyulur. Korku çoğu zaman çabuk geçer, kaygı daha uzun sürebilir.\n\nBu metinde en çok hangi düşünceyi geliştirme yolundan yararlanılmıştır?",
+       "c": [
+        "Tanımlama",
+        "Karşılaştırma",
+        "Benzetme",
+        "Örneklendirme"
+       ],
+       "a": "Karşılaştırma",
+       "x": "Metin boyunca iki duygunun farkları anlatılmıştır. \"İse\", \"daha uzun\" sözleri ipucudur.",
+       "zorluk": "zor",
+       "id": "tr-3-t3-03",
+       "kod": "T.O.5.18",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "I. Sesini duyurmak için bağırdı.\nII. Sesi kısıldığı için sustu.\nIII. Uyanmasın diye parmak ucunda yürüdü.\nIV. Görüşmek üzere yola çıktı.\n\nHangisinde **amaç** anlamı **yoktur**?",
+       "c": [
+        "IV",
+        "III",
+        "II",
+        "I"
+       ],
+       "a": "II",
+       "x": "II'de sesin kısılması nedendir. \"Amacıyla\" konamaz.",
+       "zorluk": "zor",
+       "id": "tr-3-t3-04",
+       "kod": "DYS.DO.5.7"
+      },
+      {
+       "s": "(I) Minik serçe, kanadı incindiği için uçamıyordu. (II) Küçük bir köyde, kuşları çok seven Ayşe yaşardı. (III) Ayşe onu bulup günlerce baktı. (IV) Sonunda serçe iyileşti ve gökyüzüne havalandı.\n\nBu cümleler bir hikâye olacak biçimde sıralanırsa **serim** bölümünde hangisi yer alır?",
+       "c": [
+        "IV",
+        "II",
+        "I",
+        "III"
+       ],
+       "a": "II",
+       "x": "Serimde yer ve kişi tanıtılır. I ve III düğümü, IV çözümü oluşturur.",
+       "zorluk": "zor",
+       "id": "tr-3-t3-05",
+       "kod": "T.O.5.16"
+      },
+      {
+       "s": "Hangi cümlede yalnız **soyut** bir isim koyu yazılmıştır?",
+       "c": [
+        "Yüzünde derin bir **hüzün** vardı.",
+        "Mutfaktan güzel bir **koku** geliyordu.",
+        "Elindeki **mektup** ıslanmıştı.",
+        "Odadaki **ses** birden kesildi."
+       ],
+       "a": "Yüzünde derin bir **hüzün** vardı.",
+       "x": "Ses işitilir, koku koklanır, mektup görülür: bunlar somuttur. Hüzün duyularla algılanmaz.",
+       "zorluk": "zor",
+       "id": "tr-3-t3-06",
+       "kod": "DYS.DO.5.2"
+      },
+      {
+       "s": "\"Son pişmanlık fayda vermez.\" atasözü hangi durumdaki birine **uygundur**?",
+       "c": [
+        "Sınavda zor soruyu çözen öğrenciye",
+        "Sınava haftalar önceden hazırlanan öğrenciye",
+        "Sınavdan sonra \"Keşke çalışsaydım.\" diyen öğrenciye",
+        "Arkadaşına çalışırken yardım eden öğrenciye"
+       ],
+       "a": "Sınavdan sonra \"Keşke çalışsaydım.\" diyen öğrenciye",
+       "x": "Atasözü, iş işten geçtikten sonra üzülmenin yararı olmadığını anlatır.",
+       "zorluk": "zor",
+       "id": "tr-3-t3-07",
+       "kod": "T.O.5.20"
+      },
+      {
+       "s": "Hangi cümlede \"dünya, güneş, ay\" kelimelerinden birinin yazımı **yanlıştır**?",
+       "c": [
+        "Haberi alınca dünyalar onun oldu.",
+        "Mars, Dünya'dan küçük bir gezegendir.",
+        "Dünya, Güneş'in çevresinde döner.",
+        "Bu yaz Güneş altında çok kalmışsın."
+       ],
+       "a": "Bu yaz Güneş altında çok kalmışsın.",
+       "x": "\"Güneş altında kalmak\" sözünde yıldızın adı değil, ışığı ve ısısı anlatılır; küçük yazılmalıdır: güneş altında.",
+       "zorluk": "zor",
+       "id": "tr-3-t3-08",
+       "kod": "T.Y.5.16",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Aşağıdaki cümleler \"olumlu duygu\" ve \"olumsuz duygu\" diye ayrılacaktır.\n\nI. Yüreği sevinçle doldu.\nII. Yalnızlıktan içi sıkıldı.\nIII. Gururla öne çıktı.\nIV. Utancından yerin dibine girdi.\n\nOlumlu duygu bildirenler hangileridir?",
+       "c": [
+        "II ve IV",
+        "I ve II",
+        "III ve IV",
+        "I ve III"
+       ],
+       "a": "I ve III",
+       "x": "Sevinç ve burada başarıyla duyulan gurur olumludur. Sıkılma ve utanma olumsuzdur.",
+       "zorluk": "zor",
+       "id": "tr-3-t3-09",
+       "kod": "T.O.5.11"
+      },
+      {
+       "s": "\"Yeni gelen öğrenciye ilk gün kimse selam vermedi. Teneffüste bir köşede **boynu bükük** durdu. Sonra Ece yanına gidip 'Gel, birlikte oynayalım.' dedi.\" metnindeki \"boynu bükük\" sözünün anlamı hangisidir?",
+       "c": [
+        "Üzgün ve yalnız",
+        "Şaşkın ve meraklı",
+        "Boynu ağrıyan",
+        "Kibirli ve öfkeli"
+       ],
+       "a": "Üzgün ve yalnız",
+       "x": "Kimsenin selam vermemesi ve köşede durması üzgün, yalnız olduğunu gösterir.",
+       "zorluk": "zor",
+       "id": "tr-3-t3-10",
+       "kod": "T.O.5.5"
+      },
+      {
+       "s": "Hangi cümlede **küçümseme** anlamı vardır?",
+       "c": [
+        "İyi ki bu işi ona vermişiz.",
+        "Güya bu işi en iyi o yaparmış.",
+        "Acaba bu işi kim yapacak?",
+        "Keşke bu işi ben yapsaydım."
+       ],
+       "a": "Güya bu işi en iyi o yaparmış.",
+       "x": "\"Güya\" sözüyle kişinin iddiasına inanılmadığı, onun küçümsendiği anlatılır.",
+       "zorluk": "zor",
+       "id": "tr-3-t3-11",
+       "kod": "T.Y.5.15"
+      },
+      {
+       "s": "Ağlamak zayıflık değildir. Üzülünce ağlayan kişi, içinde biriken duyguyu dışarı bırakır. Birçok insan ağladıktan sonra rahatladığını söyler. Duygusunu sürekli saklayan kişi ise kendini daha yorgun hissedebilir.\n\nBu metne göre hangisi **söylenemez**?",
+       "c": [
+        "Ağlayan kişi sonra rahatlayabilir.",
+        "Duyguları sürekli saklamak yorabilir.",
+        "Ağlamak duyguyu dışa vurmaktır.",
+        "Güçlü insanlar hiç ağlamaz."
+       ],
+       "a": "Güçlü insanlar hiç ağlamaz.",
+       "x": "Metin \"Ağlamak zayıflık değildir.\" diyerek bu düşüncenin tersini savunur.",
+       "zorluk": "zor",
+       "id": "tr-3-t3-12",
+       "kod": "T.O.5.6"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "sorular": [
+      {
+       "s": "Can, bisikletini kilitlemeden markete girdi. Çıktığında bisiklet yoktu. Ertesi gün kendine büyük, sağlam bir kilit aldı.\n\nCan'ın son davranışı için söylenebilecek atasözü hangisidir?",
+       "c": [
+        "Komşu komşunun külüne muhtaçtır.",
+        "Bir musibet bin nasihatten iyidir.",
+        "Damlaya damlaya göl olur.",
+        "Ağaç yaşken eğilir."
+       ],
+       "a": "Bir musibet bin nasihatten iyidir.",
+       "x": "Atasözü, başa gelen kötü bir olayın öğütten daha öğretici olduğunu anlatır. Can yaşadığı olaydan ders almıştır.",
+       "zorluk": "çok zor",
+       "id": "tr-3-t4-01",
+       "kod": "T.O.5.20",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "I. Bu yüzden duygumuza ad vermek ilk adımdır.\nII. Öfkelendiğimizde çoğu zaman aklımıza ilk geleni söyleriz.\nIII. Adını koyduğumuz duyguyu yönetmek kolaylaşır.\nIV. Sonra da söylediklerimize pişman oluruz.\n\nBu cümlelerle anlamlı bir metin oluşturulursa doğru sıralama hangisidir?",
+       "c": [
+        "II – IV – I – III",
+        "I – III – II – IV",
+        "II – I – IV – III",
+        "III – II – I – IV"
+       ],
+       "a": "II – IV – I – III",
+       "x": "Önce durum (II), sonucu (IV), çözüm (I) ve çözümün yararı (III) gelir. \"Sonra da\" II'ye, \"bu yüzden\" IV'e bağlanır.",
+       "zorluk": "çok zor",
+       "id": "tr-3-t4-02",
+       "kod": "T.O.5.16",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Yaşlı balıkçı sabahın alacasında iskeleye indi. Teknesinin ipi çözülmüş, tekne açığa sürüklenmişti. \"Eyvah!\" diyerek çevresine baktı. O sırada genç bir kayıkçı, tekneyi ipinden çekerek iskeleye yanaştı. Balıkçı ona sarıldı, gözleri doldu.\n\nBu metinle ilgili hangisi **yanlıştır**?",
+       "c": [
+        "Düğüm, teknenin sürüklenmesiyle oluşmuştur.",
+        "Olay sabah erken saatte geçmektedir.",
+        "Balıkçı teknesini kendi çabasıyla geri almıştır.",
+        "Balıkçının duygusu metnin sonunda değişmiştir."
+       ],
+       "a": "Balıkçı teknesini kendi çabasıyla geri almıştır.",
+       "x": "Tekneyi genç kayıkçı getirmiştir. Balıkçı önce telaşlanmış, sonra duygulanıp sevinmiştir.",
+       "zorluk": "çok zor",
+       "id": "tr-3-t4-03",
+       "kod": "T.O.5.13",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "(I) Cesaret, korkmamak değil, korkuya rağmen doğru olanı yapmaktır. (II) Örneğin kalabalık önünde konuşmaktan çekinen birinin söz alması cesarettir. (III) Cesaret, kullanıldıkça güçlenen bir kas gibidir. (IV) Cesur insan, gözü kara insandan daha dikkatli davranır.\n\nNumaralanmış cümlelerdeki düşünceyi geliştirme yolları hangisinde **sırasıyla** verilmiştir?",
+       "c": [
+        "Karşılaştırma – örneklendirme – benzetme – tanımlama",
+        "Tanımlama – örneklendirme – benzetme – karşılaştırma",
+        "Tanımlama – benzetme – örneklendirme – karşılaştırma",
+        "Örneklendirme – tanımlama – karşılaştırma – benzetme"
+       ],
+       "a": "Tanımlama – örneklendirme – benzetme – karşılaştırma",
+       "x": "I \"nedir?\" sorusuna cevap verir, II'de \"örneğin\", III'te \"gibi\", IV'te \"daha\" ipucudur.",
+       "zorluk": "çok zor",
+       "id": "tr-3-t4-04",
+       "kod": "T.O.5.18",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "\"Gözü arkada kalmak\" deyimi hangi cümlede **doğru** kullanılmıştır?",
+       "c": [
+        "Çok uykusu gelince gözü arkada kaldı.",
+        "Yarışı kazanınca sevinçten gözü arkada kaldı.",
+        "Arkasındaki tabelayı okurken gözü arkada kaldı.",
+        "Hasta kedisini evde bırakınca bütün gün gözü arkada kaldı."
+       ],
+       "a": "Hasta kedisini evde bırakınca bütün gün gözü arkada kaldı.",
+       "x": "Deyim, bıraktığı kişi ya da iş için merak ve kaygı duymak anlamındadır.",
+       "zorluk": "çok zor",
+       "id": "tr-3-t4-05",
+       "kod": "T.O.5.20",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Araştırmalar, adı bilinen duyguların daha kolay yönetildiğini söylüyor. \"Kötüyüm.\" demek yerine \"Hayal kırıklığına uğradım.\" diyen çocuk, ne istediğini daha iyi anlatıyor. Bu nedenle bazı sınıflarda duygu panosu kullanılıyor. Öğrenciler sabah gelince panoda o günkü duygularını işaretliyor.\n\nBu metinde hangi sorunun cevabı **yoktur**?",
+       "c": [
+        "Duygunun adını bilmek ne işe yarar?",
+        "Öğrenciler panoyu ne zaman kullanıyor?",
+        "Bazı sınıflarda neden pano kullanılıyor?",
+        "Duygu panosunu ilk kim hazırlamıştır?"
+       ],
+       "a": "Duygu panosunu ilk kim hazırlamıştır?",
+       "x": "Metinde panoyu ilk hazırlayan kişiden söz edilmez.",
+       "zorluk": "çok zor",
+       "id": "tr-3-t4-06",
+       "kod": "T.O.5.6",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Eyvah (I) Anahtarı evde unuttum (II) Şimdi ne yapacağız (III)\n\nNumaralanmış yerlere **sırasıyla** hangi işaretler gelmelidir?",
+       "c": [
+        "virgül – soru işareti – nokta",
+        "soru işareti – nokta – ünlem",
+        "ünlem – nokta – soru işareti",
+        "nokta – ünlem – virgül"
+       ],
+       "a": "ünlem – nokta – soru işareti",
+       "x": "\"Eyvah!\" duygu bildirir, ikinci cümle yargıyla biter, \"ne yapacağız?\" sorudur.",
+       "zorluk": "çok zor",
+       "id": "tr-3-t4-07",
+       "kod": "T.Y.5.16",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "\"Takımımız, Elif'in başarısıyla gurur duydu.\" cümlesindeki isimlerle ilgili hangisi **yanlıştır**?",
+       "c": [
+        "\"Başarı\" tür ismidir.",
+        "\"Takım\" topluluk ismidir.",
+        "\"Gurur\" somut bir isimdir.",
+        "\"Elif\" özel isimdir."
+       ],
+       "a": "\"Gurur\" somut bir isimdir.",
+       "x": "Gurur duyularla algılanamaz, soyuttur.",
+       "zorluk": "çok zor",
+       "id": "tr-3-t4-08",
+       "kod": "DYS.DO.5.2"
+      },
+      {
+       "s": "\"İçin\" sözü hangi cümlede **amaç** bildirir?",
+       "c": [
+        "Seni uğurlamak için istasyona geldim.",
+        "Seni kırdığım için üzgünüm.",
+        "Geç kaldığım için özür dilerim.",
+        "Yol kapalı olduğu için bekledik."
+       ],
+       "a": "Seni uğurlamak için istasyona geldim.",
+       "x": "\"Uğurlamak amacıyla\" denebilir. Diğerlerinde \"için\" neden bildirir.",
+       "zorluk": "çok zor",
+       "id": "tr-3-t4-09",
+       "kod": "DYS.DO.5.7"
+      },
+      {
+       "s": "Aşağıdaki sözlerin hangisi \"yardımlaşma\" konusundaki atasözleri grubuna **alınamaz**?",
+       "c": [
+        "Bugünün işini yarına bırakma.",
+        "Bir elin nesi var, iki elin sesi var.",
+        "Komşu komşunun külüne muhtaçtır.",
+        "Birlikten kuvvet doğar."
+       ],
+       "a": "Bugünün işini yarına bırakma.",
+       "x": "Bu atasözü zamanında çalışmayı öğütler. Diğerleri birlik ve yardımlaşmayı anlatır.",
+       "zorluk": "çok zor",
+       "id": "tr-3-t4-10",
+       "kod": "T.O.5.11"
+      },
+      {
+       "s": "Hangi cümledeki koyu söz, cümledeki duyguya **uygun değildir**?",
+       "c": [
+        "**Neyse ki** yangın büyümeden söndürüldü.",
+        "**Maalesef** bütün sınavlarımdan yüksek not aldım.",
+        "**Ne yazık ki** gezimiz iptal edildi.",
+        "**İyi ki** seninle aynı sınıftayız."
+       ],
+       "a": "**Maalesef** bütün sınavlarımdan yüksek not aldım.",
+       "x": "\"Maalesef\" üzüntü bildirir. Yüksek not almak sevindirici bir durumdur.",
+       "zorluk": "çok zor",
+       "id": "tr-3-t4-11",
+       "kod": "T.Y.5.15"
+      },
+      {
+       "s": "Sahneye çıkmadan önce avuçları terliyor, ayakları geri geri gidiyordu. Öğretmeni elini omzuna koydu. Elif derin bir nefes alıp ışığa doğru yürüdü.\n\n\"Ayakları geri geri gitmek\" sözü bu metinde hangi anlamda kullanılmıştır?",
+       "c": [
+        "Ayağı ağrıdığı için geri dönmek",
+        "Çok hızlı yürümek",
+        "Sahnede dans etmek",
+        "Bir şeyi yapmaya çekinmek"
+       ],
+       "a": "Bir şeyi yapmaya çekinmek",
+       "x": "Avuçlarının terlemesi heyecanlandığını ve çekindiğini gösterir.",
+       "zorluk": "çok zor",
+       "id": "tr-3-t4-12",
+       "kod": "T.O.5.5",
+       "cikmisTarzi": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tr-4",
+   "ad": "Geleneklerimiz",
+   "unite": 4,
+   "uniteAd": "Geleneklerimiz",
+   "kodlar": [
+    "T.O.5.5",
+    "T.O.5.8",
+    "T.O.5.9",
+    "T.O.5.10",
+    "T.O.5.20",
+    "T.O.5.21",
+    "T.Y.5.13",
+    "T.Y.5.16",
+    "DYS.DO.5.5",
+    "DYS.DO.5.6",
+    "DYS.KY.5.6"
+   ],
+   "haftalar": null,
+   "not": "### 1. Derin anlam: satır aralarını okumak\n\n- **Basit çıkarım:** Metnin küçük bir bölümündeki ipucundan sonuca varırsın. \"Paltosunu silkeledi, yere kar düştü.\" Dışarıda kar yağıyor.\n- **Üst düzey çıkarım:** Metnin **bütününden** konu, ana fikir, karakter özelliği gibi sonuçlar çıkarırsın.\n\n| Kavram | Soru |\n|---|---|\n| Konu | Metin **neyi** anlatıyor? |\n| Ana fikir | Yazar bu metinle **ne demek istiyor**? |\n\n> **Dikkat:** Çıkarım tahmin değildir, metindeki bir **kanıta** dayanır.\n\n### 2. Karşılaştırma ve benzerlik bildiren sözler\n\n- **Karşılaştırma:** daha, en, kadar, ise, -den çok, -den az\n- **Benzerlik:** gibi, tıpkı, sanki, aynı şekilde, benzer\n- **Farklılık:** -den farklı olarak, farklı\n\n> **Örnek:** \"Ninemin evi bizimkinden **daha** küçüktü.\" İki ev büyüklük bakımından karşılaştırılıyor.\n\n### 3. Özetleme\n\n1. Önemli bilgileri bul, ayrıntıyı ve örnekleri at.\n2. Olayın **sırasını bozma**.\n3. Kendi cümlelerinle, **kısa** yaz. Metinde olmayan bilgi ve kendi yorumunu ekleme.\n\n**Özet bildiren sözler:** kısacası, özetle, yani, sonuç olarak, uzun lafın kısası\n\n### 4. İsmin yerine kullanılan sözler\n\nben, sen, o, biz, siz, onlar · bu, şu, o · bazıları, herkes, hiçbiri · kim, ne\n\n> **Örnek:** \"Dedem bakır ustasıydı. **O**, her sabah erkenden dükkânını açardı.\" Burada \"o\", \"dedem\" yerine kullanılmıştır.\n\n**Dikkat:** \"**O** gün geldi.\" cümlesinde \"o\" ismin yerini tutmaz, \"gün\" ismini belirtir.\n\n### 5. Gereksiz sözcük\n\nCümleden çıkarınca anlam değişmiyorsa o sözcük gereksizdir: \"Kulağıma **alçak sesle** fısıldadı.\" Fısıldamak zaten alçak sesle olur.\n\n### 6. Yazım ve noktalama\n\n- **Sayılar:** Birden çok kelimeden oluşan sayılar **ayrı** yazılır: yirmi beş, üç yüz kırk. Üleştirme sayıları **yazıyla** yazılır: \"2'şer\" değil \"ikişer\". Sıra sayısı \"5.\" ya da \"5'inci\" biçimindedir, \"5.'inci\" olmaz.\n- **Kesme işareti ( ' ):** özel ada gelen ek (Konya'da) · kişi adından sonraki unvana gelen ek (Ayşe Hanım'a) · sayıya gelen ek (8'de) · belirli tarihteki ay ve güne gelen ek (29 Ekim'de) · harfe ya da eke gelen ek (a'dan z'ye)\n- **Üç nokta ( ... ):** tamamlanmamış cümlenin sonuna konur: \"Bir de baktım ki...\"\n\n### Sık yapılan hatalar\n\n- Özete örnek, yorum ya da metinde olmayan bilgi eklemek.\n- Belirli bir tarih bildirmeyen ay ve gün adına gelen eki ayırmak: \"Her yıl **ekimde** gideriz.\" doğrudur.",
+   "testler": [
+    {
+     "no": 1,
+     "sorular": [
+      {
+       "s": "\"Gelenek\" ile ilgili hangi ikili **eş anlamlıdır**?",
+       "c": [
+        "bayram – düğün",
+        "konuk – misafir",
+        "usta – çırak",
+        "eski – yeni"
+       ],
+       "a": "konuk – misafir",
+       "x": "Konuk ve misafir aynı anlamdadır. Eski – yeni zıt anlamlıdır.",
+       "zorluk": "kolay",
+       "id": "tr-4-t1-01",
+       "kod": "T.O.5.20"
+      },
+      {
+       "s": "Dedem eve girince paltosunu silkeledi, yere karlar düştü.\n\nBu cümlelerden hangisi çıkarılabilir?",
+       "c": [
+        "Evde yangın çıkmıştır.",
+        "Dedem tatile gitmiştir.",
+        "Mevsim yazdır.",
+        "Dışarıda kar yağmaktadır."
+       ],
+       "a": "Dışarıda kar yağmaktadır.",
+       "x": "Paltodan kar düşmesi, dedenin kar altında kaldığını gösterir.",
+       "zorluk": "kolay",
+       "id": "tr-4-t1-02",
+       "kod": "T.O.5.8"
+      },
+      {
+       "s": "Hangi cümlede **karşılaştırma** yapılmıştır?",
+       "c": [
+        "Ninem, dedemden daha erken kalkar.",
+        "Ninem sabah ekmek pişirdi.",
+        "Bayramda köye gittik.",
+        "Dedem bahçede çalışıyor."
+       ],
+       "a": "Ninem, dedemden daha erken kalkar.",
+       "x": "\"Daha\" sözüyle iki kişi kalkma zamanı bakımından karşılaştırılmıştır.",
+       "zorluk": "kolay",
+       "id": "tr-4-t1-03",
+       "kod": "DYS.DO.5.6"
+      },
+      {
+       "s": "\"Nasreddin Hoca eşeğine bindi. **O**, pazara gidiyordu.\" cümlelerinde \"o\" kimin yerine kullanılmıştır?",
+       "c": [
+        "Nasreddin Hoca",
+        "Eşek",
+        "Satıcı",
+        "Pazar"
+       ],
+       "a": "Nasreddin Hoca",
+       "x": "Pazara giden kişi Nasreddin Hoca'dır, adı yeniden söylenmemiştir.",
+       "zorluk": "kolay",
+       "id": "tr-4-t1-04",
+       "kod": "DYS.DO.5.5"
+      },
+      {
+       "s": "Hangi sayının yazımı **doğrudur**?",
+       "c": [
+        "yirmi, beş",
+        "yirmibeş",
+        "yirmi-beş",
+        "yirmi beş"
+       ],
+       "a": "yirmi beş",
+       "x": "Birden çok kelimeden oluşan sayılar ayrı yazılır.",
+       "zorluk": "kolay",
+       "id": "tr-4-t1-05",
+       "kod": "T.Y.5.16"
+      },
+      {
+       "s": "Hangi cümlede kesme işareti **doğru** kullanılmıştır?",
+       "c": [
+        "Yazın Konya'ya gittik.",
+        "Yazın köy'e gittik.",
+        "Yazın Kon'yaya gittik.",
+        "Yaz'ın köye gittik."
+       ],
+       "a": "Yazın Konya'ya gittik.",
+       "x": "Konya özel addır, gelen ek kesmeyle ayrılır. \"Köy\" ve \"yaz\" özel ad değildir.",
+       "zorluk": "kolay",
+       "id": "tr-4-t1-06",
+       "kod": "T.Y.5.16"
+      },
+      {
+       "s": "Bir metni özetlerken ne **yapılmamalıdır**?",
+       "c": [
+        "Kısa cümleler kurmak",
+        "Önemli bilgileri seçmek",
+        "Metinde olmayan olaylar eklemek",
+        "Olay sırasını korumak"
+       ],
+       "a": "Metinde olmayan olaylar eklemek",
+       "x": "Özet yalnız metindeki önemli bilgilerden oluşur.",
+       "zorluk": "kolay",
+       "id": "tr-4-t1-07",
+       "kod": "T.O.5.21"
+      },
+      {
+       "s": "\"Çırak, ustasından çömlekçiliğin bütün **inceliklerini** öğrendi.\" cümlesindeki \"incelik\" ne demektir?",
+       "c": [
+        "Nezaket",
+        "Zayıflık",
+        "Bir işin püf noktası",
+        "Kâğıdın ince olması"
+       ],
+       "a": "Bir işin püf noktası",
+       "x": "Bir meslekte öğrenilen \"incelikler\", işin iyi yapılmasını sağlayan ayrıntılardır.",
+       "zorluk": "kolay",
+       "id": "tr-4-t1-08",
+       "kod": "T.O.5.5"
+      },
+      {
+       "s": "\"- - - - bayramlar bizi bir araya getirir.\" cümlesi uzun bir yazının **son** cümlesidir. Boşluğa hangisi gelmelidir?",
+       "c": [
+        "İlk olarak,",
+        "Kısacası,",
+        "Acaba,",
+        "Örneğin,"
+       ],
+       "a": "Kısacası,",
+       "x": "Yazının sonunda söylenenler toparlanır. \"Kısacası\" özet bildirir.",
+       "zorluk": "kolay",
+       "id": "tr-4-t1-09",
+       "kod": "DYS.KY.5.6"
+      },
+      {
+       "s": "Nevin'in evinde bayram sabahı kahvaltı yapılır, Selim'in evinde ise önce büyükler ziyaret edilir.\n\nİki ev hangi bakımdan karşılaştırılmıştır?",
+       "c": [
+        "Kahvaltıda yenenler",
+        "Bayramın tarihi",
+        "Evlerin büyüklüğü",
+        "Bayram sabahı yapılanlar"
+       ],
+       "a": "Bayram sabahı yapılanlar",
+       "x": "İki cümlede de bayram sabahı ilk yapılan iş anlatılır.",
+       "zorluk": "kolay",
+       "id": "tr-4-t1-10",
+       "kod": "T.O.5.10"
+      },
+      {
+       "s": "\"Geri iade etmek\" sözünde hangi sözcük **gereksizdir**?",
+       "c": [
+        "iade",
+        "etmek",
+        "geri",
+        "Gereksiz sözcük yoktur"
+       ],
+       "a": "geri",
+       "x": "\"İade etmek\" zaten geri vermek demektir.",
+       "zorluk": "kolay",
+       "id": "tr-4-t1-11",
+       "kod": "T.Y.5.13"
+      },
+      {
+       "s": "Hangi cümlede ismin yerine kullanılan bir söz vardır?",
+       "c": [
+        "Ninem köyde yaşıyor.",
+        "Bunu bana ninem ördü.",
+        "Ninem güzel bir kazak ördü.",
+        "Kazak yünden yapıldı."
+       ],
+       "a": "Bunu bana ninem ördü.",
+       "x": "\"Bu\" kazağın, \"bana\" konuşan kişinin adının yerine kullanılmıştır.",
+       "zorluk": "kolay",
+       "id": "tr-4-t1-12",
+       "kod": "DYS.DO.5.5"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "sorular": [
+      {
+       "s": "Misafir odasının kapısı yalnız konuk gelince açılırdı. Koltukların üzerindeki beyaz örtüler de o gün kaldırılırdı. Biz çocuklar o odaya girmeye can atardık.\n\nBu metinden hangisi **çıkarılabilir**?",
+       "c": [
+        "Aile, konuklarına çok önem vermektedir.",
+        "Eve hiç konuk gelmemektedir.",
+        "Evde yalnızca bir oda vardır.",
+        "Çocuklar misafir odasından korkmaktadır."
+       ],
+       "a": "Aile, konuklarına çok önem vermektedir.",
+       "x": "En özenli odanın konuklara ayrılması, onlara verilen değeri gösterir.",
+       "zorluk": "orta",
+       "id": "tr-4-t2-01",
+       "kod": "T.O.5.8"
+      },
+      {
+       "s": "Hangi cümlede sayının yazımı **yanlıştır**?",
+       "c": [
+        "Köye on beş günde bir gideriz.",
+        "Dedem 80 yaşına girdi.",
+        "Yarışmada 3. oldum.",
+        "Ninem bize 2'şer lokum verdi."
+       ],
+       "a": "Ninem bize 2'şer lokum verdi.",
+       "x": "Üleştirme sayıları yazıyla yazılır: ikişer.",
+       "zorluk": "orta",
+       "id": "tr-4-t2-02",
+       "kod": "T.Y.5.16"
+      },
+      {
+       "s": "Hangi cümlede **benzerlik** anlamı vardır?",
+       "c": [
+        "En eski kilim müzededir.",
+        "Bu kilim, dükkândaki öteki kilimlerden daha pahalıdır.",
+        "Bu desen, tıpkı ninemin kilimindeki desene benziyor.",
+        "Kilimler yünden dokunur."
+       ],
+       "a": "Bu desen, tıpkı ninemin kilimindeki desene benziyor.",
+       "x": "\"Tıpkı\" ve \"benziyor\" sözleri benzerlik bildirir. \"Daha\" ve \"en\" karşılaştırma yapar.",
+       "zorluk": "orta",
+       "id": "tr-4-t2-03",
+       "kod": "DYS.DO.5.6"
+      },
+      {
+       "s": "\"Bayramda küsler barışır.\" cümlesindeki \"küs\" kelimesinin **zıt** anlamlısı hangisidir?",
+       "c": [
+        "üzgün",
+        "dargın",
+        "kızgın",
+        "barışık"
+       ],
+       "a": "barışık",
+       "x": "\"Dargın\" küs ile eş anlamlıdır. Zıddı \"barışık\"tır.",
+       "zorluk": "orta",
+       "id": "tr-4-t2-04",
+       "kod": "T.O.5.20"
+      },
+      {
+       "s": "Bir köyde her yıl hasat bitince şenlik yapılır. Herkes evinden bir yemek getirir. Sofralar meydana kurulur, türküler söylenir. Köylüler böylece hem yorgunluk atar hem birbirine yakınlaşır.\n\nMetnin **en uygun özeti** hangisidir?",
+       "c": [
+        "Hasat zamanı köyde çok iş olur, bu yüzden herkes çok yorulur.",
+        "Köylüler hasat sonunda yaptıkları şenlikle dinlenir ve birbirine yakınlaşır.",
+        "En güzel türküler köy şenliklerinde söylenir.",
+        "Köylüler evlerinden getirdikleri yemekleri köy meydanında yer."
+       ],
+       "a": "Köylüler hasat sonunda yaptıkları şenlikle dinlenir ve birbirine yakınlaşır.",
+       "x": "Özet, metnin bütününü kapsar. Diğerleri tek bir ayrıntıyı ya da metinde olmayan bir yorumu verir.",
+       "zorluk": "orta",
+       "id": "tr-4-t2-05",
+       "kod": "T.O.5.21"
+      },
+      {
+       "s": "\"O\" sözü hangi cümlede **ismin yerine** kullanılmıştır?",
+       "c": [
+        "O evde büyüdüm.",
+        "O masalı çok severdim.",
+        "O akşam yağmur yağdı.",
+        "O, bana masal anlatırdı."
+       ],
+       "a": "O, bana masal anlatırdı.",
+       "x": "İlk cümlede \"o\" bir kişinin yerini tutar. Diğerlerinde masalı, akşamı ve evi belirtir.",
+       "zorluk": "orta",
+       "id": "tr-4-t2-06",
+       "kod": "DYS.DO.5.5"
+      },
+      {
+       "s": "Hangi cümlede **gereksiz** sözcük vardır?",
+       "c": [
+        "Sessizce odadan çıktı.",
+        "Kulağıma alçak sesle fısıldadı.",
+        "Alçak sesle türkü söyledi.",
+        "Kulağıma bir şeyler söyledi."
+       ],
+       "a": "Kulağıma alçak sesle fısıldadı.",
+       "x": "Fısıldamak zaten alçak sesle konuşmaktır.",
+       "zorluk": "orta",
+       "id": "tr-4-t2-07",
+       "kod": "T.Y.5.13"
+      },
+      {
+       "s": "Hangi cümlede **kesme işareti** eksiktir?",
+       "c": [
+        "Gezimiz 23 Nisanda başlayacak.",
+        "Ayşe Hanım'a uğradık.",
+        "Tören saat 10'da başladı.",
+        "Her yıl nisanda köye gideriz."
+       ],
+       "a": "Gezimiz 23 Nisanda başlayacak.",
+       "x": "Belirli bir tarih bildiren ay adına gelen ek ayrılır: 23 Nisan'da. \"Her yıl nisanda\" belirli bir tarih değildir.",
+       "zorluk": "orta",
+       "id": "tr-4-t2-08",
+       "kod": "T.Y.5.16"
+      },
+      {
+       "s": "**I. metin:** Eskiden bayram tebrikleri kartla yapılırdı. Kartlar günler önceden postaya verilirdi.\n**II. metin:** Bugün bayram tebrikleri telefonla yapılıyor. Mesaj birkaç saniyede ulaşıyor.\n\nBu iki metnin **ortak** yönü hangisidir?",
+       "c": [
+        "Bayramlaşmanın nasıl yapıldığını anlatmaları",
+        "Bayramların aynı döneminden söz etmeleri",
+        "Telefonu eleştirmeleri",
+        "Herkese kart yazmayı önermeleri"
+       ],
+       "a": "Bayramlaşmanın nasıl yapıldığını anlatmaları",
+       "x": "İki metin de bayram tebriğini anlatır. Dönemleri ve kullanılan araçlar farklıdır.",
+       "zorluk": "orta",
+       "id": "tr-4-t2-09",
+       "kod": "T.O.5.10"
+      },
+      {
+       "s": "Hoca bir gün göle yoğurt mayası çalıyormuş. Görenler \"Hoca, göl maya tutar mı?\" diye gülmüş. Hoca \"Ya tutarsa!\" demiş.\n\nBu fıkradan yola çıkarak Hoca için hangisi söylenebilir?",
+       "c": [
+        "Gülünmesine çok kızan biridir.",
+        "Yoğurt yapmayı bilmeyen biridir.",
+        "Umudunu kolay yitirmeyen biridir.",
+        "İnsanlardan korkan biridir."
+       ],
+       "a": "Umudunu kolay yitirmeyen biridir.",
+       "x": "\"Ya tutarsa!\" sözü, çok küçük bir olasılığa bile umutla baktığını gösterir.",
+       "zorluk": "orta",
+       "id": "tr-4-t2-10",
+       "kod": "T.O.5.9"
+      },
+      {
+       "s": "\"Kalaycı, köy köy gezip kararmış bakır kapları parlatır, yeniden kullanılır hâle getirirdi. Bugün bu zanaat **unutulmaya yüz tuttu**.\" Metindeki \"yüz tutmak\" ne demektir?",
+       "c": [
+        "Yüzünü eliyle kapatmak",
+        "Birine yüz vermek",
+        "Bir duruma yaklaşmak",
+        "Sayı saymayı bitirmek"
+       ],
+       "a": "Bir duruma yaklaşmak",
+       "x": "Zanaat henüz tam unutulmamıştır ama unutulmak üzeredir.",
+       "zorluk": "orta",
+       "id": "tr-4-t2-11",
+       "kod": "T.O.5.5"
+      },
+      {
+       "s": "\"Pazar kalabalıktı, hava sıcaktı, otobüs de gecikti; - - - - zor bir gündü.\" cümlesinde boşluğa hangisi gelmelidir?",
+       "c": [
+        "buna karşılık",
+        "uzun lafın kısası",
+        "örneğin",
+        "ilk önce"
+       ],
+       "a": "uzun lafın kısası",
+       "x": "Sayılanlar tek bir yargıda toplanmıştır.",
+       "zorluk": "orta",
+       "id": "tr-4-t2-12",
+       "kod": "DYS.KY.5.6"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "sorular": [
+      {
+       "s": "Çömlek ustası Hasan Bey, çırağının ilk testisini eline aldı. Testinin ağzı eğriydi. Çırak başını öne eğdi. Usta testiyi rafın en görünen yerine koydu: \"Benim ilk testim daha da eğriydi, onu hâlâ saklarım.\" dedi.\n\nBu metinden ustanın hangi özelliği **çıkarılabilir**?",
+       "c": [
+        "Unutkan olduğu",
+        "Titiz olmadığı",
+        "Kendini beğenmiş olduğu",
+        "Destekleyici olduğu"
+       ],
+       "a": "Destekleyici olduğu",
+       "x": "Usta, çırağı azarlamak yerine kendi ilk hatasını anlatarak ona güç vermiştir.",
+       "zorluk": "zor",
+       "id": "tr-4-t3-01",
+       "kod": "T.O.5.9",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "\"Ayşe, Elif'e kitabını verdi. Ertesi gün **onu** okuduğunu söyledi.\" cümlelerinde \"onu\" neyin yerine kullanılmıştır?",
+       "c": [
+        "Ayşe'nin",
+        "Kitabın",
+        "Ertesi günün",
+        "Elif'in"
+       ],
+       "a": "Kitabın",
+       "x": "Okunan şey kitaptır.",
+       "zorluk": "zor",
+       "id": "tr-4-t3-02",
+       "kod": "DYS.DO.5.5"
+      },
+      {
+       "s": "(I) Dedem 1950'de doğdu. (II) Ahmet Bey'in dükkânında çalıştı. (III) Dükkân, Bursa'nın en eski çarşısındaydı. (IV) 12'nci yaşında ustası'ndan ilk ödülünü aldı.\n\nHangi cümlede kesme işareti **yanlış** kullanılmıştır?",
+       "c": [
+        "II",
+        "I",
+        "III",
+        "IV"
+       ],
+       "a": "IV",
+       "x": "\"Usta\" özel ad değildir, eki ayrılmaz: ustasından. Sayıya, özel ada ve unvana gelen ekler doğru ayrılmıştır.",
+       "zorluk": "zor",
+       "id": "tr-4-t3-03",
+       "kod": "T.Y.5.16"
+      },
+      {
+       "s": "Ninem telefonu kapatınca hemen mutfağa koştu. Unu çıkardı, tepsileri dizdi. \"Yarına yetişmeli, torunlar en çok bunu sever.\" diye mırıldandı.\n\nBu metinden hangisi **çıkarılamaz**?",
+       "c": [
+        "Yarın eve torunlar gelecektir.",
+        "Torunlar ninenin yanında yaşamaktadır.",
+        "Nine hamur işi yapacaktır.",
+        "Nine torunlarının sevdiği şeyi bilmektedir."
+       ],
+       "a": "Torunlar ninenin yanında yaşamaktadır.",
+       "x": "Telefonla haber alınması ve telaşlı hazırlık, torunların başka yerden geleceğini gösterir.",
+       "zorluk": "zor",
+       "id": "tr-4-t3-04",
+       "kod": "T.O.5.8"
+      },
+      {
+       "s": "Hangi cümlede karşılaştırma **yoktur**?",
+       "c": [
+        "Çırak, ustası kadar hızlı çalışıyor.",
+        "Bu testiyi yapmak için çok uğraştı.",
+        "Bu testi, ötekinden hafiftir.",
+        "En güzel testi sergide duruyor."
+       ],
+       "a": "Bu testiyi yapmak için çok uğraştı.",
+       "x": "\"Çok\" burada bir karşılaştırma kurmaz. \"-den\", \"en\" ve \"kadar\" karşılaştırma yapar.",
+       "zorluk": "zor",
+       "id": "tr-4-t3-05",
+       "kod": "DYS.DO.5.6"
+      },
+      {
+       "s": "Nasreddin Hoca komşusundan bir kazan ödünç alır. Geri verirken içine küçük bir tencere koyar. \"Kazanın doğurdu.\" der. Komşusu sevinir, tencereyi alır. Hoca bir süre sonra kazanı yeniden ister, bu kez geri vermez. \"Kazanın öldü.\" der. Komşusu \"Kazan ölür mü?\" deyince Hoca \"Doğurduğuna inandın da öldüğüne neden inanmıyorsun?\" diye sorar.\n\nBu fıkranın **en iyi özeti** hangisidir?",
+       "c": [
+        "Hoca, komşusundan ödünç aldığı kazanın içine küçük bir tencere koyarak geri verir.",
+        "Hoca'nın komşusu çok iyi bir insandır, kazanını her isteyene verir.",
+        "Hoca, işine gelince kazanın doğurduğuna inanan komşusuna öldüğüne de inanması gerektiğini söyler.",
+        "Kazanlar doğuramaz ve ölemez, bu yüzden Hoca yalan söylemektedir."
+       ],
+       "a": "Hoca, işine gelince kazanın doğurduğuna inanan komşusuna öldüğüne de inanması gerektiğini söyler.",
+       "x": "İlk seçenek fıkranın başını, sonunu ve verdiği dersi kapsar. Diğerleri yalnız bir bölümü ya da yorumu içerir.",
+       "zorluk": "zor",
+       "id": "tr-4-t3-06",
+       "kod": "T.O.5.21",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "\"Eli açık\" ile \"cimri\" sözleri arasındaki anlam ilişkisi hangi ikilide de vardır?",
+       "c": [
+        "çalışkan – tembel",
+        "konuk – misafir",
+        "küs – dargın",
+        "yaşlı – ihtiyar"
+       ],
+       "a": "çalışkan – tembel",
+       "x": "Eli açık cömert demektir, cimrinin karşıtıdır. Çalışkan ve tembel de karşıt anlamlıdır.",
+       "zorluk": "zor",
+       "id": "tr-4-t3-07",
+       "kod": "T.O.5.20"
+      },
+      {
+       "s": "Hangi cümlede gereksiz sözcük **yoktur**?",
+       "c": [
+        "Henüz daha yemek hazır değil.",
+        "Aşağı inerken ıslak merdivende kaydı.",
+        "Karşılıklı selamlaşıp yan yana oturduk.",
+        "Bayram sabahı büyüklerimizi ziyaret ettik."
+       ],
+       "a": "Bayram sabahı büyüklerimizi ziyaret ettik.",
+       "x": "Selamlaşma zaten karşılıklıdır, inmek zaten aşağıyadır, \"henüz\" ile \"daha\" aynı anlamdadır.",
+       "zorluk": "zor",
+       "id": "tr-4-t3-08",
+       "kod": "T.Y.5.13"
+      },
+      {
+       "s": "| | Eski düğünler | Bugünkü düğünler |\n|---|---|---|\n| Yer | Köy meydanı | Salon ya da kır bahçesi |\n| Süre | Üç gün | Birkaç saat |\n| Davet | Evlere haber gönderilir | Mesaj ya da davetiye |\n| Amaç | Mutluluğu paylaşmak | Mutluluğu paylaşmak |\n\nTabloya göre hangi bakımdan bir **değişiklik olmamıştır**?",
+       "c": [
+        "Yapılma amacı",
+        "Davet biçimi",
+        "Süresi",
+        "Yapıldığı yer"
+       ],
+       "a": "Yapılma amacı",
+       "x": "Amaç satırında iki dönem için aynı bilgi vardır.",
+       "zorluk": "zor",
+       "id": "tr-4-t3-09",
+       "kod": "T.O.5.10",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Hangi cümlede **üç nokta** doğru kullanılmıştır?",
+       "c": [
+        "Kapıyı bir açtım ki...",
+        "Dün köye gittik... ve döndük.",
+        "Adı... Hasan'dır.",
+        "Kaç yaşındasın..."
+       ],
+       "a": "Kapıyı bir açtım ki...",
+       "x": "İlk cümle tamamlanmadan bırakılmıştır. Üç nokta bu durumu gösterir.",
+       "zorluk": "zor",
+       "id": "tr-4-t3-10",
+       "kod": "T.Y.5.16"
+      },
+      {
+       "s": "\"Eskiden mahallede biri hastalanınca komşular sırayla yemek getirir, kimse kimseden bunun karşılığını beklemezdi. Bu **dayanışma** sayesinde zor günler kolay geçerdi.\" Metindeki \"dayanışma\" kelimesinin anlamı hangisidir?",
+       "c": [
+        "Zorluğa tek başına katlanma",
+        "Yapılan iyiliğin ücretini alma",
+        "İnsanların birbirine destek olması",
+        "Bir şeye sırtını yaslama"
+       ],
+       "a": "İnsanların birbirine destek olması",
+       "x": "Komşuların sırayla yardım etmesi birbirine destek olmaktır.",
+       "zorluk": "zor",
+       "id": "tr-4-t3-11",
+       "kod": "T.O.5.5"
+      },
+      {
+       "s": "Köyün tek dokuma tezgâhı yıllardır sessizdi. Geçen kış Emine nine, üç genç kızı yanına çağırdı. Önce düğüm atmayı gösterdi, sonra ipleri boyamayı. Bahar geldiğinde tezgâhın tıkırtısı yine bütün sokaktan duyuluyordu.\n\nBu metnin **ana fikri** hangisidir?",
+       "c": [
+        "İpler bahar gelince boyanmalıdır.",
+        "Yaşlılar kışın evde sıkılır.",
+        "Gelenekler, gençlere öğretilirse yaşamayı sürdürür.",
+        "Dokuma yapmak çok gürültülü bir iştir."
+       ],
+       "a": "Gelenekler, gençlere öğretilirse yaşamayı sürdürür.",
+       "x": "Susan tezgâhın gençler öğrenince yeniden çalışması bu düşünceyi anlatır.",
+       "zorluk": "zor",
+       "id": "tr-4-t3-12",
+       "kod": "T.O.5.9",
+       "cikmisTarzi": true
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "sorular": [
+      {
+       "s": "Eskiden bazı evlerin kapısında iki tokmak bulunurdu: biri kalın, biri ince sesli. Gelen kişi kadınsa ince tokmağı, erkekse kalın tokmağı vururdu. Ev sahibi sese bakar, kapıyı ona göre kimin açacağına karar verirdi. Küçücük bir demir parçası, koca bir nezaketi taşırdı.\n\nBu metinde **asıl anlatılmak istenen** hangisidir?",
+       "c": [
+        "Günlük eşyalar bile bir toplumun inceliğini yansıtabilir.",
+        "Demirden yapılan eşyalar yıllarca bozulmadan kalır.",
+        "Eski evlerin kapıları bugünkülerden daha sağlamdır.",
+        "Kapıyı kimin çaldığını bilmek çok zordur."
+       ],
+       "a": "Günlük eşyalar bile bir toplumun inceliğini yansıtabilir.",
+       "x": "Son cümle (\"Küçücük bir demir parçası, koca bir nezaketi taşırdı.\") ana fikri verir.",
+       "zorluk": "çok zor",
+       "id": "tr-4-t4-01",
+       "kod": "T.O.5.9",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Köyümüze her yıl Ağustos'ta (I) gideriz. Bu yıl 15 Ağustos'ta (II) yola çıktık. Nuri Bey'e (III) uğrayıp 2'de (IV) köye vardık.\n\nNumaralanmış sözlerden hangisinin yazımı **yanlıştır**?",
+       "c": [
+        "IV",
+        "III",
+        "II",
+        "I"
+       ],
+       "a": "I",
+       "x": "\"Her yıl ağustosta\" belirli bir tarih değildir. Küçük harfle yazılır ve eki ayrılmaz.",
+       "zorluk": "çok zor",
+       "id": "tr-4-t4-02",
+       "kod": "T.Y.5.16",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Dükkânın camında \"Devren kiralıktır\" yazıyordu. İçeride bakır ustası son tencereyi sarıp sandığa yerleştirdi. Çekicini eline aldı, uzun uzun baktı, sandığa koymadı; ceketinin iç cebine yerleştirdi.\n\nUstanın çekicini cebine koymasından hangisi **çıkarılabilir**?",
+       "c": [
+        "Sandıkta hiç yer kalmadığı",
+        "Çekici satmak istediği",
+        "Hemen yeni bir tencere yapacağı",
+        "Mesleğine duygusal olarak bağlı olduğu"
+       ],
+       "a": "Mesleğine duygusal olarak bağlı olduğu",
+       "x": "Uzun uzun bakması ve çekici yanında taşıması, ondan ayrılmak istemediğini gösterir.",
+       "zorluk": "çok zor",
+       "id": "tr-4-t4-03",
+       "kod": "T.O.5.8",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Hangi cümledeki \"bu\" sözü diğerlerinden **farklı** görevdedir?",
+       "c": [
+        "Bu, ninemden kalan bir kilimdir.",
+        "Bu desen çok eskidir.",
+        "Bu odada misafir ağırlanırdı.",
+        "Bu kilimi ninem dokudu."
+       ],
+       "a": "Bu, ninemden kalan bir kilimdir.",
+       "x": "İlk cümlede \"bu\" kilimin yerini tutar. Diğerlerinde kilimi, deseni ve odayı belirtir.",
+       "zorluk": "çok zor",
+       "id": "tr-4-t4-04",
+       "kod": "DYS.DO.5.5"
+      },
+      {
+       "s": "(I) Aşure, birçok malzemenin birlikte pişirildiği bir tatlıdır. (II) İçine buğday, nohut, fasulye, kuru kayısı ve incir konur. (III) Ninem kayısıyı küçük küçük doğrar. (IV) Pişen aşure komşulara dağıtılır, böylece paylaşma geleneği yaşatılır.\n\nBu metin özetlenirken hangi cümle **ilk olarak çıkarılmalıdır**?",
+       "c": [
+        "II",
+        "I",
+        "III",
+        "IV"
+       ],
+       "a": "III",
+       "x": "Kayısının nasıl doğrandığı metnin ana bilgisi için gereksiz bir ayrıntıdır.",
+       "zorluk": "çok zor",
+       "id": "tr-4-t4-05",
+       "kod": "T.O.5.21",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "**Deniz:** Bayramda önemli olan bir arada olmaktır. Bu yüzden her bayram köye gideriz.\n**Mert:** Bayram dinlenme zamanıdır. Uzakta da olsak telefonla bayramlaşırız.\n\nİki kişinin görüşleriyle ilgili hangisi söylenebilir?",
+       "c": [
+        "İkisi de bayramlaşmayı sürdürür ama yolları farklıdır.",
+        "Deniz, bayramı dinlenme zamanı olarak görür.",
+        "İkisi de bayramda köye gitmeyi savunur.",
+        "Mert, bayramlaşmayı gereksiz bulur."
+       ],
+       "a": "İkisi de bayramlaşmayı sürdürür ama yolları farklıdır.",
+       "x": "Deniz yüz yüze, Mert telefonla bayramlaşır.",
+       "zorluk": "çok zor",
+       "id": "tr-4-t4-06",
+       "kod": "T.O.5.10",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Hangi cümledeki **koyu** söz, yanındaki ayraç içinde verilen sözle **eş anlamlı değildir**?",
+       "c": [
+        "Bayramda **konuklarımız** (misafirlerimiz) geldi.",
+        "Bu **öyküyü** (hikâyeyi) dedemden dinledim.",
+        "Ustanın **eski** (yeni) bir tezgâhı vardı.",
+        "Ninem **ihtiyar** (yaşlı) ama dinç bir kadındı."
+       ],
+       "a": "Ustanın **eski** (yeni) bir tezgâhı vardı.",
+       "x": "Eski ve yeni zıt anlamlıdır.",
+       "zorluk": "çok zor",
+       "id": "tr-4-t4-07",
+       "kod": "T.O.5.20"
+      },
+      {
+       "s": "(I) Anadolu'da kilim dokumak çok eski bir gelenektir. (II) Her yörenin kilimi ayrı renkler taşır. (III) Bizim yörenin kilimleri, komşu yörelerinkinden daha koyu renklidir. (IV) Kilimlerdeki motiflerin çoğunun bir anlamı vardır.\n\nHangi cümlede **karşılaştırma** yapılmıştır?",
+       "c": [
+        "II",
+        "III",
+        "I",
+        "IV"
+       ],
+       "a": "III",
+       "x": "\"-den daha koyu\" sözüyle iki yörenin kilimleri karşılaştırılmıştır.",
+       "zorluk": "çok zor",
+       "id": "tr-4-t4-08",
+       "kod": "DYS.DO.5.6",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "\"Yaklaşık yirmi yirmi beş kişi civarında misafir geldi.\" cümlesindeki gereksiz sözler çıkarılınca hangisi elde edilir?",
+       "c": [
+        "Yaklaşık yirmi yirmi beş misafir geldi.",
+        "Yaklaşık yirmi kişi civarında misafir geldi.",
+        "Yirmi yirmi beş misafir geldi.",
+        "Yirmi yirmi beş kişi civarında misafir geldi."
+       ],
+       "a": "Yirmi yirmi beş misafir geldi.",
+       "x": "\"Yirmi yirmi beş\" zaten yaklaşıklık bildirir. \"Yaklaşık\" ve \"civarında\" gereksizdir.",
+       "zorluk": "çok zor",
+       "id": "tr-4-t4-09",
+       "kod": "T.Y.5.13"
+      },
+      {
+       "s": "Hoca'ya sormuşlar: \"Dünyanın merkezi neresidir?\" Hoca bastonunu yere vurup \"Tam burası.\" demiş. \"Nereden biliyorsun?\" demişler. \"İnanmazsanız ölçün!\" demiş.\n\nBu fıkrada Hoca'nın hangi özelliği **öne çıkar**?",
+       "c": [
+        "Çekingenliği",
+        "Hazırcevaplığı",
+        "Cömertliği",
+        "Sabırsızlığı"
+       ],
+       "a": "Hazırcevaplığı",
+       "x": "Zor bir soruya anında, karşısındakini susturan zekice bir cevap vermiştir.",
+       "zorluk": "çok zor",
+       "id": "tr-4-t4-10",
+       "kod": "T.O.5.9",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "\"Bu tarif bizim ailede **kuşaktan kuşağa** aktarılmıştır. Büyük büyükannem anneanneme, anneannem anneme, annem bana öğretti.\" metnindeki \"kuşak\" hangi anlamdadır?",
+       "c": [
+        "Bele sarılan uzun kumaş",
+        "Judo sporcusunun beline bağladığı şerit",
+        "Yağmurdan sonra gökyüzünde oluşan renkler",
+        "Yaklaşık aynı yaştaki insanların oluşturduğu topluluk"
+       ],
+       "a": "Yaklaşık aynı yaştaki insanların oluşturduğu topluluk",
+       "x": "Büyük büyükanne, anneanne, anne ve çocuk farklı kuşaklardandır.",
+       "zorluk": "çok zor",
+       "id": "tr-4-t4-11",
+       "kod": "T.O.5.5"
+      },
+      {
+       "s": "\"Sofraya bir tabak fazla koy kızım.\" dedi ninem. \"Kim gelecek ki?\" diye sordum. Güldü: \"Belli olmaz, kapı bu, çalınır.\"\n\nBu konuşmadan ninenin hangi düşüncede olduğu **çıkarılabilir**?",
+       "c": [
+        "Torununun sofrada fazla yemek yemesi gerektiği",
+        "Evin her an gelebilecek konuğa hazır olması gerektiği",
+        "Haber vermeden gelen konuğun ayıp ettiği",
+        "Bozulan kapının bir an önce tamir edilmesi gerektiği"
+       ],
+       "a": "Evin her an gelebilecek konuğa hazır olması gerektiği",
+       "x": "Gelen belli değilken tabak koydurması, konuksever olduğunu gösterir.",
+       "zorluk": "çok zor",
+       "id": "tr-4-t4-12",
+       "kod": "T.O.5.8",
+       "cikmisTarzi": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tr-5",
+   "ad": "İletişim ve Sosyal İlişkiler",
+   "unite": 5,
+   "uniteAd": "İletişim ve Sosyal İlişkiler",
+   "kodlar": [
+    "T.O.5.1",
+    "T.O.5.5",
+    "T.O.5.6",
+    "T.O.5.8",
+    "T.O.5.9",
+    "T.O.5.12",
+    "T.O.5.20",
+    "T.Y.5.13",
+    "T.Y.5.15",
+    "T.Y.5.16",
+    "DYS.KY.5.9"
+   ],
+   "haftalar": null,
+   "not": "### 1. Açık ve örtük anlatım\n\n- **Açık ifade:** Düşünce doğrudan söylenir. \"Pencereyi kapatır mısın?\"\n- **Örtük ifade:** Düşünce sezdirilir, anlamı dinleyen bulur. \"Burası biraz serin oldu sanki.\" (Pencerenin kapatılmasını istiyor olabilir.)\n\n> **Örnek:** Saatine bakıp \"Vakit ne çabuk geçmiş!\" diyen konuk, kalkmak istediğini sezdiriyor olabilir.\n\n### 2. Metni yorumlama\n\n- **Konu:** Metin neyi anlatıyor? · **Ana fikir:** Yazar ne demek istiyor?\n- **Yazarın amacı:** bilgi vermek, uyarmak, eğlendirmek, bir şeye özendirmek, teşekkür etmek\n- **Kişilik özelliği:** Kişinin **söylediklerinden ve yaptıklarından** çıkarılır.\n- Yorumunu metindeki bir cümleyle destekle.\n\n### 3. İletişimin kuralları\n\n- Karşındakini sözünü kesmeden dinle.\n- \"Sen hep geç kalırsın!\" (suçlar) yerine \"Seni bekleyince endişelendim.\" (duyguyu anlatır) de.\n- Beden dili de konuşur: göz teması, gülümseme, ses tonu.\n\n### 4. Zaman bildiren bağlantı sözleri\n\nönce, ilk olarak → ardından, sonra → sonunda, en son\n\nAynı anda olanlar için: bu sırada, o esnada, aynı anda, bir yandan ... bir yandan ..., derken\n\n> **Örnek:** \"**Önce** özür diledi, **ardından** elini uzattı.\"\n\n### 5. Anlamca çelişen sözleri birlikte kullanmama\n\n\"**Kesinlikle** gelecek **sanırım**.\" Kesinlik ile tahmin aynı yargıda olmaz. Biri çıkarılır: \"Kesinlikle gelecek.\" ya da \"Sanırım gelecek.\"\n\n### 6. Yazım ve noktalama\n\n- **Ay ve gün adları:** Belirli tarihte büyük: **21 Aralık 2026 Pazartesi**. Belirsizse küçük: \"Her **pazartesi** buluşuruz.\"\n- **Tabela ve levhalar:** Kelimeler büyük harfle başlar: **Müdür Yardımcısı**, **Otobüs Durağı**. Harflerin tamamı da büyük yazılabilir. Cümle biçimindeki uzun levhalarda yalnız ilk kelime büyük harfle başlar.\n- **Resim altı yazısı:** Büyük harfle başlar. Cümle değilse sonuna nokta konmaz.\n- **Tırnak işareti ( \" \" ):** Başkasından aynen aktarılan söz: Öğretmen \"Yarın geziye gidiyoruz.\" dedi. Vurgulanmak istenen söz de tırnağa alınır.\n\n> **Dikkat:** Söz değiştirilerek aktarılırsa tırnak konmaz: Öğretmen yarın geziye gideceğimizi söyledi.\n\n### Sık yapılan hatalar\n\n- Metinde yazmayan bir düşünceyi yorum diye eklemek: Her yorumun bir kanıtı olmalı.\n- \"Önce\" ve \"sonra\" sözlerine bakmadan olayları metindeki yazılış sırasına göre dizmek: \"Çıkmadan **önce** ışığı söndürdü.\" cümlesinde ilk yapılan iş ışığı söndürmektir.",
+   "testler": [
+    {
+     "no": 1,
+     "sorular": [
+      {
+       "s": "\"Konuşmak\" kelimesine anlamca **en yakın** olan hangisidir?",
+       "c": [
+        "Yazmak",
+        "Dinlemek",
+        "Söyleşmek",
+        "Susmak"
+       ],
+       "a": "Söyleşmek",
+       "x": "Söyleşmek karşılıklı konuşmaktır. Susmak ise konuşmanın karşıtıdır.",
+       "zorluk": "kolay",
+       "id": "tr-5-t1-01",
+       "kod": "T.O.5.20"
+      },
+      {
+       "s": "Hangi cümlede tırnak işareti **doğru** kullanılmıştır?",
+       "c": [
+        "Annem \"Geç kalma.\" dedi.",
+        "Annem geç \"kalma dedi.\"",
+        "\"Annem\" geç kalma dedi.",
+        "Annem geç kalma \"dedi\"."
+       ],
+       "a": "Annem \"Geç kalma.\" dedi.",
+       "x": "Annenin aynen aktarılan sözü \"Geç kalma.\"dır.",
+       "zorluk": "kolay",
+       "id": "tr-5-t1-02",
+       "kod": "T.Y.5.16"
+      },
+      {
+       "s": "Hangi cümlede ay ya da gün adı **doğru** yazılmıştır?",
+       "c": [
+        "Bu yıl Mayıs çok sıcaktı.",
+        "Her salı yüzmeye giderim.",
+        "Her Salı yüzmeye giderim.",
+        "5 mayıs 2026'da gittik."
+       ],
+       "a": "Her salı yüzmeye giderim.",
+       "x": "Belirli bir tarih bildirmeyen gün adı küçük yazılır. Belirli tarihte ise büyük yazılır: 5 Mayıs 2026.",
+       "zorluk": "kolay",
+       "id": "tr-5-t1-03",
+       "kod": "T.Y.5.16"
+      },
+      {
+       "s": "\"Kapıyı çaldı, - - - - içeri girdi.\" cümlesinde boşluğa hangisi gelmelidir?",
+       "c": [
+        "örneğin",
+        "ardından",
+        "çünkü",
+        "keşke"
+       ],
+       "a": "ardından",
+       "x": "İki iş sırayla yapılmıştır. \"Ardından\" zaman sırası bildirir.",
+       "zorluk": "kolay",
+       "id": "tr-5-t1-04",
+       "kod": "T.Y.5.15"
+      },
+      {
+       "s": "**Not:** Anneciğim, kütüphaneye gidiyorum. Saat beşte evde olurum. Seni seviyorum. Ece\n\nEce bu notu kime yazmıştır?",
+       "c": [
+        "Kardeşine",
+        "Öğretmenine",
+        "Annesine",
+        "Arkadaşına"
+       ],
+       "a": "Annesine",
+       "x": "Not \"Anneciğim\" diye başlamaktadır.",
+       "zorluk": "kolay",
+       "id": "tr-5-t1-05",
+       "kod": "T.O.5.6"
+      },
+      {
+       "s": "Arkadaşının anlattığı fıkraya Mert kahkahalarla güldü.\n\nBu cümleden hangisi çıkarılabilir?",
+       "c": [
+        "Mert arkadaşına küsmüştür.",
+        "Mert fıkrayı daha önce yazmıştır.",
+        "Mert fıkrayı eğlenceli bulmuştur.",
+        "Mert fıkrayı duymamıştır."
+       ],
+       "a": "Mert fıkrayı eğlenceli bulmuştur.",
+       "x": "Kahkahayla gülmek, fıkranın hoşa gittiğini gösterir.",
+       "zorluk": "kolay",
+       "id": "tr-5-t1-06",
+       "kod": "T.O.5.8"
+      },
+      {
+       "s": "\"Arkadaşının **sırrını** kimseye anlatmadı.\" cümlesindeki \"sır\" ne demektir?",
+       "c": [
+        "Gizli tutulan şey",
+        "Komik bir hikâye",
+        "Yüksek ses",
+        "Okul ödevi"
+       ],
+       "a": "Gizli tutulan şey",
+       "x": "Kimseye anlatılmadığına göre gizli tutulan bir şeydir.",
+       "zorluk": "kolay",
+       "id": "tr-5-t1-07",
+       "kod": "T.O.5.5"
+      },
+      {
+       "s": "Yere düşen yaşlı bir kişiyi gören Selin koşup onun kalkmasına yardım etti.\n\nSelin nasıl biridir?",
+       "c": [
+        "Tembel",
+        "Yardımsever",
+        "Unutkan",
+        "Kıskanç"
+       ],
+       "a": "Yardımsever",
+       "x": "Davranışı, başkasının zor anında yardım ettiğini gösterir.",
+       "zorluk": "kolay",
+       "id": "tr-5-t1-08",
+       "kod": "T.O.5.9"
+      },
+      {
+       "s": "\"Yağmur yağınca maç iptal edildi.\" cümlesiyle **aynı anlama** gelen hangisidir?",
+       "c": [
+        "Maç bitince yağmur yağdı.",
+        "Yağmura rağmen maç yapıldı.",
+        "Yağmur yağmadı, maç yapıldı.",
+        "Maç, yağmur yüzünden yapılmadı."
+       ],
+       "a": "Maç, yağmur yüzünden yapılmadı.",
+       "x": "İki cümlede de maçın yapılmamasının nedeni yağmurdur.",
+       "zorluk": "kolay",
+       "id": "tr-5-t1-09",
+       "kod": "DYS.KY.5.9"
+      },
+      {
+       "s": "\"İletişim kurmak\" için hangisi **kullanılmaz**?",
+       "c": [
+        "Tabak",
+        "Konuşma",
+        "Mektup",
+        "Telefon"
+       ],
+       "a": "Tabak",
+       "x": "Telefon, mektup ve konuşma haberleşmeyi sağlar.",
+       "zorluk": "kolay",
+       "id": "tr-5-t1-10",
+       "kod": "T.O.5.20"
+      },
+      {
+       "s": "Hangi cümlede anlamca **çelişen** sözler birlikte kullanılmıştır?",
+       "c": [
+        "Galiba yarın gelir.",
+        "Belki yarın gelir.",
+        "Kesinlikle yarın gelir.",
+        "Kesinlikle gelir belki."
+       ],
+       "a": "Kesinlikle gelir belki.",
+       "x": "\"Kesinlikle\" ile \"belki\" aynı yargıda bulunamaz.",
+       "zorluk": "kolay",
+       "id": "tr-5-t1-11",
+       "kod": "T.Y.5.13"
+      },
+      {
+       "s": "\"Sözünü kesmeden dinlersen karşındakini daha iyi anlarsın.\" cümlesi hangi davranışı önermektedir?",
+       "c": [
+        "Yalnız kalmayı",
+        "Çok konuşmayı",
+        "Yüksek sesle konuşmayı",
+        "Sabırla dinlemeyi"
+       ],
+       "a": "Sabırla dinlemeyi",
+       "x": "Söz kesmeden dinlemek önerilmektedir.",
+       "zorluk": "kolay",
+       "id": "tr-5-t1-12",
+       "kod": "T.O.5.12"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "sorular": [
+      {
+       "s": "Konuk, saatine baktı ve \"Vakit ne çabuk geçmiş!\" dedi. Ev sahibi hemen paltosunu getirdi.\n\nEv sahibi konuğun sözünden ne anlamıştır?",
+       "c": [
+        "Konuğun acıktığını",
+        "Konuğun artık kalkmak istediğini",
+        "Konuğun saatini beğendiğini",
+        "Konuğun üşüdüğünü"
+       ],
+       "a": "Konuğun artık kalkmak istediğini",
+       "x": "Paltoyu getirmesi, gitme isteğini sezdiğini gösterir. Söz örtük bir ifadedir.",
+       "zorluk": "orta",
+       "id": "tr-5-t2-01",
+       "kod": "T.O.5.8"
+      },
+      {
+       "s": "Bir okuldaki hangi tabela **doğru** yazılmıştır?",
+       "c": [
+        "Müdür yardımcısı",
+        "Müdür Yardımcısı",
+        "müdür yardımcısı",
+        "müdür Yardımcısı"
+       ],
+       "a": "Müdür Yardımcısı",
+       "x": "Tabela ve levhalarda kelimeler büyük harfle başlar.",
+       "zorluk": "orta",
+       "id": "tr-5-t2-02",
+       "kod": "T.Y.5.16"
+      },
+      {
+       "s": "Hangi cümlede iki olay **aynı anda** gerçekleşmiştir?",
+       "c": [
+        "Bir yandan yemek yapıyor, bir yandan telefonda konuşuyordu.",
+        "Telefonu kapattı, ardından yemek yapmaya başladı.",
+        "Yemekten sonra telefonla konuştu.",
+        "Önce akşam yemeğini yaptı, sonra telefonda konuştu."
+       ],
+       "a": "Bir yandan yemek yapıyor, bir yandan telefonda konuşuyordu.",
+       "x": "\"Bir yandan... bir yandan\" sözü işlerin birlikte yapıldığını anlatır.",
+       "zorluk": "orta",
+       "id": "tr-5-t2-03",
+       "kod": "T.Y.5.15"
+      },
+      {
+       "s": "Sevgili Komşularımız,\nCumartesi günü evimizi boyatacağız. Biraz gürültü ve koku olabilir. Şimdiden anlayışınız için teşekkür ederiz.\n3 Numara\n\nBu notun yazılma **amacı** hangisidir?",
+       "c": [
+        "Komşuları önceden bilgilendirmek",
+        "Komşuları eve davet etmek",
+        "Komşulardan şikâyet etmek",
+        "Bir boyacı aramak"
+       ],
+       "a": "Komşuları önceden bilgilendirmek",
+       "x": "Olacak iş ve etkileri önceden haber verilmektedir.",
+       "zorluk": "orta",
+       "id": "tr-5-t2-04",
+       "kod": "T.O.5.9"
+      },
+      {
+       "s": "Hangi cümlede tırnak işaretine **gerek yoktur**?",
+       "c": [
+        "Ela, Ben de gelirim. dedi.",
+        "Öğretmen, Yarın geziye gidiyoruz. dedi.",
+        "Babam, Kapıyı kapat. diye seslendi.",
+        "Öğretmen yarın geziye gideceğimizi söyledi."
+       ],
+       "a": "Öğretmen yarın geziye gideceğimizi söyledi.",
+       "x": "İlk cümlede söz değiştirilerek aktarılmıştır. Diğerlerinde söylenenler aynen verilmiştir.",
+       "zorluk": "orta",
+       "id": "tr-5-t2-05",
+       "kod": "T.Y.5.16"
+      },
+      {
+       "s": "**Ada:** Doğum günün için ne istersin?\n**Can:** Sürpriz olsun.\n**Ada:** Peki, kitap mı oyun mu?\n**Can:** Son zamanlarda elimden kitap düşmüyor.\n\nCan, hediye konusunda hangi ipucunu vermiştir?",
+       "c": [
+        "Hediye istemediğini",
+        "Oyun istediğini",
+        "Parti istediğini",
+        "Kitap istediğini"
+       ],
+       "a": "Kitap istediğini",
+       "x": "\"Elimden kitap düşmüyor\" sözü çok kitap okuduğunu anlatır.",
+       "zorluk": "orta",
+       "id": "tr-5-t2-06",
+       "kod": "T.O.5.6"
+      },
+      {
+       "s": "\"Arkadaşıyla **arası açıldı**.\" cümlesindeki deyimin anlamı hangisidir?",
+       "c": [
+        "Uzağa taşınmak",
+        "Yan yana oturmak",
+        "Dostluğu bozulmak",
+        "Aynı okula gitmek"
+       ],
+       "a": "Dostluğu bozulmak",
+       "x": "Arası açılmak, anlaşmazlığa düşüp dostluğun bozulmasıdır.",
+       "zorluk": "orta",
+       "id": "tr-5-t2-07",
+       "kod": "T.O.5.20"
+      },
+      {
+       "s": "\"Ece, Can'dan önce eve vardı.\" cümlesinin anlamı hangisinde **korunmuştur**?",
+       "c": [
+        "Ece ile Can eve birlikte vardı.",
+        "Can eve vardığında Ece oradaydı.",
+        "Can, Ece'den önce eve vardı.",
+        "Ece eve vardığında Can oradaydı."
+       ],
+       "a": "Can eve vardığında Ece oradaydı.",
+       "x": "Önce varan Ece olduğu için Can geldiğinde o evdedir.",
+       "zorluk": "orta",
+       "id": "tr-5-t2-08",
+       "kod": "DYS.KY.5.9"
+      },
+      {
+       "s": "\"Söz gümüşse sükût altındır.\" atasözü hangi düşünceyi anlatır?",
+       "c": [
+        "Bazen susmak konuşmaktan daha değerlidir.",
+        "İnsan başkalarıyla hiç konuşmamalıdır.",
+        "Altın, gümüşten daha pahalı bir madendir.",
+        "Çok konuşan çok kazanır."
+       ],
+       "a": "Bazen susmak konuşmaktan daha değerlidir.",
+       "x": "Sükût susmak demektir. Atasözü yerinde susmanın değerini anlatır.",
+       "zorluk": "orta",
+       "id": "tr-5-t2-09",
+       "kod": "T.O.5.12"
+      },
+      {
+       "s": "Hangi cümlede anlamca **çelişki yoktur**?",
+       "c": [
+        "Aşağı yukarı tam on kişi geldi.",
+        "Hiç şüphesiz bana küsmüş olabilir.",
+        "Eminim ki mektup belki ulaşmıştır.",
+        "Galiba bu akşam bize uğrayacak."
+       ],
+       "a": "Galiba bu akşam bize uğrayacak.",
+       "x": "\"Eminim – belki\", \"aşağı yukarı – tam\" ve \"hiç şüphesiz – olabilir\" birbiriyle çelişir.",
+       "zorluk": "orta",
+       "id": "tr-5-t2-10",
+       "kod": "T.Y.5.13"
+      },
+      {
+       "s": "\"İki arkadaş tartıştı ama öğretmenleri **arabuluculuk** yapınca el sıkışıp barıştı.\" cümlesindeki \"arabuluculuk\" ne demektir?",
+       "c": [
+        "Kaybolan eşyayı bulma",
+        "Bir tarafı haklı çıkarma",
+        "Anlaşamayanları uzlaştırma",
+        "İki yolu birleştirme"
+       ],
+       "a": "Anlaşamayanları uzlaştırma",
+       "x": "Tartışan arkadaşlar onun yardımıyla barışmıştır.",
+       "zorluk": "orta",
+       "id": "tr-5-t2-11",
+       "kod": "T.O.5.5"
+      },
+      {
+       "s": "Yeni öğrenci sınıfa girince Defne yanındaki sandalyeyi çekti ve gülümsedi.\n\nDefne bu davranışıyla ne demek istemiştir?",
+       "c": [
+        "\"Beni rahatsız etme.\"",
+        "\"Dersimiz bitti.\"",
+        "\"Yanıma oturabilirsin.\"",
+        "\"Sandalyem kırık.\""
+       ],
+       "a": "\"Yanıma oturabilirsin.\"",
+       "x": "Sandalyeyi çekip gülümsemek, sözsüz bir davettir.",
+       "zorluk": "orta",
+       "id": "tr-5-t2-12",
+       "kod": "T.O.5.8"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "sorular": [
+      {
+       "s": "Parkta oynayan kardeşi düşünce Ali oyununu hemen bıraktı. Önce dizini temizledi, sonra cebinden bir yara bandı çıkardı. \"Ben bunu hep yanımda taşırım.\" dedi. Kardeşi ağlamayı kesip gülümsedi.\n\nBu metinden Ali'nin hangi özellikleri **çıkarılabilir**?",
+       "c": [
+        "İlgili ve tedbirli",
+        "Şakacı ve dalgın",
+        "Kıskanç ve titiz",
+        "Korkak ve sabırsız"
+       ],
+       "a": "İlgili ve tedbirli",
+       "x": "Oyununu bırakması ilgili, yanında yara bandı taşıması tedbirli olduğunu gösterir.",
+       "zorluk": "zor",
+       "id": "tr-5-t3-01",
+       "kod": "T.O.5.9",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "(I) Toplantımız 12 Ekim Pazartesi günü yapılacak. (II) Bundan sonra her Pazartesi buluşacağız. (III) Geziye ise mayısta gideceğiz. (IV) Dönüş tarihimiz 4 Mayıs.\n\nNumaralanmış cümlelerin hangisinde büyük harf **yanlışı** vardır?",
+       "c": [
+        "IV",
+        "II",
+        "I",
+        "III"
+       ],
+       "a": "II",
+       "x": "\"Her pazartesi\" belirli bir tarih değildir, küçük yazılır.",
+       "zorluk": "zor",
+       "id": "tr-5-t3-02",
+       "kod": "T.Y.5.16",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Balkonlarımız karşılıklıydı. Nermin teyze her sabah ipin ucundaki sepeti bana doğru sallar, ben de içine gazetesini koyardım. Hiç uzun konuşmadık. Ama sepet gelmediği sabah, içimde bir şey eksik kaldı.\n\nSon cümleyi **en iyi** yorumlayan hangisidir?",
+       "c": [
+        "Yazar, sepet taşımaktan yorulmuştur.",
+        "Yazar, gazetesini okuyamadığı için üzülmüştür.",
+        "Yazar, komşusuyla tartışmıştır.",
+        "Yazar, farkında olmadan komşusuna bağlanmıştır."
+       ],
+       "a": "Yazar, farkında olmadan komşusuna bağlanmıştır.",
+       "x": "Az konuşsalar da her sabah kurulan bağın eksikliği hissedilmiştir.",
+       "zorluk": "zor",
+       "id": "tr-5-t3-03",
+       "kod": "T.O.5.12",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "I. Ardından elimi uzattım.\nII. Sonunda ikimiz de güldük.\nIII. Önce derin bir nefes aldım.\nIV. Sonra \"Haklıydın, özür dilerim.\" dedim.\n\nBarışma anını anlatan cümleler oluş sırasına konulursa hangisi **ikinci** olur? (Özür, el uzatmadan önce dilenmiştir.)",
+       "c": [
+        "IV",
+        "III",
+        "I",
+        "II"
+       ],
+       "a": "IV",
+       "x": "Sıra: III, IV, I, II.",
+       "zorluk": "zor",
+       "id": "tr-5-t3-04",
+       "kod": "T.Y.5.15"
+      },
+      {
+       "s": "Bir grup öğrenci, pazardan dönen yaşlılar için mahalleye \"dinlenme taburesi\" koydu. Her taburenin üstünde \"Otur, soluklan, sonra devam et.\" yazıyordu. Birkaç hafta sonra taburelerde yaşlılarla gençler yan yana sohbet ediyordu.\n\nBu metinde **asıl anlatılmak istenen** hangisidir?",
+       "c": [
+        "Sokaktaki tabureler dayanıklı yapılmalıdır.",
+        "Pazardan eve yürümek yaşlılar için çok zordur.",
+        "Gençler yazı yazmayı sever.",
+        "Küçük bir düşünce insanları birbirine yaklaştırabilir."
+       ],
+       "a": "Küçük bir düşünce insanları birbirine yaklaştırabilir.",
+       "x": "Tabureler sonunda yaşlılarla gençlerin sohbet etmesini sağlamıştır.",
+       "zorluk": "zor",
+       "id": "tr-5-t3-05",
+       "kod": "T.O.5.9",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "**Kerem:** Bugün benimle satranç oynar mısın?\n**Ozan:** Yarınki sınav için daha iki ünitem var.\n\nOzan'ın cevabı için hangisi söylenebilir?",
+       "c": [
+        "Kerem'den ders notu istemiştir.",
+        "Teklifi sınavdan sonrası için kabul etmiştir.",
+        "Teklifi, nedenini belirterek örtük biçimde geri çevirmiştir.",
+        "Satranç oynamayı hiç sevmediğini açıkça söylemiştir."
+       ],
+       "a": "Teklifi, nedenini belirterek örtük biçimde geri çevirmiştir.",
+       "x": "\"Hayır\" dememiş ama çalışması gerektiğini söyleyerek oynayamayacağını sezdirmiştir.",
+       "zorluk": "zor",
+       "id": "tr-5-t3-06",
+       "kod": "T.O.5.8"
+      },
+      {
+       "s": "\"Beni dinlemediğinde kendimi değersiz hissediyorum.\" cümlesini kuran kişi aynı durumu **suçlayıcı** biçimde söyleseydi hangisini derdi?",
+       "c": [
+        "Dinlenmek beni mutlu ediyor.",
+        "Beni dinlemeni isterim.",
+        "Seni dinlemek hoşuma gidiyor.",
+        "Sen zaten kimseyi dinlemezsin!"
+       ],
+       "a": "Sen zaten kimseyi dinlemezsin!",
+       "x": "Suçlayıcı cümle kendi duygusunu anlatmaz, karşıdakini eleştirir.",
+       "zorluk": "zor",
+       "id": "tr-5-t3-07",
+       "kod": "DYS.KY.5.9"
+      },
+      {
+       "s": "Öğretmen \"Kitaplarınızı açın (I) dedi (II)\n\nNumaralanmış yerlere hangi işaretler gelmelidir?",
+       "c": [
+        "I: soru işareti, II: virgül",
+        "I: nokta ve kapanan tırnak, II: nokta",
+        "I: virgül, II: kapanan tırnak",
+        "I: kapanan tırnak, II: soru işareti"
+       ],
+       "a": "I: nokta ve kapanan tırnak, II: nokta",
+       "x": "Aktarılan cümlenin noktası tırnağın içinde kalır: \"Kitaplarınızı açın.\" dedi.",
+       "zorluk": "zor",
+       "id": "tr-5-t3-08",
+       "kod": "T.Y.5.16"
+      },
+      {
+       "s": "Aşağıdaki cümlelerin hangisinde \"kırmak\" sözü \"**üzmek, incitmek**\" anlamındadır?",
+       "c": [
+        "Bu sözün beni çok kırdı.",
+        "Şoför direksiyonu sağa kırdı.",
+        "Koşucu kendi rekorunu kırdı.",
+        "Rüzgâr ağacın dalını kırdı."
+       ],
+       "a": "Bu sözün beni çok kırdı.",
+       "x": "Bir sözün birini kırması onu üzmesidir.",
+       "zorluk": "zor",
+       "id": "tr-5-t3-09",
+       "kod": "T.O.5.20"
+      },
+      {
+       "s": "\"Hiç kuşkusuz bu haberi ona Melis söylemiş olabilir.\" cümlesindeki çelişki **nasıl** giderilir?",
+       "c": [
+        "\"Ona\" sözü \"bana\" yapılarak",
+        "\"Bu haberi\" sözü çıkarılarak",
+        "\"Hiç kuşkusuz\" sözü çıkarılarak",
+        "\"Melis\" sözü çıkarılarak"
+       ],
+       "a": "\"Hiç kuşkusuz\" sözü çıkarılarak",
+       "x": "\"Hiç kuşkusuz\" kesinlik, \"olabilir\" olasılık bildirir. Biri çıkarılmalıdır.",
+       "zorluk": "zor",
+       "id": "tr-5-t3-10",
+       "kod": "T.Y.5.13"
+      },
+      {
+       "s": "Okul gazetesi için \"Sınıfımızda en çok hangi iletişim aracı kullanılıyor?\" sorusunu araştıran öğrenci için **en uygun** bilgi kaynağı hangisidir?",
+       "c": [
+        "Telefonun tarihini anlatan ansiklopedi",
+        "Sınıfta yapılacak bir anket",
+        "Bir telefon mağazasının reklamı",
+        "Mektup türünde yazılmış bir roman"
+       ],
+       "a": "Sınıfta yapılacak bir anket",
+       "x": "Soru sınıftaki kişilerle ilgilidir. Bilgi en doğru onlardan alınır.",
+       "zorluk": "zor",
+       "id": "tr-5-t3-11",
+       "kod": "T.O.5.1"
+      },
+      {
+       "s": "| Öğrenci | Arkadaşı üzgünken ne yapar? |\n|---|---|\n| Ela | Yanına oturur, anlatmasını bekler. |\n| Onur | \"Boş ver, büyütme.\" der. |\n| Yiğit | Hemen kendi derdini anlatır. |\n| İpek | Uzaktan bakıp gider. |\n\nİyi bir dinleyiciden söz eden bir yazıya hangisinin davranışı **örnek** olabilir?",
+       "c": [
+        "Onur'un",
+        "İpek'in",
+        "Ela'nın",
+        "Yiğit'in"
+       ],
+       "a": "Ela'nın",
+       "x": "İyi dinleyici zaman tanır, duyguyu küçümsemez, sözü kendine çevirmez.",
+       "zorluk": "zor",
+       "id": "tr-5-t3-12",
+       "kod": "T.O.5.12",
+       "cikmisTarzi": true
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "sorular": [
+      {
+       "s": "(I) Dinlemek, susup beklemek değildir. (II) Karşımızdakinin sözlerine, yüzüne ve ses tonuna dikkat etmektir. (III) Ses, havada titreşimler hâlinde yayılır. (IV) Böyle dinlenen insan kendini değerli hisseder.\n\nNumaralanmış cümlelerin hangisi anlatımın **akışını bozmaktadır**?",
+       "c": [
+        "II",
+        "III",
+        "IV",
+        "I"
+       ],
+       "a": "III",
+       "x": "Metin iyi dinlemenin ne olduğunu anlatır. III. cümle sesin yayılmasıyla ilgili başka bir konudur.",
+       "zorluk": "çok zor",
+       "id": "tr-5-t4-01",
+       "kod": "T.O.5.9",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "**Duyuru:** Kütüphanemizde çarşamba günleri 12.30–13.00 arasında \"Kitap Arkadaşı\" buluşması yapılacaktır. Okuduğunuz bir kitabı getirip arkadaşınızla değişebilirsiniz. Katılmak isteyenler adını panodaki listeye yazabilir. Okuma Kulübü\n\nAşağıdakilerden hangisi bu duyurunun yazılma amaçlarından biri **olamaz**?",
+       "c": [
+        "Buluşmanın saatini bildirmek",
+        "Nasıl katılınacağını açıklamak",
+        "Öğrencileri buluşmaya çağırmak",
+        "Kaybolan bir kitabı bulmak"
+       ],
+       "a": "Kaybolan bir kitabı bulmak",
+       "x": "Duyuruda kaybolan bir kitaptan söz edilmez.",
+       "zorluk": "çok zor",
+       "id": "tr-5-t4-02",
+       "kod": "T.O.5.9",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Sınıf gezisi için yazışan dört öğrenciden biri öneri **sunmamıştır**.\n**Ada:** Otobüsle gidelim, daha ucuz olur.\n**Bora:** Yanımıza su alsak iyi olur.\n**Cem:** Geçen yılki gezi yağmurlu geçmişti.\n**Duru:** Öğle yemeğini parkta yesek mi?\n\nÖneri **sunmayan** öğrenci kimdir?",
+       "c": [
+        "Duru",
+        "Ada",
+        "Bora",
+        "Cem"
+       ],
+       "a": "Cem",
+       "x": "Cem yalnızca geçmişte olan bir durumu anlatmıştır. \"Gidelim, alsak, yesek\" öneri bildirir.",
+       "zorluk": "çok zor",
+       "id": "tr-5-t4-03",
+       "kod": "T.O.5.8",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "/ İki kapı arasında bir koridor,\n/ Bir selamla kısalır.\n/ Yıllarca susan komşu,\n/ Bir çayla konuşkan olur.\n\nBu dizelerle aynı düşünceyi anlatan cümle hangisidir?",
+       "c": [
+        "Çay içen insanlar çok konuşur.",
+        "İnsan komşusunu iyi seçmelidir.",
+        "Küçük bir yakınlık, insanlar arasındaki uzaklığı azaltır.",
+        "Koridorlar kısa yapılırsa komşular daha sık görüşür."
+       ],
+       "a": "Küçük bir yakınlık, insanlar arasındaki uzaklığı azaltır.",
+       "x": "Selam ve çay, yakınlık kurmanın küçük yollarıdır. Koridorun kısalması aradaki uzaklığın azalmasını anlatır.",
+       "zorluk": "çok zor",
+       "id": "tr-5-t4-04",
+       "kod": "T.O.5.12",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Dedem telefonda her zaman bağırarak konuşur. Babam bir gün \"Baba, duyuyorum seni, bağırmasana.\" dedi. Dedem güldü: \"Oğlum, aramızda altı yüz kilometre var!\"\n\nDede, son sözüyle ne yapmıştır?",
+       "c": [
+        "Bağırmasını uzaklığa bağlayarak şaka yapmıştır.",
+        "Oğluna kızdığını açıkça söylemiştir.",
+        "Oğlunu yanına çağırmıştır.",
+        "Telefonun bozuk olduğunu anlatmıştır."
+       ],
+       "a": "Bağırmasını uzaklığa bağlayarak şaka yapmıştır.",
+       "x": "Telefonda uzaklığın sesi etkilemediği bellidir. Gülerek söylemesi şaka yaptığını gösterir.",
+       "zorluk": "çok zor",
+       "id": "tr-5-t4-05",
+       "kod": "T.O.5.8",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "\"Geç kalacağını haber verseydin endişelenmezdim.\" cümlesinden hangisi **kesin olarak** anlaşılır?",
+       "c": [
+        "Geç kalan kişi haber vermiştir.",
+        "İkisi aynı anda gelmiştir.",
+        "Geç kalan kişi haber vermemiştir.",
+        "Konuşan kişi hiç endişelenmemiştir."
+       ],
+       "a": "Geç kalan kişi haber vermemiştir.",
+       "x": "\"Haber verseydin... endişelenmezdim\" demek, haber verilmediği ve endişelenildiği anlamına gelir.",
+       "zorluk": "çok zor",
+       "id": "tr-5-t4-06",
+       "kod": "DYS.KY.5.9"
+      },
+      {
+       "s": "Üç arkadaşın bir haftadaki iletişim biçimleri (kaç kez) verilmiştir.\n\n| | Yüz yüze | Telefon | Mesaj |\n|---|---|---|---|\n| Asya | 6 | 2 | 12 |\n| Kaan | 10 | 4 | 6 |\n| Nil | 3 | 3 | 14 |\n\nTabloya göre hangisi **yanlıştır**?",
+       "c": [
+        "Telefonu en çok kullanan Asya'dır.",
+        "Üçü de toplamda 20 kez iletişim kurmuştur.",
+        "Yüz yüze en çok görüşen Kaan'dır.",
+        "Nil, mesajı diğerlerinden çok kullanmıştır."
+       ],
+       "a": "Telefonu en çok kullanan Asya'dır.",
+       "x": "Telefonu en çok kullanan 4 ile Kaan'dır. Toplamlar 20, 20 ve 20'dir.",
+       "zorluk": "çok zor",
+       "id": "tr-5-t4-07",
+       "kod": "T.O.5.6",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "\"Küçük bir yanlış anlamayı konuşmayıp haftalarca **içine attı**. Sonunda patladığında arkadaşı neye kızdığını bile anlamadı.\" metnindeki \"içine atmak\" hangi anlamdadır?",
+       "c": [
+        "Arkadaşını affetmek",
+        "Bir şeyi çantasına koymak",
+        "Duygusunu hemen dile getirmek",
+        "Üzüntüsünü kimseye söylemeden saklamak"
+       ],
+       "a": "Üzüntüsünü kimseye söylemeden saklamak",
+       "x": "Konuşmaması ve sonunda patlaması, duygusunu sakladığını gösterir.",
+       "zorluk": "çok zor",
+       "id": "tr-5-t4-08",
+       "kod": "T.O.5.5"
+      },
+      {
+       "s": "Fotoğraf altına \"Okulumuzun eski binası\" yazacak olan Yusuf hangisini yazarsa **doğru** yapmış olur?",
+       "c": [
+        "okulumuzun eski binası",
+        "Okulumuzun eski binası",
+        "Okulumuzun eski binası.",
+        "okulumuzun eski binası."
+       ],
+       "a": "Okulumuzun eski binası",
+       "x": "Resim altı yazısı büyük harfle başlar. Cümle olmadığı için sonuna nokta konmaz.",
+       "zorluk": "çok zor",
+       "id": "tr-5-t4-09",
+       "kod": "T.Y.5.16"
+      },
+      {
+       "s": "\"Tam özür dileyecektim, - - - - zil çaldı.\" cümlesine, işin **beklenmedik bir anda** yarıda kaldığını anlatan hangi söz gelmelidir?",
+       "c": [
+        "derken",
+        "kısacası",
+        "örneğin",
+        "üstelik"
+       ],
+       "a": "derken",
+       "x": "\"Derken\", bir iş sürerken araya başka bir olayın girdiğini anlatır.",
+       "zorluk": "çok zor",
+       "id": "tr-5-t4-10",
+       "kod": "T.Y.5.15"
+      },
+      {
+       "s": "\"Kaba\" kelimesi hangisinde \"**incelikten uzak, nezaketsiz**\" anlamındadır?",
+       "c": [
+        "Ustalar duvarın kaba sıvasını bitirdi.",
+        "Yaşlıya yer vermemek kaba bir davranıştır.",
+        "Kaba yünden kazak örmüştü.",
+        "Çorba için kaba çekilmiş biber aldık."
+       ],
+       "a": "Yaşlıya yer vermemek kaba bir davranıştır.",
+       "x": "Yer vermemek nezaketle ilgili bir davranıştır. Diğerleri pürüzlü, iri ya da kalın anlamındadır.",
+       "zorluk": "çok zor",
+       "id": "tr-5-t4-11",
+       "kod": "T.O.5.20"
+      },
+      {
+       "s": "Yazar, okurlarına şöyle sesleniyor: \"Bugün birine iyi bir söz söyleyin. Komşunuza, kardeşinize, otobüs şoförüne... Söyledikten sonra yüzüne bakın. İşte o yüz, size verilmiş bir armağandır.\"\n\nYazarın \"armağan\" dediği **nedir**?",
+       "c": [
+        "Otobüs şoförünün aldığı ücret",
+        "Söylenen sözün kendisi",
+        "Karşısındakinin yüzündeki mutluluk",
+        "Komşunun getirdiği hediye"
+       ],
+       "a": "Karşısındakinin yüzündeki mutluluk",
+       "x": "İyi bir söz duyan kişinin yüzündeki mutluluk, söyleyeni de sevindirir.",
+       "zorluk": "çok zor",
+       "id": "tr-5-t4-12",
+       "kod": "T.O.5.12",
+       "cikmisTarzi": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tr-6",
+   "ad": "Sağlıklı Yaşıyorum",
+   "unite": 6,
+   "uniteAd": "Sağlıklı Yaşıyorum",
+   "kodlar": [
+    "T.O.5.5",
+    "T.O.5.6",
+    "T.O.5.9",
+    "T.O.5.14",
+    "T.O.5.19",
+    "T.O.5.20",
+    "T.Y.5.11",
+    "T.Y.5.15",
+    "T.Y.5.16",
+    "DYS.DO.5.1",
+    "DYS.DO.5.2",
+    "DYS.DO.5.3",
+    "DYS.DO.5.4",
+    "DYS.DO.5.5",
+    "DYS.DO.5.6",
+    "DYS.DO.5.7",
+    "DYS.DO.5.8",
+    "DYS.KY.5.9"
+   ],
+   "haftalar": null,
+   "not": "### 1. Sıralı anlatımı tanımak\n\nBazı bilgilendirici metinler bilgiyi **oluş ya da yapılış sırasına** göre verir: tarif, deney, günlük plan, bir aracın tarihi.\n\n**İpuçları:** ilk olarak, önce, ardından, daha sonra, son olarak; yıllar; 1., 2., 3. adım\n\n> **Örnek:** \"**Önce** ellerini ıslat. **Sonra** sabunu köpürt. **Son olarak** durula.\" Adımların yeri değişirse anlam bozulur.\n\n### 2. Önemli bilgiyi bulmak\n\n1. Başlığı ve ilk cümleyi oku: Konu ne?\n2. Her adımda ne yapıldığını bul.\n3. Çıkarınca metnin anlamı bozulmuyorsa o bilgi ayrıntıdır.\n\n### 3. Konu ve ana fikir\n\n- **Konu:** \"Ne anlatılıyor?\" → Uykunun önemi\n- **Ana fikir:** \"Ne demek isteniyor?\" → Düzenli uyku, sağlıklı büyümeye yardım eder.\n\n### 4. Örnek bildiren sözler\n\nörneğin, mesela, söz gelimi, gibi\n\n> **Örnek:** \"Lifli besinler yiyin, **örneğin** elma ve mercimek.\"\n\n### 5. Görüş ve gerekçe\n\nSağlam bir görüş **nedeniyle** birlikte söylenir: \"Okulda merdiveni kullanmalıyız **çünkü** hareket kalbi güçlendirir.\" Yalnız \"Bence öyle.\" demek gerekçe değildir.\n\n### 6. Yılın tekrarı\n\n| Konu | Hatırla |\n|---|---|\n| Söz varlığı | eş, zıt, yakın anlam · eş seslilik · deyim · atasözü · ikileme · pekiştirme |\n| Söz sanatları | benzetme · kişileştirme · konuşturma |\n| Dil | isim – fiil · ismin yerine kullanılan sözler · niteleyen ve belirten sözler |\n| Anlam ilişkisi | amaç · karşılaştırma · tahmin · özet |\n| Büyük harf | cümle başı · özel adlar · belirli tarihler |\n| Noktalama | nokta · virgül · soru · ünlem · kesme · tırnak · üç nokta · uzun ve kısa çizgi |\n\n### Sık yapılan hatalar\n\n- Bir örneği metnin ana fikri sanmak: Örnek, ana fikri **destekler**.\n- Sıralama sorularında \"bu yüzden, ardından, daha sonra\" ile başlayan cümleyi en başa koymak.",
+   "testler": [
+    {
+     "no": 1,
+     "sorular": [
+      {
+       "s": "1. Ellerini ıslat.\n2. Sabunla ovala.\n3. Durula ve kurula.\n\nBu yazıda bilgiler **neye göre** sıralanmıştır?",
+       "c": [
+        "Uzunluğuna göre",
+        "Önem sırasına göre",
+        "Yapılış sırasına göre",
+        "Alfabeye göre"
+       ],
+       "a": "Yapılış sırasına göre",
+       "x": "Numaralı adımlar işin yapılış sırasını gösterir.",
+       "zorluk": "kolay",
+       "id": "tr-6-t1-01",
+       "kod": "T.O.5.14"
+      },
+      {
+       "s": "\"Sağlıklı\" kelimesinin **zıt** anlamlısı hangisidir?",
+       "c": [
+        "Neşeli",
+        "Güçlü",
+        "Dinç",
+        "Hasta"
+       ],
+       "a": "Hasta",
+       "x": "Sağlıklının karşıtı hastadır. Dinç yakın anlamlıdır.",
+       "zorluk": "kolay",
+       "id": "tr-6-t1-02",
+       "kod": "T.O.5.20"
+      },
+      {
+       "s": "\"Meyve yemeliyiz, - - - - elma ve portakal.\" cümlesinde boşluğa hangisi gelmelidir?",
+       "c": [
+        "örneğin",
+        "maalesef",
+        "kısacası",
+        "ardından"
+       ],
+       "a": "örneğin",
+       "x": "Elma ve portakal meyveye örnektir.",
+       "zorluk": "kolay",
+       "id": "tr-6-t1-03",
+       "kod": "T.Y.5.15"
+      },
+      {
+       "s": "Düzenli uyuyan çocuklar sabah dinç uyanır, derste daha dikkatli olur. Bu nedenle uyku saatlerine özen göstermeliyiz.\n\nBu metnin **konusu** hangisidir?",
+       "c": [
+        "Sabah kahvaltısının önemi",
+        "Rahat bir yatağın yapımı",
+        "Ders programı",
+        "Düzenli uykunun yararı"
+       ],
+       "a": "Düzenli uykunun yararı",
+       "x": "Metin düzenli uyumanın getirdiği yararları anlatır.",
+       "zorluk": "kolay",
+       "id": "tr-6-t1-04",
+       "kod": "T.O.5.9"
+      },
+      {
+       "s": "Hangisi **isimdir**?",
+       "c": [
+        "yürü",
+        "spor",
+        "koş",
+        "uyu"
+       ],
+       "a": "spor",
+       "x": "\"Spor\" bir etkinliğin adıdır. Diğerlerine -mak, -mek getirilebilir.",
+       "zorluk": "kolay",
+       "id": "tr-6-t1-05",
+       "kod": "DYS.DO.5.1"
+      },
+      {
+       "s": "Hangi cümlede noktalama **doğrudur**?",
+       "c": [
+        "Elma, armut ve üzüm aldım.",
+        "Elma armut ve üzüm aldım?",
+        "Elma armut, ve üzüm aldım.",
+        "Elma, armut, ve, üzüm aldım."
+       ],
+       "a": "Elma, armut ve üzüm aldım.",
+       "x": "Eş görevli kelimelerin arasına virgül konur, \"ve\"den önce ve sonra konmaz.",
+       "zorluk": "kolay",
+       "id": "tr-6-t1-06",
+       "kod": "T.Y.5.16"
+      },
+      {
+       "s": "\"Doktor, hastaya bol su içmesini **önerdi**.\" cümlesindeki \"önermek\" kelimesinin anlamı hangisidir?",
+       "c": [
+        "Tavsiye etmek",
+        "Unutmak",
+        "Satın almak",
+        "Yasaklamak"
+       ],
+       "a": "Tavsiye etmek",
+       "x": "Önermek, tavsiye etmek demektir. Doktor bol su içmeyi yararlı bulduğu için söylemiştir.",
+       "zorluk": "kolay",
+       "id": "tr-6-t1-07",
+       "kod": "T.O.5.5"
+      },
+      {
+       "s": "Emre her sabah okula yürüyerek gider. Yol on beş dakika sürer.\n\nEmre okula nasıl gider?",
+       "c": [
+        "Koşarak",
+        "Bisikletle",
+        "Otobüsle",
+        "Yürüyerek"
+       ],
+       "a": "Yürüyerek",
+       "x": "Metinde açıkça yazmaktadır.",
+       "zorluk": "kolay",
+       "id": "tr-6-t1-08",
+       "kod": "T.O.5.6"
+      },
+      {
+       "s": "Hangisi **deyimdir**?",
+       "c": [
+        "Erken kalkan yol alır.",
+        "Günaydın.",
+        "Turp gibi olmak",
+        "Yatağa yatmak"
+       ],
+       "a": "Turp gibi olmak",
+       "x": "\"Turp gibi olmak\" çok sağlıklı olmak demektir. \"Erken kalkan yol alır.\" atasözüdür.",
+       "zorluk": "kolay",
+       "id": "tr-6-t1-09",
+       "kod": "T.O.5.20"
+      },
+      {
+       "s": "Hangi cümlede **amaç** vardır?",
+       "c": [
+        "Her sabah süt içiyor.",
+        "Sağlıklı kalmak için yürüyor.",
+        "Hava soğuk olduğu için titredi.",
+        "Yorulduğu için oturdu."
+       ],
+       "a": "Sağlıklı kalmak için yürüyor.",
+       "x": "Yürümenin amacı sağlıklı kalmaktır.",
+       "zorluk": "kolay",
+       "id": "tr-6-t1-10",
+       "kod": "DYS.DO.5.7"
+      },
+      {
+       "s": "Bir tarifte \"Son olarak üzerine yoğurt dökün.\" yazıyorsa bu adım ne zaman yapılır?",
+       "c": [
+        "İstenildiği zaman",
+        "Ortada",
+        "En sonda",
+        "En başta"
+       ],
+       "a": "En sonda",
+       "x": "\"Son olarak\" son adımı gösterir.",
+       "zorluk": "kolay",
+       "id": "tr-6-t1-11",
+       "kod": "T.O.5.14"
+      },
+      {
+       "s": "\"Elif sporu çok sever. **O**, her gün yüzer.\" cümlelerinde \"o\" kimin yerine kullanılmıştır?",
+       "c": [
+        "gün",
+        "Elif",
+        "spor",
+        "yüzme"
+       ],
+       "a": "Elif",
+       "x": "Her gün yüzen kişi Elif'tir.",
+       "zorluk": "kolay",
+       "id": "tr-6-t1-12",
+       "kod": "DYS.DO.5.5"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "sorular": [
+      {
+       "s": "Filizlenmiş fasulye elde etmek kolaydır. İlk olarak ıslak pamuğu bir tabağa yayın. Ardından fasulyeleri pamuğa yerleştirin. Daha sonra üzerini ıslak bir pamukla kapatın. Pamuk kurudukça su verin.\n\nFasulyeler pamuğa konulduktan **hemen sonra** ne yapılır?",
+       "c": [
+        "Pamuk tabağa yayılır.",
+        "Üzerleri ıslak pamukla kapatılır.",
+        "Tabak güneşe kaldırılır.",
+        "Fasulyeler toprağa dikilir."
+       ],
+       "a": "Üzerleri ıslak pamukla kapatılır.",
+       "x": "\"Daha sonra\" ile başlayan adım sıradaki adımdır.",
+       "zorluk": "orta",
+       "id": "tr-6-t2-01",
+       "kod": "T.O.5.14"
+      },
+      {
+       "s": "Asansör yerine merdiven, araba yerine bisiklet, koltuk yerine kısa bir yürüyüş... Sağlık için spor salonu şart değildir. Gün içinde yaptığımız küçük seçimler bizi hareketli tutabilir.\n\nBu metnin **ana fikri** hangisidir?",
+       "c": [
+        "Binalarda asansör kullanmak yasaklanmalıdır.",
+        "Bisiklet, arabadan hızlıdır.",
+        "Günlük küçük seçimlerle hareketli kalabiliriz.",
+        "Spor salonlarına gitmek çok pahalıdır."
+       ],
+       "a": "Günlük küçük seçimlerle hareketli kalabiliriz.",
+       "x": "Son cümle ana fikri verir. Baştaki sözler örnektir.",
+       "zorluk": "orta",
+       "id": "tr-6-t2-02",
+       "kod": "T.O.5.9"
+      },
+      {
+       "s": "\"Saat 8 de kahvaltı yaparız.\" cümlesinde \"8 de\" sözünün **doğru** yazımı hangisidir?",
+       "c": [
+        "8'de",
+        "8de",
+        "8-de",
+        "8. de"
+       ],
+       "a": "8'de",
+       "x": "Sayılara gelen ekler kesme işaretiyle ayrılır.",
+       "zorluk": "orta",
+       "id": "tr-6-t2-03",
+       "kod": "T.Y.5.16"
+      },
+      {
+       "s": "\"Karnım **zil çalıyor**.\" diyen biri ne anlatmak istemiştir?",
+       "c": [
+        "Çok acıktığını",
+        "Karnının ağrıdığını",
+        "Okula geç kaldığını",
+        "Çok sevindiğini"
+       ],
+       "a": "Çok acıktığını",
+       "x": "Karnı zil çalmak, çok acıkmak anlamında bir deyimdir.",
+       "zorluk": "orta",
+       "id": "tr-6-t2-04",
+       "kod": "T.O.5.20"
+      },
+      {
+       "s": "Hangi cümlede **karşılaştırma** vardır?",
+       "c": [
+        "Çikolata kakaodan yapılır.",
+        "Elma, çikolatadan daha sağlıklıdır.",
+        "Elma yemeyi severim.",
+        "Elma ağaçta yetişir."
+       ],
+       "a": "Elma, çikolatadan daha sağlıklıdır.",
+       "x": "İki besin sağlık bakımından karşılaştırılmıştır.",
+       "zorluk": "orta",
+       "id": "tr-6-t2-05",
+       "kod": "DYS.DO.5.6"
+      },
+      {
+       "s": "Hangi cümlede **kişileştirme** vardır?",
+       "c": [
+        "Doktor midemi muayene etti.",
+        "Midem dün gece ağrıdı.",
+        "Mide, yediklerimizi öğütür.",
+        "Midem bu abur cubura çok kızdı."
+       ],
+       "a": "Midem bu abur cubura çok kızdı.",
+       "x": "Kızmak insana özgüdür, burada mideye verilmiştir.",
+       "zorluk": "orta",
+       "id": "tr-6-t2-06",
+       "kod": "T.O.5.19"
+      },
+      {
+       "s": "Hangi görüş **gerekçesiyle** birlikte söylenmiştir?",
+       "c": [
+        "Okulda su matarası kullanmak bence çok güzel bir şey.",
+        "Matara kullanmayı herkes sever.",
+        "Okulda su matarası kullanmalıyız çünkü plastik atık azalır.",
+        "Bence okuldaki herkes su matarası kullanmalı."
+       ],
+       "a": "Okulda su matarası kullanmalıyız çünkü plastik atık azalır.",
+       "x": "\"Çünkü\" sözünden sonra görüşün nedeni verilmiştir.",
+       "zorluk": "orta",
+       "id": "tr-6-t2-07",
+       "kod": "T.Y.5.11"
+      },
+      {
+       "s": "\"Uzun süre hareketsiz kalınca kasları **güçten düştü**, merdiven çıkarken zorlandı.\" cümlesindeki \"güçten düşmek\" ne demektir?",
+       "c": [
+        "Yere düşmek",
+        "Güçsüzleşmek",
+        "Hızlanmak",
+        "Dinlenmek"
+       ],
+       "a": "Güçsüzleşmek",
+       "x": "Merdiven çıkarken zorlanması kaslarının güçsüzleştiğini gösterir.",
+       "zorluk": "orta",
+       "id": "tr-6-t2-08",
+       "kod": "T.O.5.5"
+      },
+      {
+       "s": "\"Süt ürünleri kemikleri güçlendirir, - - - - peynir ve yoğurt bu besinlerdendir.\" cümlesine hangisi **gelemez**?",
+       "c": [
+        "oysa",
+        "söz gelimi",
+        "örneğin",
+        "mesela"
+       ],
+       "a": "oysa",
+       "x": "\"Oysa\" karşıt bir durum bildirir. Diğer üçü örnek bildirir.",
+       "zorluk": "orta",
+       "id": "tr-6-t2-09",
+       "kod": "T.Y.5.15"
+      },
+      {
+       "s": "| Besin | Enerji (100 gramda yaklaşık kalori) |\n|---|---|\n| Salatalık | 15 |\n| Elma | 50 |\n| Ekmek | 265 |\n| Fındık | 630 |\n\nTabloya göre 100 gramında **en az** enerji bulunan besin hangisidir?",
+       "c": [
+        "Elma",
+        "Ekmek",
+        "Salatalık",
+        "Fındık"
+       ],
+       "a": "Salatalık",
+       "x": "En küçük sayı 15'tir ve salatalığa aittir.",
+       "zorluk": "orta",
+       "id": "tr-6-t2-10",
+       "kod": "T.O.5.6"
+      },
+      {
+       "s": "Hangi cümlede **tahmin** vardır?",
+       "c": [
+        "Ateşi otuz dokuz derece.",
+        "İlacını sabah içti.",
+        "Doktora dün gittik.",
+        "Yüzü solgun, hastalanmış olmalı."
+       ],
+       "a": "Yüzü solgun, hastalanmış olmalı.",
+       "x": "\"-mış olmalı\" görünen bir ipucuna dayanan tahmini bildirir.",
+       "zorluk": "orta",
+       "id": "tr-6-t2-11",
+       "kod": "DYS.DO.5.8"
+      },
+      {
+       "s": "Hangi cümle **doğru** yazılmıştır?",
+       "c": [
+        "Koşu, 5.Haziran'da yapılacak.",
+        "Koşu, 5 Haziranda yapılacak.",
+        "Koşu, 5 haziran'da yapılacak.",
+        "Koşu, 5 Haziran'da yapılacak."
+       ],
+       "a": "Koşu, 5 Haziran'da yapılacak.",
+       "x": "Belirli tarihte ay adı büyük harfle başlar ve eki kesmeyle ayrılır.",
+       "zorluk": "orta",
+       "id": "tr-6-t2-12",
+       "kod": "T.Y.5.16"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "sorular": [
+      {
+       "s": "Bisikletin öyküsü 1817'de pedalsız, tahta bir araçla başladı. Binen kişi ayaklarıyla yeri itiyordu. 1860'larda ön tekerleğe pedal takıldı. 1880'lerde zincirli ve iki tekerleği yaklaşık eşit olan bisikletler yaygınlaştı. Böylece bisiklete binmek kolaylaştı.\n\nMetne göre bisiklette yapılan değişiklikler hangisinde **sırasıyla** verilmiştir?",
+       "c": [
+        "Pedal – ayakla itme – zincir",
+        "Zincir – pedal – ayakla itme",
+        "Ayakla itme – pedal – zincir",
+        "Ayakla itme – zincir – pedal"
+       ],
+       "a": "Ayakla itme – pedal – zincir",
+       "x": "1817, 1860'lar ve 1880'ler sırası izlenir.",
+       "zorluk": "zor",
+       "id": "tr-6-t3-01",
+       "kod": "T.O.5.14",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Sofrada telefonlar masanın ortasındaki sepete konuyordu. İlk gün herkesin gözü sepetteydi. Üçüncü gün dedem çocukluğunu anlatmaya başladı. Bir haftanın sonunda sofra bitse de kimse masadan kalkmıyordu.\n\nBu metnin **ana fikri** hangisidir?",
+       "c": [
+        "Ailece yenen yemekler kısa sürede bitmelidir.",
+        "Telefonlar sepete konursa bozulmaz.",
+        "Dedelerin çocukluğu bizimkinden ilginç geçmiştir.",
+        "Ekranlardan uzaklaşmak aile içi sohbeti güçlendirir."
+       ],
+       "a": "Ekranlardan uzaklaşmak aile içi sohbeti güçlendirir.",
+       "x": "Telefonlar bırakılınca aile sohbet etmeye ve birlikte kalmaya başlamıştır.",
+       "zorluk": "zor",
+       "id": "tr-6-t3-02",
+       "kod": "T.O.5.9",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Dr. Aylin Hanım (I) a göre çocuklar günde 9 (II) 11 saat uyumalı. \"Uyku, en ucuz ilaçtır (III) \" diyor. Sen kaç saat uyuyorsun (IV)\n\nNumaralanmış yerlerin hangisine **kesme işareti** konur?",
+       "c": [
+        "II",
+        "IV",
+        "III",
+        "I"
+       ],
+       "a": "I",
+       "x": "Kişi adından sonraki unvana gelen ek ayrılır: Aylin Hanım'a. II'ye kısa çizgi, III'e nokta, IV'e soru işareti gelir.",
+       "zorluk": "zor",
+       "id": "tr-6-t3-03",
+       "kod": "T.Y.5.16",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Hangi atasözü \"sağlık her türlü zenginlikten değerlidir\" düşüncesini anlatır?",
+       "c": [
+        "Sağlık varlıktan yeğdir.",
+        "Sakla samanı, gelir zamanı.",
+        "Az veren candan, çok veren maldan.",
+        "Dost kara günde belli olur."
+       ],
+       "a": "Sağlık varlıktan yeğdir.",
+       "x": "\"Varlık\" burada zenginlik, \"yeğ\" daha iyi demektir. Diğerleri cömertlik, dostluk ve tutumla ilgilidir.",
+       "zorluk": "zor",
+       "id": "tr-6-t3-04",
+       "kod": "T.O.5.20"
+      },
+      {
+       "s": "\"Beden eğitimi dersleri haftada beş saat olmalıdır.\" görüşünü **en iyi destekleyen** cümle hangisidir?",
+       "c": [
+        "Beden eğitimi salonunun duvarları yeşildir.",
+        "Düzenli hareket, öğrencilerin dikkatini artırır.",
+        "Bazı öğrenciler matematiği daha çok sever.",
+        "Bence spor en güzel derstir."
+       ],
+       "a": "Düzenli hareket, öğrencilerin dikkatini artırır.",
+       "x": "Gerekçe, görüşün yararını açıklamalıdır. \"Bence en güzel ders\" kişisel beğenidir.",
+       "zorluk": "zor",
+       "id": "tr-6-t3-05",
+       "kod": "T.Y.5.11"
+      },
+      {
+       "s": "I. Son olarak limonu sıkıp karıştırın.\nII. Önce sebzeleri iyice yıkayın.\nIII. Yıkanan sebzeleri küçük küçük doğrayın.\nIV. Doğranan sebzeleri derin bir kaba alın.\n\nSalata tarifinin doğru sırası hangisidir?",
+       "c": [
+        "III – II – IV – I",
+        "I – II – III – IV",
+        "II – IV – III – I",
+        "II – III – IV – I"
+       ],
+       "a": "II – III – IV – I",
+       "x": "Yıkanan sebze doğranır, doğranan sebze kaba alınır, en son limon sıkılır.",
+       "zorluk": "zor",
+       "id": "tr-6-t3-06",
+       "kod": "T.O.5.14"
+      },
+      {
+       "s": "\"Çocuklar, parkta koşan sporcuları hayranlıkla izledi.\" cümlesindeki isimlerden hangisi **soyuttur**?",
+       "c": [
+        "park",
+        "hayranlık",
+        "sporcular",
+        "çocuklar"
+       ],
+       "a": "hayranlık",
+       "x": "Hayranlık duyularla algılanamaz, bir duygudur.",
+       "zorluk": "zor",
+       "id": "tr-6-t3-07",
+       "kod": "DYS.DO.5.2"
+      },
+      {
+       "s": "\"**Salgın** sırasında herkes ellerini daha sık yıkadı, kalabalıktan uzak durdu. Bu önlemler hastalığın yayılmasını yavaşlattı.\" metninde \"salgın\" kelimesinin anlamı hangisidir?",
+       "c": [
+        "Kısa sürede çok kişiye bulaşan hastalık",
+        "Bir ilacı içince görülen yan etki",
+        "Şiddetli yağmur",
+        "Çok kişinin katıldığı eğlence"
+       ],
+       "a": "Kısa sürede çok kişiye bulaşan hastalık",
+       "x": "Hastalığın yayılmasından ve bulaşmaya karşı önlemlerden söz edilmektedir.",
+       "zorluk": "zor",
+       "id": "tr-6-t3-08",
+       "kod": "T.O.5.5"
+      },
+      {
+       "s": "(I) Su, vücudumuzun büyük bölümünü oluşturur. (II) Bu yüzden gün içinde su içmeyi unutmamalıyız. (III) Susamayı beklemek doğru değildir. (IV) Bazı insanlar su yerine gazlı içecek tercih eder.\n\nII. cümledeki önerinin **nedeni** nerede verilmiştir?",
+       "c": [
+        "I. cümlede",
+        "III. cümlede",
+        "Hiçbirinde verilmemiştir.",
+        "IV. cümlede"
+       ],
+       "a": "I. cümlede",
+       "x": "\"Bu yüzden\" sözü I. cümledeki bilgiye bağlanır: Su, vücudun büyük bölümünü oluşturduğu için önemlidir.",
+       "zorluk": "zor",
+       "id": "tr-6-t3-09",
+       "kod": "T.O.5.6"
+      },
+      {
+       "s": "\"Günde iki bardak süt, sağlam kemiklerin dostudur.\" cümlesinde **niteleyen ya da belirten** kelimeler hangileridir?",
+       "c": [
+        "süt – sağlam",
+        "günde – dost",
+        "iki – sağlam",
+        "bardak – kemik"
+       ],
+       "a": "iki – sağlam",
+       "x": "\"Kaç bardak?\" iki, \"nasıl kemikler?\" sağlam.",
+       "zorluk": "zor",
+       "id": "tr-6-t3-10",
+       "kod": "DYS.DO.5.3"
+      },
+      {
+       "s": "\"Hazır içeceklerde çok şeker bulunur, - - - - bir kutu içecekte birkaç küp şeker olabilir. - - - -, her gün içmek uygun değildir.\" Boşluklara sırasıyla hangisi gelmelidir?",
+       "c": [
+        "oysa – mesela",
+        "örneğin – bu yüzden",
+        "bu yüzden – örneğin",
+        "keşke – neyse ki"
+       ],
+       "a": "örneğin – bu yüzden",
+       "x": "Önce örnek, sonra sonuç verilmiştir.",
+       "zorluk": "zor",
+       "id": "tr-6-t3-11",
+       "kod": "T.Y.5.15"
+      },
+      {
+       "s": "/ Güneş uyandı, esnedi,\n/ Perdeden içeri süzüldü.\n/ \"Kalk bakalım.\" dedi yatağa,\n/ Uykum pamuk gibi çözüldü.\n\nBu dörtlükte hangi söz sanatları kullanılmıştır?",
+       "c": [
+        "Yalnız kişileştirme ve konuşturma",
+        "Yalnız kişileştirme ve benzetme",
+        "Kişileştirme, konuşturma ve benzetme",
+        "Yalnız konuşturma ve benzetme"
+       ],
+       "a": "Kişileştirme, konuşturma ve benzetme",
+       "x": "Güneşin esnemesi kişileştirme, \"Kalk bakalım.\" demesi konuşturma, uykunun \"pamuk gibi\" olması benzetmedir.",
+       "zorluk": "zor",
+       "id": "tr-6-t3-12",
+       "kod": "T.O.5.19",
+       "cikmisTarzi": true
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "sorular": [
+      {
+       "s": "Sabahları aceleyle evden çıkan Arda, kahvaltıyı hep atlıyordu. Üçüncü derste karnı guruldar, aklı simitçide kalırdı. Bir hafta on dakika erken kalkmayı denedi. Artık zil çaldığında simidi değil, öğretmenin sorusunu düşünüyor.\n\nBu metinde **asıl anlatılmak istenen** hangisidir?",
+       "c": [
+        "Kahvaltı yapmak derse dikkati artırabilir.",
+        "Erken kalkmak insanı yorar.",
+        "Simit, okulda en çok satılan yiyecektir.",
+        "Öğretmenler zor sorular sorar."
+       ],
+       "a": "Kahvaltı yapmak derse dikkati artırabilir.",
+       "x": "Arda kahvaltı yapmaya başlayınca dikkati derse dönmüştür.",
+       "zorluk": "çok zor",
+       "id": "tr-6-t4-01",
+       "kod": "T.O.5.9",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "I. Sonunda 1928'de bir bilim insanı, küfün bakterileri durdurduğunu fark etti.\nII. Eskiden küçük bir yara bile insanın hayatını tehlikeye atabilirdi.\nIII. Bugün antibiyotikler bu buluş sayesinde kullanılıyor.\nIV. Bilim insanları yıllarca bu tehlikeye çare aradı.\n\nAnlamlı bir metin oluşturmak için doğru sıralama hangisidir?",
+       "c": [
+        "IV – II – III – I",
+        "II – IV – I – III",
+        "I – III – II – IV",
+        "II – I – IV – III"
+       ],
+       "a": "II – IV – I – III",
+       "x": "Önce sorun, sonra arayış, buluş ve bugünkü sonucu gelir. \"Bu tehlike\" II'ye, \"bu buluş\" I'e bağlanır.",
+       "zorluk": "çok zor",
+       "id": "tr-6-t4-02",
+       "kod": "T.O.5.14",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "İki okulda öğrencilerin okula geliş biçimi (kişi) verilmiştir.\n\n| | Yürüyerek | Servisle | Bisikletle |\n|---|---|---|---|\n| Papatya Ortaokulu | 120 | 60 | 20 |\n| Çınar Ortaokulu | 80 | 100 | 20 |\n\nI. Papatya'da yürüyerek gelenler, servisle gelenlerin iki katıdır.\nII. İki okulda bisikletle gelenlerin sayısı eşittir.\nIII. Çınar'da en çok yürüyerek gelinmektedir.\n\nYargılarından hangileri **doğrudur**?",
+       "c": [
+        "I ve II",
+        "I, II ve III",
+        "Yalnız I",
+        "II ve III"
+       ],
+       "a": "I ve II",
+       "x": "120, 60'ın iki katıdır ve bisiklet sayıları 20'şerdir. Çınar'da en çok servis kullanılır (100).",
+       "zorluk": "çok zor",
+       "id": "tr-6-t4-03",
+       "kod": "T.O.5.6",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "(I) Gözlerimiz ekrana uzun süre bakınca yorulur. (II) Bu yüzden ara vermek gerekir. (III) Göz rengi anne babadan geçer. (IV) Her yirmi dakikada bir uzağa bakmak gözleri dinlendirir.\n\nNumaralanmış cümlelerin hangisi anlatımın **akışını bozmaktadır**?",
+       "c": [
+        "I",
+        "II",
+        "IV",
+        "III"
+       ],
+       "a": "III",
+       "x": "Metin göz yorgunluğunu anlatır, göz rengi başka bir konudur.",
+       "zorluk": "çok zor",
+       "id": "tr-6-t4-04",
+       "kod": "T.O.5.9",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Diş fırçalamak için önce fırçaya nohut büyüklüğünde macun sürün. Fırçayı diş etine hafif eğik tutun. Dişlerin dışını, ardından içini ve en son çiğneme yüzeylerini fırçalayın. Yaklaşık iki dakika sonra ağzınızı çalkalayın.\n\nAşağıdaki sorulardan hangisinin cevabı metinde **yoktur**?",
+       "c": [
+        "Dişler günde kaç kez fırçalanmalıdır?",
+        "Fırçalama yaklaşık ne kadar sürmelidir?",
+        "Fırçalamaya hangi yüzeyden başlanmalıdır?",
+        "Ne kadar macun kullanılmalıdır?"
+       ],
+       "a": "Dişler günde kaç kez fırçalanmalıdır?",
+       "x": "Metinde günlük sayı verilmemiştir. Macun miktarı, sıra ve süre yazmaktadır.",
+       "zorluk": "çok zor",
+       "id": "tr-6-t4-05",
+       "kod": "T.O.5.14",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "\"Sınavdan önce **başımı kaşıyacak vaktim yok**.\" diyen öğrenci ne anlatmak istemektedir?",
+       "c": [
+        "Saçını kestirdiğini",
+        "Çok yoğun olduğunu",
+        "Sınavı unuttuğunu",
+        "Çok iyi dinlendiğini"
+       ],
+       "a": "Çok yoğun olduğunu",
+       "x": "Deyim, çok işi olmak ve boş zamanı bulunmamak anlamındadır.",
+       "zorluk": "çok zor",
+       "id": "tr-6-t4-06",
+       "kod": "T.O.5.20"
+      },
+      {
+       "s": "/ Bisikletim rüzgâr gibi,\n/ Geçer gider tepeleri.\n/ Her çevirdikçe pedalı,\n/ Gülümser bana tekeri.\n\nBu dörtlükle ilgili hangisi **söylenemez**?",
+       "c": [
+        "Bisiklet rüzgâra benzetilmiştir.",
+        "Tekere insan özelliği verilmiştir.",
+        "Dört mısradan oluşmuştur.",
+        "Bir varlık konuşturulmuştur."
+       ],
+       "a": "Bir varlık konuşturulmuştur.",
+       "x": "Teker gülümser ama söz söylemez. Bu yüzden konuşturma yoktur.",
+       "zorluk": "çok zor",
+       "id": "tr-6-t4-07",
+       "kod": "T.O.5.19",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "(I) Annem 8'de beni uyandırdı. (II) \"Kahvaltı hazır.\" dedi. (III) Masada peynir, zeytin, ve yumurta vardı. (IV) Ne güzel bir sabahtı!\n\nNumaralanmış cümlelerin hangisinde **noktalama yanlışı** yapılmıştır?",
+       "c": [
+        "II",
+        "IV",
+        "III",
+        "I"
+       ],
+       "a": "III",
+       "x": "\"Ve\"den önce virgül konmaz: peynir, zeytin ve yumurta.",
+       "zorluk": "çok zor",
+       "id": "tr-6-t4-08",
+       "kod": "T.Y.5.16",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Okulda \"kantinde şekerli içecek satılsın mı?\" konusu tartışılıyor.\n**Arda:** Satılmasın çünkü diş çürüklerine yol açabilir.\n**Beren:** Satılsın, herkes istediğini içsin.\n**Cihan:** Satılmasın, ben zaten sevmem.\n**Derya:** Satılsın çünkü kantinin gelirine katkı sağlar.\n\nHangi öğrenci **hem karşı çıkmış hem de geçerli bir gerekçe** sunmuştur?",
+       "c": [
+        "Derya",
+        "Arda",
+        "Beren",
+        "Cihan"
+       ],
+       "a": "Arda",
+       "x": "Arda ve Cihan karşıdır ama Cihan yalnız kendi beğenisini söylemiştir. Derya gerekçe sunmuş ama satışı savunmuştur.",
+       "zorluk": "çok zor",
+       "id": "tr-6-t4-09",
+       "kod": "T.Y.5.11"
+      },
+      {
+       "s": "Hangi cümledeki **koyu** kelime ismi **betimler**?",
+       "c": [
+        "Çocuk **terleyerek** eve geldi.",
+        "Çocuğun **teri** soğudu.",
+        "**Terleyen** çocuk gölgeye oturdu.",
+        "Çocuk çok **terledi**."
+       ],
+       "a": "**Terleyen** çocuk gölgeye oturdu.",
+       "x": "\"Nasıl çocuk?\" terleyen. \"Terleyerek\" ise gelme işinin nasıl yapıldığını anlatır.",
+       "zorluk": "çok zor",
+       "id": "tr-6-t4-10",
+       "kod": "DYS.DO.5.4"
+      },
+      {
+       "s": "Maratonun son kilometresinde **soluğu kesilen** koşucu yavaşladı. Yanından geçen yabancı bir sporcu ona suyunu uzattı. İkisi bitiş çizgisini birlikte geçti.\n\n\"Soluğu kesilmek\" sözü bu metinde hangi anlamdadır?",
+       "c": [
+        "Yarışı kazanacağı için çok heyecanlanmak",
+        "Korkup yüksek sesle bağırmak",
+        "Çok yorulup nefes almakta zorlanmak",
+        "Hayran kalmak"
+       ],
+       "a": "Çok yorulup nefes almakta zorlanmak",
+       "x": "Koşunun sonunda yavaşlaması ve su alması yorgunluğunu gösterir.",
+       "zorluk": "çok zor",
+       "id": "tr-6-t4-11",
+       "kod": "T.O.5.5",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "\"Spor yapmayı bırakmadı, aksine her gün biraz daha çok çalıştı.\" cümlesinin anlamı hangisinde **korunmuştur**?",
+       "c": [
+        "Spora bir süre ara verip yeniden başladı.",
+        "Spor yaparken her gün aynı süre çalıştı.",
+        "Sporu bırakıp derslerine ağırlık verdi.",
+        "Spora devam etti ve çalışma süresini artırdı."
+       ],
+       "a": "Spora devam etti ve çalışma süresini artırdı.",
+       "x": "\"Bırakmadı\" devam ettiğini, \"daha çok\" süreyi artırdığını bildirir.",
+       "zorluk": "çok zor",
+       "id": "tr-6-t4-12",
+       "kod": "DYS.KY.5.9"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
