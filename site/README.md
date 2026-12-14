@@ -26,6 +26,14 @@ Platformun parası. Altın bir para, ortasında Axi'nin yüzü: [axotoken.svg](a
 - Modal ve bildirim çıkışları girişten hızlı. "Hareketi azalt" açıksa hareket yok, yumuşak opaklık geçişleri kalır.
 - Bilinçli istisnalar (seyrek görülen kutlama/sahne anları): yem düşmesi, yumurtanın çatlaması, laboratuvar patlaması.
 
+## Tasarım kuralları
+`apple-design`, `mobile-native`, `break-ui` ve `emil-design-eng` skill'lerine göre:
+- **Telefon:** dokunma parlaması yok, düğme yazıları uzun basınca seçilmez, çentik/ana ekran çubuğu için güvenli alan boşlukları, tarayıcı çubuğu üst çubukla aynı renk, `100svh`.
+- **Yazı:** boyutlar `rem` (telefonun yazı büyütme ayarına uyar), büyük başlıklarda sıkı harf aralığı, sayılar `128.450` biçiminde ve eşit genişlikte.
+- **Üst çubuk:** yarı saydam, içerik altından akar; "saydamlığı azalt" ve "kontrastı artır" ayarlarında düz renk.
+- **Geri bildirim:** bir düğme kapalıysa nedeni yazar (ör. "Beslemek için 10 axotoken lazım").
+- **Zorlu veri testi:** altta **Zorlu veriyle dene** (`?veri=zor`) — uzun ad, 6 haneli axotoken, bütün aksesuar ve özellikler. Kaydedilmez, ilerlemeye dokunmaz. 320 px genişlikte ve yazı %200 büyütülmüşken taşma yok.
+
 ## Dosyalar
 - `index.html` — ekranlar ve oyun mantığı
 - `veri.js` — sorular, günün kelimeleri/deyimleri, kavanozlar, dolap

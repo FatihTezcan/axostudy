@@ -2,7 +2,10 @@
 <html lang="tr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Tarayıcı çubuğu üst çubukla aynı renkte (site tek tema, iki şema için aynı değer) -->
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#0B4A5B">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0B4A5B">
 <title>axostudy</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
@@ -13,38 +16,46 @@
 }
 *,*::before,*::after{box-sizing:border-box;min-width:0}
 html,body{margin:0}
-body{font-family:'Nunito',system-ui,sans-serif;color:var(--ink);background:var(--sand);min-height:100vh;overflow-x:clip}
+/* Telefonda "web sitesi" hissini veren şeyler: dokunma parlaması, yatay ekranda yazı şişmesi, sayfayı çeken yenileme */
+html{-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%;overscroll-behavior:none}
+body{font-family:'Nunito',system-ui,sans-serif;color:var(--ink);background:var(--sand);min-height:100svh;overflow-x:clip}
 .fd{font-family:'Fredoka','Nunito',sans-serif}
-button{font-family:inherit;cursor:pointer;color:inherit;touch-action:manipulation;-webkit-tap-highlight-color:transparent;border:0;background:none;padding:0;font-size:inherit}
+/* Büyük başlıklarda harfler sıkılaşır, satır aralığı daralır */
+h1.fd{letter-spacing:-.02em;line-height:1.04;overflow-wrap:anywhere}
+h2.fd{letter-spacing:-.01em}
+.num{font-variant-numeric:tabular-nums}
+button{font-family:inherit;cursor:pointer;color:inherit;touch-action:manipulation;border:0;background:none;padding:0;font-size:inherit;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
 :focus-visible{outline:3px solid var(--sun);outline-offset:3px}
 h1,h2,h3,p{margin:0}
 
 /* ---------- üst çubuk ---------- */
-.hud{position:sticky;top:0;z-index:20;background:var(--deep);color:#fff}
-.hudin{max-width:1180px;margin:0 auto;padding:10px 16px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}
-.logo{display:flex;align-items:center;gap:8px;font-family:'Fredoka',sans-serif;font-weight:700;font-size:26px;letter-spacing:-.5px}
+/* Yarı saydam üst çubuk: içerik altından akar; çentikli telefonlarda güvenli alana göre boşluk bırakır */
+.hud{position:sticky;top:0;z-index:20;background:rgba(11,74,91,.82);-webkit-backdrop-filter:blur(18px) saturate(160%);backdrop-filter:blur(18px) saturate(160%);color:#fff;padding-top:env(safe-area-inset-top,0px)}
+@media (prefers-reduced-transparency:reduce){.hud{background:var(--deep);backdrop-filter:none;-webkit-backdrop-filter:none}}
+.hudin{max-width:1180px;margin:0 auto;padding:10px max(16px,env(safe-area-inset-right,0px)) 10px max(16px,env(safe-area-inset-left,0px));display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}
+.logo{display:flex;align-items:center;gap:8px;font-family:'Fredoka',sans-serif;font-weight:700;font-size:1.625rem;letter-spacing:-.5px}
 .logo b{color:var(--sun);font-weight:700}
 .nav{display:flex;gap:6px;flex:1 1 auto;flex-wrap:wrap}
 .nav button{min-height:42px;padding:0 16px;border-radius:999px;font-weight:800;background:rgba(255,255,255,.12);color:#fff;transition:transform 160ms var(--ease-out)}
 .nav button:active{transform:scale(.97)}
 .nav button.on{background:#fff;color:var(--ink)}
-.pill{display:flex;align-items:center;gap:8px;min-height:42px;padding:0 16px 0 7px;border-radius:999px;background:#fff;color:var(--ink);font-weight:900;font-size:17px}
+.pill{display:flex;align-items:center;gap:8px;min-height:42px;padding:0 16px 0 7px;border-radius:999px;background:#fff;color:var(--ink);font-weight:900;font-size:1.0625rem;font-variant-numeric:tabular-nums;white-space:nowrap;flex-shrink:0}
 .pill.bump{animation:bump 220ms var(--ease-out)}
 @keyframes bump{40%{transform:scale(1.08)}}
 
 /* ---------- ortak ---------- */
 .wrap{max-width:1180px;margin:0 auto;padding:20px 16px 40px}
-.btn{min-height:50px;padding:0 22px;border-radius:16px;font-size:17px;font-weight:900;background:var(--sun);color:#3D2600;box-shadow:0 5px 0 #C9900F;transition:transform 160ms var(--ease-out)}
+.btn{min-height:50px;padding:0 22px;border-radius:16px;font-size:1.0625rem;font-weight:900;background:var(--sun);color:#3D2600;box-shadow:0 5px 0 #C9900F;transition:transform 160ms var(--ease-out)}
 .btn:active:not(:disabled){transform:translateY(3px) scale(.97);box-shadow:0 2px 0 #C9900F}
 .btn:disabled{opacity:.45;cursor:not-allowed}
 .btn.pink{background:var(--pink);color:#fff;box-shadow:0 5px 0 #B32A5C}
 .btn.pink:active:not(:disabled){box-shadow:0 2px 0 #B32A5C}
 .btn.ghost{background:rgba(255,255,255,.14);color:#fff;box-shadow:none}
-.btn.small{min-height:40px;font-size:15px;padding:0 14px;border-radius:12px}
+.btn.small{min-height:40px;font-size:0.9375rem;padding:0 14px;border-radius:12px}
 .coin{flex:none}
 .card{background:#fff;border-radius:26px;padding:20px;box-shadow:0 8px 0 rgba(14,47,58,.08)}
 .muted{color:#5E7A82;font-weight:700}
-.tag{display:inline-flex;align-items:center;gap:6px;padding:4px 12px;border-radius:999px;font-weight:800;font-size:13px;background:#E6F6F4;color:#0E6F73}
+.tag{display:inline-flex;align-items:center;gap:6px;padding:4px 12px;border-radius:999px;font-weight:800;font-size:0.8125rem;background:#E6F6F4;color:#0E6F73}
 
 /* ---------- Axi ---------- */
 .axo{display:block;width:100%;height:auto;overflow:visible}
@@ -83,19 +94,19 @@ h1,h2,h3,p{margin:0}
 .sea .sand{position:absolute;left:0;right:0;bottom:0;height:70px;background:var(--sand);border-radius:50% 50% 0 0/40px 40px 0 0}
 .stage{position:relative;z-index:2;max-width:1180px;margin:0 auto;padding:22px 16px 40px;display:flex;flex-wrap:wrap;align-items:flex-end;gap:16px 32px}
 .hello{flex:1 1 340px;max-width:480px;padding-bottom:50px}
-.hello h1{font-size:clamp(36px,5vw,54px);line-height:1.04;font-weight:600}
-.hello .lead{margin:10px 0 18px;font-size:18px;font-weight:700;color:#E6FBF7}
+.hello h1{font-size:clamp(2.25rem,5vw,3.375rem);line-height:1.04;font-weight:600}
+.hello .lead{margin:10px 0 18px;font-size:1.125rem;font-weight:700;color:#E6FBF7}
 .pet{background:var(--deep);border-radius:24px;padding:18px;display:flex;flex-direction:column;gap:8px;box-shadow:0 10px 0 rgba(4,40,50,.35)}
 .pet .top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
-.pet h2{font-size:30px;font-weight:600;line-height:1}
+.pet h2{font-size:1.875rem;font-weight:600;line-height:1}
 .pet .sub{color:var(--mint);font-weight:700;margin-top:4px}
-.badge{flex:none;padding:5px 12px;border-radius:999px;background:#FFE0EA;color:#8A2350;font-weight:900;font-size:13px}
-.meter{display:flex;justify-content:space-between;font-weight:800;font-size:15px}
+.badge{flex:none;padding:5px 12px;border-radius:999px;background:#FFE0EA;color:#8A2350;font-weight:900;font-size:0.8125rem}
+.meter{display:flex;justify-content:space-between;font-weight:800;font-size:0.9375rem}
 .bar{height:14px;border-radius:999px;background:#0F6274;overflow:hidden}
 .bar i{display:block;height:100%;border-radius:999px;transform-origin:left;transition:transform 280ms var(--ease-in-out)}
 .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
 .tank{position:relative;flex:1.3 1 420px;max-width:620px;margin-left:auto}
-.say{position:absolute;z-index:3;left:0;top:-6px;max-width:290px;padding:12px 16px;background:#fff;color:var(--ink);border-radius:20px 20px 20px 6px;font-family:'Fredoka',sans-serif;font-size:18px;font-weight:500;line-height:1.25;box-shadow:0 6px 0 rgba(4,40,50,.2);transform-origin:12% 100%}
+.say{position:absolute;z-index:3;left:0;top:-6px;max-width:290px;padding:12px 16px;background:#fff;color:var(--ink);border-radius:20px 20px 20px 6px;font-family:'Fredoka',sans-serif;font-size:1.125rem;font-weight:500;line-height:1.25;box-shadow:0 6px 0 rgba(4,40,50,.2);transform-origin:12% 100%}
 .say.in{animation:pop 220ms var(--ease-out)}
 @keyframes pop{from{opacity:0;transform:translateY(6px) scale(.95)}}
 .bubble{position:absolute;bottom:60px;border-radius:50%;border:2px solid rgba(255,255,255,.7);background:rgba(255,255,255,.15);animation:rise 7s linear infinite;pointer-events:none}
@@ -118,8 +129,8 @@ h1,h2,h3,p{margin:0}
 .daily{position:relative;overflow:hidden;border-radius:26px;padding:22px;color:#fff;display:flex;flex-direction:column;gap:8px;min-height:240px}
 .daily.w{background:#6A4BE0}
 .daily.i{background:#E0457B}
-.daily .k{font-weight:900;font-size:14px;letter-spacing:.06em;text-transform:uppercase;opacity:.85}
-.daily .big{font-family:'Fredoka',sans-serif;font-size:40px;font-weight:600;line-height:1.05}
+.daily .k{overflow-wrap:anywhere;padding-right:52px;font-weight:900;font-size:0.875rem;letter-spacing:.06em;text-transform:uppercase;opacity:.85}
+.daily .big{font-family:'Fredoka',sans-serif;font-size:2.5rem;font-weight:600;line-height:1.05}
 .daily .ex{font-weight:700;opacity:.92}
 .daily .opts{display:flex;flex-direction:column;gap:8px;margin-top:auto}
 .opt{min-height:44px;padding:8px 14px;border-radius:14px;background:rgba(255,255,255,.16);color:#fff;font-weight:800;text-align:left;transition:transform 160ms var(--ease-out)}
@@ -128,14 +139,15 @@ h1,h2,h3,p{margin:0}
 .opt.ok{background:#fff;color:#0E7C4A}
 .opt.no{background:rgba(0,0,0,.25);text-decoration:line-through}
 .speak{position:absolute;top:16px;right:16px;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.2);display:grid;place-items:center;transition:transform 160ms var(--ease-out)}
-.speak:active{transform:scale(.92)}
+.speak:active{transform:scale(.96)}
+.why{margin:0;font-size:.875rem;font-weight:700;color:var(--mint)}
 .lessons{display:flex;flex-direction:column;gap:10px}
 .ls{display:flex;align-items:center;gap:12px;padding:10px;border-radius:18px;background:#F6F1E6;text-align:left;width:100%;transition:transform 160ms var(--ease-out)}
 .ls:active{transform:scale(.98)}
-.ls .ic{flex:none;width:48px;height:48px;border-radius:14px;display:grid;place-items:center;color:#fff;font-family:'Fredoka',sans-serif;font-weight:600;font-size:16px}
+.ls .ic{flex:none;width:48px;height:48px;border-radius:14px;display:grid;place-items:center;color:#fff;font-family:'Fredoka',sans-serif;font-weight:600;font-size:1rem}
 .ls .tx{flex:1}
-.ls .tx b{display:block;font-size:17px}
-.ls .tx span{font-size:14px;color:#5E7A82;font-weight:700}
+.ls .tx b{display:block;font-size:1.0625rem}
+.ls .tx span{font-size:0.875rem;color:#5E7A82;font-weight:700}
 .ls .pr{height:8px;border-radius:999px;background:#E5DCC8;overflow:hidden;margin-top:6px}
 .ls .pr i{display:block;height:100%;border-radius:999px}
 .closet{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:10px}
@@ -160,33 +172,33 @@ h1,h2,h3,p{margin:0}
 .stg>:nth-child(5){animation-delay:150ms}.stg>:nth-child(6){animation-delay:185ms}.stg>:nth-child(7){animation-delay:210ms}
 .stg>:nth-child(8){animation-delay:240ms}.stg>:nth-child(9){animation-delay:260ms}
 @keyframes stg{from{opacity:0;transform:translateY(8px)}}
-.world h1{font-size:clamp(30px,4vw,44px);font-weight:600}
+.world h1{font-size:clamp(1.875rem,4vw,2.75rem);font-weight:600}
 .world .wsub{font-weight:700;opacity:.9;margin-top:4px}
 .trail{position:relative;margin:24px auto 0;max-width:520px;display:flex;flex-direction:column;gap:18px}
 .stop{display:flex;align-items:center;gap:14px;width:100%}
 .stop:nth-child(4n+2){padding-left:22%}
 .stop:nth-child(4n+3){padding-left:44%}
 .stop:nth-child(4n+4){padding-left:22%}
-.node{position:relative;flex:none;width:76px;height:76px;border-radius:50%;display:grid;place-items:center;font-family:'Fredoka',sans-serif;font-weight:600;font-size:26px;background:#fff;color:var(--ink);box-shadow:0 7px 0 rgba(0,0,0,.25);transition:transform 160ms var(--ease-out)}
+.node{position:relative;flex:none;width:76px;height:76px;border-radius:50%;display:grid;place-items:center;font-family:'Fredoka',sans-serif;font-weight:600;font-size:1.625rem;background:#fff;color:var(--ink);box-shadow:0 7px 0 rgba(0,0,0,.25);transition:transform 160ms var(--ease-out)}
 .node:active:not(:disabled){transform:translateY(4px) scale(.97);box-shadow:0 3px 0 rgba(0,0,0,.25)}
 .node.done{background:var(--sun)}
 .node.now::after{content:'';position:absolute;inset:-8px;border-radius:50%;border:4px solid #fff;animation:ring 1.6s var(--ease-out) infinite var(--p16,0s)}
 @keyframes ring{from{transform:scale(.9);opacity:1}to{transform:scale(1.25);opacity:0}}
 .node:disabled{background:rgba(255,255,255,.25);color:rgba(255,255,255,.7);box-shadow:none;cursor:not-allowed}
-.stop .lbl b{display:block;font-size:17px}
-.stop .lbl span{font-size:13px;font-weight:700;opacity:.85}
+.stop .lbl b{display:block;font-size:1.0625rem}
+.stop .lbl span{font-size:0.8125rem;font-weight:700;opacity:.85}
 
 /* ---------- soru ---------- */
 .quiz{max-width:640px;margin:0 auto}
 .qhead{display:flex;align-items:center;gap:12px;margin-bottom:18px}
-.qx{width:44px;height:44px;border-radius:50%;background:#fff;display:grid;place-items:center;font-size:22px;font-weight:900;flex:none}
+.qx{width:44px;height:44px;border-radius:50%;background:#fff;display:grid;place-items:center;font-size:1.375rem;font-weight:900;flex:none}
 .qbar{flex:1;height:16px;border-radius:999px;background:#E5DCC8;overflow:hidden}
 .qbar i{display:block;height:100%;border-radius:999px;transform-origin:left;transition:transform 250ms var(--ease-out)}
 .qcard{background:#fff;border-radius:28px;padding:24px;box-shadow:0 8px 0 rgba(14,47,58,.08)}
 .qcard.in{animation:pop 240ms var(--ease-out)}
-.qcard h2{font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(22px,3vw,28px);line-height:1.2;margin:8px 0 18px}
+.qcard h2{font-family:'Fredoka',sans-serif;font-weight:600;font-size:clamp(1.375rem,3vw,1.75rem);line-height:1.2;margin:8px 0 18px}
 .ans{display:flex;flex-direction:column;gap:10px}
-.an{min-height:56px;padding:10px 16px;border-radius:16px;background:#F6F1E6;font-weight:800;font-size:17px;text-align:left;border:3px solid transparent;transition:transform 160ms var(--ease-out)}
+.an{min-height:56px;padding:10px 16px;border-radius:16px;background:#F6F1E6;font-weight:800;font-size:1.0625rem;text-align:left;border:3px solid transparent;transition:transform 160ms var(--ease-out)}
 .an:active:not(:disabled){transform:scale(.97)}
 @media (hover:hover) and (pointer:fine){.an:hover:not(:disabled){border-color:#E5DCC8}}
 .an.ok{background:#DDF7E6;border-color:#2BB673}
@@ -200,9 +212,9 @@ h1,h2,h3,p{margin:0}
 .done-card .mini{width:220px;margin:0 auto}
 
 /* ---------- laboratuvar ---------- */
-.lab{background:#0D4757;background-image:linear-gradient(rgba(255,255,255,.05) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.05) 2px,transparent 2px);background-size:56px 56px;color:#fff;min-height:calc(100vh - 62px)}
-.lab h1{font-size:clamp(32px,4.5vw,50px);font-weight:600}
-.lab .lsub{font-size:18px;font-weight:700;color:#BDEAE4;max-width:640px;margin-top:8px}
+.lab{background:#0D4757;background-image:linear-gradient(rgba(255,255,255,.05) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.05) 2px,transparent 2px);background-size:56px 56px;color:#fff;min-height:calc(100svh - 62px)}
+.lab h1{font-size:clamp(2rem,4.5vw,3.125rem);font-weight:600}
+.lab .lsub{font-size:1.125rem;font-weight:700;color:#BDEAE4;max-width:640px;margin-top:8px}
 .bench{display:flex;flex-wrap:wrap;align-items:flex-end;gap:24px;margin-top:20px}
 .jars{flex:1 1 300px;max-width:400px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;background:#0A3B49;border-radius:24px;padding:16px 10px}
 .jar{display:flex;flex-direction:column;align-items:center;gap:4px;padding:6px 4px 10px;border-radius:16px;color:#fff;text-align:center;transition:background-color 160ms ease}
@@ -211,8 +223,8 @@ h1,h2,h3,p{margin:0}
 .jar:not(:disabled):active svg{transform:translateY(-4px) scale(.96)}
 .jar.on{background:rgba(255,200,61,.18)}
 .jar.on svg{transform:translateY(-10px) rotate(-6deg)}
-.jar b{font-size:15px}
-.jar span{font-size:12px;font-weight:700;color:#9CCFC8;line-height:1.2}
+.jar b{font-size:0.9375rem}
+.jar span{font-size:0.75rem;font-weight:700;color:#9CCFC8;line-height:1.2}
 .jar:disabled{cursor:not-allowed}
 .tube{position:relative;flex:1 1 280px;max-width:340px;margin:0 auto;aspect-ratio:360/520}
 .tube>svg{position:absolute;inset:0;width:100%;height:100%}
@@ -223,12 +235,12 @@ h1,h2,h3,p{margin:0}
 .boom{position:absolute;left:50%;top:55%;width:40px;height:40px;margin:-20px;border-radius:50%;border:8px solid #fff;animation:boom 450ms var(--ease-out) both;pointer-events:none}
 @keyframes boom{0%{transform:scale(.6);opacity:.9}100%{transform:scale(7);opacity:0}}
 .console{flex:1 1 280px;max-width:360px;display:flex;flex-direction:column;gap:14px}
-.mix{align-self:center;width:160px;height:160px;border-radius:50%;border:10px solid #0A3B49;background:var(--pink);box-shadow:0 10px 0 #B32A5C;font-family:'Fredoka',sans-serif;font-size:28px;font-weight:600;color:#fff;transition:transform 160ms var(--ease-out)}
+.mix{align-self:center;width:160px;height:160px;border-radius:50%;border:10px solid #0A3B49;background:var(--pink);box-shadow:0 10px 0 #B32A5C;font-family:'Fredoka',sans-serif;font-size:1.75rem;font-weight:600;color:#fff;transition:transform 160ms var(--ease-out)}
 .mix:not(:disabled):active{transform:translateY(7px) scale(.97);box-shadow:0 3px 0 #B32A5C}
 .mix:disabled{background:#5C7D86;box-shadow:0 10px 0 #3C5A62;cursor:not-allowed}
 .res{background:#FFF4DD;color:var(--ink);border-radius:20px;padding:14px 16px}
 .res.in{animation:pop 240ms var(--ease-out)}
-.res b{font-family:'Fredoka',sans-serif;font-size:21px;font-weight:600}
+.res b{font-family:'Fredoka',sans-serif;font-size:1.3125rem;font-weight:600}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chip{min-height:40px;padding:0 14px;border-radius:999px;font-weight:800;background:rgba(255,255,255,.12);color:#fff;transition:transform 160ms var(--ease-out)}
 .chip:active{transform:scale(.96)}
@@ -244,31 +256,39 @@ h1,h2,h3,p{margin:0}
 .veil.out .modal{animation:mout 160ms ease-out both}
 @keyframes fadeout{to{opacity:0}}
 @keyframes mout{to{opacity:0;transform:scale(.97)}}
-.modal h2{font-family:'Fredoka',sans-serif;font-weight:600;font-size:30px;line-height:1.1}
+.modal h2{font-family:'Fredoka',sans-serif;font-weight:600;font-size:1.875rem;line-height:1.1}
 .modal .mini{width:250px;margin:4px auto}
 .pats{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:12px 0 16px}
 .pats div{border-radius:12px;padding:2px;background:#F6F1E6;opacity:.35}
 .pats div.me{opacity:1;background:#FFE7A0;outline:3px solid var(--sun)}
-.toast{position:fixed;left:50%;bottom:20px;z-index:60;transform:translateX(-50%);background:var(--ink);color:#fff;font-weight:800;padding:12px 18px;border-radius:16px;box-shadow:0 8px 20px rgba(0,0,0,.25);transition:transform 400ms ease,opacity 400ms ease;max-width:calc(100% - 32px);text-align:center}
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:60;transform:translateX(-50%);background:var(--ink);color:#fff;font-weight:800;padding:12px 18px;border-radius:16px;box-shadow:0 8px 20px rgba(0,0,0,.25);transition:transform 400ms ease,opacity 400ms ease;max-width:calc(100% - 32px);text-align:center}
 @starting-style{.toast{opacity:0;transform:translate(-50%,100%)}}
 .toast.out{opacity:0;transform:translate(-50%,100%);transition-duration:200ms}
-.foot{max-width:1180px;margin:0 auto;padding:0 16px 30px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;color:#8A7A5A;font-weight:700;font-size:14px}
+.foot{max-width:1180px;margin:0 auto;padding:0 16px calc(30px + env(safe-area-inset-bottom,0px));display:flex;flex-wrap:wrap;gap:10px;align-items:center;color:#8A7A5A;font-weight:700;font-size:0.875rem}
 .foot button{min-height:36px;padding:0 12px;border-radius:10px;background:#EFE2C4;font-weight:800;color:#5D4A2A}
 
 @media (max-width:640px){
   .hudin{gap:8px 10px;padding:8px 12px}
-  .logo{font-size:22px}
-  .pill{margin-left:auto;min-height:38px;font-size:15px}
+  .logo{font-size:1.375rem}
+  .pill{margin-left:auto;min-height:38px;font-size:.9375rem;padding-right:12px}
+  .pill .pl{display:none}
   .nav{order:3;flex:1 1 100%;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
-  .nav button{flex:none;min-height:38px;padding:0 14px}
+  .nav{gap:4px}
+  .nav button{flex:1 0 auto;min-height:38px;padding:0 10px;font-size:.9375rem}
   .hello{padding-bottom:0}
   .tank{order:-1;flex-basis:100%}
   .stage{padding-top:12px}
   .stop:nth-child(4n+2),.stop:nth-child(4n+4){padding-left:14%}
   .stop:nth-child(4n+3){padding-left:28%}
-  .node{width:64px;height:64px;font-size:22px}
+  .node{width:64px;height:64px;font-size:1.375rem}
 }
 /* Hareketi azalt: hareket yok, ama anlamaya yardım eden yumuşak opaklık geçişleri kalır */
+/* Yüksek kontrast isteyenler: yarı saydamlık yok, belirgin kenarlar */
+@media (prefers-contrast:more){
+  .hud{background:var(--deeper);backdrop-filter:none;-webkit-backdrop-filter:none}
+  .card,.qcard,.ls,.item,.an,.opt{outline:2px solid var(--ink)}
+  .muted,.ls .tx span{color:#2E4A52}
+}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition-property:opacity!important}
   .say.in,.qcard.in,.world.in,.res.in,.stg>*,.liq.in,.modal,.veil{animation:fade 200ms ease!important}
@@ -294,9 +314,17 @@ h1,h2,h3,p{margin:0}
 const KEY = 'axostudy-ornek-v1';
 const ilk = () => ({ ad: 'Ela', token: 0, kazanilan: 0, cikti: false, desen: null, tokluk: 60, besleme: 0,
   cozulen: {}, biten: {}, sahip: [], takili: [], ozellik: [], acik: [], gunluk: {} });
+// Zorlu veri (break-ui): ?veri=zor → gerçekçi en kötü durum. Kaydedilmez, öğrencinin ilerlemesine dokunmaz.
+const ZOR = new URLSearchParams(location.search).get('veri') === 'zor';
+const zorVeri = () => Object.assign(ilk(), { ad: 'Aleksandra Wiśniewska-Kowalczyk', token: 128450, kazanilan: 130000, cikti: true, desen: 'bakır', tokluk: 8, besleme: 1,
+  biten: { mat1: 1, mat2: 1, mat3: 1, fen1: 1, fen2: 1, fen3: 1, tr1: 1 }, sahip: ['sapka', 'tac', 'gozluk', 'fular'], takili: ['tac', 'gozluk', 'fular'], ozellik: ['wings', 'stars', 'glow'], acik: ['wings', 'stars', 'glow'] });
 let S;
-try { S = Object.assign(ilk(), JSON.parse(localStorage.getItem(KEY) || 'null') || {}); } catch (e) { S = ilk(); }
-const kaydet = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+if (ZOR) S = zorVeri();
+else try { S = Object.assign(ilk(), JSON.parse(localStorage.getItem(KEY) || 'null') || {}); } catch (e) { S = ilk(); }
+const kaydet = () => { if (ZOR) return; try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+const sayi = (n) => new Intl.NumberFormat('tr-TR').format(n);
+// Uzun ad/soyad selamlamayı dört satıra bölmesin: hitapta ilk ad
+const ilkAd = () => (S.ad || '').trim().split(/\s+/)[0] || 'arkadaşım';
 
 let ekran = { ad: 'ana' };          // ana | patika | soru | lab
 let ders = 'mat';
@@ -379,10 +407,11 @@ function ciz() {
   giris.ekran = anahtar !== son.anahtar; son.anahtar = anahtar;
   const sk = ekran.ad === 'soru' ? soru.unite + ':' + soru.i : '';
   giris.soru = sk !== son.soru; son.soru = sk;
-  const sekmeler = [['ana', 'Ana sayfa'], ['patika', 'Dersler'], ['lab', 'Fen laboratuvarı']];
+  const sekmeler = [['ana', 'Ana sayfa'], ['patika', 'Dersler'], ['lab', 'Laboratuvar']];
   const aktif = ekran.ad === 'soru' ? 'patika' : ekran.ad;
-  $('#nav').innerHTML = sekmeler.map(([k, t]) => `<button data-git="${k}" class="${aktif === k ? 'on' : ''}">${t}</button>`).join('');
-  $('#pill').innerHTML = `${COIN}<span>${S.token} axotoken</span>`;
+  $('#nav').innerHTML = sekmeler.map(([k, t]) => `<button data-git="${k}" class="${aktif === k ? 'on' : ''}" ${aktif === k ? 'aria-current="page"' : ''}>${t}</button>`).join('');
+  $('#pill').innerHTML = `${COIN}<span>${sayi(S.token)}<span class="pl"> axotoken</span></span>`;
+  $('#pill').setAttribute('aria-label', sayi(S.token) + ' axotoken');
   const app = $('#app');
   if (ekran.ad === 'ana') app.innerHTML = anaEkran();
   else if (ekran.ad === 'patika') app.innerHTML = patikaEkran();
@@ -395,9 +424,9 @@ function anaEkran() {
   const d = DEYIMLER[gun() % DEYIMLER.length];
   const G = S.gunluk[bugun] || {};
   const tok = Math.round(S.tokluk);
-  const sozler = ['Selam ' + S.ad + '! Bugün hangi dersle başlayalım?', 'Laboratuvarda bana kanat yapabilirsin, biliyor muydun?', 'Aksolotllar kopan kolunu yeniden büyütebilir. Ben de!', 'Gıdıklanıyorum!', 'Her doğru cevap bana yem demek!'];
+  const sozler = ['Selam ' + ilkAd() + '! Bugün hangi dersle başlayalım?', 'Laboratuvarda bana kanat yapabilirsin, biliyor muydun?', 'Aksolotllar kopan kolunu yeniden büyütebilir. Ben de!', 'Gıdıklanıyorum!', 'Her doğru cevap bana yem demek!'];
   let say = ui.say;
-  if (!say) say = !S.cikti ? (S.kazanilan >= 10 ? 'Yumurta kıpırdıyor! Dokun bakalım!' : 'Soru çözdükçe yumurtan ısınacak...') : tok < 40 ? 'Karnım biraz acıktı, ' + S.ad + '...' : sozler[0];
+  if (!say) say = !S.cikti ? (S.kazanilan >= 10 ? 'Yumurta kıpırdıyor! Dokun bakalım!' : 'Soru çözdükçe yumurtan ısınacak...') : tok < 40 ? 'Karnım biraz acıktı, ' + ilkAd() + '...' : sozler[0];
   const sayIn = say !== son.say; son.say = say;
   const stg = giris.ekran ? 'stg' : '';
 
@@ -412,7 +441,8 @@ function anaEkran() {
       <div class="bar"><i style="background:#FFC83D;transform:scaleX(${tok / 100})"></i></div>
       <div class="meter" style="margin-top:4px"><span>Büyüme</span><span>${evre() < 2 ? (evre() === 0 ? 3 - S.besleme : 6 - S.besleme) + ' besleme sonra ' + EVRE[evre() + 1].toLowerCase() : 'Tam boy!'}</span></div>
       <div class="bar"><i style="background:#FF8FB1;transform:scaleX(${Math.min(1, S.besleme / 6)})"></i></div>
-      <div class="acts"><button class="btn pink" data-act="besle" ${S.token < 10 || ui.yeme ? 'disabled' : ''}>Besle · 10 ${COIN}</button><button class="btn ghost" data-git="lab">Laboratuvar</button></div>
+      <div class="acts"><button class="btn pink" data-act="besle" ${S.token < 10 || ui.yeme ? 'disabled' : ''} aria-describedby="besle-neden">Besle · 10 ${COIN}</button><button class="btn ghost" data-git="lab">Laboratuvar</button></div>
+      ${S.token < 10 ? '<p class="why" id="besle-neden">Beslemek için 10 axotoken lazım. Birkaç soru çözmeye ne dersin?</p>' : ''}
     </div>` : `
     <div class="pet">
       <div class="top"><div><h2 class="fd">Yumurtan</h2><p class="sub">İçinde 10 desenden biri saklı</p></div><span class="badge">${Math.min(10, S.kazanilan)}/10 sıcaklık</span></div>
@@ -443,7 +473,7 @@ function anaEkran() {
     ${[8, 22, 47, 63, 81, 92].map((x, i) => `<span class="bubble" style="left:${x}%;width:${10 + (i % 3) * 8}px;height:${10 + (i % 3) * 8}px;animation-delay:calc(var(--p7) - ${(i * 1.1).toFixed(1)}s)"></span>`).join('')}
     <div class="stage">
       <div class="hello">
-        <h1 class="fd">Merhaba ${esc(S.ad)}!</h1>
+        <h1 class="fd">Merhaba ${esc(ilkAd())}!</h1>
         <p class="lead">${S.cikti ? 'Axi seni bekliyordu. Bugün birlikte biraz çalışalım mı?' : 'Bir yumurtan var. Soru çözdükçe ısınacak ve içinden aksolotlun çıkacak.'}</p>
         ${petKart}
       </div>
@@ -466,17 +496,17 @@ function anaEkran() {
       </div>
       <div class="daily i">
         <span class="k">Günün deyimi</span>
-        <span class="big" style="font-size:34px">${esc(d.d)}</span>
+        <span class="big" style="font-size:2.125rem">${esc(d.d)}</span>
         ${G.deyim ? `<p class="ex"><b>${esc(d.m)}</b><br>“${esc(d.ex)}”</p><span class="tag" style="background:#fff;color:#A82B59;align-self:flex-start;margin-top:auto">Bugün tamamlandı ✓</span>`
         : `<p class="ex">Bu deyim ne demek? Doğru bilirsen +5 axotoken!</p><div class="opts">${dOpts}</div>`}
       </div>
       <div class="card">
-        <h2 class="fd" style="font-size:26px;font-weight:600;margin-bottom:12px">Derslerin</h2>
+        <h2 class="fd" style="font-size:1.625rem;font-weight:600;margin-bottom:12px">Derslerin</h2>
         <div class="lessons">${dersler}</div>
       </div>
     </div>
     <div class="card" style="margin-top:18px">
-      <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:12px"><h2 class="fd" style="font-size:26px;font-weight:600">Axi'nin dolabı</h2><span class="muted">${S.cikti ? 'Tokenlarınla aksesuar al, istediğin zaman tak çıkar.' : 'Yumurta çatlayınca açılır.'}</span></div>
+      <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:12px"><h2 class="fd" style="font-size:1.625rem;font-weight:600">Axi'nin dolabı</h2><span class="muted">${S.cikti ? 'Tokenlarınla aksesuar al, istediğin zaman tak çıkar.' : 'Yumurta çatlayınca açılır.'}</span></div>
       <div class="closet">${dolap}</div>
     </div>
   </section>
@@ -522,7 +552,7 @@ function soruEkran() {
       <span class="tag" style="background:${D.renk};color:#fff">${D.ad} · ${esc(U.ad)}</span>
       <h2>Durak tamamlandı!</h2>
       <div class="mini">${S.cikti ? axi() : yumurta('')}</div>
-      <p class="muted" style="font-size:18px">${soru.dogruSay}/${n} doğru · <b style="color:#0E2F3A">+${soru.kazanc} axotoken</b> kazandın${soru.kazanc === 0 ? ' (bu soruları daha önce çözmüştün, axotoken bir kez verilir)' : ''}.</p>
+      <p class="muted" style="font-size:1.125rem">${soru.dogruSay}/${n} doğru · <b style="color:#0E2F3A">+${soru.kazanc} axotoken</b> kazandın${soru.kazanc === 0 ? ' (bu soruları daha önce çözmüştün, axotoken bir kez verilir)' : ''}.</p>
       ${D.id === 'fen' && KAVANOZLAR.find((j) => j.unite === U.id) && S.cikti ? `<p style="margin-top:10px;font-weight:800">🧪 Laboratuvarda yeni bir kavanoz açıldı: ${KAVANOZLAR.find((j) => j.unite === U.id).ad}!</p>` : ''}
       <div class="acts" style="justify-content:center;margin-top:18px"><button class="btn" data-git="patika">Patikaya dön</button><button class="btn pink" data-git="ana">${S.cikti ? "Axi'ye git" : 'Yumurtaya bak'}</button></div>
     </div></div></div>`;
@@ -543,7 +573,7 @@ function soruEkran() {
       <span class="tag" style="background:${D.renk};color:#fff">${D.ad} · ${esc(U.tema)}</span>
       <h2>${esc(Q.s)}</h2>
       <div class="ans ${giris.soru ? 'stg' : ''}">${opts}</div>
-      ${cevaplandi ? `<div class="fb ${dogru ? 'ok' : 'no'}"><div class="mini">${S.cikti ? axi() : yumurta('')}</div><div><b style="font-size:18px">${dogru ? (soru.sonKazanc ? 'Harika! +5 axotoken' : 'Doğru!') : 'Olsun, birlikte öğrenelim!'}</b><br>${esc(Q.x)}</div></div>
+      ${cevaplandi ? `<div class="fb ${dogru ? 'ok' : 'no'}"><div class="mini">${S.cikti ? axi() : yumurta('')}</div><div><b style="font-size:1.125rem">${dogru ? (soru.sonKazanc ? 'Harika! +5 axotoken' : 'Doğru!') : 'Olsun, birlikte öğrenelim!'}</b><br>${esc(Q.x)}</div></div>
       <div style="margin-top:16px;display:flex;justify-content:flex-end"><button class="btn" data-act="devam">${soru.i + 1 < n ? 'Devam' : 'Bitir'}</button></div>` : ''}
     </div>
   </div></div>`;
@@ -582,8 +612,8 @@ function labEkran() {
         ${lab.boom ? `<span class="boom" style="border-color:${sivi}"></span>` : ''}
       </div>
       <div class="console">
-        <p style="font-size:18px;font-weight:700;color:#BDEAE4">${sec ? `Tüpte: <b style="color:#fff">${sec.ad}</b>` : 'Raftan bir kavanoz seç.'}</p>
-        <button class="mix" data-act="karistir" ${!sec || S.token < 10 || S.acik.includes(sec.id) ? 'disabled' : ''}>Karıştır<br><span style="font-size:16px">10 axotoken</span></button>
+        <p style="font-size:1.125rem;font-weight:700;color:#BDEAE4">${sec ? `Tüpte: <b style="color:#fff">${sec.ad}</b>` : 'Raftan bir kavanoz seç.'}</p>
+        <button class="mix" data-act="karistir" ${!sec || S.token < 10 || S.acik.includes(sec.id) ? 'disabled' : ''}>Karıştır<br><span style="font-size:1rem">10 axotoken</span></button>
         ${sec && S.acik.includes(sec.id) ? '<p style="text-align:center;font-weight:700;color:#BDEAE4">Bu özellik zaten açık. Başka bir kavanoz dene!</p>' : ''}
         ${lab.son ? `<div class="res ${resIn ? 'in' : ''}"><b>Yeni özellik: ${lab.son.ozellik}!</b><p style="margin-top:4px;font-weight:700;color:#5D4A2A">${lab.son.aciklama}</p></div>` : ''}
         <div><p style="font-weight:900;margin-bottom:8px">Axi'nin özellikleri</p><div class="chips">${chips}</div></div>
@@ -593,7 +623,8 @@ function labEkran() {
 }
 
 function demoAlt() {
-  return `<div class="foot"><span>Örnek site: veriler sadece bu tarayıcıda saklanır.</span><button data-act="demo50">+50 axotoken (sunum için)</button><button data-act="sifirla">Baştan başla</button></div>`;
+  return `<div class="foot"><span>Örnek site: veriler sadece bu tarayıcıda saklanır.</span><button data-act="demo50">+50 axotoken (sunum için)</button><button data-act="sifirla">Baştan başla</button>
+    <button data-act="zor">${ZOR ? 'Normal veriye dön' : 'Zorlu veriyle dene'}</button></div>`;
 }
 
 // ================= olaylar =================
@@ -631,7 +662,7 @@ document.addEventListener('click', (e) => {
       setTimeout(() => {
         S.cikti = true; S.desen = PATS[Math.floor(Math.random() * PATS.length)]; kaydet();
         ui.egg = ''; ui.say = 'Merhaba ' + S.ad + '! Ben Axi!'; ciz();
-        modal(`<h2>Yumurtan çatladı!</h2><div class="mini">${axi()}</div><p style="font-size:18px;font-weight:800">Senin aksolotlun: <span style="color:#E0457B">${AXI_NAMES[S.desen]}</span></p>
+        modal(`<h2>Yumurtan çatladı!</h2><div class="mini">${axi()}</div><p style="font-size:1.125rem;font-weight:800">Senin aksolotlun: <span style="color:#E0457B">${AXI_NAMES[S.desen]}</span></p>
           <p class="muted" style="margin-top:4px">10 desenden biri çıktı. Her öğrencinin Axi'si farklı!</p>
           <div class="pats">${PATS.map((p) => `<div class="${p === S.desen ? 'me' : ''}" title="${AXI_NAMES[p]}">${axiMini(p)}</div>`).join('')}</div>
           <button class="btn pink" data-act="kapat">Tanıştığıma memnun oldum!</button>`);
@@ -693,6 +724,7 @@ document.addEventListener('click', (e) => {
     case 'demo50': tokenEkle(50, '+50 axotoken eklendi'); ciz(); break;
     case 'sifirla': if (confirm('Örnek sitedeki tüm ilerleme silinsin mi?')) { S = ilk(); kaydet(); ekran = { ad: 'ana' }; ui = { say: null, yeme: false, yiyor: false, wig: false, egg: '' }; lab = { secili: null, son: null, boom: 0, pop: null }; ciz(); } break;
     case 'kapat': modalKapat(); break;
+    case 'zor': { const u = new URL(location.href); if (ZOR) u.searchParams.delete('veri'); else u.searchParams.set('veri', 'zor'); location.href = u.toString(); break; }
   }
 });
 function modal(html) {
