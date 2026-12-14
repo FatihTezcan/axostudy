@@ -5,165 +5,183 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>axostudy öğrenme patikası (taslak)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
 <style>
-body{margin:0;background:#EEF7F6}
-*,*::before,*::after{box-sizing:border-box}
-a{color:#0B6E6E}a:hover{color:#084F4F}
-button{font-family:inherit;cursor:pointer}
-button:disabled{cursor:not-allowed}
-@keyframes hop{0%,100%{transform:translateY(0)}50%{transform:translateY(-16px)}}
-.hop{animation:hop .3s ease-in-out 3}
-@keyframes rise{0%{transform:translateY(0) scale(.6);opacity:0}25%{opacity:1}100%{transform:translateY(-70px) scale(1.1);opacity:0}}
-.fx{position:absolute;animation:rise 1s ease-out forwards;font-family:'Baloo 2',sans-serif;font-weight:800}
-@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
-.deco{position:absolute;opacity:.5;animation:floaty 5s ease-in-out infinite}
-@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(18,52,59,.3)}100%{box-shadow:0 0 0 18px rgba(18,52,59,0)}}
-.pulse{animation:pulse 1.4s ease-out infinite}
+body{margin:0;background:#FCE7C2}
+*,*::before,*::after{box-sizing:border-box;min-width:0}
+button{font-family:inherit;cursor:pointer;color:inherit}
+a{color:inherit}
+:focus-visible{outline:3px solid #FFC83D;outline-offset:3px}
+.pg{font-family:'Nunito',system-ui,sans-serif;color:#0E2F3A;background:#FCE7C2;min-height:100vh;overflow-x:clip}
+.fd{font-family:'Fredoka','Nunito',sans-serif}
+.hud{position:relative;z-index:3;max-width:1240px;margin:0 auto;padding:16px max(2vw,16px);display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;color:#FFFFFF}
+.logo{display:flex;align-items:center;gap:8px;text-decoration:none;font-family:'Fredoka',sans-serif;font-weight:700;font-size:28px;letter-spacing:-.5px;color:#FFFFFF}
+.logo b{color:#FFC83D;font-weight:700}
+.nav{display:flex;flex-wrap:wrap;gap:6px;flex:1 1 auto}
+.nav a{min-height:44px;display:flex;align-items:center;padding:0 16px;border-radius:999px;font-weight:800;text-decoration:none;color:#FFFFFF;background:rgba(255,255,255,.14)}
+.nav a.on{background:#FFFFFF;color:#0E2F3A}
+.pill{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 16px 0 8px;border-radius:999px;background:#FFFFFF;color:#0E2F3A;font-weight:800}
+.btn{min-height:52px;padding:0 24px;border:0;border-radius:18px;font-size:17px;font-weight:800;box-shadow:0 5px 0 rgba(0,0,0,.22);transition:transform .1s}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(0,0,0,.22)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes gl{0%,100%{transform:rotate(0)}50%{transform:rotate(-5deg)}}
+@keyframes gr{0%,100%{transform:rotate(0)}50%{transform:rotate(5deg)}}
+@keyframes tail{0%,100%{transform:rotate(0)}50%{transform:rotate(-4deg)}}
+@keyframes blink{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
+@keyframes rise{0%{transform:translateY(0);opacity:0}15%{opacity:.9}100%{transform:translateY(-560px);opacity:0}}
+.axo{display:block;width:100%;height:auto;overflow:visible}
+.axo .gl{transform-origin:112px 142px;animation:gl 2.6s ease-in-out infinite}
+.axo .gr{transform-origin:288px 142px;animation:gr 2.6s ease-in-out infinite}
+.axo .tail{transform-origin:300px 240px;animation:tail 3.2s ease-in-out infinite}
+.axo .eyes{transform-origin:200px 150px;animation:blink 5s infinite}
+.float{animation:bob 4s ease-in-out infinite}
+.bubble{position:absolute;bottom:0;border-radius:50%;border:2px solid rgba(255,255,255,.7);background:rgba(255,255,255,.15);animation:rise 7s linear infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.pat{transition:background-color .6s}
+.sky{min-height:100vh}
+.pwrap{max-width:1240px;margin:0 auto;padding:4px max(2vw,16px) 40px;color:#FFFFFF}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.tab{display:flex;align-items:center;gap:8px;min-height:48px;padding:0 18px 0 12px;border-radius:999px;border:0;background:rgba(0,0,0,.18);color:#FFFFFF;font-weight:800;font-size:16px}
+.tab.on{background:#FFFFFF;color:#0E2F3A}
+.dot{width:22px;height:22px;border-radius:50%;border:3px solid #FFFFFF}
+.cols{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start}
+.map{position:relative;flex:2 1 520px;border-radius:32px;overflow:hidden;background:rgba(255,255,255,.06)}
+.biome{position:absolute;inset:0}
+.biome.swap{animation:swap .7s ease}
+@keyframes swap{0%{opacity:0;transform:translateY(40px)}100%{opacity:1;transform:none}}
+.deco,.trail{position:absolute;inset:0;width:100%;height:100%}
+.curtain{position:absolute;inset:-100% 0 0;z-index:5;background:radial-gradient(circle,rgba(255,255,255,.75) 0 7px,transparent 8px) 0 0/56px 56px,radial-gradient(circle,rgba(255,255,255,.5) 0 4px,transparent 5px) 28px 20px/56px 56px;animation:curt .7s ease-in forwards;pointer-events:none}
+@keyframes curt{0%{transform:translateY(100%)}100%{transform:translateY(-60%);opacity:0}}
+.node{position:absolute;z-index:2;width:72px;height:72px;margin:-36px 0 0 -36px;padding:0;border:0;background:none;color:#0E2F3A}
+.nb{display:flex;width:72px;height:72px;border-radius:50%;align-items:center;justify-content:center;font-family:'Fredoka',sans-serif;font-weight:600;font-size:30px;border:5px solid #FFFFFF;box-shadow:0 6px 0 rgba(0,0,0,.22);transition:transform .2s}
+.node:not(:disabled):hover .nb{transform:scale(1.08)}
+.node.cur .nb{animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{0%,100%{box-shadow:0 6px 0 rgba(0,0,0,.22),0 0 0 0 rgba(255,255,255,.6)}50%{box-shadow:0 6px 0 rgba(0,0,0,.22),0 0 0 14px rgba(255,255,255,0)}}
+.node.lock .nb{border-color:rgba(255,255,255,.4);box-shadow:none}
+.node:disabled{cursor:not-allowed}
+.nt{position:absolute;top:50%;transform:translateY(-50%);width:max-content;max-width:190px;padding:6px 12px;border-radius:14px;background:#FFFFFF;font-weight:800;font-size:14px;line-height:1.25;text-align:left;box-shadow:0 4px 0 rgba(0,0,0,.15)}
+.nt b{display:block;font-size:12px;color:#5E7377}
+.node.lock .nt{background:rgba(255,255,255,.75);color:#3E5459}
+.avatar{position:absolute;z-index:3;width:120px;transition:left 1s ease-in-out,top 1s ease-in-out;pointer-events:none}
+.avatar.fl .axo{transform:scaleX(-1)}
+.avatar.mv .float{animation:swim .5s ease-in-out infinite}
+@keyframes swim{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg) translateY(-6px)}}
+.trailb{position:absolute;z-index:2;width:16px;height:16px;border-radius:50%;border:3px solid #FFFFFF;margin:40px 0 0 50px;animation:trise 1s ease-out forwards}
+@keyframes trise{0%{transform:translateY(0);opacity:1}100%{transform:translateY(-80px);opacity:0}}
+.info{flex:1 1 300px;display:flex;flex-direction:column;gap:12px;position:sticky;top:16px}
+.sb{margin:0;display:inline-block;align-self:flex-start;padding:6px 14px;border-radius:999px;background:#FFFFFF;font-weight:800}
+.info h1{margin:0;font-size:clamp(40px,4.4vw,54px);line-height:1.02;font-weight:600}
+.prog{height:16px;border-radius:999px;background:rgba(0,0,0,.22);overflow:hidden}
+.prog i{display:block;height:100%;border-radius:999px;transition:width .6s}
+.pt{margin:0;font-weight:800}
+.now{border-radius:26px;padding:20px;color:#0E2F3A;background:#FFFFFF!important;box-shadow:0 8px 0 rgba(0,0,0,.18)}
+.nk{margin:0;font-weight:800;font-size:14px;color:#5E7377}
+.nn{margin:4px 0 10px;font-size:28px;font-weight:600;line-height:1.1}
+.now ul{margin:0 0 16px;padding:0 0 0 20px;font-weight:700;display:flex;flex-direction:column;gap:4px}
+.go{width:100%;color:#FFFFFF}
+.tip{margin:0;font-weight:700;opacity:.85}
+
 </style>
 <script src="axo-runtime.js"></script>
 </head>
 <body>
 <template id="tpl">
-<div style="min-height: 100vh; background: #EEF7F6; font-family: 'Nunito', system-ui, sans-serif; color: #12343B">
-
-<header style="background: #FFFFFF; border-bottom: 1px solid #D5E7E5">
-<div style="max-width: 1200px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px">
-<a href="ana-ekran.html" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #12343B">
-<svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="18" fill="#F7B6C8"></circle><circle cx="13" cy="17" r="2.5" fill="#12343B"></circle><circle cx="23" cy="17" r="2.5" fill="#12343B"></circle><path d="M14 23 Q18 26 22 23" stroke="#12343B" stroke-width="2" fill="none" stroke-linecap="round"></path></svg>
-<span style="font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 26px; letter-spacing: -0.5px">axo<span style="color: #B8325E">study</span></span>
-</a>
-<nav style="display: flex; flex-wrap: wrap; gap: 4px; flex: 1 1 auto">
-<a href="ana-ekran.html" style="padding: 10px 14px; border-radius: 12px; font-weight: 700; text-decoration: none; color: #4E6B70">Ana sayfa</a>
-<a href="#" style="padding: 10px 14px; border-radius: 12px; background: #E1F1EF; font-weight: 800; text-decoration: none; color: #0B6E6E">Dersler</a>
-<a href="#" style="padding: 10px 14px; border-radius: 12px; font-weight: 700; text-decoration: none; color: #4E6B70">Maskotum</a>
-<a href="laboratuvar.html" style="padding: 10px 14px; border-radius: 12px; font-weight: 700; text-decoration: none; color: #4E6B70">Laboratuvar</a>
-</nav>
-<div style="display: flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 999px; background: #FFF4D6; font-weight: 800; color: #7A5300">
-<svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="10" fill="#F5B82E"></circle><circle cx="11" cy="11" r="6.5" fill="none" stroke="#C98A0B" stroke-width="2"></circle></svg>
-240 token
-</div>
-</div>
+<div class="pg pat" style="background: {{deep}}">
+<div class="sky" style="background: linear-gradient({{top}}, {{deep}})">
+<header class="hud">
+<a href="ana-ekran.html" class="logo"><svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true"><circle cx="19" cy="21" r="15" fill="#FFB3C7"></circle><path d="M6 12L1 6M5 18L-1 16M32 12L37 6M33 18L39 16" stroke="#FF4F86" stroke-width="4" stroke-linecap="round"></path><circle cx="13" cy="21" r="2.4" fill="#2A1630"></circle><circle cx="25" cy="21" r="2.4" fill="#2A1630"></circle><path d="M13 27Q19 31 25 27" stroke="#5A2440" stroke-width="2.2" fill="none" stroke-linecap="round"></path></svg>axo<b>study</b></a>
+<nav class="nav" aria-label="Ana menü"><a href="ana-ekran.html">Akvaryum</a><a href="#" class="on">Patika</a><a href="laboratuvar.html">Laboratuvar</a><a href="#">Dükkân</a></nav>
+<span class="pill"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="#FFC83D"></circle><circle cx="14" cy="14" r="8.5" fill="none" stroke="#D9970F" stroke-width="2.5"></circle><circle cx="10" cy="9" r="3" fill="#FFE8A3"></circle></svg>240 token</span>
 </header>
 
-<main style="max-width: 1100px; margin: 0 auto; padding: 24px 24px 48px; display: flex; flex-direction: column; gap: 16px">
-<div>
-<h1 style="margin: 0; font-family: 'Baloo 2', sans-serif; font-size: 40px; line-height: 1.1">Öğrenme patikası</h1>
-<p style="margin: 6px 0 0; color: #4E6B70; font-weight: 600">Üniteler okuldaki sırayla dizili. Bir üniteyi bitir, Axi bir sonraki durağa ilerlesin.</p>
+<div class="pwrap">
+<div class="tabs" role="tablist">
+<sc-for list="{{tabs}}" as="t"><button role="tab" class="tab {{t.cls}}" aria-selected="{{t.on}}" onClick="{{t.pick}}"><span class="dot" style="background: {{t.c}}"></span>{{t.name}}</button></sc-for>
 </div>
 
-<div style="display: flex; flex-wrap: wrap; gap: 8px">
-<sc-for list="{{tabs}}" as="t" hint-placeholder-count="5">
-<button onClick="{{t.pick}}" style="min-height: 46px; padding: 0 18px; border-radius: 999px; border: 2px solid {{t.color}}; background: {{t.bg}}; color: {{t.fg}}; font-size: 16px; font-weight: 800">{{t.name}}</button>
-</sc-for>
-</div>
-
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px; background: #FFFFFF; border: 1px solid #D5E7E5; border-radius: 20px; padding: 14px 18px">
-<div style="flex: 1 1 260px; display: flex; flex-direction: column">
-<span style="font-size: 14px; font-weight: 800; color: {{color}}">{{subjName}} · {{progressText}}</span>
-<span style="font-size: 20px; font-weight: 800">Şu an: {{unitNow}}</span>
-</div>
-<button onClick="{{next}}" disabled="{{nextDisabled}}" style="min-height: 48px; padding: 0 22px; border: 0; border-radius: 16px; background: {{color}}; color: #FFFFFF; font-size: 17px; font-weight: 800; opacity: {{nextOp}}">Sonraki üniteye git →</button>
-</div>
-
-<section style="position: relative; height: 760px; border-radius: 28px; overflow: hidden; background: {{bg}}; transition: background .5s">
-
-<div aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none">
-<sc-if value="{{isFen}}" hint-placeholder-val="{{ true }}">
-<svg class="deco" style="left: 4%; top: 40px" width="80" height="90" viewBox="0 0 24 27" fill="none" stroke="#1E6B3A" stroke-width="1.6" stroke-linejoin="round"><path d="M9 2h6M10 2v7L4 22a2 2 0 0 0 2 3h12a2 2 0 0 0 2-3L14 9V2"></path><path d="M6.5 17h11"></path></svg>
-<svg class="deco" style="left: 84%; top: 110px; animation-delay: 1s" width="90" height="90" viewBox="0 0 24 24" fill="none" stroke="#1E6B3A" stroke-width="1.4"><circle cx="12" cy="12" r="2" fill="#1E6B3A"></circle><ellipse cx="12" cy="12" rx="10" ry="4"></ellipse><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"></ellipse><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)"></ellipse></svg>
-<svg class="deco" style="left: 5%; top: 400px; animation-delay: 2s" width="90" height="70" viewBox="0 0 30 22" fill="none" stroke="#1E6B3A" stroke-width="1.4"><circle cx="15" cy="11" r="7"></circle><ellipse cx="15" cy="11" rx="14" ry="4"></ellipse></svg>
-<svg class="deco" style="left: 86%; top: 480px; animation-delay: .5s" width="70" height="80" viewBox="0 0 24 27" fill="none" stroke="#1E6B3A" stroke-width="1.6" stroke-linecap="round"><path d="M12 2a7 7 0 0 0-4 12.7V18h8v-3.3A7 7 0 0 0 12 2Z"></path><path d="M9 21h6M10 24h4"></path></svg>
-<svg class="deco" style="left: 12%; top: 650px; animation-delay: 1.5s" width="80" height="70" viewBox="0 0 24 21" fill="none" stroke="#1E6B3A" stroke-width="1.8" stroke-linecap="round"><path d="M4 2v9a8 8 0 0 0 16 0V2"></path><path d="M4 2h5v9a3 3 0 0 0 6 0V2h5"></path></svg>
-</sc-if>
-<sc-if value="{{isMat}}" hint-placeholder-val="{{ false }}">
-<svg class="deco" style="left: 4%; top: 40px" width="90" height="80" viewBox="0 0 24 21" fill="none" stroke="#1F4F99" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2L22 19H2Z"></path></svg>
-<span class="deco" style="left: 84%; top: 110px; animation-delay: 1s; font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 80px; color: #1F4F99">½</span>
-<svg class="deco" style="left: 5%; top: 400px; animation-delay: 2s" width="100" height="60" viewBox="0 0 30 16" fill="none" stroke="#1F4F99" stroke-width="1.2"><path d="M2 15a13 13 0 0 1 26 0Z"></path><path d="M15 15L6 6M15 15V2M15 15l9-9"></path></svg>
-<span class="deco" style="left: 86%; top: 480px; animation-delay: .5s; font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 80px; color: #1F4F99">%</span>
-<svg class="deco" style="left: 12%; top: 650px; animation-delay: 1.5s" width="120" height="40" viewBox="0 0 36 12" fill="none" stroke="#1F4F99" stroke-width="1.2"><rect x="1" y="1" width="34" height="10" rx="1.5"></rect><path d="M5 1v4M9 1v3M13 1v4M17 1v3M21 1v4M25 1v3M29 1v4"></path></svg>
-</sc-if>
-<sc-if value="{{isTr}}" hint-placeholder-val="{{ false }}">
-<svg class="deco" style="left: 4%; top: 40px" width="100" height="80" viewBox="0 0 26 20" fill="none" stroke="#9E2449" stroke-width="1.4" stroke-linejoin="round"><path d="M13 4C10 2 5 2 2 3v14c3-1 8-1 11 1 3-2 8-2 11-1V3c-3-1-8-1-11 1Z"></path><path d="M13 4v14"></path></svg>
-<span class="deco" style="left: 84%; top: 100px; animation-delay: 1s; font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 90px; color: #9E2449">“</span>
-<span class="deco" style="left: 5%; top: 400px; animation-delay: 2s; font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 64px; color: #9E2449; border: 4px solid #9E2449; border-radius: 16px; padding: 0 14px">Aa</span>
-<svg class="deco" style="left: 86%; top: 480px; animation-delay: .5s" width="90" height="90" viewBox="0 0 24 24" fill="none" stroke="#9E2449" stroke-width="1.5" stroke-linejoin="round"><path d="M16 3l5 5L8 21H3v-5Z"></path><path d="M13 6l5 5"></path></svg>
-<span class="deco" style="left: 12%; top: 650px; animation-delay: 1.5s; font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 56px; color: #9E2449">Ç Ş Ğ</span>
-</sc-if>
-<sc-if value="{{isSos}}" hint-placeholder-val="{{ false }}">
-<svg class="deco" style="left: 4%; top: 40px" width="90" height="90" viewBox="0 0 24 24" fill="none" stroke="#94501A" stroke-width="1.4"><circle cx="12" cy="12" r="10"></circle><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"></path></svg>
-<svg class="deco" style="left: 84%; top: 110px; animation-delay: 1s" width="80" height="90" viewBox="0 0 24 27" fill="none" stroke="#94501A" stroke-width="1.6"><path d="M12 26s9-9 9-15a9 9 0 0 0-18 0c0 6 9 15 9 15Z"></path><circle cx="12" cy="11" r="3"></circle></svg>
-<svg class="deco" style="left: 5%; top: 400px; animation-delay: 2s" width="100" height="90" viewBox="0 0 26 23" fill="none" stroke="#94501A" stroke-width="1.4" stroke-linejoin="round"><path d="M2 7L13 2l11 5Z"></path><path d="M5 9v10M10 9v10M16 9v10M21 9v10M2 21h22"></path></svg>
-<svg class="deco" style="left: 86%; top: 480px; animation-delay: .5s" width="90" height="90" viewBox="0 0 24 24" fill="none" stroke="#94501A" stroke-width="1.4"><circle cx="12" cy="12" r="10"></circle><path d="M15.5 8.5l-2 5-5 2 2-5Z" fill="#94501A"></path></svg>
-<svg class="deco" style="left: 12%; top: 650px; animation-delay: 1.5s" width="110" height="70" viewBox="0 0 30 19" fill="none" stroke="#94501A" stroke-width="1.4" stroke-linejoin="round"><path d="M4 3h20v13H4Z"></path><path d="M4 3a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2M24 3a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2M8 8h12M8 11h9"></path></svg>
-</sc-if>
-<sc-if value="{{isIng}}" hint-placeholder-val="{{ false }}">
-<span class="deco" style="left: 4%; top: 40px; font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 64px; color: #4B3699">ABC</span>
-<span class="deco" style="left: 80%; top: 110px; animation-delay: 1s; font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 34px; color: #4B3699; border: 4px solid #4B3699; border-radius: 24px 24px 24px 4px; padding: 4px 18px">Hello!</span>
-<svg class="deco" style="left: 5%; top: 400px; animation-delay: 2s" width="90" height="90" viewBox="0 0 24 24" fill="none" stroke="#4B3699" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg>
-<svg class="deco" style="left: 86%; top: 480px; animation-delay: .5s" width="80" height="90" viewBox="0 0 22 25" fill="none" stroke="#4B3699" stroke-width="1.5" stroke-linejoin="round"><path d="M4 8a7 7 0 0 1 14 0v14H4Z"></path><path d="M8 8V5a3 3 0 0 1 6 0v3M7 14h8v4H7Z"></path></svg>
-<span class="deco" style="left: 12%; top: 650px; animation-delay: 1.5s; font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 56px; color: #4B3699">Hi!</span>
-</sc-if>
-</div>
-
-<svg aria-hidden="true" width="100%" height="760" viewBox="0 0 100 760" preserveAspectRatio="none" style="position: absolute; inset: 0">
-<path d="{{pathAll}}" fill="none" stroke="#FFFFFF" stroke-width="22" stroke-linecap="round" vector-effect="non-scaling-stroke"></path>
-<path d="{{pathAll}}" fill="none" stroke="{{color}}" stroke-opacity="0.25" stroke-width="4" stroke-dasharray="2 14" stroke-linecap="round" vector-effect="non-scaling-stroke"></path>
-<path d="{{pathDone}}" fill="none" stroke="{{color}}" stroke-width="10" stroke-linecap="round" vector-effect="non-scaling-stroke"></path>
-</svg>
-
-<sc-for list="{{nodes}}" as="n" hint-placeholder-count="7">
-<div style="position: absolute; z-index: 2; {{n.pos}}; width: 0; height: 0">
-<button onClick="{{n.go}}" disabled="{{n.locked}}" aria-label="{{n.aria}}" class="{{n.pulse}}" style="position: absolute; left: -32px; top: -32px; width: 64px; height: 64px; border-radius: 50%; border: 5px solid {{n.border}}; background: {{n.fill}}; display: flex; align-items: center; justify-content: center">
-<sc-if value="{{n.done}}" hint-placeholder-val="{{ true }}"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></sc-if>
-<sc-if value="{{n.current}}" hint-placeholder-val="{{ false }}"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.4L12 17.3l-5.8 3 1.1-6.4-4.7-4.6 6.5-.9Z" fill="{{n.border}}"></path></svg></sc-if>
-<sc-if value="{{n.locked}}" hint-placeholder-val="{{ false }}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#6B7F82" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg></sc-if>
-</button>
-<div style="position: absolute; top: -26px; {{n.labelPos}}; width: 150px; background: #FFFFFF; border-radius: 14px; padding: 7px 11px; box-shadow: 0 2px 0 rgba(18,52,59,.08)">
-<span style="display: block; font-size: 12px; font-weight: 800; color: {{n.numColor}}">{{n.num}}</span>
-<span style="display: block; font-size: 14px; font-weight: 800; line-height: 1.2; color: {{n.nameColor}}">{{n.name}}</span>
-</div>
-</div>
-</sc-for>
-
-<div style="position: absolute; z-index: 3; left: {{avLeft}}; top: {{avTop}}; width: 80px; height: 67px; transition: left .9s ease-in-out, top .9s ease-in-out; pointer-events: none">
-<sc-if value="{{fxFen}}" hint-placeholder-val="{{ false }}">
-<span class="fx" style="left: 6px; top: 30px; width: 14px; height: 14px; border-radius: 50%; background: #7CC8A0"></span>
-<span class="fx" style="left: 58px; top: 24px; width: 10px; height: 10px; border-radius: 50%; background: #7CC8A0; animation-delay: .2s"></span>
-<span class="fx" style="left: 34px; top: 10px; width: 12px; height: 12px; border-radius: 50%; background: #9FD3FF; animation-delay: .4s"></span>
-</sc-if>
-<sc-if value="{{fxMat}}" hint-placeholder-val="{{ false }}">
-<span class="fx" style="left: 0; top: 20px; font-size: 26px; color: #1F4F99">+</span>
-<span class="fx" style="left: 56px; top: 14px; font-size: 26px; color: #1F4F99; animation-delay: .2s">×</span>
-<span class="fx" style="left: 30px; top: 0; font-size: 26px; color: #1F4F99; animation-delay: .4s">=</span>
-</sc-if>
-<sc-if value="{{fxTr}}" hint-placeholder-val="{{ false }}">
-<span class="fx" style="left: 0; top: 20px; font-size: 24px; color: #9E2449">Ç</span>
-<span class="fx" style="left: 58px; top: 14px; font-size: 24px; color: #9E2449; animation-delay: .2s">Ş</span>
-<span class="fx" style="left: 30px; top: 0; font-size: 24px; color: #9E2449; animation-delay: .4s">Ü</span>
-</sc-if>
-<sc-if value="{{fxSos}}" hint-placeholder-val="{{ false }}">
-<span class="fx" style="left: 4px; top: 24px; width: 12px; height: 16px; border-radius: 50%; background: #C98A5A"></span>
-<span class="fx" style="left: 60px; top: 18px; width: 12px; height: 16px; border-radius: 50%; background: #C98A5A; animation-delay: .25s"></span>
-<span class="fx" style="left: 32px; top: 4px; width: 12px; height: 16px; border-radius: 50%; background: #C98A5A; animation-delay: .5s"></span>
-</sc-if>
-<sc-if value="{{fxIng}}" hint-placeholder-val="{{ false }}">
-<span class="fx" style="left: 40px; top: -6px; font-size: 16px; white-space: nowrap; color: #4B3699; background: #FFFFFF; border: 2px solid #4B3699; border-radius: 12px 12px 12px 2px; padding: 0 8px">Let's go!</span>
-</sc-if>
-<svg class="{{hop}}" width="80" height="67" viewBox="0 0 240 200" role="img" aria-label="Axi">
-<g stroke="#E8618C" stroke-width="13" stroke-linecap="round" fill="none">
-<path d="M72 72 Q48 52 40 32"></path><path d="M66 86 Q38 80 24 66"></path><path d="M70 100 Q44 108 30 102"></path>
-<path d="M168 72 Q192 52 200 32"></path><path d="M174 86 Q202 80 216 66"></path><path d="M170 100 Q196 108 210 102"></path>
+<div class="cols">
+<div class="map" style="height: {{mapH}}px">
+<div class="biome {{fade}}">
+<svg class="deco" viewBox="0 0 800 860" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<g style="display: {{dFen}}">
+<g fill="#FFFFFF" opacity=".1"><path d="M120 0H220L420 860H300Z"></path><path d="M520 0H580L700 860H620Z"></path></g>
+<g transform="translate(640 120)"><circle r="46" fill="#FFFFFF" opacity=".18" stroke="#FFFFFF" stroke-width="3"></circle><circle r="22" fill="#FFB13D"></circle><ellipse rx="36" ry="9" fill="none" stroke="#FFE08A" stroke-width="5" transform="rotate(-20)"></ellipse><circle cx="-14" cy="-20" r="6" fill="#FFFFFF" opacity=".7"></circle></g>
+<g transform="translate(90 330)"><circle r="34" fill="#FFFFFF" opacity=".18" stroke="#FFFFFF" stroke-width="3"></circle><circle r="17" fill="#7FD6F0"></circle><path d="M-10 -6Q0 -14 8 -4Q2 6 -8 4Z" fill="#5DD3B6"></path></g>
+<g transform="translate(700 470)"><path d="M-30 0A30 26 0 0 1 30 0Z" fill="#FFB3E6" opacity=".9"></path><path d="M-22 0C-24 30 -14 50 -20 74M-8 0C-6 34 -12 54 -4 80M8 0C10 30 2 50 8 76M22 0C20 30 28 50 20 70" stroke="#FFB3E6" stroke-width="4" fill="none" stroke-linecap="round"></path></g>
+<path d="M0 860V760C40 700 60 640 50 600C90 640 80 700 120 760C140 700 170 660 160 620C200 670 190 740 220 860Z" fill="#FF7C93"></path>
+<path d="M800 860V740C770 690 780 640 760 600C730 650 744 700 720 760C700 720 690 690 700 650C660 700 670 780 640 860Z" fill="#FFB13D"></path>
+<g transform="translate(560 800)"><path d="M0 0V-60M-20 -10L0 -40 20 -10" stroke="#FF5C8A" stroke-width="12" stroke-linecap="round" fill="none"></path></g>
 </g>
-<path d="M150 146 Q212 148 226 116 Q212 170 148 172 Z" fill="#F7B6C8"></path>
-<ellipse cx="122" cy="152" rx="52" ry="29" fill="#F7B6C8"></ellipse>
-<ellipse cx="120" cy="92" rx="58" ry="46" fill="#F7B6C8" stroke="#E8618C" stroke-width="3"></ellipse>
-<circle cx="99" cy="90" r="8" fill="#12343B"></circle><circle cx="141" cy="90" r="8" fill="#12343B"></circle>
-<path d="M107 108 Q120 120 133 108" stroke="#12343B" stroke-width="4" fill="none" stroke-linecap="round"></path>
+<g style="display: {{dMat}}">
+<g fill="#FFFFFF" opacity=".12" font-family="Fredoka, sans-serif" font-weight="600"><text x="60" y="180" font-size="120">7</text><text x="660" y="300" font-size="110">÷</text><text x="80" y="560" font-size="90">%</text><text x="640" y="660" font-size="100">8</text></g>
+<g transform="translate(660 120)"><path d="M0 -50L44 26H-44Z" fill="none" stroke="#FFFFFF" stroke-width="5" opacity=".4"></path></g>
+<g transform="translate(130 400)"><rect x="-34" y="-34" width="68" height="68" fill="none" stroke="#FFFFFF" stroke-width="5" opacity=".35" transform="rotate(15)"></rect></g>
+<g><path d="M0 860V700L40 600 80 690 100 640 140 720 160 860Z" fill="#5DD3E0"></path><path d="M40 600L60 860H0V700Z" fill="#9BEAF2"></path><path d="M100 640L120 860H80Z" fill="#B7F4FA" opacity=".7"></path></g>
+<g><path d="M800 860V680L760 590 730 670 700 630 670 720 640 860Z" fill="#FF8FC8"></path><path d="M760 590L780 860H800V680Z" fill="#D45A9A"></path></g>
+<g transform="translate(560 790)"><path d="M0 0L20 -70 40 0Z" fill="#FFD84D"></path><path d="M20 -70L40 0H24Z" fill="#E2A400"></path></g>
+</g>
+<g style="display: {{dTr}}">
+<g fill="#1F7A5A"><path d="M40 860C20 700 80 600 50 420C30 300 70 200 60 120C100 220 80 320 100 440C120 580 70 700 90 860Z"></path><path d="M720 860C700 720 760 620 730 480C712 380 740 300 736 220C774 320 760 400 774 500C790 640 750 740 770 860Z"></path></g>
+<g fill="#2FA07A"><path d="M100 860C90 760 130 690 110 580C140 680 130 760 140 860Z"></path><path d="M690 860C680 780 710 720 700 640C724 720 716 790 724 860Z"></path></g>
+<g transform="translate(640 140) rotate(12)"><path d="M0 0H44V56H0Z" fill="#FFF7E6"></path><path d="M44 0H88V56H44Z" fill="#FFEBC8"></path><path d="M8 14H36M8 24H36M8 34H30M52 14H80M52 24H80M52 34H74" stroke="#C9A36A" stroke-width="3"></path></g>
+<g font-family="Fredoka, sans-serif" font-weight="600" font-size="54"><text x="150" y="250" fill="#FFD84D" opacity=".8">Ğ</text><text x="600" y="420" fill="#FFB3C7" opacity=".8">ş</text><text x="140" y="620" fill="#FFFFFF" opacity=".6">Aa</text></g>
+</g>
+<g style="display: {{dSos}}">
+<g fill="#F7D8A8" opacity=".35"><rect x="40" y="380" width="48" height="480"></rect><rect x="30" y="360" width="68" height="24"></rect><rect x="700" y="460" width="48" height="400"></rect><rect x="690" y="440" width="68" height="24"></rect><path d="M700 300L760 300 760 440 700 440Z"></path></g>
+<g transform="translate(130 200) rotate(-8)"><rect x="-60" y="-40" width="120" height="80" rx="6" fill="#FFF1D2"></rect><path d="M-40 -10C-20 -30 0 10 20 -10S40 10 50 0" stroke="#C97C3F" stroke-width="4" fill="none"></path><path d="M10 10L18 18M18 10L10 18" stroke="#D9433A" stroke-width="4"></path><rect x="-66" y="-44" width="12" height="88" rx="6" fill="#E0B577"></rect><rect x="54" y="-44" width="12" height="88" rx="6" fill="#E0B577"></rect></g>
+<g transform="translate(660 160)"><path d="M-22 -40H22L18 -26C40 -10 40 40 20 56H-20C-40 40 -40 -10 -18 -26Z" fill="#D9774A"></path><path d="M-30 6H30" stroke="#8A4A2E" stroke-width="5"></path><path d="M-22 -40H22L18 -26H-18Z" fill="#8A4A2E"></path></g>
+<g transform="translate(560 780)"><circle r="50" fill="none" stroke="#FFF1D2" stroke-width="4" opacity=".6"></circle><path d="M0 -44L10 0 0 44 -10 0Z" fill="#FFF1D2" opacity=".8"></path><path d="M-44 0L0 -8 44 0 0 8Z" fill="#FFF1D2" opacity=".5"></path></g>
+</g>
+<g style="display: {{dIng}}">
+<path d="M0 30C100 14 200 46 300 30S500 14 600 30 760 46 800 30V0H0Z" fill="#FFFFFF" opacity=".25"></path>
+<g transform="translate(640 40)"><path d="M-70 -30H70L50 10H-50Z" fill="#FF6F61"></path><path d="M0 -30V-110" stroke="#5A3A20" stroke-width="6"></path><path d="M4 -104L60 -40H4Z" fill="#FFFFFF"></path></g>
+<g transform="translate(110 230)"><rect x="-56" y="-26" width="112" height="52" rx="10" fill="#FFFFFF"></rect><text x="0" y="10" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="600" font-size="28" fill="#2F4FB8">Hello!</text><rect x="-4" y="26" width="8" height="60" fill="#FFFFFF"></rect></g>
+<g transform="translate(690 520)"><path d="M0 -50V40M-34 10C-34 40 34 40 34 10M-14 -36H14" stroke="#C9D6DA" stroke-width="9" fill="none" stroke-linecap="round"></path><circle cx="0" cy="-58" r="10" fill="none" stroke="#C9D6DA" stroke-width="7"></circle></g>
+<g transform="translate(120 760)"><rect x="-50" y="-22" width="100" height="44" rx="8" fill="#FFC83D"></rect><text x="0" y="8" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="600" font-size="22" fill="#5A3A00">School</text><rect x="-4" y="22" width="8" height="80" fill="#FFC83D"></rect></g>
+</g>
+<path d="M0 860V820C160 800 320 830 480 815S700 800 800 815V860Z" fill="{{sand}}"></path>
 </svg>
+<svg class="trail" viewBox="0 0 100 {{mapH}}" preserveAspectRatio="none" aria-hidden="true">
+<path d="{{pathAll}}" fill="none" stroke="#FFFFFF" stroke-opacity=".35" stroke-width="16" stroke-linecap="round" vector-effect="non-scaling-stroke"></path>
+<path d="{{pathAll}}" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-dasharray="2 14" stroke-linecap="round" vector-effect="non-scaling-stroke"></path>
+<path d="{{pathDone}}" fill="none" stroke="#FFC83D" stroke-width="16" stroke-linecap="round" vector-effect="non-scaling-stroke"></path>
+</svg>
+<sc-for list="{{nodes}}" as="n">
+<button class="node {{n.cls}}" style="{{n.pos}}" onClick="{{n.go}}" disabled="{{n.locked}}" aria-label="{{n.aria}}">
+<span class="nb" style="background: {{n.fill}}; color: {{n.ink}}">{{n.label}}</span>
+<span class="nt" style="{{n.side}}"><b>{{n.num}}</b>{{n.name}}</span>
+</button>
+</sc-for>
+<div class="avatar {{moving}} {{flip}}" style="left: {{avLeft}}; top: {{avY}}px; margin-top: -78px">
+<div class="float"><svg viewBox="0 0 440 340" class="axo" aria-hidden="true"><ellipse cx="236" cy="322" rx="160" ry="11" fill="#06303A" opacity=".22"/><defs><clipPath id="ph"><path d="M304 150L303.8 159.3L303.3 166.2L302.4 172.4L301.2 178L299.6 183.3L297.6 188.3L295.3 193L292.7 197.5L289.7 201.7L286.4 205.6L282.8 209.3L278.8 212.7L274.5 215.8L269.9 218.7L265 221.3L259.7 223.7L254.1 225.8L248.2 227.6L241.9 229.2L235.3 230.4L228.1 231.4L220.4 232.1L211.7 232.5L200 232.7L188.3 232.5L179.6 232.1L171.9 231.4L164.7 230.4L158.1 229.2L151.8 227.6L145.9 225.8L140.3 223.7L135 221.3L130.1 218.7L125.5 215.8L121.2 212.7L117.2 209.3L113.6 205.6L110.3 201.7L107.3 197.5L104.7 193L102.4 188.3L100.4 183.3L98.8 178L97.6 172.4L96.7 166.2L96.2 159.3L96 150L96.2 141.2L96.7 134.7L97.6 128.9L98.8 123.5L100.4 118.5L102.4 113.8L104.7 109.4L107.3 105.2L110.3 101.3L113.6 97.6L117.2 94.1L121.2 90.9L125.5 87.9L130.1 85.2L135 82.7L140.3 80.5L145.9 78.5L151.8 76.8L158.1 75.3L164.7 74.1L171.9 73.2L179.6 72.5L188.3 72.1L200 72L211.7 72.1L220.4 72.5L228.1 73.2L235.3 74.1L241.9 75.3L248.2 76.8L254.1 78.5L259.7 80.5L265 82.7L269.9 85.2L274.5 87.9L278.8 90.9L282.8 94.1L286.4 97.6L289.7 101.3L292.7 105.2L295.3 109.4L297.6 113.8L299.6 118.5L301.2 123.5L302.4 128.9L303.3 134.7L303.8 141.2Z"/></clipPath><clipPath id="pb"><path d="M168 236C190 196 262 192 316 206C352 216 360 262 330 286C296 310 214 312 180 292C160 280 156 256 168 236Z"/></clipPath></defs><g class="tail"><path d="M296 214C346 206 392 170 432 116C432 182 392 256 312 290Z" fill="{{aHi}}" opacity=".9"/><path d="M298 230C344 224 384 196 420 146C410 204 372 250 312 276Z" fill="{{aBase}}"/><path d="M312 262C352 252 384 226 410 190C398 226 368 258 312 276Z" fill="{{aShade}}"/></g><path d="M214 206C246 176 296 178 334 212L306 220C282 204 250 202 222 214Z" fill="{{aHi}}" opacity=".9"/><path d="M318 282L332 314" stroke="{{aShade}}" stroke-width="22" stroke-linecap="round"/><g fill="{{aShade}}"><circle cx="322" cy="322" r="6"/><circle cx="333" cy="326" r="6"/><circle cx="344" cy="322" r="6"/></g><path d="M168 236C190 196 262 192 316 206C352 216 360 262 330 286C296 310 214 312 180 292C160 280 156 256 168 236Z" fill="{{aHi}}"/><g clip-path="url(#pb)"><path d="M176 244C198 206 268 202 320 216C356 226 362 270 332 292C298 316 216 318 186 300C166 288 164 264 176 244Z" fill="{{aBase}}"/><ellipse cx="282" cy="318" rx="120" ry="38" fill="{{aShade}}"/></g><g fill="{{aSpot}}" opacity="{{aSpotOp}}"><circle cx="262" cy="226" r="7"/><circle cx="296" cy="238" r="5"/><circle cx="236" cy="270" r="6"/><circle cx="318" cy="258" r="4"/><circle cx="372" cy="214" r="5"/><circle cx="398" cy="178" r="4"/><circle cx="276" cy="286" r="4"/></g><g clip-path="url(#pb)" opacity="{{aMosOp}}"><path d="M250 190L300 196 290 250 330 320 250 320Z" fill="{{aMos}}"/></g><path d="M262 280L270 306" stroke="{{aShade}}" stroke-width="24" stroke-linecap="round"/><g fill="{{aShade}}"><circle cx="256" cy="314" r="6.5"/><circle cx="267" cy="319" r="6.5"/><circle cx="279" cy="318" r="6.5"/><circle cx="288" cy="312" r="6"/></g><path d="M156 222L144 280" stroke="{{aBase}}" stroke-width="26" stroke-linecap="round"/><g fill="{{aBase}}"><circle cx="128" cy="290" r="7"/><circle cx="139" cy="297" r="7"/><circle cx="152" cy="297" r="7"/><circle cx="162" cy="290" r="6.5"/></g><g class="gl"><path d="M114 112 Q96 58 60 36" stroke="{{aGillD}}" stroke-width="11" fill="none" stroke-linecap="round"/><path d="M105.2 82.9L110.2 72.9M99.8 85.6L88.7 83.9M100.3 74L105.4 62.6M95.1 77.1L82.7 76.1M95 65.8L99.9 53M90.1 69.2L76.4 69.2M89.4 58.2L93.8 43.9M84.7 62L69.8 63.2M83.4 51.3L87 35.5M79 55.4L63 58M77 45L79.6 27.7M73 49.5L56 53.8M70.2 39.4L71.6 20.7M66.6 44.1L48.9 50.4M63 34.4L62.9 14.4M59.8 39.4L41.6 47.8" stroke="{{aGill}}" stroke-width="6.5" fill="none" stroke-linecap="round"/><circle cx="56.6" cy="33.9" r="8" fill="{{aGill}}"/><path d="M102 142 Q58 126 22 110" stroke="{{aGillD}}" stroke-width="11" fill="none" stroke-linecap="round"/><path d="M79.1 130.2L76.1 119.4M76.9 135.8L67.5 141.9M70.8 127L67.8 114.9M68.6 132.6L58.2 139.5M62.7 123.9L59.6 110.5M60.5 129.4L49 137M54.8 120.7L51.6 106M52.5 126.2L40 134.5M47 117.5L43.8 101.5M44.7 123L31.2 132M39.4 114.3L36.2 97.1M37.1 119.8L22.5 129.5M31.9 111.1L28.7 92.6M29.6 116.6L13.9 126.9M24.7 107.9L21.5 88.1M22.2 113.4L5.5 124.3" stroke="{{aGill}}" stroke-width="6.5" fill="none" stroke-linecap="round"/><circle cx="18.3" cy="108.4" r="8" fill="{{aGill}}"/><path d="M108 172 Q72 200 40 204" stroke="{{aGillD}}" stroke-width="11" fill="none" stroke-linecap="round"/><path d="M86.6 183.2L76.2 178.9M89.7 188.4L88.8 199.6M79.8 187.2L68.5 181.7M82.7 192.4L81.2 204.9M73.1 190.6L61.1 183.9M75.7 196.1L73.5 209.6M66.4 193.6L53.8 185.5M68.7 199.2L65.7 213.9M59.9 196.2L46.9 186.4M61.9 201.8L57.8 217.5M53.5 198.2L40.2 186.8M55.1 204L49.7 220.6M47.1 199.8L33.8 186.5M48.4 205.6L41.6 223.1M40.9 200.9L27.8 185.7M41.7 206.8L33.2 224.9" stroke="{{aGillD}}" stroke-width="6.5" fill="none" stroke-linecap="round"/><circle cx="36" cy="204.5" r="8" fill="{{aGillD}}"/></g><g class="gr"><path d="M286 112 Q304 58 340 36" stroke="{{aGillD}}" stroke-width="11" fill="none" stroke-linecap="round"/><path d="M300.2 85.6L311.3 83.9M294.8 82.9L289.8 72.9M304.9 77.1L317.3 76.1M299.7 74L294.6 62.6M309.9 69.2L323.6 69.2M305 65.8L300.1 53M315.3 62L330.2 63.2M310.6 58.2L306.2 43.9M321 55.4L337 58M316.6 51.3L313 35.5M327 49.5L344 53.8M323 45L320.4 27.7M333.4 44.1L351.1 50.4M329.8 39.4L328.4 20.7M340.2 39.4L358.4 47.8M337 34.4L337.1 14.4" stroke="{{aGill}}" stroke-width="6.5" fill="none" stroke-linecap="round"/><circle cx="343.4" cy="33.9" r="8" fill="{{aGill}}"/><path d="M298 142 Q342 126 378 110" stroke="{{aGillD}}" stroke-width="11" fill="none" stroke-linecap="round"/><path d="M323.1 135.8L332.5 141.9M320.9 130.2L323.9 119.4M331.4 132.6L341.8 139.5M329.2 127L332.2 114.9M339.5 129.4L351 137M337.3 123.9L340.4 110.5M347.5 126.2L360 134.5M345.2 120.7L348.4 106M355.3 123L368.8 132M353 117.5L356.2 101.5M362.9 119.8L377.5 129.5M360.6 114.3L363.8 97.1M370.4 116.6L386.1 126.9M368.1 111.1L371.3 92.6M377.8 113.4L394.5 124.3M375.3 107.9L378.5 88.1" stroke="{{aGill}}" stroke-width="6.5" fill="none" stroke-linecap="round"/><circle cx="381.7" cy="108.4" r="8" fill="{{aGill}}"/><path d="M292 172 Q328 200 360 204" stroke="{{aGillD}}" stroke-width="11" fill="none" stroke-linecap="round"/><path d="M310.3 188.4L311.2 199.6M313.4 183.2L323.8 178.9M317.3 192.4L318.8 204.9M320.2 187.2L331.5 181.7M324.3 196.1L326.5 209.6M326.9 190.6L338.9 183.9M331.3 199.2L334.3 213.9M333.6 193.6L346.2 185.5M338.1 201.8L342.2 217.5M340.1 196.2L353.1 186.4M344.9 204L350.3 220.6M346.5 198.2L359.8 186.8M351.6 205.6L358.4 223.1M352.9 199.8L366.2 186.5M358.3 206.8L366.8 224.9M359.1 200.9L372.2 185.7" stroke="{{aGillD}}" stroke-width="6.5" fill="none" stroke-linecap="round"/><circle cx="364" cy="204.5" r="8" fill="{{aGillD}}"/></g><path d="M304 150L303.8 159.3L303.3 166.2L302.4 172.4L301.2 178L299.6 183.3L297.6 188.3L295.3 193L292.7 197.5L289.7 201.7L286.4 205.6L282.8 209.3L278.8 212.7L274.5 215.8L269.9 218.7L265 221.3L259.7 223.7L254.1 225.8L248.2 227.6L241.9 229.2L235.3 230.4L228.1 231.4L220.4 232.1L211.7 232.5L200 232.7L188.3 232.5L179.6 232.1L171.9 231.4L164.7 230.4L158.1 229.2L151.8 227.6L145.9 225.8L140.3 223.7L135 221.3L130.1 218.7L125.5 215.8L121.2 212.7L117.2 209.3L113.6 205.6L110.3 201.7L107.3 197.5L104.7 193L102.4 188.3L100.4 183.3L98.8 178L97.6 172.4L96.7 166.2L96.2 159.3L96 150L96.2 141.2L96.7 134.7L97.6 128.9L98.8 123.5L100.4 118.5L102.4 113.8L104.7 109.4L107.3 105.2L110.3 101.3L113.6 97.6L117.2 94.1L121.2 90.9L125.5 87.9L130.1 85.2L135 82.7L140.3 80.5L145.9 78.5L151.8 76.8L158.1 75.3L164.7 74.1L171.9 73.2L179.6 72.5L188.3 72.1L200 72L211.7 72.1L220.4 72.5L228.1 73.2L235.3 74.1L241.9 75.3L248.2 76.8L254.1 78.5L259.7 80.5L265 82.7L269.9 85.2L274.5 87.9L278.8 90.9L282.8 94.1L286.4 97.6L289.7 101.3L292.7 105.2L295.3 109.4L297.6 113.8L299.6 118.5L301.2 123.5L302.4 128.9L303.3 134.7L303.8 141.2Z" fill="{{aHi}}"/><g clip-path="url(#ph)"><path d="M311 158L310.8 167.3L310.3 174.2L309.4 180.4L308.2 186L306.6 191.3L304.6 196.3L302.3 201L299.7 205.5L296.7 209.7L293.4 213.6L289.8 217.3L285.8 220.7L281.5 223.8L276.9 226.7L272 229.3L266.7 231.7L261.1 233.8L255.2 235.6L248.9 237.2L242.3 238.4L235.1 239.4L227.4 240.1L218.7 240.5L207 240.7L195.3 240.5L186.6 240.1L178.9 239.4L171.7 238.4L165.1 237.2L158.8 235.6L152.9 233.8L147.3 231.7L142 229.3L137.1 226.7L132.5 223.8L128.2 220.7L124.2 217.3L120.6 213.6L117.3 209.7L114.3 205.5L111.7 201L109.4 196.3L107.4 191.3L105.8 186L104.6 180.4L103.7 174.2L103.2 167.3L103 158L103.2 149.2L103.7 142.7L104.6 136.9L105.8 131.5L107.4 126.5L109.4 121.8L111.7 117.4L114.3 113.2L117.3 109.3L120.6 105.6L124.2 102.1L128.2 98.9L132.5 95.9L137.1 93.2L142 90.7L147.3 88.5L152.9 86.5L158.8 84.8L165.1 83.3L171.7 82.1L178.9 81.2L186.6 80.5L195.3 80.1L207 80L218.7 80.1L227.4 80.5L235.1 81.2L242.3 82.1L248.9 83.3L255.2 84.8L261.1 86.5L266.7 88.5L272 90.7L276.9 93.2L281.5 95.9L285.8 98.9L289.8 102.1L293.4 105.6L296.7 109.3L299.7 113.2L302.3 117.4L304.6 121.8L306.6 126.5L308.2 131.5L309.4 136.9L310.3 142.7L310.8 149.2Z" fill="{{aBase}}"/><ellipse cx="240" cy="266" rx="160" ry="62" fill="{{aShade}}"/><g fill="{{aSpot}}" opacity="{{aSpotOp}}"><circle cx="150" cy="104" r="6"/><circle cx="240" cy="96" r="5"/><circle cx="268" cy="126" r="4"/><circle cx="126" cy="132" r="4"/><circle cx="206" cy="88" r="3.5"/><circle cx="282" cy="168" r="4"/></g><path d="M200 60L256 64 300 150 300 240 200 240Z" fill="{{aMos}}" opacity="{{aMosOp}}"/></g><g fill="{{aGill}}" opacity=".5"><ellipse cx="136" cy="180" rx="15" ry="8"/><ellipse cx="264" cy="180" rx="15" ry="8"/></g><g class="eyes"><circle cx="152" cy="150" r="12" fill="{{aEye}}"/><circle cx="248" cy="150" r="12" fill="{{aEye}}"/><g fill="#FFFFFF"><circle cx="148.5" cy="145.5" r="4"/><circle cx="244.5" cy="145.5" r="4"/><circle cx="156" cy="154" r="1.8"/><circle cx="252" cy="154" r="1.8"/></g></g><g fill="{{aLine}}" opacity=".35"><circle cx="190" cy="162" r="2"/><circle cx="210" cy="162" r="2"/></g><path d="M150 180Q200 214 250 180" stroke="{{aLine}}" stroke-width="5" fill="none" stroke-linecap="round"/></svg></div>
 </div>
-</section>
-</main>
+<sc-if value="{{switching}}"><span class="curtain"></span></sc-if>
+<sc-if value="{{moving}}"><span class="trailb" style="left: {{avX}}%; top: {{avY}}px"></span></sc-if>
+</div>
+</div>
+
+<aside class="info">
+<p class="sb" style="color: {{c}}">{{biome}}</p>
+<h1 class="fd">{{subjName}}</h1>
+<div class="prog"><i style="width: {{pct}}%; background: #FFC83D"></i></div>
+<p class="pt">{{progressText}}</p>
+<div class="now" style="background: {{c}}">
+<p class="nk">Axi şu an burada</p>
+<p class="fd nn">{{unitNow}}</p>
+<ul>
+<li>Konu anlatımı · 6 dk</li>
+<li>Etkileşimli alıştırma · 10 soru</li>
+<li>Mini sınav · +20 token</li>
+</ul>
+<button class="btn go" style="background: {{c}}" onClick="{{next}}" disabled="{{nextOff}}">Sonraki üniteye yüz</button>
+</div>
+<p class="tip">Ders değiştirince sahne de değişir. Açık bir durağa tıklarsan Axi oraya yüzer.</p>
+</aside>
+</div>
+</div>
+</div>
 </div>
 </template>
 <div id="root"></div>
@@ -171,48 +189,51 @@ button:disabled{cursor:not-allowed}
 class Component extends DCLogic {
   constructor(props) {
     super(props);
-    this.state = { subj: 'fen', cur: { fen: 2, mat: 1, tr: 2, sos: 2, ing: 2 }, pos: { fen: 2, mat: 1, tr: 2, sos: 2, ing: 2 }, moving: false };
+    this.state = { subj: props.ders || 'fen', cur: { fen: 2, mat: 1, tr: 2, sos: 2, ing: 2 }, pos: { fen: 2, mat: 1, tr: 2, sos: 2, ing: 2 }, moving: false, flip: false, switching: false };
     this.S = {
-      fen: { name: 'Fen Bilimleri', color: '#1E6B3A', bg: '#DFF3E7', unit: 'Ünite', units: ['Gökyüzündeki Komşularımız ve Biz', 'Kuvveti Tanıyalım', 'Canlıların Yapısına Yolculuk', 'Işığın Dünyası', 'Maddenin Doğası', 'Yaşamımızdaki Elektrik', 'Sürdürülebilir Yaşam ve Geri Dönüşüm'] },
-      mat: { name: 'Matematik', color: '#1F4F99', bg: '#E2EDFF', unit: 'Tema', units: ['Geometrik Şekiller', 'Sayılar ve Nicelikler (1)', 'Geometrik Nicelikler', 'Sayılar ve Nicelikler (2)', 'İstatistiksel Araştırma Süreci', 'İşlemlerle Cebirsel Düşünme', 'Veriden Olasılığa'] },
-      tr: { name: 'Türkçe', color: '#9E2449', bg: '#FFE6EC', unit: 'Tema', units: ['Oyun Dünyası', "Atatürk'ü Tanımak", 'Duygularımı Tanıyorum', 'Geleneklerimiz', 'İletişim ve Sosyal İlişkiler', 'Sağlıklı Yaşıyorum'] },
-      sos: { name: 'Sosyal Bilgiler', color: '#94501A', bg: '#FFEEDD', unit: 'Öğrenme alanı', units: ['Birlikte Yaşamak', 'Evimiz Dünya', 'Ortak Mirasımız', 'Yaşayan Demokrasimiz', 'Hayatımızdaki Ekonomi', 'Teknoloji ve Sosyal Bilimler'] },
-      ing: { name: 'İngilizce', color: '#4B3699', bg: '#ECE6FF', unit: 'Theme', units: ['School Life', 'Classroom Life', 'Personal Life', 'Family Life', 'Neighbourhood & City', 'Life in the World', 'Life in Nature', 'Universe & Future'] }
+      fen: { name: 'Fen Bilimleri', biome: 'Mercan resifi', top: '#3CC6C6', deep: '#0C5A74', sand: '#F7D59A', c: '#0E8C7C', unit: 'Ünite', units: ['Gökyüzündeki Komşularımız ve Biz', 'Kuvveti Tanıyalım', 'Canlıların Yapısına Yolculuk', 'Işığın Dünyası', 'Maddenin Doğası', 'Yaşamımızdaki Elektrik', 'Sürdürülebilir Yaşam ve Geri Dönüşüm'] },
+      mat: { name: 'Matematik', biome: 'Kristal mağara', top: '#8F7CEB', deep: '#272068', sand: '#3E3290', c: '#5B3FD1', unit: 'Tema', units: ['Geometrik Şekiller', 'Sayılar ve Nicelikler (1)', 'Geometrik Nicelikler', 'Sayılar ve Nicelikler (2)', 'İstatistiksel Araştırma Süreci', 'İşlemlerle Cebirsel Düşünme', 'Veriden Olasılığa'] },
+      tr: { name: 'Türkçe', biome: 'Yosun ormanı', top: '#4CC08E', deep: '#0D4F42', sand: '#E9D49A', c: '#1F7A5A', unit: 'Tema', units: ['Oyun Dünyası', "Atatürk'ü Tanımak", 'Duygularımı Tanıyorum', 'Geleneklerimiz', 'İletişim ve Sosyal İlişkiler', 'Sağlıklı Yaşıyorum'] },
+      sos: { name: 'Sosyal Bilgiler', biome: 'Batık şehir', top: '#EFA56A', deep: '#6E3322', sand: '#F3C98B', c: '#B5552A', unit: 'Öğrenme alanı', units: ['Birlikte Yaşamak', 'Evimiz Dünya', 'Ortak Mirasımız', 'Yaşayan Demokrasimiz', 'Hayatımızdaki Ekonomi', 'Teknoloji ve Sosyal Bilimler'] },
+      ing: { name: 'İngilizce', biome: 'Liman', top: '#6FB2F2', deep: '#1B3A8A', sand: '#F7D59A', c: '#2F4FB8', unit: 'Theme', units: ['School Life', 'Classroom Life', 'Personal Life', 'Family Life', 'Neighbourhood & City', 'Life in the World', 'Life in Nature', 'Universe & Future'] }
     };
-    this.XS = [30, 68, 72, 40, 24, 34, 64, 74];
+    this.XS = [26, 64, 74, 44, 22, 34, 66, 76];
   }
-  componentWillUnmount() { clearTimeout(this.t); }
+  componentWillUnmount() { clearTimeout(this.t); clearTimeout(this.t2); }
   go(i) {
-    const k = this.state.subj;
+    const k = this.state.subj, from = this.state.pos[k];
+    if (i === from) return;
     const cur = Object.assign({}, this.state.cur, { [k]: Math.max(this.state.cur[k], i) });
     const pos = Object.assign({}, this.state.pos, { [k]: i });
-    this.setState({ cur, pos, moving: true });
+    this.setState({ cur, pos, moving: true, flip: this.XS[i] < this.XS[from] });
     clearTimeout(this.t);
     this.t = setTimeout(() => this.setState({ moving: false }), 1000);
   }
   renderVals() {
-    const k = this.state.subj, s = this.S[k], c = s.color;
+    const P = {"pembe": {"Base": "#FFB3C7", "Shade": "#EE8AA9", "Hi": "#FFE0EA", "Gill": "#FF4F86", "GillD": "#D8336C", "Eye": "#2A1630", "Line": "#5A2440", "Spot": "#E58BA6", "SpotOp": 0, "Mos": "#FFFFFF", "MosOp": 0}, "vahşi": {"Base": "#7D8C5B", "Shade": "#5F6E43", "Hi": "#A6B47F", "Gill": "#5E6E40", "GillD": "#47552F", "Eye": "#15170E", "Line": "#2B3219", "Spot": "#3E4A28", "SpotOp": 1, "Mos": "#FFFFFF", "MosOp": 0}, "altın": {"Base": "#FFD27A", "Shade": "#F0AC48", "Hi": "#FFF1C6", "Gill": "#FF8A3D", "GillD": "#E2662A", "Eye": "#B8324A", "Line": "#8A4B1E", "Spot": "#F0AC48", "SpotOp": 0, "Mos": "#FFFFFF", "MosOp": 0}, "albino": {"Base": "#FFF4EC", "Shade": "#F2D6CC", "Hi": "#FFFFFF", "Gill": "#FF7FA0", "GillD": "#E85C82", "Eye": "#C2334F", "Line": "#9B5A66", "Spot": "#F2D6CC", "SpotOp": 0, "Mos": "#FFFFFF", "MosOp": 0}, "siyah": {"Base": "#3D3B4C", "Shade": "#2A2836", "Hi": "#605D74", "Gill": "#6E4C80", "GillD": "#523863", "Eye": "#0C0B11", "Line": "#15141C", "Spot": "#2A2836", "SpotOp": 0, "Mos": "#FFFFFF", "MosOp": 0}, "bakır": {"Base": "#E9A37C", "Shade": "#CA7F58", "Hi": "#F9CCB0", "Gill": "#DA613E", "GillD": "#B5472A", "Eye": "#6E2A2A", "Line": "#6E2A2A", "Spot": "#B65D3A", "SpotOp": 1, "Mos": "#FFFFFF", "MosOp": 0}, "mozaik": {"Base": "#FFB3C7", "Shade": "#EE8AA9", "Hi": "#FFE0EA", "Gill": "#FF4F86", "GillD": "#D8336C", "Eye": "#2A1630", "Line": "#5A2440", "Spot": "#E58BA6", "SpotOp": 0, "Mos": "#4A475A", "MosOp": 1}, "benekli": {"Base": "#FFE6EE", "Shade": "#F4C2D2", "Hi": "#FFFFFF", "Gill": "#FF6F97", "GillD": "#DE4D78", "Eye": "#2A1630", "Line": "#5A2440", "Spot": "#3D3B4C", "SpotOp": 1, "Mos": "#FFFFFF", "MosOp": 0}, "lavanta": {"Base": "#C8B7F3", "Shade": "#A592DF", "Hi": "#EAE2FF", "Gill": "#8E6CE1", "GillD": "#6F50C5", "Eye": "#24163F", "Line": "#3B2766", "Spot": "#A592DF", "SpotOp": 0, "Mos": "#FFFFFF", "MosOp": 0}, "parlayan": {"Base": "#E4F7B5", "Shade": "#C2E07E", "Hi": "#F7FFE0", "Gill": "#9BF05A", "GillD": "#6CCB35", "Eye": "#1D3A12", "Line": "#3D5C1E", "Spot": "#C2E07E", "SpotOp": 0, "Mos": "#FFFFFF", "MosOp": 0}};
+    const pp = P[this.props.desen ?? 'pembe'] || P['pembe'];
+    const a = {};
+    Object.keys(pp).forEach((k) => { a['a' + k] = pp[k]; });
+    const k = this.state.subj, s = this.S[k];
     const cur = this.state.cur[k], p = this.state.pos[k], n = s.units.length;
-    const pt = (i) => [this.XS[i], 70 + i * 88];
+    const pt = (i) => [this.XS[i], 70 + i * 96];
     const pathTo = (last) => {
       let d = 'M ' + pt(0)[0] + ' ' + pt(0)[1];
-      for (let i = 1; i <= last; i++) { const a = pt(i - 1), b = pt(i); d += ' C ' + a[0] + ' ' + (a[1] + 44) + ' ' + b[0] + ' ' + (b[1] - 44) + ' ' + b[0] + ' ' + b[1]; }
+      for (let i = 1; i <= last; i++) { const q = pt(i - 1), b = pt(i); d += ' C ' + q[0] + ' ' + (q[1] + 48) + ' ' + b[0] + ' ' + (b[1] - 48) + ' ' + b[0] + ' ' + b[1]; }
       return d;
     };
     const nodes = s.units.map((name, i) => {
       const [x, y] = pt(i);
       const done = i < cur, current = i === cur, locked = i > cur;
       return {
-        name, num: s.unit + ' ' + (i + 1),
+        name, num: s.unit + ' ' + (i + 1), label: done ? '✓' : String(i + 1),
         aria: s.unit + ' ' + (i + 1) + ': ' + name + (locked ? ' (kilitli)' : ''),
         pos: 'left: ' + x + '%; top: ' + y + 'px',
-        labelPos: x <= 50 ? 'left: 44px' : 'right: 44px',
-        done, current, locked,
-        fill: done ? c : current ? '#FFFFFF' : '#E4EAEA',
-        border: locked ? '#C9D5D6' : c,
-        pulse: current ? 'pulse' : '',
-        numColor: locked ? '#6B7F82' : c,
-        nameColor: locked ? '#5E7377' : '#12343B',
+        side: x <= 50 ? 'left: 84px' : 'right: 84px',
+        cls: done ? 'done' : current ? 'cur' : 'lock',
+        locked,
+        fill: done ? '#FFC83D' : current ? '#FFFFFF' : s.deep,
+        ink: done ? '#5A3A00' : current ? s.c : 'rgba(255,255,255,.8)',
         go: () => this.go(i)
       };
     });
@@ -220,20 +241,29 @@ class Component extends DCLogic {
     const mv = this.state.moving;
     const tabs = Object.keys(this.S).map((key) => {
       const t = this.S[key], on = key === k;
-      return { name: t.name, color: t.color, bg: on ? t.color : '#FFFFFF', fg: on ? '#FFFFFF' : t.color, pick: () => this.setState({ subj: key, moving: false }) };
+      return { name: t.name, c: t.top, on, cls: on ? 'on' : '', pick: () => {
+        if (key === this.state.subj) return;
+        this.setState({ subj: key, moving: false, switching: true });
+        clearTimeout(this.t2);
+        this.t2 = setTimeout(() => this.setState({ switching: false }), 700);
+      } };
     });
-    return {
-      tabs, nodes, color: c, bg: s.bg, subjName: s.name,
-      progressText: cur + ' / ' + n + ' tamamlandı',
+    const d = (x) => (k === x ? 'inline' : 'none');
+    return Object.assign(a, {
+      tabs, nodes, c: s.c, top: s.top, deep: s.deep, sand: s.sand, biome: s.biome, subjName: s.name,
+      mapH: 70 + (n - 1) * 96 + 110,
+      pct: Math.round(cur / n * 100),
+      progressText: cur + ' / ' + n + ' ' + (s.unit === 'Theme' ? 'tema' : s.unit.toLocaleLowerCase('tr')) + ' tamamlandı',
       unitNow: s.units[p],
       pathAll: pathTo(n - 1), pathDone: pathTo(cur),
-      avLeft: ax <= 50 ? 'calc(' + ax + '% - 78px)' : 'calc(' + ax + '% - 2px)', avTop: (ay - 74) + 'px',
-      hop: mv ? 'hop' : '',
-      isFen: k === 'fen', isMat: k === 'mat', isTr: k === 'tr', isSos: k === 'sos', isIng: k === 'ing',
-      fxFen: mv && k === 'fen', fxMat: mv && k === 'mat', fxTr: mv && k === 'tr', fxSos: mv && k === 'sos', fxIng: mv && k === 'ing',
-      nextDisabled: p >= n - 1, nextOp: p >= n - 1 ? 0.5 : 1,
+      avX: ax, avY: ay,
+      avLeft: ax <= 50 ? 'max(0px, calc(' + ax + '% - 168px))' : 'min(calc(100% - 124px), calc(' + ax + '% + 44px))',
+      moving: mv ? 'mv' : '', flip: this.state.flip ? 'fl' : '',
+      fade: this.state.switching ? 'swap' : '', switching: this.state.switching,
+      dFen: d('fen'), dMat: d('mat'), dTr: d('tr'), dSos: d('sos'), dIng: d('ing'),
+      nextOff: p >= n - 1,
       next: () => { if (this.state.pos[k] < n - 1) this.go(this.state.pos[k] + 1); }
-    };
+    });
   }
 }
 axoMount('tpl', 'root', Component);

@@ -1,9 +1,11 @@
 # Tasarım taslakları
 
-İlk fikir aşaması — tartışmak için, kesin tasarım değil.
+İkinci sürüm: bütün uygulama Axi'nin yaşadığı **su altı dünyasında** geçiyor. Hâlâ tartışmak için, kesin tasarım değil.
+
+**Axi yeniden çizildi:** geniş kafa, tüylü solungaçlar, ışık ve gölge, göz kırpma ve solungaç dalgalanması. Tuvaldeki "desen" ayarıyla 10 desenin hepsi denenebilir: pembe, vahşi, altın, albino, siyah, bakır, mozaik, benekli, lavanta, parlayan (issue #6).
 
 - **Düzenlenebilir hâli (Claude tasarım tuvali, 3 ekran yan yana):** https://claude.ai/artifact/BoWJ1pJBRo89HYanurQmi1
-- **Tarayıcıda denemek için:** klasörü indirip `.html` dosyalarına çift tıklayın (`axo-runtime.js` aynı klasörde olmalı). Laboratuvar ve patika tıklanabilir.
+- **Tarayıcıda denemek için:** klasörü indirip `.html` dosyalarına çift tıklayın (`axo-runtime.js` aynı klasörde olmalı). Üç ekran da tıklanabilir.
 
 Öğrenci adı, token sayıları ve yüzdeler örnektir.
 
@@ -15,15 +17,18 @@
 |---|---|
 | ![Ana ekran masaüstü](ana-ekran-masaustu.png) | <img src="ana-ekran-telefon.png" width="260" alt="Ana ekran telefon"> |
 
-Maskot Axi (büyüme + tokluk, Besle / Özelleştir) · günün görevleri · günün kelimesi · günün deyimi · 5 ders kartı
+- Ekranın üst yarısı akvaryum: Axi kumda duruyor, baloncuklar yükseliyor
+- **Besle** → yem düşer, Axi ağzını açıp yer, tokluk artar, token azalır · Axi'ye dokununca kıpırdar ve konuşur
+- Günün kelimesi ve günün deyimi kartları dokununca çevrilir (anlam + örnek cümle)
+- Son görev tıklanınca tamamlanır ve +20 token eklenir · 5 ders, ilerleme halkalarıyla
 
 ## 2. Fen laboratuvarı — [laboratuvar.html](laboratuvar.html)
 
 ![Fen laboratuvarı](laboratuvar-masaustu.png)
 
-- Bitirilen her Fen ünitesi bir malzeme açar (Kuvvet → Tüy → **Kanat**, Gökyüzü → Yıldız tozu → Yıldızlı desen…)
-- Malzeme seç → tüpün rengi değişir, köpürür → **Karıştır** → Axi'ye özellik eklenir
-- Kilitli malzemeler ünitesi bitince açılır · Bkz. issue #5
+- Axi büyük bir cam kapsülün içinde yüzüyor; rafta Fen ünitelerinin kavanozları var
+- Kavanoz seç → kapsüldeki sıvının rengi değişir → **Karıştır** düğmesi → Axi'ye özellik eklenir (Tüy → çırpan **kanatlar**, Yıldız tozu → yıldızlı desen)
+- Kazanılan özellikler takılıp çıkarılabilir · Kilitli kavanozlar ünitesi bitince açılır, Pul %30'da · Bkz. issue #5
 
 ## 3. Öğrenme patikası — [patika.html](patika.html)
 
@@ -32,6 +37,6 @@ Maskot Axi (büyüme + tokluk, Besle / Özelleştir) · günün görevleri · g�
 | ![Patika Fen](patika-fen.png) | ![Patika Matematik](patika-matematik.png) | <img src="patika-telefon.png" width="200" alt="Patika telefon"> |
 
 - Üniteler okuldaki sırayla (MEB 2026-2027 çerçeve planı) bir patika üzerinde
-- **Patika derse göre değişir:** renk + arka plan malzemeleri (Fen: deney şişesi, atom, gezegen, ampul, mıknatıs · Matematik: üçgen, ½, açıölçer, %, cetvel · Türkçe: kitap, kalem, Ç Ş Ğ · Sosyal: dünya, harita iğnesi, pusula, tarihî yapı · İngilizce: ABC, Hello!, saat, çanta)
-- **Geçiş animasyonu derse göre değişir:** Axi zıplayarak ilerler; Fen'de baloncuklar, Matematik'te + × =, Türkçe'de Ç Ş Ü harfleri, Sosyal'de ayak izleri, İngilizce'de "Let's go!" balonu çıkar
-- Tamamlanan / şu anki / kilitli ünite durumları; "Sonraki üniteye git" ile animasyon denenebilir
+- **Her ders ayrı bir su altı dünyası:** Fen → mercan resifi (gezegen baloncukları, denizanası) · Matematik → kristal mağara (üçgen, kare, sayılar) · Türkçe → yosun ormanı (kitap sayfası, Ğ Ş harfleri) · Sosyal → batık şehir (sütunlar, eski harita, amfora, pusula) · İngilizce → liman (tekne, çapa, Hello! / School tabelaları)
+- **Ders değiştirince** baloncuk perdesi sahneyi siler, yeni dünya aşağıdan yükselir
+- **Durağa tıklayınca** Axi yüzerek oraya gider (gittiği yöne döner, baloncuk izi bırakır) · "Sonraki üniteye yüz" de aynı animasyonu oynatır

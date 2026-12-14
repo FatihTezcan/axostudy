@@ -5,159 +5,181 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>axostudy fen laboratuvarı (taslak)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
 <style>
-body{margin:0;background:#EEF7F6}
-*,*::before,*::after{box-sizing:border-box}
-a{color:#0B6E6E}a:hover{color:#084F4F}
-button{font-family:inherit;cursor:pointer}
-button:disabled{cursor:not-allowed}
-@keyframes bub{0%{transform:translateY(0);opacity:0}20%{opacity:1}100%{transform:translateY(-90px);opacity:0}}
-.bub{animation:bub 2.4s ease-in infinite}
-@keyframes flap{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.82)}}
-.flap{transform-origin:120px 130px;animation:flap 1.2s ease-in-out infinite}
+body{margin:0;background:#FCE7C2}
+*,*::before,*::after{box-sizing:border-box;min-width:0}
+button{font-family:inherit;cursor:pointer;color:inherit}
+a{color:inherit}
+:focus-visible{outline:3px solid #FFC83D;outline-offset:3px}
+.pg{font-family:'Nunito',system-ui,sans-serif;color:#0E2F3A;background:#FCE7C2;min-height:100vh;overflow-x:clip}
+.fd{font-family:'Fredoka','Nunito',sans-serif}
+.hud{position:relative;z-index:3;max-width:1240px;margin:0 auto;padding:16px max(2vw,16px);display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;color:#FFFFFF}
+.logo{display:flex;align-items:center;gap:8px;text-decoration:none;font-family:'Fredoka',sans-serif;font-weight:700;font-size:28px;letter-spacing:-.5px;color:#FFFFFF}
+.logo b{color:#FFC83D;font-weight:700}
+.nav{display:flex;flex-wrap:wrap;gap:6px;flex:1 1 auto}
+.nav a{min-height:44px;display:flex;align-items:center;padding:0 16px;border-radius:999px;font-weight:800;text-decoration:none;color:#FFFFFF;background:rgba(255,255,255,.14)}
+.nav a.on{background:#FFFFFF;color:#0E2F3A}
+.pill{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 16px 0 8px;border-radius:999px;background:#FFFFFF;color:#0E2F3A;font-weight:800}
+.btn{min-height:52px;padding:0 24px;border:0;border-radius:18px;font-size:17px;font-weight:800;box-shadow:0 5px 0 rgba(0,0,0,.22);transition:transform .1s}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(0,0,0,.22)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes gl{0%,100%{transform:rotate(0)}50%{transform:rotate(-5deg)}}
+@keyframes gr{0%,100%{transform:rotate(0)}50%{transform:rotate(5deg)}}
+@keyframes tail{0%,100%{transform:rotate(0)}50%{transform:rotate(-4deg)}}
+@keyframes blink{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
+@keyframes rise{0%{transform:translateY(0);opacity:0}15%{opacity:.9}100%{transform:translateY(-560px);opacity:0}}
+.axo{display:block;width:100%;height:auto;overflow:visible}
+.axo .gl{transform-origin:112px 142px;animation:gl 2.6s ease-in-out infinite}
+.axo .gr{transform-origin:288px 142px;animation:gr 2.6s ease-in-out infinite}
+.axo .tail{transform-origin:300px 240px;animation:tail 3.2s ease-in-out infinite}
+.axo .eyes{transform-origin:200px 150px;animation:blink 5s infinite}
+.float{animation:bob 4s ease-in-out infinite}
+.bubble{position:absolute;bottom:0;border-radius:50%;border:2px solid rgba(255,255,255,.7);background:rgba(255,255,255,.15);animation:rise 7s linear infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.lab{background:#0D4757;background-image:linear-gradient(rgba(255,255,255,.05) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.05) 2px,transparent 2px);background-size:64px 64px}
+.lwrap{max-width:1240px;margin:0 auto;padding:4px max(2vw,16px) 40px;color:#FFFFFF}
+.ltitle h1{margin:0;font-size:clamp(40px,5vw,56px);line-height:1.02;font-weight:600}
+.ltitle p{margin:10px 0 0;font-size:18px;font-weight:700;color:#BDEAE4;max-width:620px}
+.bench{display:flex;flex-wrap:wrap;align-items:flex-end;gap:24px;margin-top:8px;padding-bottom:28px;background:linear-gradient(transparent calc(100% - 46px),#B86F3C 0 calc(100% - 34px),#8F5129 0)}
+.shelf{flex:1 1 330px;max-width:420px;align-self:stretch;display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+.jars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:0;row-gap:20px;background:#0A3B49;border-radius:24px 24px 0 0;padding:16px 10px 0}
+.jar{display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 4px 18px;border:0;border-radius:0;background:linear-gradient(transparent calc(100% - 12px),#C98049 0);color:#FFFFFF;font:inherit;text-align:center;position:relative}
+.jar svg{width:84px;height:100px;transition:transform .2s}
+.jar:not(:disabled):hover svg{transform:translateY(-6px) rotate(-3deg)}
+.jar.on svg{transform:translateY(-10px) rotate(-6deg)}
+.jar.on .jn{background:#FFC83D;color:#3D2600}
+.jn{font-weight:800;font-size:15px;padding:2px 10px;border-radius:999px}
+.ju{font-size:13px;font-weight:700;color:#9CCFC8;line-height:1.2;min-height:32px}
+.jar:disabled{cursor:not-allowed}
+.jar:disabled .jn{color:#9CCFC8}
+.jp{width:70%;height:8px;flex:none;border-radius:999px;background:#0D4757;overflow:hidden;margin-top:4px}
+.jp i{display:block;height:100%;background:#FFC83D}
+.capsule{flex:1 1 320px;display:flex;justify-content:center}
+.tube{position:relative;width:min(100%,390px);aspect-ratio:360/560;margin-bottom:-6px}
+.gl{position:absolute;inset:0;width:100%;height:100%}
+.liq{transition:fill .7s ease}
+.inside{position:absolute;left:15%;right:13%;top:40%}
+.tb{position:absolute;bottom:18%;width:14px;height:14px;border-radius:50%;border:2px solid rgba(255,255,255,.8);animation:trise 3s linear infinite}
+@keyframes trise{0%{transform:translateY(0);opacity:0}20%{opacity:1}100%{transform:translateY(-220px);opacity:0}}
+.boom{position:absolute;left:50%;top:52%;width:40px;height:40px;margin:-20px;border-radius:50%;border:8px solid #FFFFFF;animation:boom .9s ease-out forwards}
+@keyframes boom{0%{transform:scale(.2);opacity:1}100%{transform:scale(7);opacity:0}}
+.wingfx,.starfx{transition:opacity .5s}
+.flapA{transform-origin:304px 220px;animation:fl 1.1s ease-in-out infinite}
+.flapB{transform-origin:288px 216px;animation:fl 1.1s ease-in-out infinite .12s}
+@keyframes fl{0%,100%{transform:rotate(0)}50%{transform:rotate(16deg)}}
+@keyframes fr{0%,100%{transform:rotate(0)}50%{transform:rotate(-14deg)}}
+.console{flex:1 1 300px;max-width:380px;align-self:stretch;display:flex;flex-direction:column;justify-content:flex-end;gap:14px;padding-bottom:58px}
+.in{margin:0;font-size:18px;font-weight:700;color:#BDEAE4}
+.in b{color:#FFFFFF}
+.mix{align-self:center;width:180px;height:180px;border-radius:50%;border:10px solid #0A3B49;background:#FF4F86;box-shadow:0 12px 0 #B32A5C,inset 0 -10px 0 rgba(0,0,0,.15);font-family:'Fredoka',sans-serif;font-size:30px;font-weight:600;color:#FFFFFF;transition:transform .1s,box-shadow .1s}
+.mix:active{transform:translateY(8px);box-shadow:0 4px 0 #B32A5C}
+.mix:disabled{background:#5C7D86;box-shadow:0 12px 0 #3C5A62;cursor:not-allowed}
+.ghost{align-self:center;background:transparent;color:#FFFFFF;border:3px solid #3C8C98;box-shadow:none;min-height:48px}
+.res{background:#FFF4DD;color:#0E2F3A;border-radius:22px;padding:16px 18px}
+.rt{margin:0;font-size:22px;font-weight:600;line-height:1.15}
+.rx{margin:6px 0 0;font-weight:700;color:#5D4A2A}
+.feat{background:#0A3B49;border-radius:22px;padding:16px 18px}
+.fh{margin:0 0 10px;font-weight:800}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:0 16px;border-radius:999px;border:3px solid #3C8C98;background:transparent;color:#FFFFFF;font-weight:800;font-size:15px}
+.chip.on{background:#5DD3B6;border-color:#5DD3B6;color:#06303A}
+.chip:disabled{opacity:.45;cursor:not-allowed;border-style:dashed}
+.fn{margin:10px 0 0;font-size:14px;font-weight:600;color:#9CCFC8}
+
 </style>
 <script src="axo-runtime.js"></script>
 </head>
 <body>
 <template id="tpl">
-<div style="min-height: 100vh; background: #EEF7F6; font-family: 'Nunito', system-ui, sans-serif; color: #12343B">
-
-<header style="background: #FFFFFF; border-bottom: 1px solid #D5E7E5">
-<div style="max-width: 1200px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px">
-<a href="ana-ekran.html" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #12343B">
-<svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="18" fill="#F7B6C8"></circle><circle cx="13" cy="17" r="2.5" fill="#12343B"></circle><circle cx="23" cy="17" r="2.5" fill="#12343B"></circle><path d="M14 23 Q18 26 22 23" stroke="#12343B" stroke-width="2" fill="none" stroke-linecap="round"></path></svg>
-<span style="font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 26px; letter-spacing: -0.5px">axo<span style="color: #B8325E">study</span></span>
-</a>
-<nav style="display: flex; flex-wrap: wrap; gap: 4px; flex: 1 1 auto">
-<a href="ana-ekran.html" style="padding: 10px 14px; border-radius: 12px; font-weight: 700; text-decoration: none; color: #4E6B70">Ana sayfa</a>
-<a href="#" style="padding: 10px 14px; border-radius: 12px; font-weight: 700; text-decoration: none; color: #4E6B70">Dersler</a>
-<a href="#" style="padding: 10px 14px; border-radius: 12px; font-weight: 700; text-decoration: none; color: #4E6B70">Maskotum</a>
-<a href="#" style="padding: 10px 14px; border-radius: 12px; background: #E1F1EF; font-weight: 800; text-decoration: none; color: #0B6E6E">Laboratuvar</a>
-</nav>
-<div style="display: flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 999px; background: #FFF4D6; font-weight: 800; color: #7A5300">
-<svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="10" fill="#F5B82E"></circle><circle cx="11" cy="11" r="6.5" fill="none" stroke="#C98A0B" stroke-width="2"></circle></svg>
-240 token
-</div>
-</div>
+<div class="pg lab">
+<header class="hud">
+<a href="ana-ekran.html" class="logo"><svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true"><circle cx="19" cy="21" r="15" fill="#FFB3C7"></circle><path d="M6 12L1 6M5 18L-1 16M32 12L37 6M33 18L39 16" stroke="#FF4F86" stroke-width="4" stroke-linecap="round"></path><circle cx="13" cy="21" r="2.4" fill="#2A1630"></circle><circle cx="25" cy="21" r="2.4" fill="#2A1630"></circle><path d="M13 27Q19 31 25 27" stroke="#5A2440" stroke-width="2.2" fill="none" stroke-linecap="round"></path></svg>axo<b>study</b></a>
+<nav class="nav" aria-label="Ana menü"><a href="ana-ekran.html">Akvaryum</a><a href="patika.html">Patika</a><a href="#" class="on">Laboratuvar</a><a href="#">Dükkân</a></nav>
+<span class="pill"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="#FFC83D"></circle><circle cx="14" cy="14" r="8.5" fill="none" stroke="#D9970F" stroke-width="2.5"></circle><circle cx="10" cy="9" r="3" fill="#FFE8A3"></circle></svg>240 token</span>
 </header>
 
-<main style="max-width: 1200px; margin: 0 auto; padding: 24px 24px 48px; display: flex; flex-direction: column; gap: 20px">
-<div>
-<a href="#" style="font-weight: 800; font-size: 15px">← Fen Bilimleri</a>
-<h1 style="margin: 6px 0 0; font-family: 'Baloo 2', sans-serif; font-size: 40px; line-height: 1.1">Fen Laboratuvarı</h1>
-<p style="margin: 6px 0 0; color: #4E6B70; font-weight: 600; max-width: 640px">Fen'de bitirdiğin her ünite sana bir malzeme kazandırır. Malzemeyi tüpe ekle, karıştır, Axi yeni bir özellik kazansın.</p>
+<div class="lwrap">
+<div class="bench">
+
+<section class="shelf" aria-label="Malzemeler">
+<div class="ltitle">
+<h1 class="fd">Fen laboratuvarı</h1>
+<p>Bitirdiğin her Fen ünitesi rafa bir kavanoz ekler. Kavanozu seç, kapsüle dök, düğmeye bas.</p>
 </div>
-
-<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
-
-<section style="flex: 3 1 520px; min-width: 0; background: #D3EEEB; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 20px">
-<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: center; gap: 12px 28px">
-
-<svg width="150" height="300" viewBox="0 0 160 320" role="img" aria-label="Deney tüpü, içinde {{tubeLabel}}">
-<rect x="10" y="290" width="140" height="14" rx="7" fill="#2F8F8C"></rect>
-<rect x="30" y="250" width="12" height="44" rx="4" fill="#2F8F8C"></rect><rect x="118" y="250" width="12" height="44" rx="4" fill="#2F8F8C"></rect>
-<rect x="22" y="236" width="116" height="16" rx="8" fill="#2F8F8C"></rect>
-<path d="M50 150 H110 V240 A30 30 0 0 1 50 240 Z" fill="{{liquid}}"></path>
-<g opacity="{{bubbleOp}}">
-<circle class="bub" cx="66" cy="240" r="6" fill="#FFFFFF" opacity="0.8"></circle>
-<circle class="bub" style="animation-delay: .8s" cx="90" cy="250" r="4" fill="#FFFFFF" opacity="0.8"></circle>
-<circle class="bub" style="animation-delay: 1.5s" cx="78" cy="230" r="5" fill="#FFFFFF" opacity="0.8"></circle>
+<div class="jars">
+<sc-for list="{{jars}}" as="j">
+<button class="jar {{j.cls}}" onClick="{{j.pick}}" disabled="{{j.locked}}" aria-pressed="{{j.on}}">
+<svg viewBox="0 0 100 120" aria-hidden="true">
+<rect x="22" y="6" width="56" height="16" rx="5" fill="{{j.lid}}"></rect>
+<rect x="22" y="16" width="56" height="5" fill="#000000" opacity=".15"></rect>
+<path d="M26 22H74V30C88 36 92 50 92 64V100A14 14 0 0 1 78 114H22A14 14 0 0 1 8 100V64C8 50 12 36 26 30Z" fill="#E8FBF8" opacity=".55"></path>
+<g opacity="{{j.inOp}}">
+<g style="display: {{j.isStarD}}"><path d="M50 52l6 12 13 2-9.5 9 2.3 13L50 82l-11.8 6 2.3-13L31 66l13-2Z" fill="#FFD84D" stroke="#C99300" stroke-width="2.5" stroke-linejoin="round"></path><g fill="#FFD84D"><circle cx="24" cy="96" r="3"></circle><circle cx="34" cy="102" r="2.4"></circle><circle cx="70" cy="98" r="3"></circle><circle cx="78" cy="88" r="2"></circle><circle cx="46" cy="104" r="2.6"></circle><circle cx="58" cy="100" r="2"></circle></g></g>
+<g style="display: {{j.isFeatherD}}"><path d="M72 42C46 44 30 66 28 102C40 94 52 92 60 80C52 80 48 78 46 76C58 74 66 66 70 56C62 58 58 58 56 56C64 52 70 48 72 42Z" fill="#9CD3FF" stroke="#3E83C2" stroke-width="2.5" stroke-linejoin="round"></path><path d="M28 102C40 80 52 64 68 48" stroke="#3E83C2" stroke-width="2.5" fill="none" stroke-linecap="round"></path></g>
+<g style="display: {{j.isScaleD}}"><g fill="#5DD3B6" stroke="#1E8C76" stroke-width="2.5"><path d="M30 70A10 10 0 0 1 50 70Q40 82 30 70Z"></path><path d="M50 70A10 10 0 0 1 70 70Q60 82 50 70Z"></path><path d="M40 86A10 10 0 0 1 60 86Q50 98 40 86Z"></path><path d="M20 86A10 10 0 0 1 40 86Q30 98 20 86Z"></path><path d="M60 86A10 10 0 0 1 80 86Q70 98 60 86Z"></path></g></g>
+<g style="display: {{j.isRockD}}"><path d="M30 104L38 62 52 48 66 62 72 104Z" fill="{{j.ink}}"></path><path d="M52 48L48 104" stroke="#FFFFFF" stroke-width="3" opacity=".25"></path></g>
 </g>
-<path d="M46 26 H114 V240 A34 34 0 0 1 46 240 Z" fill="none" stroke="#12343B" stroke-width="5" stroke-linejoin="round"></path>
-<rect x="38" y="16" width="84" height="14" rx="7" fill="#FFFFFF" stroke="#12343B" stroke-width="5"></rect>
-<path d="M60 60 V200" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.7"></path>
+<path d="M26 22H74V30C88 36 92 50 92 64V100A14 14 0 0 1 78 114H22A14 14 0 0 1 8 100V64C8 50 12 36 26 30Z" fill="none" stroke="#06303A" stroke-width="3.5" stroke-linejoin="round"></path>
+<path d="M18 60V96" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity=".8"></path>
+<g style="display: {{j.lockD}}" transform="translate(62 78)"><rect x="0" y="12" width="30" height="24" rx="6" fill="#FFC83D" stroke="#06303A" stroke-width="3"></rect><path d="M7 12V7A8 8 0 0 1 23 7V12" fill="none" stroke="#06303A" stroke-width="3.5"></path></g>
 </svg>
-
-<svg width="56" height="40" viewBox="0 0 56 40" aria-hidden="true"><path d="M4 20 H44 M32 8 L46 20 L32 32" stroke="#0B6E6E" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg>
-
-<svg width="280" height="234" viewBox="0 0 240 200" role="img" aria-label="Maskot Axi">
-<ellipse cx="122" cy="190" rx="80" ry="8" fill="#000000" opacity="0.07"></ellipse>
-<g opacity="{{wingOp}}"><g class="flap">
-<path d="M96 128 Q44 64 14 104 Q40 112 46 136 Q70 124 96 140 Z" fill="#CFE8FF" stroke="#6FA8DC" stroke-width="3" stroke-linejoin="round"></path>
-<path d="M150 128 Q202 64 232 104 Q206 112 200 136 Q176 124 150 140 Z" fill="#CFE8FF" stroke="#6FA8DC" stroke-width="3" stroke-linejoin="round"></path>
-<path d="M60 100 Q74 112 88 124 M186 100 Q172 112 158 124" stroke="#6FA8DC" stroke-width="2.5" fill="none" stroke-linecap="round"></path>
-</g></g>
-<g stroke="#E8618C" stroke-width="11" stroke-linecap="round" fill="none">
-<path d="M72 72 Q48 52 40 32"></path><path d="M66 86 Q38 80 24 66"></path><path d="M70 100 Q44 108 30 102"></path>
-<path d="M168 72 Q192 52 200 32"></path><path d="M174 86 Q202 80 216 66"></path><path d="M170 100 Q196 108 210 102"></path>
-</g>
-<path d="M150 146 Q212 148 226 116 Q212 170 148 172 Z" fill="#F7B6C8"></path>
-<ellipse cx="122" cy="152" rx="52" ry="29" fill="#F7B6C8"></ellipse>
-<ellipse cx="94" cy="178" rx="11" ry="7" fill="#F7B6C8"></ellipse>
-<ellipse cx="150" cy="179" rx="11" ry="7" fill="#F7B6C8"></ellipse>
-<ellipse cx="120" cy="92" rx="58" ry="46" fill="#F7B6C8"></ellipse>
-<g opacity="{{starOp}}" fill="#8F6BE8">
-<path d="M100 150 l3 6 6 1 -4.5 4 1 6 -5.5 -3 -5.5 3 1 -6 -4.5 -4 6 -1 Z"></path>
-<path d="M140 142 l2.4 4.8 4.8 .8 -3.6 3.2 .8 4.8 -4.4 -2.4 -4.4 2.4 .8 -4.8 -3.6 -3.2 4.8 -.8 Z"></path>
-<path d="M190 146 l2 4 4 .7 -3 2.6 .7 4 -3.7 -2 -3.7 2 .7 -4 -3 -2.6 4 -.7 Z"></path>
-<path d="M120 58 l2 4 4 .7 -3 2.6 .7 4 -3.7 -2 -3.7 2 .7 -4 -3 -2.6 4 -.7 Z"></path>
-</g>
-<ellipse cx="88" cy="106" rx="9" ry="5" fill="#E8618C" opacity="0.45"></ellipse>
-<ellipse cx="152" cy="106" rx="9" ry="5" fill="#E8618C" opacity="0.45"></ellipse>
-<circle cx="99" cy="90" r="6.5" fill="#12343B"></circle><circle cx="141" cy="90" r="6.5" fill="#12343B"></circle>
-<circle cx="101" cy="88" r="2" fill="#FFFFFF"></circle><circle cx="143" cy="88" r="2" fill="#FFFFFF"></circle>
-<path d="M109 106 Q120 116 131 106" stroke="#12343B" stroke-width="3" fill="none" stroke-linecap="round"></path>
-</svg>
-</div>
-
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px; background: #FFFFFF; border-radius: 18px; padding: 12px 14px">
-<span style="flex: 1 1 200px; font-weight: 700">Tüpte: <b style="color: #0B6E6E">{{tubeLabel}}</b></span>
-<button onClick="{{reset}}" style="min-height: 48px; padding: 0 18px; border: 2px solid #0B6E6E; border-radius: 16px; background: #FFFFFF; color: #0B6E6E; font-size: 16px; font-weight: 800">Boşalt</button>
-<button onClick="{{mix}}" disabled="{{mixDisabled}}" style="min-height: 48px; padding: 0 22px; border: 0; border-radius: 16px; background: #0B6E6E; color: #FFFFFF; font-size: 17px; font-weight: 800; opacity: {{mixOp}}">Karıştır</button>
-</div>
-
-<div style="background: #FFF4D6; border-radius: 18px; padding: 14px 18px; display: flex; align-items: center; gap: 14px">
-<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#7A5300" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9Z"></path></svg>
-<div>
-<p style="margin: 0; font-weight: 800; font-size: 18px; color: #5C3E00">{{resultTitle}}</p>
-<p style="margin: 2px 0 0; font-weight: 600; color: #6B4A00">{{resultText}}</p>
-</div>
+<span class="jn">{{j.name}}</span>
+<span class="ju">{{j.unit}}</span>
+<sc-if value="{{j.partial}}"><span class="jp"><i style="width: 30%"></i></span></sc-if>
+</button>
+</sc-for>
 </div>
 </section>
 
-<section style="flex: 2 1 340px; min-width: 0; background: #FFFFFF; border: 1px solid #D5E7E5; border-radius: 28px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
-<div style="display: flex; justify-content: space-between; align-items: baseline">
-<h2 style="margin: 0; font-family: 'Baloo 2', sans-serif; font-size: 26px">Malzemeler</h2>
-<span style="font-weight: 800; color: #4E6B70; font-size: 14px">2 / 7 açık</span>
+<section class="capsule" aria-label="Kapsül">
+<div class="tube">
+<svg class="gl back" viewBox="0 0 360 560" aria-hidden="true">
+<defs><clipPath id="cap"><rect x="50" y="70" width="260" height="410" rx="120"></rect></clipPath></defs>
+<rect x="50" y="70" width="260" height="410" rx="120" fill="#BFEDE8" opacity=".25"></rect>
+<g clip-path="url(#cap)"><rect class="liq" x="40" y="150" width="280" height="340" style="fill: {{liquid}}"></rect><path class="liq" d="M40 150C80 136 120 164 180 150C240 136 280 164 320 150V166H40Z" style="fill: {{liquidHi}}"></path></g>
+</svg>
+<div class="inside"><div class="float"><svg viewBox="0 0 440 340" class="axo" role="img" aria-label="Tüpün içindeki Axi"><ellipse cx="236" cy="322" rx="160" ry="11" fill="#06303A" opacity=".22"/><defs><clipPath id="lh"><path d="M304 150L303.8 159.3L303.3 166.2L302.4 172.4L301.2 178L299.6 183.3L297.6 188.3L295.3 193L292.7 197.5L289.7 201.7L286.4 205.6L282.8 209.3L278.8 212.7L274.5 215.8L269.9 218.7L265 221.3L259.7 223.7L254.1 225.8L248.2 227.6L241.9 229.2L235.3 230.4L228.1 231.4L220.4 232.1L211.7 232.5L200 232.7L188.3 232.5L179.6 232.1L171.9 231.4L164.7 230.4L158.1 229.2L151.8 227.6L145.9 225.8L140.3 223.7L135 221.3L130.1 218.7L125.5 215.8L121.2 212.7L117.2 209.3L113.6 205.6L110.3 201.7L107.3 197.5L104.7 193L102.4 188.3L100.4 183.3L98.8 178L97.6 172.4L96.7 166.2L96.2 159.3L96 150L96.2 141.2L96.7 134.7L97.6 128.9L98.8 123.5L100.4 118.5L102.4 113.8L104.7 109.4L107.3 105.2L110.3 101.3L113.6 97.6L117.2 94.1L121.2 90.9L125.5 87.9L130.1 85.2L135 82.7L140.3 80.5L145.9 78.5L151.8 76.8L158.1 75.3L164.7 74.1L171.9 73.2L179.6 72.5L188.3 72.1L200 72L211.7 72.1L220.4 72.5L228.1 73.2L235.3 74.1L241.9 75.3L248.2 76.8L254.1 78.5L259.7 80.5L265 82.7L269.9 85.2L274.5 87.9L278.8 90.9L282.8 94.1L286.4 97.6L289.7 101.3L292.7 105.2L295.3 109.4L297.6 113.8L299.6 118.5L301.2 123.5L302.4 128.9L303.3 134.7L303.8 141.2Z"/></clipPath><clipPath id="lb"><path d="M168 236C190 196 262 192 316 206C352 216 360 262 330 286C296 310 214 312 180 292C160 280 156 256 168 236Z"/></clipPath></defs><g class="tail"><path d="M296 214C346 206 392 170 432 116C432 182 392 256 312 290Z" fill="{{aHi}}" opacity=".9"/><path d="M298 230C344 224 384 196 420 146C410 204 372 250 312 276Z" fill="{{aBase}}"/><path d="M312 262C352 252 384 226 410 190C398 226 368 258 312 276Z" fill="{{aShade}}"/></g><path d="M214 206C246 176 296 178 334 212L306 220C282 204 250 202 222 214Z" fill="{{aHi}}" opacity=".9"/><path d="M318 282L332 314" stroke="{{aShade}}" stroke-width="22" stroke-linecap="round"/><g fill="{{aShade}}"><circle cx="322" cy="322" r="6"/><circle cx="333" cy="326" r="6"/><circle cx="344" cy="322" r="6"/></g><path d="M168 236C190 196 262 192 316 206C352 216 360 262 330 286C296 310 214 312 180 292C160 280 156 256 168 236Z" fill="{{aHi}}"/><g clip-path="url(#lb)"><path d="M176 244C198 206 268 202 320 216C356 226 362 270 332 292C298 316 216 318 186 300C166 288 164 264 176 244Z" fill="{{aBase}}"/><ellipse cx="282" cy="318" rx="120" ry="38" fill="{{aShade}}"/></g><g fill="{{aSpot}}" opacity="{{aSpotOp}}"><circle cx="262" cy="226" r="7"/><circle cx="296" cy="238" r="5"/><circle cx="236" cy="270" r="6"/><circle cx="318" cy="258" r="4"/><circle cx="372" cy="214" r="5"/><circle cx="398" cy="178" r="4"/><circle cx="276" cy="286" r="4"/></g><g clip-path="url(#lb)" opacity="{{aMosOp}}"><path d="M250 190L300 196 290 250 330 320 250 320Z" fill="{{aMos}}"/></g><g opacity="{{wingOp}}" class="wingfx"><g class="flapB"><path d="M282 214C270 160 290 110 336 86C330 108 336 122 350 130C332 140 330 156 338 170C316 176 300 192 292 222Z" fill="#BFE1FA" stroke="#5E9BD0" stroke-width="4" stroke-linejoin="round"/></g><g class="flapA"><path d="M300 218C300 150 340 96 404 80C392 104 398 118 414 128C392 134 386 150 396 166C370 170 352 190 318 228Z" fill="#E4F4FF" stroke="#5E9BD0" stroke-width="4" stroke-linejoin="round"/><path d="M308 212C326 160 352 126 390 100M314 218C340 190 360 176 388 160" stroke="#5E9BD0" stroke-width="3" fill="none" stroke-linecap="round"/></g></g><path d="M262 280L270 306" stroke="{{aShade}}" stroke-width="24" stroke-linecap="round"/><g fill="{{aShade}}"><circle cx="256" cy="314" r="6.5"/><circle cx="267" cy="319" r="6.5"/><circle cx="279" cy="318" r="6.5"/><circle cx="288" cy="312" r="6"/></g><path d="M156 222L144 280" stroke="{{aBase}}" stroke-width="26" stroke-linecap="round"/><g fill="{{aBase}}"><circle cx="128" cy="290" r="7"/><circle cx="139" cy="297" r="7"/><circle cx="152" cy="297" r="7"/><circle cx="162" cy="290" r="6.5"/></g><g class="gl"><path d="M114 112 Q96 58 60 36" stroke="{{aGillD}}" stroke-width="11" fill="none" stroke-linecap="round"/><path d="M105.2 82.9L110.2 72.9M99.8 85.6L88.7 83.9M100.3 74L105.4 62.6M95.1 77.1L82.7 76.1M95 65.8L99.9 53M90.1 69.2L76.4 69.2M89.4 58.2L93.8 43.9M84.7 62L69.8 63.2M83.4 51.3L87 35.5M79 55.4L63 58M77 45L79.6 27.7M73 49.5L56 53.8M70.2 39.4L71.6 20.7M66.6 44.1L48.9 50.4M63 34.4L62.9 14.4M59.8 39.4L41.6 47.8" stroke="{{aGill}}" stroke-width="6.5" fill="none" stroke-linecap="round"/><circle cx="56.6" cy="33.9" r="8" fill="{{aGill}}"/><path d="M102 142 Q58 126 22 110" stroke="{{aGillD}}" stroke-width="11" fill="none" stroke-linecap="round"/><path d="M79.1 130.2L76.1 119.4M76.9 135.8L67.5 141.9M70.8 127L67.8 114.9M68.6 132.6L58.2 139.5M62.7 123.9L59.6 110.5M60.5 129.4L49 137M54.8 120.7L51.6 106M52.5 126.2L40 134.5M47 117.5L43.8 101.5M44.7 123L31.2 132M39.4 114.3L36.2 97.1M37.1 119.8L22.5 129.5M31.9 111.1L28.7 92.6M29.6 116.6L13.9 126.9M24.7 107.9L21.5 88.1M22.2 113.4L5.5 124.3" stroke="{{aGill}}" stroke-width="6.5" fill="none" stroke-linecap="round"/><circle cx="18.3" cy="108.4" r="8" fill="{{aGill}}"/><path d="M108 172 Q72 200 40 204" stroke="{{aGillD}}" stroke-width="11" fill="none" stroke-linecap="round"/><path d="M86.6 183.2L76.2 178.9M89.7 188.4L88.8 199.6M79.8 187.2L68.5 181.7M82.7 192.4L81.2 204.9M73.1 190.6L61.1 183.9M75.7 196.1L73.5 209.6M66.4 193.6L53.8 185.5M68.7 199.2L65.7 213.9M59.9 196.2L46.9 186.4M61.9 201.8L57.8 217.5M53.5 198.2L40.2 186.8M55.1 204L49.7 220.6M47.1 199.8L33.8 186.5M48.4 205.6L41.6 223.1M40.9 200.9L27.8 185.7M41.7 206.8L33.2 224.9" stroke="{{aGillD}}" stroke-width="6.5" fill="none" stroke-linecap="round"/><circle cx="36" cy="204.5" r="8" fill="{{aGillD}}"/></g><g class="gr"><path d="M286 112 Q304 58 340 36" stroke="{{aGillD}}" stroke-width="11" fill="none" stroke-linecap="round"/><path d="M300.2 85.6L311.3 83.9M294.8 82.9L289.8 72.9M304.9 77.1L317.3 76.1M299.7 74L294.6 62.6M309.9 69.2L323.6 69.2M305 65.8L300.1 53M315.3 62L330.2 63.2M310.6 58.2L306.2 43.9M321 55.4L337 58M316.6 51.3L313 35.5M327 49.5L344 53.8M323 45L320.4 27.7M333.4 44.1L351.1 50.4M329.8 39.4L328.4 20.7M340.2 39.4L358.4 47.8M337 34.4L337.1 14.4" stroke="{{aGill}}" stroke-width="6.5" fill="none" stroke-linecap="round"/><circle cx="343.4" cy="33.9" r="8" fill="{{aGill}}"/><path d="M298 142 Q342 126 378 110" stroke="{{aGillD}}" stroke-width="11" fill="none" stroke-linecap="round"/><path d="M323.1 135.8L332.5 141.9M320.9 130.2L323.9 119.4M331.4 132.6L341.8 139.5M329.2 127L332.2 114.9M339.5 129.4L351 137M337.3 123.9L340.4 110.5M347.5 126.2L360 134.5M345.2 120.7L348.4 106M355.3 123L368.8 132M353 117.5L356.2 101.5M362.9 119.8L377.5 129.5M360.6 114.3L363.8 97.1M370.4 116.6L386.1 126.9M368.1 111.1L371.3 92.6M377.8 113.4L394.5 124.3M375.3 107.9L378.5 88.1" stroke="{{aGill}}" stroke-width="6.5" fill="none" stroke-linecap="round"/><circle cx="381.7" cy="108.4" r="8" fill="{{aGill}}"/><path d="M292 172 Q328 200 360 204" stroke="{{aGillD}}" stroke-width="11" fill="none" stroke-linecap="round"/><path d="M310.3 188.4L311.2 199.6M313.4 183.2L323.8 178.9M317.3 192.4L318.8 204.9M320.2 187.2L331.5 181.7M324.3 196.1L326.5 209.6M326.9 190.6L338.9 183.9M331.3 199.2L334.3 213.9M333.6 193.6L346.2 185.5M338.1 201.8L342.2 217.5M340.1 196.2L353.1 186.4M344.9 204L350.3 220.6M346.5 198.2L359.8 186.8M351.6 205.6L358.4 223.1M352.9 199.8L366.2 186.5M358.3 206.8L366.8 224.9M359.1 200.9L372.2 185.7" stroke="{{aGillD}}" stroke-width="6.5" fill="none" stroke-linecap="round"/><circle cx="364" cy="204.5" r="8" fill="{{aGillD}}"/></g><path d="M304 150L303.8 159.3L303.3 166.2L302.4 172.4L301.2 178L299.6 183.3L297.6 188.3L295.3 193L292.7 197.5L289.7 201.7L286.4 205.6L282.8 209.3L278.8 212.7L274.5 215.8L269.9 218.7L265 221.3L259.7 223.7L254.1 225.8L248.2 227.6L241.9 229.2L235.3 230.4L228.1 231.4L220.4 232.1L211.7 232.5L200 232.7L188.3 232.5L179.6 232.1L171.9 231.4L164.7 230.4L158.1 229.2L151.8 227.6L145.9 225.8L140.3 223.7L135 221.3L130.1 218.7L125.5 215.8L121.2 212.7L117.2 209.3L113.6 205.6L110.3 201.7L107.3 197.5L104.7 193L102.4 188.3L100.4 183.3L98.8 178L97.6 172.4L96.7 166.2L96.2 159.3L96 150L96.2 141.2L96.7 134.7L97.6 128.9L98.8 123.5L100.4 118.5L102.4 113.8L104.7 109.4L107.3 105.2L110.3 101.3L113.6 97.6L117.2 94.1L121.2 90.9L125.5 87.9L130.1 85.2L135 82.7L140.3 80.5L145.9 78.5L151.8 76.8L158.1 75.3L164.7 74.1L171.9 73.2L179.6 72.5L188.3 72.1L200 72L211.7 72.1L220.4 72.5L228.1 73.2L235.3 74.1L241.9 75.3L248.2 76.8L254.1 78.5L259.7 80.5L265 82.7L269.9 85.2L274.5 87.9L278.8 90.9L282.8 94.1L286.4 97.6L289.7 101.3L292.7 105.2L295.3 109.4L297.6 113.8L299.6 118.5L301.2 123.5L302.4 128.9L303.3 134.7L303.8 141.2Z" fill="{{aHi}}"/><g clip-path="url(#lh)"><path d="M311 158L310.8 167.3L310.3 174.2L309.4 180.4L308.2 186L306.6 191.3L304.6 196.3L302.3 201L299.7 205.5L296.7 209.7L293.4 213.6L289.8 217.3L285.8 220.7L281.5 223.8L276.9 226.7L272 229.3L266.7 231.7L261.1 233.8L255.2 235.6L248.9 237.2L242.3 238.4L235.1 239.4L227.4 240.1L218.7 240.5L207 240.7L195.3 240.5L186.6 240.1L178.9 239.4L171.7 238.4L165.1 237.2L158.8 235.6L152.9 233.8L147.3 231.7L142 229.3L137.1 226.7L132.5 223.8L128.2 220.7L124.2 217.3L120.6 213.6L117.3 209.7L114.3 205.5L111.7 201L109.4 196.3L107.4 191.3L105.8 186L104.6 180.4L103.7 174.2L103.2 167.3L103 158L103.2 149.2L103.7 142.7L104.6 136.9L105.8 131.5L107.4 126.5L109.4 121.8L111.7 117.4L114.3 113.2L117.3 109.3L120.6 105.6L124.2 102.1L128.2 98.9L132.5 95.9L137.1 93.2L142 90.7L147.3 88.5L152.9 86.5L158.8 84.8L165.1 83.3L171.7 82.1L178.9 81.2L186.6 80.5L195.3 80.1L207 80L218.7 80.1L227.4 80.5L235.1 81.2L242.3 82.1L248.9 83.3L255.2 84.8L261.1 86.5L266.7 88.5L272 90.7L276.9 93.2L281.5 95.9L285.8 98.9L289.8 102.1L293.4 105.6L296.7 109.3L299.7 113.2L302.3 117.4L304.6 121.8L306.6 126.5L308.2 131.5L309.4 136.9L310.3 142.7L310.8 149.2Z" fill="{{aBase}}"/><ellipse cx="240" cy="266" rx="160" ry="62" fill="{{aShade}}"/><g fill="{{aSpot}}" opacity="{{aSpotOp}}"><circle cx="150" cy="104" r="6"/><circle cx="240" cy="96" r="5"/><circle cx="268" cy="126" r="4"/><circle cx="126" cy="132" r="4"/><circle cx="206" cy="88" r="3.5"/><circle cx="282" cy="168" r="4"/></g><path d="M200 60L256 64 300 150 300 240 200 240Z" fill="{{aMos}}" opacity="{{aMosOp}}"/></g><g fill="{{aGill}}" opacity=".5"><ellipse cx="136" cy="180" rx="15" ry="8"/><ellipse cx="264" cy="180" rx="15" ry="8"/></g><g class="eyes"><circle cx="152" cy="150" r="12" fill="{{aEye}}"/><circle cx="248" cy="150" r="12" fill="{{aEye}}"/><g fill="#FFFFFF"><circle cx="148.5" cy="145.5" r="4"/><circle cx="244.5" cy="145.5" r="4"/><circle cx="156" cy="154" r="1.8"/><circle cx="252" cy="154" r="1.8"/></g></g><g fill="{{aLine}}" opacity=".35"><circle cx="190" cy="162" r="2"/><circle cx="210" cy="162" r="2"/></g><path d="M150 180Q200 214 250 180" stroke="{{aLine}}" stroke-width="5" fill="none" stroke-linecap="round"/><g opacity="{{starOp}}" fill="#FFF3A3" stroke="#E2A400" stroke-width="2" stroke-linejoin="round" class="starfx"><path d="M170 96l5 10 11 2-8 8 2 11-10-5-10 5 2-11-8-8 11-2Z"/><path d="M246 108l4 8 9 1.5-6.5 6 1.5 9-8-4.2-8 4.2 1.5-9-6.5-6 9-1.5Z"/><path d="M268 234l5 10 11 2-8 8 2 11-10-5-10 5 2-11-8-8 11-2Z"/><path d="M226 262l3.5 7 7.5 1.2-5.5 5 1.3 7.5-6.8-3.5-6.8 3.5 1.3-7.5-5.5-5 7.5-1.2Z"/><path d="M372 196l3 6 6.5 1-4.7 4.4 1.1 6.4-5.9-3-5.9 3 1.1-6.4-4.7-4.4 6.5-1Z"/><path d="M314 244l3 6 6.5 1-4.7 4.4 1.1 6.4-5.9-3-5.9 3 1.1-6.4-4.7-4.4 6.5-1Z"/></g>
+</svg></div></div>
+<span class="tb" style="left: 34%; animation-delay: 0s"></span><span class="tb" style="left: 52%; animation-delay: 1.1s; width: 10px; height: 10px"></span><span class="tb" style="left: 64%; animation-delay: 2s"></span>
+<sc-if value="{{mixing}}"><span class="boom"></span></sc-if>
+<svg class="gl front" viewBox="0 0 360 560" aria-hidden="true">
+<rect x="50" y="70" width="260" height="410" rx="120" fill="none" stroke="#06303A" stroke-width="7"></rect>
+<path d="M84 190V380" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity=".55"></path>
+<path d="M84 150V166" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity=".55"></path>
+<defs><linearGradient id="mt" x1="0" x2="1"><stop offset="0" stop-color="#E9F0F2"></stop><stop offset="1" stop-color="#8FA5AC"></stop></linearGradient></defs>
+<path d="M70 70H290L270 30H90Z" fill="url(#mt)" stroke="#06303A" stroke-width="6" stroke-linejoin="round"></path>
+<rect x="160" y="0" width="40" height="34" rx="6" fill="url(#mt)" stroke="#06303A" stroke-width="6"></rect>
+<path d="M30 486H330L310 540H50Z" fill="url(#mt)" stroke="#06303A" stroke-width="6" stroke-linejoin="round"></path>
+<circle cx="120" cy="512" r="9" fill="{{lamp}}" stroke="#06303A" stroke-width="4"></circle>
+<circle cx="150" cy="512" r="9" fill="#FFC83D" stroke="#06303A" stroke-width="4"></circle>
+<rect x="190" y="504" width="100" height="16" rx="8" fill="#06303A"></rect>
+<rect x="194" y="508" width="{{gauge}}" height="8" rx="4" fill="#5DD3B6"></rect>
+</svg>
 </div>
-
-<button onClick="{{pickTuy}}" style="display: flex; align-items: center; gap: 12px; text-align: left; padding: 12px; border-radius: 18px; border: 3px solid {{tuyBorder}}; background: {{tuyBg}}; color: #12343B">
-<span style="width: 48px; height: 48px; flex: none; border-radius: 14px; background: #DCEBFF; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1F4F99" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 4C11 4 6 10 5 19"></path><path d="M20 4c0 8-5 12-11 12"></path><path d="M9 12h6M11 8h6"></path></svg></span>
-<span style="flex: 1; display: flex; flex-direction: column"><b style="font-size: 17px">Tüy</b><span style="font-size: 14px; color: #4E6B70; font-weight: 600">Kuvveti Tanıyalım → Kanat</span></span>
-<span style="font-size: 13px; font-weight: 800; color: #1E6B3A; background: #DDF3E4; padding: 4px 10px; border-radius: 999px">Açık</span>
-</button>
-
-<button onClick="{{pickYildiz}}" style="display: flex; align-items: center; gap: 12px; text-align: left; padding: 12px; border-radius: 18px; border: 3px solid {{yildizBorder}}; background: {{yildizBg}}; color: #12343B">
-<span style="width: 48px; height: 48px; flex: none; border-radius: 14px; background: #EAE2FF; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#4B3699" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9Z"></path></svg></span>
-<span style="flex: 1; display: flex; flex-direction: column"><b style="font-size: 17px">Yıldız tozu</b><span style="font-size: 14px; color: #4E6B70; font-weight: 600">Gökyüzündeki Komşularımız → Yıldızlı desen</span></span>
-<span style="font-size: 13px; font-weight: 800; color: #1E6B3A; background: #DDF3E4; padding: 4px 10px; border-radius: 999px">Açık</span>
-</button>
-
-<button disabled style="display: flex; align-items: center; gap: 12px; text-align: left; padding: 12px; border-radius: 18px; border: 2px dashed #C9DCDA; background: #F6FAF9; color: #12343B">
-<span style="width: 48px; height: 48px; flex: none; border-radius: 14px; background: #DDF3E4; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1E6B3A" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9Z"></path></svg></span>
-<span style="flex: 1; display: flex; flex-direction: column"><b style="font-size: 17px">Pul</b><span style="font-size: 14px; color: #4E6B70; font-weight: 600">Canlıların Yapısına Yolculuk → Renk değiştiren pul</span></span>
-<span style="font-size: 13px; font-weight: 800; color: #7A5300; background: #FFF4D6; padding: 4px 10px; border-radius: 999px">%30</span>
-</button>
-
-<button disabled style="display: flex; align-items: center; gap: 12px; text-align: left; padding: 12px; border-radius: 18px; border: 2px dashed #C9DCDA; background: #F6FAF9; color: #4E6B70">
-<span style="width: 48px; height: 48px; flex: none; border-radius: 14px; background: #E8EEEE; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#5E7377" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg></span>
-<span style="flex: 1; display: flex; flex-direction: column"><b style="font-size: 17px">Işık kristali</b><span style="font-size: 14px; font-weight: 600">Işığın Dünyası → Parlayan solungaç</span></span>
-</button>
-
-<button disabled style="display: flex; align-items: center; gap: 12px; text-align: left; padding: 12px; border-radius: 18px; border: 2px dashed #C9DCDA; background: #F6FAF9; color: #4E6B70">
-<span style="width: 48px; height: 48px; flex: none; border-radius: 14px; background: #E8EEEE; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#5E7377" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg></span>
-<span style="flex: 1; display: flex; flex-direction: column"><b style="font-size: 17px">Buz kristali</b><span style="font-size: 14px; font-weight: 600">Maddenin Doğası → Buz görünümü</span></span>
-</button>
-
-<button disabled style="display: flex; align-items: center; gap: 12px; text-align: left; padding: 12px; border-radius: 18px; border: 2px dashed #C9DCDA; background: #F6FAF9; color: #4E6B70">
-<span style="width: 48px; height: 48px; flex: none; border-radius: 14px; background: #E8EEEE; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#5E7377" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg></span>
-<span style="flex: 1; display: flex; flex-direction: column"><b style="font-size: 17px">Kıvılcım</b><span style="font-size: 14px; font-weight: 600">Yaşamımızdaki Elektrik → Kıvılcımlı kuyruk</span></span>
-</button>
-<p style="margin: 4px 0 0; font-size: 14px; color: #4E6B70; font-weight: 600">Kilitli malzemeler, ünitesini bitirince açılır.</p>
 </section>
+
+<section class="console">
+<p class="in">Kapsülde: <b>{{tubeLabel}}</b></p>
+<button class="mix" onClick="{{mix}}" disabled="{{mixOff}}"><span>Karıştır</span></button>
+<button class="btn ghost" onClick="{{reset}}">Kapsülü boşalt</button>
+<div class="res">
+<p class="fd rt">{{resultTitle}}</p>
+<p class="rx">{{resultText}}</p>
 </div>
-</main>
+<div class="feat">
+<p class="fh">Axi'nin özellikleri</p>
+<div class="chips">
+<sc-for list="{{feats}}" as="f"><button class="chip {{f.cls}}" onClick="{{f.toggle}}" disabled="{{f.off}}" aria-pressed="{{f.on}}">{{f.name}}</button></sc-for>
+</div>
+<p class="fn">Kazandığın özelliği istediğin zaman tak ya da çıkar.</p>
+</div>
+</section>
+
+</div>
+</div>
 </div>
 </template>
 <div id="root"></div>
@@ -165,32 +187,61 @@ button:disabled{cursor:not-allowed}
 class Component extends DCLogic {
   constructor(props) {
     super(props);
-    this.state = { sel: 'tuy', mixed: true };
+    this.state = { sel: 'yildiz', has: { tuy: true }, wear: { tuy: true }, mixing: false, last: null };
+    this.J = [
+      { id: 'yildiz', name: 'Yıldız tozu', unit: 'Gökyüzündeki Komşularımız', gives: 'Yıldızlı desen', lid: '#6A4BE0', liquid: '#B9A6FF', hi: '#D9CEFF', kind: 'Star' },
+      { id: 'tuy', name: 'Tüy', unit: 'Kuvveti Tanıyalım', gives: 'Kanat', lid: '#2F6BE0', liquid: '#9CD3FF', hi: '#C9E7FF', kind: 'Feather' },
+      { id: 'pul', name: 'Pul', unit: 'Canlıların Yapısına Yolculuk', gives: 'Renk değiştiren pul', lid: '#0E9C8A', kind: 'Scale', partial: true },
+      { id: 'isik', name: 'Işık kristali', unit: 'Işığın Dünyası', gives: 'Parlayan solungaç', lid: '#FFC83D', kind: 'Rock', ink: '#FFE27A', locked: true },
+      { id: 'buz', name: 'Buz kristali', unit: 'Maddenin Doğası', gives: 'Buz görünümü', lid: '#7FD6F0', kind: 'Rock', ink: '#BFF0FF', locked: true },
+      { id: 'kivilcim', name: 'Kıvılcım', unit: 'Yaşamımızdaki Elektrik', gives: 'Kıvılcımlı kuyruk', lid: '#FF6F61', kind: 'Rock', ink: '#FFB49A', locked: true }
+    ];
   }
+  componentWillUnmount() { clearTimeout(this.t); }
   renderVals() {
-    const s = this.state.sel;
-    const m = this.state.mixed;
-    const on = '#0B6E6E', off = '#D5E7E5';
-    const names = { tuy: 'Tüy', yildiz: 'Yıldız tozu' };
-    let resultTitle = 'Karıştırmaya hazır';
-    let resultText = s ? 'Karıştır butonuna bas, bakalım ne olacak!' : 'Soldaki listeden bir malzeme seç.';
-    if (m && s === 'tuy') { resultTitle = "Axi'nin kanatları çıktı!"; resultText = 'Kuvvet ünitesini bitirdiğin için kazandın.'; }
-    if (m && s === 'yildiz') { resultTitle = 'Axi yıldız desenli oldu!'; resultText = 'Gökyüzü ünitesini bitirdiğin için kazandın.'; }
-    return {
-      liquid: s === 'tuy' ? '#9FD3FF' : s === 'yildiz' ? '#C9B6FF' : '#E6F4F2',
-      bubbleOp: s ? 1 : 0,
-      tubeLabel: s ? names[s] : 'boş',
-      wingOp: m && s === 'tuy' ? 1 : 0,
-      starOp: m && s === 'yildiz' ? 1 : 0,
-      tuyBorder: s === 'tuy' ? on : off, tuyBg: s === 'tuy' ? '#E1F1EF' : '#FFFFFF',
-      yildizBorder: s === 'yildiz' ? on : off, yildizBg: s === 'yildiz' ? '#E1F1EF' : '#FFFFFF',
-      mixDisabled: !s, mixOp: s ? 1 : 0.5,
+    const P = {"pembe": {"Base": "#FFB3C7", "Shade": "#EE8AA9", "Hi": "#FFE0EA", "Gill": "#FF4F86", "GillD": "#D8336C", "Eye": "#2A1630", "Line": "#5A2440", "Spot": "#E58BA6", "SpotOp": 0, "Mos": "#FFFFFF", "MosOp": 0}, "vahşi": {"Base": "#7D8C5B", "Shade": "#5F6E43", "Hi": "#A6B47F", "Gill": "#5E6E40", "GillD": "#47552F", "Eye": "#15170E", "Line": "#2B3219", "Spot": "#3E4A28", "SpotOp": 1, "Mos": "#FFFFFF", "MosOp": 0}, "altın": {"Base": "#FFD27A", "Shade": "#F0AC48", "Hi": "#FFF1C6", "Gill": "#FF8A3D", "GillD": "#E2662A", "Eye": "#B8324A", "Line": "#8A4B1E", "Spot": "#F0AC48", "SpotOp": 0, "Mos": "#FFFFFF", "MosOp": 0}, "albino": {"Base": "#FFF4EC", "Shade": "#F2D6CC", "Hi": "#FFFFFF", "Gill": "#FF7FA0", "GillD": "#E85C82", "Eye": "#C2334F", "Line": "#9B5A66", "Spot": "#F2D6CC", "SpotOp": 0, "Mos": "#FFFFFF", "MosOp": 0}, "siyah": {"Base": "#3D3B4C", "Shade": "#2A2836", "Hi": "#605D74", "Gill": "#6E4C80", "GillD": "#523863", "Eye": "#0C0B11", "Line": "#15141C", "Spot": "#2A2836", "SpotOp": 0, "Mos": "#FFFFFF", "MosOp": 0}, "bakır": {"Base": "#E9A37C", "Shade": "#CA7F58", "Hi": "#F9CCB0", "Gill": "#DA613E", "GillD": "#B5472A", "Eye": "#6E2A2A", "Line": "#6E2A2A", "Spot": "#B65D3A", "SpotOp": 1, "Mos": "#FFFFFF", "MosOp": 0}, "mozaik": {"Base": "#FFB3C7", "Shade": "#EE8AA9", "Hi": "#FFE0EA", "Gill": "#FF4F86", "GillD": "#D8336C", "Eye": "#2A1630", "Line": "#5A2440", "Spot": "#E58BA6", "SpotOp": 0, "Mos": "#4A475A", "MosOp": 1}, "benekli": {"Base": "#FFE6EE", "Shade": "#F4C2D2", "Hi": "#FFFFFF", "Gill": "#FF6F97", "GillD": "#DE4D78", "Eye": "#2A1630", "Line": "#5A2440", "Spot": "#3D3B4C", "SpotOp": 1, "Mos": "#FFFFFF", "MosOp": 0}, "lavanta": {"Base": "#C8B7F3", "Shade": "#A592DF", "Hi": "#EAE2FF", "Gill": "#8E6CE1", "GillD": "#6F50C5", "Eye": "#24163F", "Line": "#3B2766", "Spot": "#A592DF", "SpotOp": 0, "Mos": "#FFFFFF", "MosOp": 0}, "parlayan": {"Base": "#E4F7B5", "Shade": "#C2E07E", "Hi": "#F7FFE0", "Gill": "#9BF05A", "GillD": "#6CCB35", "Eye": "#1D3A12", "Line": "#3D5C1E", "Spot": "#C2E07E", "SpotOp": 0, "Mos": "#FFFFFF", "MosOp": 0}};
+    const p = P[this.props.desen ?? 'pembe'] || P['pembe'];
+    const a = {};
+    Object.keys(p).forEach((k) => { a['a' + k] = p[k]; });
+    const s = this.state;
+    const cur = this.J.find((j) => j.id === s.sel);
+    const kinds = ['Star', 'Feather', 'Scale', 'Rock'];
+    const jars = this.J.map((j) => {
+      const o = { name: j.name, unit: j.unit, lid: j.lid, ink: j.ink || '#FFFFFF', locked: !!(j.locked || j.partial), partial: !!j.partial, on: s.sel === j.id };
+      kinds.forEach((k) => { o['is' + k + 'D'] = j.kind === k ? 'inline' : 'none'; });
+      o.lockD = j.locked ? 'inline' : 'none';
+      o.inOp = j.locked ? 0.35 : 1;
+      o.cls = s.sel === j.id ? 'on' : '';
+      o.pick = () => { if (!j.locked && !j.partial) this.setState({ sel: j.id, last: null }); };
+      return o;
+    });
+    let resultTitle = 'Kapsül boş';
+    let resultText = 'Raftan açık bir kavanoz seç. Pul kavanozu, ünitenin %30\'undasın.';
+    if (cur) { resultTitle = cur.name + ' hazır'; resultText = 'Karıştır düğmesine bas, Axi ' + cur.gives.toLocaleLowerCase('tr') + ' kazansın.'; }
+    if (cur && s.has[cur.id]) { resultTitle = 'Bunu zaten kazandın'; resultText = cur.gives + ' Axi\'de var. Başka bir kavanoz dene.'; }
+    if (s.last) { const l = this.J.find((j) => j.id === s.last); resultTitle = 'Yeni özellik: ' + l.gives.toLocaleLowerCase('tr') + '!'; resultText = l.unit + ' ünitesini bitirdiğin için kazandın.'; }
+    const feats = this.J.map((j) => ({
+      name: j.gives, off: !s.has[j.id], on: !!s.wear[j.id], cls: s.wear[j.id] ? 'on' : '',
+      toggle: () => { if (this.state.has[j.id]) this.setState({ wear: Object.assign({}, this.state.wear, { [j.id]: !this.state.wear[j.id] }) }); }
+    }));
+    return Object.assign(a, {
+      jars, feats,
+      liquid: cur ? cur.liquid : '#7FC9C2', liquidHi: cur ? cur.hi : '#A9DFD9',
+      tubeLabel: cur ? cur.name : 'boş',
+      lamp: cur ? '#5DD3B6' : '#FF6F61', gauge: cur ? 92 : 20,
+      mixing: s.mixing,
+      mixOff: !cur || !!s.has[cur.id] || s.mixing,
+      wingOp: s.wear.tuy ? 1 : 0, starOp: s.wear.yildiz ? 1 : 0,
       resultTitle, resultText,
-      pickTuy: () => this.setState({ sel: 'tuy', mixed: false }),
-      pickYildiz: () => this.setState({ sel: 'yildiz', mixed: false }),
-      mix: () => { if (this.state.sel) this.setState({ mixed: true }); },
-      reset: () => this.setState({ sel: null, mixed: false })
-    };
+      mix: () => {
+        const c = this.state.sel;
+        if (!c || this.state.has[c] || this.state.mixing) return;
+        this.setState({ mixing: true });
+        clearTimeout(this.t);
+        this.t = setTimeout(() => this.setState({ mixing: false, last: c, sel: null, has: Object.assign({}, this.state.has, { [c]: true }), wear: Object.assign({}, this.state.wear, { [c]: true }) }), 900);
+      },
+      reset: () => this.setState({ sel: null, last: null })
+    });
   }
 }
 axoMount('tpl', 'root', Component);
