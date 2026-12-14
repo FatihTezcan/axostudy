@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>axostudy öğrenme patikası (taslak)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#EEF7F6}
+*,*::before,*::after{box-sizing:border-box}
+a{color:#0B6E6E}a:hover{color:#084F4F}
+button{font-family:inherit;cursor:pointer}
+button:disabled{cursor:not-allowed}
+@keyframes hop{0%,100%{transform:translateY(0)}50%{transform:translateY(-16px)}}
+.hop{animation:hop .3s ease-in-out 3}
+@keyframes rise{0%{transform:translateY(0) scale(.6);opacity:0}25%{opacity:1}100%{transform:translateY(-70px) scale(1.1);opacity:0}}
+.fx{position:absolute;animation:rise 1s ease-out forwards;font-family:'Baloo 2',sans-serif;font-weight:800}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.deco{position:absolute;opacity:.5;animation:floaty 5s ease-in-out infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(18,52,59,.3)}100%{box-shadow:0 0 0 18px rgba(18,52,59,0)}}
+.pulse{animation:pulse 1.4s ease-out infinite}
+</style>
+<script src="axo-runtime.js"></script>
+</head>
+<body>
+<template id="tpl">
+<div style="min-height: 100vh; background: #EEF7F6; font-family: 'Nunito', system-ui, sans-serif; color: #12343B">
+
+<header style="background: #FFFFFF; border-bottom: 1px solid #D5E7E5">
+<div style="max-width: 1200px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px">
+<a href="ana-ekran.html" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #12343B">
+<svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="18" fill="#F7B6C8"></circle><circle cx="13" cy="17" r="2.5" fill="#12343B"></circle><circle cx="23" cy="17" r="2.5" fill="#12343B"></circle><path d="M14 23 Q18 26 22 23" stroke="#12343B" stroke-width="2" fill="none" stroke-linecap="round"></path></svg>
+<span style="font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 26px; letter-spacing: -0.5px">axo<span style="color: #B8325E">study</span></span>
+</a>
+<nav style="display: flex; flex-wrap: wrap; gap: 4px; flex: 1 1 auto">
+<a href="ana-ekran.html" style="padding: 10px 14px; border-radius: 12px; font-weight: 700; text-decoration: none; color: #4E6B70">Ana sayfa</a>
+<a href="#" style="padding: 10px 14px; border-radius: 12px; background: #E1F1EF; font-weight: 800; text-decoration: none; color: #0B6E6E">Dersler</a>
+<a href="#" style="padding: 10px 14px; border-radius: 12px; font-weight: 700; text-decoration: none; color: #4E6B70">Maskotum</a>
+<a href="laboratuvar.html" style="padding: 10px 14px; border-radius: 12px; font-weight: 700; text-decoration: none; color: #4E6B70">Laboratuvar</a>
+</nav>
+<div style="display: flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 999px; background: #FFF4D6; font-weight: 800; color: #7A5300">
+<svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="10" fill="#F5B82E"></circle><circle cx="11" cy="11" r="6.5" fill="none" stroke="#C98A0B" stroke-width="2"></circle></svg>
+240 token
+</div>
+</div>
+</header>
+
+<main style="max-width: 1100px; margin: 0 auto; padding: 24px 24px 48px; display: flex; flex-direction: column; gap: 16px">
+<div>
+<h1 style="margin: 0; font-family: 'Baloo 2', sans-serif; font-size: 40px; line-height: 1.1">Öğrenme patikası</h1>
+<p style="margin: 6px 0 0; color: #4E6B70; font-weight: 600">Üniteler okuldaki sırayla dizili. Bir üniteyi bitir, Axi bir sonraki durağa ilerlesin.</p>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{tabs}}" as="t" hint-placeholder-count="5">
+<button onClick="{{t.pick}}" style="min-height: 46px; padding: 0 18px; border-radius: 999px; border: 2px solid {{t.color}}; background: {{t.bg}}; color: {{t.fg}}; font-size: 16px; font-weight: 800">{{t.name}}</button>
+</sc-for>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px; background: #FFFFFF; border: 1px solid #D5E7E5; border-radius: 20px; padding: 14px 18px">
+<div style="flex: 1 1 260px; display: flex; flex-direction: column">
+<span style="font-size: 14px; font-weight: 800; color: {{color}}">{{subjName}} · {{progressText}}</span>
+<span style="font-size: 20px; font-weight: 800">Şu an: {{unitNow}}</span>
+</div>
+<button onClick="{{next}}" disabled="{{nextDisabled}}" style="min-height: 48px; padding: 0 22px; border: 0; border-radius: 16px; background: {{color}}; color: #FFFFFF; font-size: 17px; font-weight: 800; opacity: {{nextOp}}">Sonraki üniteye git →</button>
+</div>
+
+<section style="position: relative; height: 760px; border-radius: 28px; overflow: hidden; background: {{bg}}; transition: background .5s">
+
+<div aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none">
+<sc-if value="{{isFen}}" hint-placeholder-val="{{ true }}">
+<svg class="deco" style="left: 4%; top: 40px" width="80" height="90" viewBox="0 0 24 27" fill="none" stroke="#1E6B3A" stroke-width="1.6" stroke-linejoin="round"><path d="M9 2h6M10 2v7L4 22a2 2 0 0 0 2 3h12a2 2 0 0 0 2-3L14 9V2"></path><path d="M6.5 17h11"></path></svg>
+<svg class="deco" style="left: 84%; top: 110px; animation-delay: 1s" width="90" height="90" viewBox="0 0 24 24" fill="none" stroke="#1E6B3A" stroke-width="1.4"><circle cx="12" cy="12" r="2" fill="#1E6B3A"></circle><ellipse cx="12" cy="12" rx="10" ry="4"></ellipse><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"></ellipse><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)"></ellipse></svg>
+<svg class="deco" style="left: 5%; top: 400px; animation-delay: 2s" width="90" height="70" viewBox="0 0 30 22" fill="none" stroke="#1E6B3A" stroke-width="1.4"><circle cx="15" cy="11" r="7"></circle><ellipse cx="15" cy="11" rx="14" ry="4"></ellipse></svg>
+<svg class="deco" style="left: 86%; top: 480px; animation-delay: .5s" width="70" height="80" viewBox="0 0 24 27" fill="none" stroke="#1E6B3A" stroke-width="1.6" stroke-linecap="round"><path d="M12 2a7 7 0 0 0-4 12.7V18h8v-3.3A7 7 0 0 0 12 2Z"></path><path d="M9 21h6M10 24h4"></path></svg>
+<svg class="deco" style="left: 12%; top: 650px; animation-delay: 1.5s" width="80" height="70" viewBox="0 0 24 21" fill="none" stroke="#1E6B3A" stroke-width="1.8" stroke-linecap="round"><path d="M4 2v9a8 8 0 0 0 16 0V2"></path><path d="M4 2h5v9a3 3 0 0 0 6 0V2h5"></path></svg>
+</sc-if>
+<sc-if value="{{isMat}}" hint-placeholder-val="{{ false }}">
+<svg class="deco" style="left: 4%; top: 40px" width="90" height="80" viewBox="0 0 24 21" fill="none" stroke="#1F4F99" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2L22 19H2Z"></path></svg>
+<span class="deco" style="left: 84%; top: 110px; animation-delay: 1s; font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 80px; color: #1F4F99">½</span>
+<svg class="deco" style="left: 5%; top: 400px; animation-delay: 2s" width="100" height="60" viewBox="0 0 30 16" fill="none" stroke="#1F4F99" stroke-width="1.2"><path d="M2 15a13 13 0 0 1 26 0Z"></path><path d="M15 15L6 6M15 15V2M15 15l9-9"></path></svg>
+<span class="deco" style="left: 86%; top: 480px; animation-delay: .5s; font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 80px; color: #1F4F99">%</span>
+<svg class="deco" style="left: 12%; top: 650px; animation-delay: 1.5s" width="120" height="40" viewBox="0 0 36 12" fill="none" stroke="#1F4F99" stroke-width="1.2"><rect x="1" y="1" width="34" height="10" rx="1.5"></rect><path d="M5 1v4M9 1v3M13 1v4M17 1v3M21 1v4M25 1v3M29 1v4"></path></svg>
+</sc-if>
+<sc-if value="{{isTr}}" hint-placeholder-val="{{ false }}">
+<svg class="deco" style="left: 4%; top: 40px" width="100" height="80" viewBox="0 0 26 20" fill="none" stroke="#9E2449" stroke-width="1.4" stroke-linejoin="round"><path d="M13 4C10 2 5 2 2 3v14c3-1 8-1 11 1 3-2 8-2 11-1V3c-3-1-8-1-11 1Z"></path><path d="M13 4v14"></path></svg>
+<span class="deco" style="left: 84%; top: 100px; animation-delay: 1s; font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 90px; color: #9E2449">“</span>
+<span class="deco" style="left: 5%; top: 400px; animation-delay: 2s; font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 64px; color: #9E2449; border: 4px solid #9E2449; border-radius: 16px; padding: 0 14px">Aa</span>
+<svg class="deco" style="left: 86%; top: 480px; animation-delay: .5s" width="90" height="90" viewBox="0 0 24 24" fill="none" stroke="#9E2449" stroke-width="1.5" stroke-linejoin="round"><path d="M16 3l5 5L8 21H3v-5Z"></path><path d="M13 6l5 5"></path></svg>
+<span class="deco" style="left: 12%; top: 650px; animation-delay: 1.5s; font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 56px; color: #9E2449">Ç Ş Ğ</span>
+</sc-if>
+<sc-if value="{{isSos}}" hint-placeholder-val="{{ false }}">
+<svg class="deco" style="left: 4%; top: 40px" width="90" height="90" viewBox="0 0 24 24" fill="none" stroke="#94501A" stroke-width="1.4"><circle cx="12" cy="12" r="10"></circle><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"></path></svg>
+<svg class="deco" style="left: 84%; top: 110px; animation-delay: 1s" width="80" height="90" viewBox="0 0 24 27" fill="none" stroke="#94501A" stroke-width="1.6"><path d="M12 26s9-9 9-15a9 9 0 0 0-18 0c0 6 9 15 9 15Z"></path><circle cx="12" cy="11" r="3"></circle></svg>
+<svg class="deco" style="left: 5%; top: 400px; animation-delay: 2s" width="100" height="90" viewBox="0 0 26 23" fill="none" stroke="#94501A" stroke-width="1.4" stroke-linejoin="round"><path d="M2 7L13 2l11 5Z"></path><path d="M5 9v10M10 9v10M16 9v10M21 9v10M2 21h22"></path></svg>
+<svg class="deco" style="left: 86%; top: 480px; animation-delay: .5s" width="90" height="90" viewBox="0 0 24 24" fill="none" stroke="#94501A" stroke-width="1.4"><circle cx="12" cy="12" r="10"></circle><path d="M15.5 8.5l-2 5-5 2 2-5Z" fill="#94501A"></path></svg>
+<svg class="deco" style="left: 12%; top: 650px; animation-delay: 1.5s" width="110" height="70" viewBox="0 0 30 19" fill="none" stroke="#94501A" stroke-width="1.4" stroke-linejoin="round"><path d="M4 3h20v13H4Z"></path><path d="M4 3a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2M24 3a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2M8 8h12M8 11h9"></path></svg>
+</sc-if>
+<sc-if value="{{isIng}}" hint-placeholder-val="{{ false }}">
+<span class="deco" style="left: 4%; top: 40px; font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 64px; color: #4B3699">ABC</span>
+<span class="deco" style="left: 80%; top: 110px; animation-delay: 1s; font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 34px; color: #4B3699; border: 4px solid #4B3699; border-radius: 24px 24px 24px 4px; padding: 4px 18px">Hello!</span>
+<svg class="deco" style="left: 5%; top: 400px; animation-delay: 2s" width="90" height="90" viewBox="0 0 24 24" fill="none" stroke="#4B3699" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg>
+<svg class="deco" style="left: 86%; top: 480px; animation-delay: .5s" width="80" height="90" viewBox="0 0 22 25" fill="none" stroke="#4B3699" stroke-width="1.5" stroke-linejoin="round"><path d="M4 8a7 7 0 0 1 14 0v14H4Z"></path><path d="M8 8V5a3 3 0 0 1 6 0v3M7 14h8v4H7Z"></path></svg>
+<span class="deco" style="left: 12%; top: 650px; animation-delay: 1.5s; font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 56px; color: #4B3699">Hi!</span>
+</sc-if>
+</div>
+
+<svg aria-hidden="true" width="100%" height="760" viewBox="0 0 100 760" preserveAspectRatio="none" style="position: absolute; inset: 0">
+<path d="{{pathAll}}" fill="none" stroke="#FFFFFF" stroke-width="22" stroke-linecap="round" vector-effect="non-scaling-stroke"></path>
+<path d="{{pathAll}}" fill="none" stroke="{{color}}" stroke-opacity="0.25" stroke-width="4" stroke-dasharray="2 14" stroke-linecap="round" vector-effect="non-scaling-stroke"></path>
+<path d="{{pathDone}}" fill="none" stroke="{{color}}" stroke-width="10" stroke-linecap="round" vector-effect="non-scaling-stroke"></path>
+</svg>
+
+<sc-for list="{{nodes}}" as="n" hint-placeholder-count="7">
+<div style="position: absolute; z-index: 2; {{n.pos}}; width: 0; height: 0">
+<button onClick="{{n.go}}" disabled="{{n.locked}}" aria-label="{{n.aria}}" class="{{n.pulse}}" style="position: absolute; left: -32px; top: -32px; width: 64px; height: 64px; border-radius: 50%; border: 5px solid {{n.border}}; background: {{n.fill}}; display: flex; align-items: center; justify-content: center">
+<sc-if value="{{n.done}}" hint-placeholder-val="{{ true }}"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></sc-if>
+<sc-if value="{{n.current}}" hint-placeholder-val="{{ false }}"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.4L12 17.3l-5.8 3 1.1-6.4-4.7-4.6 6.5-.9Z" fill="{{n.border}}"></path></svg></sc-if>
+<sc-if value="{{n.locked}}" hint-placeholder-val="{{ false }}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#6B7F82" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg></sc-if>
+</button>
+<div style="position: absolute; top: -26px; {{n.labelPos}}; width: 150px; background: #FFFFFF; border-radius: 14px; padding: 7px 11px; box-shadow: 0 2px 0 rgba(18,52,59,.08)">
+<span style="display: block; font-size: 12px; font-weight: 800; color: {{n.numColor}}">{{n.num}}</span>
+<span style="display: block; font-size: 14px; font-weight: 800; line-height: 1.2; color: {{n.nameColor}}">{{n.name}}</span>
+</div>
+</div>
+</sc-for>
+
+<div style="position: absolute; z-index: 3; left: {{avLeft}}; top: {{avTop}}; width: 80px; height: 67px; transition: left .9s ease-in-out, top .9s ease-in-out; pointer-events: none">
+<sc-if value="{{fxFen}}" hint-placeholder-val="{{ false }}">
+<span class="fx" style="left: 6px; top: 30px; width: 14px; height: 14px; border-radius: 50%; background: #7CC8A0"></span>
+<span class="fx" style="left: 58px; top: 24px; width: 10px; height: 10px; border-radius: 50%; background: #7CC8A0; animation-delay: .2s"></span>
+<span class="fx" style="left: 34px; top: 10px; width: 12px; height: 12px; border-radius: 50%; background: #9FD3FF; animation-delay: .4s"></span>
+</sc-if>
+<sc-if value="{{fxMat}}" hint-placeholder-val="{{ false }}">
+<span class="fx" style="left: 0; top: 20px; font-size: 26px; color: #1F4F99">+</span>
+<span class="fx" style="left: 56px; top: 14px; font-size: 26px; color: #1F4F99; animation-delay: .2s">×</span>
+<span class="fx" style="left: 30px; top: 0; font-size: 26px; color: #1F4F99; animation-delay: .4s">=</span>
+</sc-if>
+<sc-if value="{{fxTr}}" hint-placeholder-val="{{ false }}">
+<span class="fx" style="left: 0; top: 20px; font-size: 24px; color: #9E2449">Ç</span>
+<span class="fx" style="left: 58px; top: 14px; font-size: 24px; color: #9E2449; animation-delay: .2s">Ş</span>
+<span class="fx" style="left: 30px; top: 0; font-size: 24px; color: #9E2449; animation-delay: .4s">Ü</span>
+</sc-if>
+<sc-if value="{{fxSos}}" hint-placeholder-val="{{ false }}">
+<span class="fx" style="left: 4px; top: 24px; width: 12px; height: 16px; border-radius: 50%; background: #C98A5A"></span>
+<span class="fx" style="left: 60px; top: 18px; width: 12px; height: 16px; border-radius: 50%; background: #C98A5A; animation-delay: .25s"></span>
+<span class="fx" style="left: 32px; top: 4px; width: 12px; height: 16px; border-radius: 50%; background: #C98A5A; animation-delay: .5s"></span>
+</sc-if>
+<sc-if value="{{fxIng}}" hint-placeholder-val="{{ false }}">
+<span class="fx" style="left: 40px; top: -6px; font-size: 16px; white-space: nowrap; color: #4B3699; background: #FFFFFF; border: 2px solid #4B3699; border-radius: 12px 12px 12px 2px; padding: 0 8px">Let's go!</span>
+</sc-if>
+<svg class="{{hop}}" width="80" height="67" viewBox="0 0 240 200" role="img" aria-label="Axi">
+<g stroke="#E8618C" stroke-width="13" stroke-linecap="round" fill="none">
+<path d="M72 72 Q48 52 40 32"></path><path d="M66 86 Q38 80 24 66"></path><path d="M70 100 Q44 108 30 102"></path>
+<path d="M168 72 Q192 52 200 32"></path><path d="M174 86 Q202 80 216 66"></path><path d="M170 100 Q196 108 210 102"></path>
+</g>
+<path d="M150 146 Q212 148 226 116 Q212 170 148 172 Z" fill="#F7B6C8"></path>
+<ellipse cx="122" cy="152" rx="52" ry="29" fill="#F7B6C8"></ellipse>
+<ellipse cx="120" cy="92" rx="58" ry="46" fill="#F7B6C8" stroke="#E8618C" stroke-width="3"></ellipse>
+<circle cx="99" cy="90" r="8" fill="#12343B"></circle><circle cx="141" cy="90" r="8" fill="#12343B"></circle>
+<path d="M107 108 Q120 120 133 108" stroke="#12343B" stroke-width="4" fill="none" stroke-linecap="round"></path>
+</svg>
+</div>
+</section>
+</main>
+</div>
+</template>
+<div id="root"></div>
+<script>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { subj: 'fen', cur: { fen: 2, mat: 1, tr: 2, sos: 2, ing: 2 }, pos: { fen: 2, mat: 1, tr: 2, sos: 2, ing: 2 }, moving: false };
+    this.S = {
+      fen: { name: 'Fen Bilimleri', color: '#1E6B3A', bg: '#DFF3E7', unit: 'Ünite', units: ['Gökyüzündeki Komşularımız ve Biz', 'Kuvveti Tanıyalım', 'Canlıların Yapısına Yolculuk', 'Işığın Dünyası', 'Maddenin Doğası', 'Yaşamımızdaki Elektrik', 'Sürdürülebilir Yaşam ve Geri Dönüşüm'] },
+      mat: { name: 'Matematik', color: '#1F4F99', bg: '#E2EDFF', unit: 'Tema', units: ['Geometrik Şekiller', 'Sayılar ve Nicelikler (1)', 'Geometrik Nicelikler', 'Sayılar ve Nicelikler (2)', 'İstatistiksel Araştırma Süreci', 'İşlemlerle Cebirsel Düşünme', 'Veriden Olasılığa'] },
+      tr: { name: 'Türkçe', color: '#9E2449', bg: '#FFE6EC', unit: 'Tema', units: ['Oyun Dünyası', "Atatürk'ü Tanımak", 'Duygularımı Tanıyorum', 'Geleneklerimiz', 'İletişim ve Sosyal İlişkiler', 'Sağlıklı Yaşıyorum'] },
+      sos: { name: 'Sosyal Bilgiler', color: '#94501A', bg: '#FFEEDD', unit: 'Öğrenme alanı', units: ['Birlikte Yaşamak', 'Evimiz Dünya', 'Ortak Mirasımız', 'Yaşayan Demokrasimiz', 'Hayatımızdaki Ekonomi', 'Teknoloji ve Sosyal Bilimler'] },
+      ing: { name: 'İngilizce', color: '#4B3699', bg: '#ECE6FF', unit: 'Theme', units: ['School Life', 'Classroom Life', 'Personal Life', 'Family Life', 'Neighbourhood & City', 'Life in the World', 'Life in Nature', 'Universe & Future'] }
+    };
+    this.XS = [30, 68, 72, 40, 24, 34, 64, 74];
+  }
+  componentWillUnmount() { clearTimeout(this.t); }
+  go(i) {
+    const k = this.state.subj;
+    const cur = Object.assign({}, this.state.cur, { [k]: Math.max(this.state.cur[k], i) });
+    const pos = Object.assign({}, this.state.pos, { [k]: i });
+    this.setState({ cur, pos, moving: true });
+    clearTimeout(this.t);
+    this.t = setTimeout(() => this.setState({ moving: false }), 1000);
+  }
+  renderVals() {
+    const k = this.state.subj, s = this.S[k], c = s.color;
+    const cur = this.state.cur[k], p = this.state.pos[k], n = s.units.length;
+    const pt = (i) => [this.XS[i], 70 + i * 88];
+    const pathTo = (last) => {
+      let d = 'M ' + pt(0)[0] + ' ' + pt(0)[1];
+      for (let i = 1; i <= last; i++) { const a = pt(i - 1), b = pt(i); d += ' C ' + a[0] + ' ' + (a[1] + 44) + ' ' + b[0] + ' ' + (b[1] - 44) + ' ' + b[0] + ' ' + b[1]; }
+      return d;
+    };
+    const nodes = s.units.map((name, i) => {
+      const [x, y] = pt(i);
+      const done = i < cur, current = i === cur, locked = i > cur;
+      return {
+        name, num: s.unit + ' ' + (i + 1),
+        aria: s.unit + ' ' + (i + 1) + ': ' + name + (locked ? ' (kilitli)' : ''),
+        pos: 'left: ' + x + '%; top: ' + y + 'px',
+        labelPos: x <= 50 ? 'left: 44px' : 'right: 44px',
+        done, current, locked,
+        fill: done ? c : current ? '#FFFFFF' : '#E4EAEA',
+        border: locked ? '#C9D5D6' : c,
+        pulse: current ? 'pulse' : '',
+        numColor: locked ? '#6B7F82' : c,
+        nameColor: locked ? '#5E7377' : '#12343B',
+        go: () => this.go(i)
+      };
+    });
+    const [ax, ay] = pt(p);
+    const mv = this.state.moving;
+    const tabs = Object.keys(this.S).map((key) => {
+      const t = this.S[key], on = key === k;
+      return { name: t.name, color: t.color, bg: on ? t.color : '#FFFFFF', fg: on ? '#FFFFFF' : t.color, pick: () => this.setState({ subj: key, moving: false }) };
+    });
+    return {
+      tabs, nodes, color: c, bg: s.bg, subjName: s.name,
+      progressText: cur + ' / ' + n + ' tamamlandı',
+      unitNow: s.units[p],
+      pathAll: pathTo(n - 1), pathDone: pathTo(cur),
+      avLeft: ax <= 50 ? 'calc(' + ax + '% - 78px)' : 'calc(' + ax + '% - 2px)', avTop: (ay - 74) + 'px',
+      hop: mv ? 'hop' : '',
+      isFen: k === 'fen', isMat: k === 'mat', isTr: k === 'tr', isSos: k === 'sos', isIng: k === 'ing',
+      fxFen: mv && k === 'fen', fxMat: mv && k === 'mat', fxTr: mv && k === 'tr', fxSos: mv && k === 'sos', fxIng: mv && k === 'ing',
+      nextDisabled: p >= n - 1, nextOp: p >= n - 1 ? 0.5 : 1,
+      next: () => { if (this.state.pos[k] < n - 1) this.go(this.state.pos[k] + 1); }
+    };
+  }
+}
+axoMount('tpl', 'root', Component);
+</script>
+</body>
+</html>

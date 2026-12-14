@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>axostudy fen laboratuvarı (taslak)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#EEF7F6}
+*,*::before,*::after{box-sizing:border-box}
+a{color:#0B6E6E}a:hover{color:#084F4F}
+button{font-family:inherit;cursor:pointer}
+button:disabled{cursor:not-allowed}
+@keyframes bub{0%{transform:translateY(0);opacity:0}20%{opacity:1}100%{transform:translateY(-90px);opacity:0}}
+.bub{animation:bub 2.4s ease-in infinite}
+@keyframes flap{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.82)}}
+.flap{transform-origin:120px 130px;animation:flap 1.2s ease-in-out infinite}
+</style>
+<script src="axo-runtime.js"></script>
+</head>
+<body>
+<template id="tpl">
+<div style="min-height: 100vh; background: #EEF7F6; font-family: 'Nunito', system-ui, sans-serif; color: #12343B">
+
+<header style="background: #FFFFFF; border-bottom: 1px solid #D5E7E5">
+<div style="max-width: 1200px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px">
+<a href="ana-ekran.html" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #12343B">
+<svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="18" fill="#F7B6C8"></circle><circle cx="13" cy="17" r="2.5" fill="#12343B"></circle><circle cx="23" cy="17" r="2.5" fill="#12343B"></circle><path d="M14 23 Q18 26 22 23" stroke="#12343B" stroke-width="2" fill="none" stroke-linecap="round"></path></svg>
+<span style="font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 26px; letter-spacing: -0.5px">axo<span style="color: #B8325E">study</span></span>
+</a>
+<nav style="display: flex; flex-wrap: wrap; gap: 4px; flex: 1 1 auto">
+<a href="ana-ekran.html" style="padding: 10px 14px; border-radius: 12px; font-weight: 700; text-decoration: none; color: #4E6B70">Ana sayfa</a>
+<a href="#" style="padding: 10px 14px; border-radius: 12px; font-weight: 700; text-decoration: none; color: #4E6B70">Dersler</a>
+<a href="#" style="padding: 10px 14px; border-radius: 12px; font-weight: 700; text-decoration: none; color: #4E6B70">Maskotum</a>
+<a href="#" style="padding: 10px 14px; border-radius: 12px; background: #E1F1EF; font-weight: 800; text-decoration: none; color: #0B6E6E">Laboratuvar</a>
+</nav>
+<div style="display: flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 999px; background: #FFF4D6; font-weight: 800; color: #7A5300">
+<svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="10" fill="#F5B82E"></circle><circle cx="11" cy="11" r="6.5" fill="none" stroke="#C98A0B" stroke-width="2"></circle></svg>
+240 token
+</div>
+</div>
+</header>
+
+<main style="max-width: 1200px; margin: 0 auto; padding: 24px 24px 48px; display: flex; flex-direction: column; gap: 20px">
+<div>
+<a href="#" style="font-weight: 800; font-size: 15px">← Fen Bilimleri</a>
+<h1 style="margin: 6px 0 0; font-family: 'Baloo 2', sans-serif; font-size: 40px; line-height: 1.1">Fen Laboratuvarı</h1>
+<p style="margin: 6px 0 0; color: #4E6B70; font-weight: 600; max-width: 640px">Fen'de bitirdiğin her ünite sana bir malzeme kazandırır. Malzemeyi tüpe ekle, karıştır, Axi yeni bir özellik kazansın.</p>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
+
+<section style="flex: 3 1 520px; min-width: 0; background: #D3EEEB; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: center; gap: 12px 28px">
+
+<svg width="150" height="300" viewBox="0 0 160 320" role="img" aria-label="Deney tüpü, içinde {{tubeLabel}}">
+<rect x="10" y="290" width="140" height="14" rx="7" fill="#2F8F8C"></rect>
+<rect x="30" y="250" width="12" height="44" rx="4" fill="#2F8F8C"></rect><rect x="118" y="250" width="12" height="44" rx="4" fill="#2F8F8C"></rect>
+<rect x="22" y="236" width="116" height="16" rx="8" fill="#2F8F8C"></rect>
+<path d="M50 150 H110 V240 A30 30 0 0 1 50 240 Z" fill="{{liquid}}"></path>
+<g opacity="{{bubbleOp}}">
+<circle class="bub" cx="66" cy="240" r="6" fill="#FFFFFF" opacity="0.8"></circle>
+<circle class="bub" style="animation-delay: .8s" cx="90" cy="250" r="4" fill="#FFFFFF" opacity="0.8"></circle>
+<circle class="bub" style="animation-delay: 1.5s" cx="78" cy="230" r="5" fill="#FFFFFF" opacity="0.8"></circle>
+</g>
+<path d="M46 26 H114 V240 A34 34 0 0 1 46 240 Z" fill="none" stroke="#12343B" stroke-width="5" stroke-linejoin="round"></path>
+<rect x="38" y="16" width="84" height="14" rx="7" fill="#FFFFFF" stroke="#12343B" stroke-width="5"></rect>
+<path d="M60 60 V200" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.7"></path>
+</svg>
+
+<svg width="56" height="40" viewBox="0 0 56 40" aria-hidden="true"><path d="M4 20 H44 M32 8 L46 20 L32 32" stroke="#0B6E6E" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+
+<svg width="280" height="234" viewBox="0 0 240 200" role="img" aria-label="Maskot Axi">
+<ellipse cx="122" cy="190" rx="80" ry="8" fill="#000000" opacity="0.07"></ellipse>
+<g opacity="{{wingOp}}"><g class="flap">
+<path d="M96 128 Q44 64 14 104 Q40 112 46 136 Q70 124 96 140 Z" fill="#CFE8FF" stroke="#6FA8DC" stroke-width="3" stroke-linejoin="round"></path>
+<path d="M150 128 Q202 64 232 104 Q206 112 200 136 Q176 124 150 140 Z" fill="#CFE8FF" stroke="#6FA8DC" stroke-width="3" stroke-linejoin="round"></path>
+<path d="M60 100 Q74 112 88 124 M186 100 Q172 112 158 124" stroke="#6FA8DC" stroke-width="2.5" fill="none" stroke-linecap="round"></path>
+</g></g>
+<g stroke="#E8618C" stroke-width="11" stroke-linecap="round" fill="none">
+<path d="M72 72 Q48 52 40 32"></path><path d="M66 86 Q38 80 24 66"></path><path d="M70 100 Q44 108 30 102"></path>
+<path d="M168 72 Q192 52 200 32"></path><path d="M174 86 Q202 80 216 66"></path><path d="M170 100 Q196 108 210 102"></path>
+</g>
+<path d="M150 146 Q212 148 226 116 Q212 170 148 172 Z" fill="#F7B6C8"></path>
+<ellipse cx="122" cy="152" rx="52" ry="29" fill="#F7B6C8"></ellipse>
+<ellipse cx="94" cy="178" rx="11" ry="7" fill="#F7B6C8"></ellipse>
+<ellipse cx="150" cy="179" rx="11" ry="7" fill="#F7B6C8"></ellipse>
+<ellipse cx="120" cy="92" rx="58" ry="46" fill="#F7B6C8"></ellipse>
+<g opacity="{{starOp}}" fill="#8F6BE8">
+<path d="M100 150 l3 6 6 1 -4.5 4 1 6 -5.5 -3 -5.5 3 1 -6 -4.5 -4 6 -1 Z"></path>
+<path d="M140 142 l2.4 4.8 4.8 .8 -3.6 3.2 .8 4.8 -4.4 -2.4 -4.4 2.4 .8 -4.8 -3.6 -3.2 4.8 -.8 Z"></path>
+<path d="M190 146 l2 4 4 .7 -3 2.6 .7 4 -3.7 -2 -3.7 2 .7 -4 -3 -2.6 4 -.7 Z"></path>
+<path d="M120 58 l2 4 4 .7 -3 2.6 .7 4 -3.7 -2 -3.7 2 .7 -4 -3 -2.6 4 -.7 Z"></path>
+</g>
+<ellipse cx="88" cy="106" rx="9" ry="5" fill="#E8618C" opacity="0.45"></ellipse>
+<ellipse cx="152" cy="106" rx="9" ry="5" fill="#E8618C" opacity="0.45"></ellipse>
+<circle cx="99" cy="90" r="6.5" fill="#12343B"></circle><circle cx="141" cy="90" r="6.5" fill="#12343B"></circle>
+<circle cx="101" cy="88" r="2" fill="#FFFFFF"></circle><circle cx="143" cy="88" r="2" fill="#FFFFFF"></circle>
+<path d="M109 106 Q120 116 131 106" stroke="#12343B" stroke-width="3" fill="none" stroke-linecap="round"></path>
+</svg>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px; background: #FFFFFF; border-radius: 18px; padding: 12px 14px">
+<span style="flex: 1 1 200px; font-weight: 700">Tüpte: <b style="color: #0B6E6E">{{tubeLabel}}</b></span>
+<button onClick="{{reset}}" style="min-height: 48px; padding: 0 18px; border: 2px solid #0B6E6E; border-radius: 16px; background: #FFFFFF; color: #0B6E6E; font-size: 16px; font-weight: 800">Boşalt</button>
+<button onClick="{{mix}}" disabled="{{mixDisabled}}" style="min-height: 48px; padding: 0 22px; border: 0; border-radius: 16px; background: #0B6E6E; color: #FFFFFF; font-size: 17px; font-weight: 800; opacity: {{mixOp}}">Karıştır</button>
+</div>
+
+<div style="background: #FFF4D6; border-radius: 18px; padding: 14px 18px; display: flex; align-items: center; gap: 14px">
+<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#7A5300" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9Z"></path></svg>
+<div>
+<p style="margin: 0; font-weight: 800; font-size: 18px; color: #5C3E00">{{resultTitle}}</p>
+<p style="margin: 2px 0 0; font-weight: 600; color: #6B4A00">{{resultText}}</p>
+</div>
+</div>
+</section>
+
+<section style="flex: 2 1 340px; min-width: 0; background: #FFFFFF; border: 1px solid #D5E7E5; border-radius: 28px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; justify-content: space-between; align-items: baseline">
+<h2 style="margin: 0; font-family: 'Baloo 2', sans-serif; font-size: 26px">Malzemeler</h2>
+<span style="font-weight: 800; color: #4E6B70; font-size: 14px">2 / 7 açık</span>
+</div>
+
+<button onClick="{{pickTuy}}" style="display: flex; align-items: center; gap: 12px; text-align: left; padding: 12px; border-radius: 18px; border: 3px solid {{tuyBorder}}; background: {{tuyBg}}; color: #12343B">
+<span style="width: 48px; height: 48px; flex: none; border-radius: 14px; background: #DCEBFF; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1F4F99" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 4C11 4 6 10 5 19"></path><path d="M20 4c0 8-5 12-11 12"></path><path d="M9 12h6M11 8h6"></path></svg></span>
+<span style="flex: 1; display: flex; flex-direction: column"><b style="font-size: 17px">Tüy</b><span style="font-size: 14px; color: #4E6B70; font-weight: 600">Kuvveti Tanıyalım → Kanat</span></span>
+<span style="font-size: 13px; font-weight: 800; color: #1E6B3A; background: #DDF3E4; padding: 4px 10px; border-radius: 999px">Açık</span>
+</button>
+
+<button onClick="{{pickYildiz}}" style="display: flex; align-items: center; gap: 12px; text-align: left; padding: 12px; border-radius: 18px; border: 3px solid {{yildizBorder}}; background: {{yildizBg}}; color: #12343B">
+<span style="width: 48px; height: 48px; flex: none; border-radius: 14px; background: #EAE2FF; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#4B3699" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9Z"></path></svg></span>
+<span style="flex: 1; display: flex; flex-direction: column"><b style="font-size: 17px">Yıldız tozu</b><span style="font-size: 14px; color: #4E6B70; font-weight: 600">Gökyüzündeki Komşularımız → Yıldızlı desen</span></span>
+<span style="font-size: 13px; font-weight: 800; color: #1E6B3A; background: #DDF3E4; padding: 4px 10px; border-radius: 999px">Açık</span>
+</button>
+
+<button disabled style="display: flex; align-items: center; gap: 12px; text-align: left; padding: 12px; border-radius: 18px; border: 2px dashed #C9DCDA; background: #F6FAF9; color: #12343B">
+<span style="width: 48px; height: 48px; flex: none; border-radius: 14px; background: #DDF3E4; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1E6B3A" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9Z"></path></svg></span>
+<span style="flex: 1; display: flex; flex-direction: column"><b style="font-size: 17px">Pul</b><span style="font-size: 14px; color: #4E6B70; font-weight: 600">Canlıların Yapısına Yolculuk → Renk değiştiren pul</span></span>
+<span style="font-size: 13px; font-weight: 800; color: #7A5300; background: #FFF4D6; padding: 4px 10px; border-radius: 999px">%30</span>
+</button>
+
+<button disabled style="display: flex; align-items: center; gap: 12px; text-align: left; padding: 12px; border-radius: 18px; border: 2px dashed #C9DCDA; background: #F6FAF9; color: #4E6B70">
+<span style="width: 48px; height: 48px; flex: none; border-radius: 14px; background: #E8EEEE; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#5E7377" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg></span>
+<span style="flex: 1; display: flex; flex-direction: column"><b style="font-size: 17px">Işık kristali</b><span style="font-size: 14px; font-weight: 600">Işığın Dünyası → Parlayan solungaç</span></span>
+</button>
+
+<button disabled style="display: flex; align-items: center; gap: 12px; text-align: left; padding: 12px; border-radius: 18px; border: 2px dashed #C9DCDA; background: #F6FAF9; color: #4E6B70">
+<span style="width: 48px; height: 48px; flex: none; border-radius: 14px; background: #E8EEEE; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#5E7377" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg></span>
+<span style="flex: 1; display: flex; flex-direction: column"><b style="font-size: 17px">Buz kristali</b><span style="font-size: 14px; font-weight: 600">Maddenin Doğası → Buz görünümü</span></span>
+</button>
+
+<button disabled style="display: flex; align-items: center; gap: 12px; text-align: left; padding: 12px; border-radius: 18px; border: 2px dashed #C9DCDA; background: #F6FAF9; color: #4E6B70">
+<span style="width: 48px; height: 48px; flex: none; border-radius: 14px; background: #E8EEEE; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#5E7377" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg></span>
+<span style="flex: 1; display: flex; flex-direction: column"><b style="font-size: 17px">Kıvılcım</b><span style="font-size: 14px; font-weight: 600">Yaşamımızdaki Elektrik → Kıvılcımlı kuyruk</span></span>
+</button>
+<p style="margin: 4px 0 0; font-size: 14px; color: #4E6B70; font-weight: 600">Kilitli malzemeler, ünitesini bitirince açılır.</p>
+</section>
+</div>
+</main>
+</div>
+</template>
+<div id="root"></div>
+<script>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { sel: 'tuy', mixed: true };
+  }
+  renderVals() {
+    const s = this.state.sel;
+    const m = this.state.mixed;
+    const on = '#0B6E6E', off = '#D5E7E5';
+    const names = { tuy: 'Tüy', yildiz: 'Yıldız tozu' };
+    let resultTitle = 'Karıştırmaya hazır';
+    let resultText = s ? 'Karıştır butonuna bas, bakalım ne olacak!' : 'Soldaki listeden bir malzeme seç.';
+    if (m && s === 'tuy') { resultTitle = "Axi'nin kanatları çıktı!"; resultText = 'Kuvvet ünitesini bitirdiğin için kazandın.'; }
+    if (m && s === 'yildiz') { resultTitle = 'Axi yıldız desenli oldu!'; resultText = 'Gökyüzü ünitesini bitirdiğin için kazandın.'; }
+    return {
+      liquid: s === 'tuy' ? '#9FD3FF' : s === 'yildiz' ? '#C9B6FF' : '#E6F4F2',
+      bubbleOp: s ? 1 : 0,
+      tubeLabel: s ? names[s] : 'boş',
+      wingOp: m && s === 'tuy' ? 1 : 0,
+      starOp: m && s === 'yildiz' ? 1 : 0,
+      tuyBorder: s === 'tuy' ? on : off, tuyBg: s === 'tuy' ? '#E1F1EF' : '#FFFFFF',
+      yildizBorder: s === 'yildiz' ? on : off, yildizBg: s === 'yildiz' ? '#E1F1EF' : '#FFFFFF',
+      mixDisabled: !s, mixOp: s ? 1 : 0.5,
+      resultTitle, resultText,
+      pickTuy: () => this.setState({ sel: 'tuy', mixed: false }),
+      pickYildiz: () => this.setState({ sel: 'yildiz', mixed: false }),
+      mix: () => { if (this.state.sel) this.setState({ mixed: true }); },
+      reset: () => this.setState({ sel: null, mixed: false })
+    };
+  }
+}
+axoMount('tpl', 'root', Component);
+</script>
+</body>
+</html>

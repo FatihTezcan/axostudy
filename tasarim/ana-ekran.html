@@ -12,8 +12,10 @@ body{margin:0;background:#EEF7F6}
 a{color:#0B6E6E}a:hover{color:#084F4F}
 button{font-family:inherit;cursor:pointer}
 </style>
+<script src="axo-runtime.js"></script>
 </head>
 <body>
+<template id="tpl">
 <div style="min-height: 100vh; background: #EEF7F6; font-family: 'Nunito', system-ui, sans-serif; color: #12343B">
 
 <header style="background: #FFFFFF; border-bottom: 1px solid #D5E7E5">
@@ -49,20 +51,20 @@ button{font-family:inherit;cursor:pointer}
 <div style="flex: 1 1 240px; display: flex; justify-content: center">
 <svg width="260" height="217" viewBox="0 0 240 200" role="img" aria-label="Maskot Axi, şapkalı bir aksolotl">
 <ellipse cx="122" cy="188" rx="80" ry="8" fill="#000000" opacity="0.07"></ellipse>
-<g stroke="#E8618C" stroke-width="11" stroke-linecap="round" fill="none">
+<g stroke="{{gill}}" stroke-width="11" stroke-linecap="round" fill="none">
 <path d="M72 72 Q48 52 40 32"></path><path d="M66 86 Q38 80 24 66"></path><path d="M70 100 Q44 108 30 102"></path>
 <path d="M168 72 Q192 52 200 32"></path><path d="M174 86 Q202 80 216 66"></path><path d="M170 100 Q196 108 210 102"></path>
 </g>
-<path d="M150 146 Q212 148 226 116 Q212 170 148 172 Z" fill="#F7B6C8"></path>
-<ellipse cx="122" cy="152" rx="52" ry="29" fill="#F7B6C8"></ellipse>
-<ellipse cx="94" cy="178" rx="11" ry="7" fill="#F7B6C8"></ellipse>
-<ellipse cx="150" cy="179" rx="11" ry="7" fill="#F7B6C8"></ellipse>
-<ellipse cx="120" cy="92" rx="58" ry="46" fill="#F7B6C8"></ellipse>
-<ellipse cx="88" cy="106" rx="9" ry="5" fill="#E8618C" opacity="0.45"></ellipse>
-<ellipse cx="152" cy="106" rx="9" ry="5" fill="#E8618C" opacity="0.45"></ellipse>
-<circle cx="99" cy="90" r="6.5" fill="#12343B"></circle><circle cx="141" cy="90" r="6.5" fill="#12343B"></circle>
+<path d="M150 146 Q212 148 226 116 Q212 170 148 172 Z" fill="{{body}}"></path>
+<ellipse cx="122" cy="152" rx="52" ry="29" fill="{{body}}"></ellipse>
+<ellipse cx="94" cy="178" rx="11" ry="7" fill="{{body}}"></ellipse>
+<ellipse cx="150" cy="179" rx="11" ry="7" fill="{{body}}"></ellipse>
+<ellipse cx="120" cy="92" rx="58" ry="46" fill="{{body}}"></ellipse>
+<ellipse cx="88" cy="106" rx="9" ry="5" fill="{{gill}}" opacity="0.45"></ellipse>
+<ellipse cx="152" cy="106" rx="9" ry="5" fill="{{gill}}" opacity="0.45"></ellipse>
+<circle cx="99" cy="90" r="6.5" fill="{{eye}}"></circle><circle cx="141" cy="90" r="6.5" fill="{{eye}}"></circle>
 <circle cx="101" cy="88" r="2" fill="#FFFFFF"></circle><circle cx="143" cy="88" r="2" fill="#FFFFFF"></circle>
-<path d="M109 106 Q120 116 131 106" stroke="#12343B" stroke-width="3" fill="none" stroke-linecap="round"></path>
+<path d="M109 106 Q120 116 131 106" stroke="{{eye}}" stroke-width="3" fill="none" stroke-linecap="round"></path>
 <path d="M92 54 Q120 18 148 54 Z" fill="#2F8F8C"></path>
 <rect x="88" y="50" width="64" height="9" rx="4.5" fill="#F5B82E"></rect>
 <circle cx="120" cy="24" r="7" fill="#F5B82E"></circle>
@@ -191,5 +193,22 @@ button{font-family:inherit;cursor:pointer}
 
 </main>
 </div>
+</template>
+<div id="root"></div>
+<script>
+class Component extends DCLogic {
+  renderVals() {
+    const palettes = {
+      'pembe': { body: '#F7B6C8', gill: '#E8618C', eye: '#12343B' },
+      'altın': { body: '#F6D58A', gill: '#E0A43A', eye: '#12343B' },
+      'beyaz': { body: '#F6F2EC', gill: '#F08AA8', eye: '#12343B' },
+      'siyah': { body: '#4A4F5C', gill: '#2E323C', eye: '#F6F2EC' }
+    };
+    const p = palettes[this.props.axoColor ?? 'pembe'] || palettes['pembe'];
+    return { body: p.body, gill: p.gill, eye: p.eye };
+  }
+}
+axoMount('tpl', 'root', Component);
+</script>
 </body>
 </html>

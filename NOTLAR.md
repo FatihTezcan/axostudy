@@ -39,7 +39,7 @@ Ana fikir: Öğrenci çalıştıkça token kazanıyor, bu tokenlarla maskotunu b
 
 **Karar verilecekler:**
 - [x] Maskot ne olacak? → **Aksolotl** (platform adıyla uyumlu: axo)
-- [ ] Tek tip mi, farklı renk/varyantlar mı? (Aksolotlların gerçekte pembe, altın, siyah, beyaz gibi renkleri var; yumurtadan rastgele renk çıkabilir)
+- [x] Tek tip mi, farklı varyantlar mı? → **10 belirli desen**, yumurtadan herkese birisi çıkıyor (bkz. GitHub issue #6: pembe, vahşi, altın, albino, siyah, bakır, mozaik, benekli, lavanta, parlayan)
 - [ ] Yumurta nasıl çatlıyor? (İlk gün mü, ilk X görevden sonra mı?)
 - [ ] Token nelerden kazanılıyor? (Doğru cevap, ders bitirme, günlük seri, tekrar…)
 - [ ] Beslemenin bir etkisi var mı? (Büyüme evreleri, seviye, mutluluk göstergesi)
@@ -113,3 +113,5 @@ Ana fikir: Fen dersinde, karakter özelleştirmenin içinde bir **deney tüpü**
 |---|---|---|
 | 2026-12-14 | Maskot sistemi olacak (yumurta → token → besleme → özelleştirme) | Çalışma motivasyonu |
 | 2026-12-14 | Maskot aksolotl | Platform adıyla (axostudy) uyumlu |
+| 2026-12-14 | 10 aksolotl deseni, yumurtadan biri çıkar | Her öğrencinin maskotu farklı olsun |
+| 2026-12-14 | Dersler konu sırasına göre patika olarak gösterilecek, patika derse göre değişecek | Okul sırasıyla ilerleme hissi |
