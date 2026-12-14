@@ -9,6 +9,8 @@
 
 Öğrenci adı, token sayıları ve yüzdeler örnektir.
 
+**Animasyon kuralları:** Hareketler [Emil Kowalski'nin skill'lerine](https://github.com/emilkowalski/skills) göre ayarlandı (`.claude/skills/` altında kurulu). Kısaca: sadece `transform` ve `opacity` canlandırılır; giriş-çıkışlarda güçlü ease-out (`cubic-bezier(0.23, 1, 0.32, 1)`), ekranda hareket eden şeylerde ease-in-out kullanılır; arayüz animasyonları 300 ms'nin altındadır; basılan her şey hafifçe küçülür (`scale(.97)`); hover efektleri yalnızca fareli cihazlarda çalışır; birlikte giren öğeler 30-80 ms'lik düzensiz aralıklarla gelir.
+
 ---
 
 ## 1. Ana ekran — [ana-ekran.html](ana-ekran.html)
