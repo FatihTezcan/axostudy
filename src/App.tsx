@@ -114,6 +114,20 @@ const DEFAULT_STATE: PlayerState = {
 /** Kaldırılan türlerin eski kayıtları yeni türlere taşınır. */
 const LEGACY_SPECIES: Record<string, SpeciesId> = { vahsi: 'galaksi', bakir: 'gokmavisi' };
 
+/** Yuva numaraları değiştiyse eski kayıtlar yeni numaralara taşınır; bilinmeyen yuva kırık resim vermesin. */
+const LEGACY_HOMES: Record<string, HomeId> = {
+  'yuva-kabuk': 'shell',
+  'yuva-nilufer': 'lotus',
+  'yuva-mantar': 'mushroom',
+  'yuva-caydanlik': 'teapot',
+  'yuva-fanus': 'dome',
+};
+const VALID_HOMES: HomeId[] = ['shell', 'lotus', 'mushroom', 'dome', 'teapot'];
+const toHomeId = (id: string): HomeId | null => {
+  const mapped = LEGACY_HOMES[id] ?? id;
+  return VALID_HOMES.includes(mapped as HomeId) ? (mapped as HomeId) : null;
+};
+
 function loadState(): PlayerState {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
@@ -128,6 +142,9 @@ function loadState(): PlayerState {
       },
     };
     merged.species = LEGACY_SPECIES[merged.species] ?? merged.species;
+    const homes = (merged.unlockedHomes ?? []).map(toHomeId).filter((h): h is HomeId => h !== null);
+    merged.equippedHome = toHomeId(merged.equippedHome) ?? 'shell';
+    merged.unlockedHomes = Array.from(new Set<HomeId>(['shell', merged.equippedHome, ...homes]));
     // Migrate legacy single equippedAccessory into multi-slot equippedAccessories
     const slots: EquippedAccessories = { ...(parsed.equippedAccessories || {}) };
     if (merged.equippedAccessory && Object.keys(slots).length === 0) {
