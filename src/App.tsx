@@ -32,6 +32,7 @@ import type {
 import { EggHatchScreen } from './components/EggHatchScreen';
 import { EggHome } from './components/EggHome';
 import { BrandMark } from './components/BrandMark';
+import { WaterHost, runWaterTransition } from './components/WaterTransition';
 import { LandingPage } from './components/LandingPage';
 import { WelcomeScreen } from './components/WelcomeScreen';
 import { HomeView } from './components/HomeView';
@@ -129,7 +130,7 @@ function loadState(): PlayerState {
   }
 }
 
-export function App() {
+function AppContent() {
   const [state, setState] = useState<PlayerState>(loadState);
   const [navTab, setNavTab] = useState<'anasayfa' | 'patika' | 'lab' | 'hazine' | 'karne'>('anasayfa');
   const [activeSubjectId, setActiveSubjectId] = useState<SubjectId>('matematik');
@@ -207,15 +208,17 @@ export function App() {
     return (
       <LandingPage
         returning={state.hatched}
-        onStart={() => {
-          localStorage.setItem(INTRO_SEEN_KEY, '1');
-          setIntroSeen(true);
-          if (window.location.hash === INTRO_HASH) {
-            window.history.replaceState(null, '', window.location.pathname + window.location.search);
-            setIntroHash(false);
-          }
-          window.scrollTo(0, 0);
-        }}
+        onStart={() =>
+          runWaterTransition(state.hatched ? state.species : 'pembe', () => {
+            localStorage.setItem(INTRO_SEEN_KEY, '1');
+            setIntroSeen(true);
+            if (window.location.hash === INTRO_HASH) {
+              window.history.replaceState(null, '', window.location.pathname + window.location.search);
+              setIntroHash(false);
+            }
+            window.scrollTo(0, 0);
+          })
+        }
       />
     );
   }
@@ -224,10 +227,12 @@ export function App() {
   if (!state.hatched && !roleChosen) {
     return (
       <WelcomeScreen
-        onStudent={() => {
-          localStorage.setItem(ROLE_KEY, 'ogrenci');
-          setRoleChosen(true);
-        }}
+        onStudent={() =>
+          runWaterTransition('pembe', () => {
+            localStorage.setItem(ROLE_KEY, 'ogrenci');
+            setRoleChosen(true);
+          })
+        }
         onTeacher={() => {
           window.location.hash = TEACHER_HASH;
         }}
@@ -241,15 +246,17 @@ export function App() {
     return (
       <Hatch
         initialName={state.studentName}
-        onComplete={(species: SpeciesId, studentName: string) => {
-          setNavTab('anasayfa');
-          setState((prev) => ({
-            ...prev,
-            hatched: true,
-            species,
-            studentName,
-          }));
-        }}
+        onComplete={(species: SpeciesId, studentName: string) =>
+          runWaterTransition(species, () => {
+            setNavTab('anasayfa');
+            setState((prev) => ({
+              ...prev,
+              hatched: true,
+              species,
+              studentName,
+            }));
+          })
+        }
       />
     );
   }
@@ -531,7 +538,9 @@ export function App() {
               }}
             >
               <Coins size={14} />
-              {state.tokens}
+              <span key={state.tokens} className="token-pop">
+                {state.tokens}
+              </span>
             </div>
 
             <div
@@ -598,7 +607,7 @@ export function App() {
       </header>
 
       {/* Main Content Canvas */}
-      <main className="main-canvas">
+      <main key={navTab} className="main-canvas">
         {navTab === 'anasayfa' && (
           <HomeView
             state={state}
@@ -805,3 +814,12 @@ export function App() {
 }
 
 export default App;
+
+export function App() {
+  return (
+    <>
+      <AppContent />
+      <WaterHost />
+    </>
+  );
+}

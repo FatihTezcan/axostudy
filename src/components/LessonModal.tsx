@@ -20,6 +20,23 @@ function shuffleQuestion(q: CurriculumUnit['questions'][number]) {
   };
 }
 
+const STAR_BURST = [
+  { x: 8, dx: -26, dy: -34 },
+  { x: 26, dx: -12, dy: -44 },
+  { x: 46, dx: 4, dy: -40 },
+  { x: 66, dx: 14, dy: -46 },
+  { x: 84, dx: 24, dy: -36 },
+  { x: 94, dx: 34, dy: -28 },
+];
+
+const CONFETTI = Array.from({ length: 26 }, (_, i) => ({
+  l: (i * 37 + 5) % 100,
+  delay: (i % 7) * 90,
+  dur: 1700 + ((i * 53) % 900),
+  r: (i * 47) % 360,
+  c: ['#f2b441', '#ff7a93', '#3de6c4', '#7fb6ff', '#b58cf0'][i % 5],
+}));
+
 interface LessonModalProps {
   unit: CurriculumUnit;
   alreadyCompleted: boolean;
@@ -311,8 +328,10 @@ export const LessonModal: React.FC<LessonModalProps> = ({
                   <button
                     key={idx}
                     type="button"
+                    className={isCorrectSelected ? 'fx-pop' : isWrongSelected ? 'fx-shake' : undefined}
                     onClick={() => handleSelectOption(idx)}
                     style={{
+                      position: 'relative',
                       textAlign: 'left',
                       padding: '12px 15px',
                       borderRadius: 14,
@@ -342,6 +361,13 @@ export const LessonModal: React.FC<LessonModalProps> = ({
                       <Inline text={opt} />
                     </span>
                     {isCorrectSelected && <CheckCircle2 size={18} color="#388E64" />}
+                    {isCorrectSelected && (
+                      <span className="fx-stars" aria-hidden="true">
+                        {STAR_BURST.map((st, i) => (
+                          <i key={i} style={{ ['--x' as string]: st.x, ['--dx' as string]: `${st.dx}px`, ['--dy' as string]: `${st.dy}px`, ['--i' as string]: i }} />
+                        ))}
+                      </span>
+                    )}
                   </button>
                 );
               })}
@@ -385,8 +411,13 @@ export const LessonModal: React.FC<LessonModalProps> = ({
 
         {/* STEP 3: Completion Celebration */}
         {step === 'done' && (
-          <div style={{ textAlign: 'center', padding: '6px 0 4px' }}>
-            <div style={{ display: 'flex', justifyContent: 'center', marginBottom: 10 }}>
+          <div className="fx-done" style={{ textAlign: 'center', padding: '6px 0 4px' }}>
+            <div className="fx-confetti" aria-hidden="true">
+              {CONFETTI.map((c, i) => (
+                <i key={i} style={{ ['--l' as string]: c.l, ['--delay' as string]: `${c.delay}ms`, ['--dur' as string]: `${c.dur}ms`, ['--r' as string]: `${c.r}deg`, ['--c' as string]: c.c }} />
+              ))}
+            </div>
+            <div className="fx-cheer" style={{ display: 'flex', justifyContent: 'center', marginBottom: 10 }}>
               <AxolotlAvatar
                 species={species}
                 stage={stage}
