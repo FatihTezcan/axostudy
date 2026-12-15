@@ -7,6 +7,7 @@ import {
   Heart,
   Home,
   RotateCcw,
+  Shell,
   Sparkles,
   Volume2,
   VolumeX,
@@ -26,6 +27,7 @@ import type {
   FenTrait,
   GroupAssignment,
   GrowthStage,
+  HomeItem,
   PlayerState,
   SpeciesId,
   StudentGroup,
@@ -36,6 +38,7 @@ import { EggHatchScreen } from './components/EggHatchScreen';
 import { EggHome } from './components/EggHome';
 import { BrandMark } from './components/BrandMark';
 import { WaterHost, runWaterTransition } from './components/WaterTransition';
+import { YuvaView } from './components/YuvaView';
 import { LandingPage } from './components/LandingPage';
 import { WelcomeScreen } from './components/WelcomeScreen';
 import { HomeView } from './components/HomeView';
@@ -97,6 +100,8 @@ const DEFAULT_STATE: PlayerState = {
   equippedAccessory: null,
   equippedAccessories: {},
   equippedAquarium: 'aq-nilufer',
+  unlockedHomes: [],
+  equippedHome: '',
   studentId: createId(),
   answerLog: [],
   claimedAssignmentIds: [],
@@ -145,7 +150,7 @@ function loadState(): PlayerState {
 
 function AppContent() {
   const [state, setState] = useState<PlayerState>(loadState);
-  const [navTab, setNavTab] = useState<'anasayfa' | 'patika' | 'lab' | 'hazine' | 'karne'>('anasayfa');
+  const [navTab, setNavTab] = useState<'anasayfa' | 'patika' | 'lab' | 'hazine' | 'yuva' | 'karne'>('anasayfa');
   const [activeSubjectId, setActiveSubjectId] = useState<SubjectId>('matematik');
   // Test bitince aksolotl hemen değil, pencere kapanıp patika görününce yüzsün
   const pendingSwimRef = useRef<{ subject: SubjectId; index: number } | null>(null);
@@ -477,6 +482,16 @@ function AppContent() {
     }));
   };
 
+  const handleUnlockHome = (home: HomeItem) => {
+    if (state.tokens < home.tokenCost) return;
+    setState((prev) => ({
+      ...prev,
+      tokens: prev.tokens - home.tokenCost,
+      unlockedHomes: prev.unlockedHomes.includes(home.id) ? prev.unlockedHomes : [...prev.unlockedHomes, home.id],
+      equippedHome: home.id,
+    }));
+  };
+
   const handleNewEgg = () => {
     if (window.confirm(
         'Yeni yumurta çatlatırsan şunlar SİLİNİR: tokenların, bitirdiğin üniteler, ilerlemen, kazandığın malzemeler, kıyafetler ve özellikler. Sadece adın, sesin, karne kayıtların ve grup görevlerin kalır. Bu işlem geri alınamaz. Devam etmek istiyor musun?'
@@ -531,6 +546,7 @@ function AppContent() {
               { id: 'patika', label: 'Su Patikası', short: 'Patika', icon: Waves },
               { id: 'lab', label: 'Fen Laboratuvarı', short: 'Lab', icon: FlaskConical },
               { id: 'hazine', label: 'Hazine Köşesi', short: 'Hazine', icon: Heart },
+              { id: 'yuva', label: 'Yuvam', short: 'Yuva', icon: Shell },
               { id: 'karne', label: 'Karnem', short: 'Karne', icon: ClipboardCheck },
             ].map((item) => {
               const Icon = item.icon;
@@ -762,6 +778,14 @@ function AppContent() {
             onEquipAccessory={handleEquipAccessory}
             onClearAllAccessories={handleClearAllAccessories}
             onEquipAquarium={(id) => setState((p) => ({ ...p, equippedAquarium: id }))}
+          />
+        )}
+
+        {navTab === 'yuva' && (
+          <YuvaView
+            state={state}
+            onUnlockHome={handleUnlockHome}
+            onEquipHome={(id) => setState((p) => ({ ...p, equippedHome: id }))}
           />
         )}
 

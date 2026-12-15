@@ -108,6 +108,16 @@ export interface WardrobeItem {
   previewColor: string;
 }
 
+/** Aksolotlun taşınabileceği su altı yuvası. */
+export interface HomeItem {
+  id: string;
+  name: string;
+  description: string;
+  tokenCost: number;
+  image: string;
+  tint: string;
+}
+
 export interface PlayerState {
   hatched: boolean;
   studentName: string;
@@ -129,6 +139,8 @@ export interface PlayerState {
   equippedAccessory: string | null;
   equippedAccessories: EquippedAccessories;
   equippedAquarium: string;
+  unlockedHomes: string[];
+  equippedHome: string;
   studentId: string;
   answerLog: AnswerRecord[];
   claimedAssignmentIds: string[];

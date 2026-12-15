@@ -1,4 +1,4 @@
-import type { SpeciesInfo, SpeciesId, FenTrait, WardrobeItem, DailyWord, DailyIdiom } from '../types';
+import type { SpeciesInfo, SpeciesId, FenTrait, HomeItem, WardrobeItem, DailyWord, DailyIdiom } from '../types';
 
 export const SPECIES_LIST: SpeciesInfo[] = [
   {
@@ -407,3 +407,48 @@ export const DAILY_IDIOMS: DailyIdiom[] = [
     correctIndex: 1,
   },
 ];
+
+export const HOMES: HomeItem[] = [
+  {
+    id: 'yuva-kabuk',
+    name: 'Deniz Kabuğu Evi',
+    description: 'İnci pembe spiral kabuk, turkuaz kapı ve baloncuk çıkaran sünger baca.',
+    tokenCost: 25,
+    image: 'yuvalar/kabuk.jpg',
+    tint: '#F3E3DA',
+  },
+  {
+    id: 'yuva-nilufer',
+    name: 'Nilüfer Evi',
+    description: 'Tepesinde koca bir nilüfer çiçeği olan, iki ışıklı pencereli gölet evi.',
+    tokenCost: 35,
+    image: 'yuvalar/nilufer.jpg',
+    tint: '#DCEBDD',
+  },
+  {
+    id: 'yuva-mantar',
+    name: 'Mercan Mantarı Köşkü',
+    description: 'İnci benekli mercan şapka, minik posta kutusu ve çiçekli pencere.',
+    tokenCost: 50,
+    image: 'yuvalar/mantar.jpg',
+    tint: '#F6DEDA',
+  },
+  {
+    id: 'yuva-caydanlik',
+    name: 'Çaydanlık Yuvası',
+    description: 'Emziğinden baloncuk yükselen turkuaz çaydanlık, kapağında denizyıldızı var.',
+    tokenCost: 65,
+    image: 'yuvalar/caydanlik.jpg',
+    tint: '#D7EDEC',
+  },
+  {
+    id: 'yuva-fanus',
+    name: 'Cam Fanus Yuvası',
+    description: 'Şeffaf kubbenin içinde lambalı çalışma masası, kitaplık ve denizaltı kapısı.',
+    tokenCost: 90,
+    image: 'yuvalar/fanus.jpg',
+    tint: '#DCECEE',
+  },
+];
+
+export const HOME_MAP: Record<string, HomeItem> = Object.fromEntries(HOMES.map((h) => [h.id, h]));

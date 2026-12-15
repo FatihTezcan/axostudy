@@ -1250,8 +1250,8 @@ body::before {
     order: 0;
     width: auto;
     display: grid;
-    grid-template-columns: repeat(5, 1fr);
-    gap: 2px;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 1px;
     overflow: visible;
     padding: 6px 6px calc(6px + env(safe-area-inset-bottom, 0px));
     background: rgba(4, 28, 36, 0.97);
@@ -1261,8 +1261,8 @@ body::before {
     flex-direction: column;
     justify-content: center;
     gap: 3px !important;
-    padding: 7px 2px !important;
-    font-size: 11.5px !important;
+    padding: 7px 1px !important;
+    font-size: 11px !important;
     border-radius: 12px !important;
   }
   .top-nav-btn svg {
@@ -3193,5 +3193,232 @@ body::before {
   .burst-heart,
   .depth-row:hover .depth-dot {
     animation: none;
+  }
+}
+
+/* ===== Yuva sekmesi ===== */
+.yuva-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+
+.yuva-stage-card,
+.yuva-list-card {
+  padding: 18px;
+}
+
+.yuva-stage {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  max-height: 560px;
+  margin: 0 auto;
+  border-radius: 16px;
+  overflow: hidden;
+  transition: background-color 0.4s ease;
+}
+
+.yuva-house {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  animation: yuva-in 0.5s cubic-bezier(0.34, 1.3, 0.5, 1);
+}
+
+@keyframes yuva-in {
+  from {
+    opacity: 0;
+    transform: scale(0.94);
+  }
+}
+
+.yuva-guest {
+  position: absolute;
+  left: 4%;
+  bottom: 3%;
+  filter: drop-shadow(0 6px 8px rgba(7, 42, 53, 0.25));
+  animation: yuva-hello 0.7s cubic-bezier(0.34, 1.6, 0.5, 1);
+}
+
+@keyframes yuva-hello {
+  from {
+    opacity: 0;
+    transform: translateY(24px) scale(0.8);
+  }
+}
+
+.yuva-caption {
+  padding: 14px 4px 0;
+}
+
+.yuva-title {
+  margin: 0 0 4px;
+  font-size: 21px;
+}
+
+.yuva-desc {
+  margin: 0 0 6px;
+  font-size: 14px;
+  color: var(--ink-secondary);
+}
+
+.yuva-status {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--brand-teal);
+}
+
+.yuva-row {
+  display: grid;
+  grid-template-columns: 72px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+}
+
+.yuva-thumb {
+  width: 72px;
+  height: 72px;
+  padding: 0;
+  border: 2px solid transparent;
+  border-radius: 14px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.yuva-thumb[aria-pressed='true'] {
+  border-color: var(--brand-teal);
+}
+
+.yuva-thumb img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.yuva-thumb:focus-visible {
+  outline: 3px solid var(--glow);
+  outline-offset: 2px;
+}
+
+@media (max-width: 860px) {
+  .yuva-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .yuva-guest {
+    left: 2%;
+  }
+  .yuva-guest img,
+  .yuva-guest svg {
+    max-width: 88px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .yuva-house,
+  .yuva-guest {
+    animation: none;
+  }
+}
+
+/* Açık su: yuvasız başlangıç sahnesi */
+.yuva-stage.is-open-water {
+  background: linear-gradient(to bottom, #d9f3f3 0%, #a9e0e4 55%, #86cfd8 100%);
+}
+
+.yuva-water {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.yuva-water i {
+  position: absolute;
+  bottom: -40px;
+  left: calc(var(--n) * 8% + 2%);
+  width: calc(14px + var(--n) * 3px);
+  height: calc(14px + var(--n) * 3px);
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.85);
+  background: radial-gradient(circle at 30% 28%, rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.15) 60%);
+  animation: yuva-bubble calc(7s + var(--n) * 0.6s) ease-in infinite;
+  animation-delay: calc(var(--n) * -0.9s);
+}
+
+.yuva-water i:nth-child(1) { --n: 1; }
+.yuva-water i:nth-child(2) { --n: 8; }
+.yuva-water i:nth-child(3) { --n: 3; }
+.yuva-water i:nth-child(4) { --n: 10; }
+.yuva-water i:nth-child(5) { --n: 5; }
+.yuva-water i:nth-child(6) { --n: 0; }
+.yuva-water i:nth-child(7) { --n: 7; }
+.yuva-water i:nth-child(8) { --n: 2; }
+.yuva-water i:nth-child(9) { --n: 9; }
+.yuva-water i:nth-child(10) { --n: 4; }
+.yuva-water i:nth-child(11) { --n: 6; }
+.yuva-water i:nth-child(12) { --n: 11; }
+
+@keyframes yuva-bubble {
+  0% {
+    transform: translate(0, 0);
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  50% {
+    transform: translate(14px, -260px);
+  }
+  100% {
+    transform: translate(-10px, -620px);
+    opacity: 0.2;
+  }
+}
+
+.yuva-guest.is-swimming {
+  left: 50%;
+  bottom: 34%;
+  margin-left: -75px;
+  animation: yuva-hello 0.7s cubic-bezier(0.34, 1.6, 0.5, 1), yuva-float 3.2s ease-in-out 0.7s infinite;
+}
+
+@keyframes yuva-float {
+  0%,
+  100% {
+    transform: translateY(-10px) rotate(-2deg);
+  }
+  50% {
+    transform: translateY(12px) rotate(2deg);
+  }
+}
+
+.yuva-thumb-water {
+  background: linear-gradient(to bottom, #d9f3f3, #86cfd8);
+  position: relative;
+}
+
+.yuva-thumb-water::after {
+  content: '';
+  position: absolute;
+  left: 22px;
+  bottom: 14px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.9);
+  box-shadow: 22px -18px 0 -3px rgba(255, 255, 255, 0.6);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .yuva-water i,
+  .yuva-guest.is-swimming {
+    animation: none;
+  }
+  .yuva-water i {
+    bottom: calc(var(--n) * 7% + 6%);
+    opacity: 0.7;
   }
 }
