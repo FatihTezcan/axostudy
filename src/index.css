@@ -256,6 +256,71 @@ a:focus-visible {
   }
 }
 
+@keyframes habitat-heart-rise {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, 0) scale(0.5) rotate(-8deg);
+  }
+  20% {
+    opacity: 1;
+    transform: translate(-50%, -14px) scale(1.12) rotate(6deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -62px) scale(0.9) rotate(-6deg);
+  }
+}
+
+@keyframes habitat-crumb-pop {
+  0% {
+    opacity: 1;
+    transform: translate(0, 0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--cx, 16px), var(--cy, -18px)) scale(0.3);
+  }
+}
+
+@keyframes house-evo-wobble {
+  0%,
+  100% {
+    transform: translateX(-50%) scale(1, 1) rotate(0deg);
+  }
+  18% {
+    transform: translateX(-50%) scale(1.07, 0.93) rotate(-2.5deg);
+  }
+  42% {
+    transform: translateX(-50%) scale(0.95, 1.07) rotate(2.5deg);
+  }
+  66% {
+    transform: translateX(-50%) scale(1.05, 0.96) rotate(-1.5deg);
+  }
+  84% {
+    transform: translateX(-50%) scale(0.98, 1.03) rotate(1deg);
+  }
+}
+
+@keyframes evo-star-burst {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, 0) scale(0.4) rotate(0deg);
+  }
+  25% {
+    opacity: 1;
+    transform: translate(-50%, -22px) scale(1.2) rotate(35deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -78px) scale(0.6) rotate(95deg);
+  }
+}
+
+.house-evo-active {
+  transform-origin: center bottom;
+  animation: house-evo-wobble 0.62s ease-in-out infinite;
+}
+
 @keyframes star-twinkle {
   0%,
   100% {
@@ -1210,10 +1275,39 @@ body::before {
   white-space: nowrap;
 }
 
-@media (max-width: 1100px) {
-  .brand-sub {
-    display: none;
+/* Menü, marka ve rozetler 1192px'lik üst çubuğa tam sığmaz: marka altyazısı gizlenir (ad zaten
+   ana sayfada yazıyor), düğmeler biraz daralır; böylece yumurta rozetiyle bile son sekme
+   (Karnem) alt satıra kaymaz. */
+.brand-sub {
+  display: none;
+}
+
+.top-nav-btn {
+  padding: 7px 12px !important;
+}
+
+/* Tablet (761–940px): marka, menü ve rozetler tek satıra sığmaz; menü alt satıra geçer ve kayar */
+@media (min-width: 761px) and (max-width: 940px) {
+  .top-bar-inner {
+    flex-wrap: wrap;
+    height: auto;
+    padding-top: 8px;
+    padding-bottom: 8px;
   }
+  .top-nav {
+    order: 3;
+    width: 100%;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 2px;
+  }
+  .top-nav-btn {
+    flex: 0 0 auto;
+  }
+}
+
+/* 1240px altında uzun etiketler (Su Patikası, Fen Laboratuvarı...) kısa olur */
+@media (max-width: 1240px) {
   .top-nav {
     gap: 2px;
   }
@@ -2839,7 +2933,7 @@ body::before {
 
 .water-fx-tint {
   position: absolute;
-  inset: 0;
+  inset: -45% 0;
   background: linear-gradient(
     to top,
     rgba(6, 70, 84, 0.95),
@@ -3559,4 +3653,45 @@ body::before {
   flex-shrink: 0;
   padding: 5px 12px !important;
   font-size: 13px !important;
+}
+
+/* Ana sayfa: yuva sahnesi artık hero'nun içinde */
+.tank-scene {
+  min-width: 0;
+}
+
+.tank-scene-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.tank-scene-head h2 {
+  margin: 0;
+  font-size: 19px;
+  color: var(--ink-primary);
+}
+
+/* Sahne açık renkli bir yüzey: koyu hero'nun açık yazı renklerini geri al */
+.tank-scene-body {
+  --ink-primary: #0a2a33;
+  --ink-secondary: #2e5560;
+  --ink-muted: #416571;
+  --bg-ground: #e4f3f3;
+  --bg-subtle: #cbe4e5;
+  --border-hairline: #c2dfe2;
+  padding: 12px;
+  border-radius: 20px;
+  background: #f3fbfb;
+  border: 1px solid rgba(61, 230, 196, 0.35);
+  box-shadow: 0 0 50px rgba(61, 230, 196, 0.22);
+}
+
+@media (min-width: 901px) {
+  .tank-hero {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  }
 }
