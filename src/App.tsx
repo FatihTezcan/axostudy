@@ -30,6 +30,7 @@ import type {
   HomeCatalogItem,
   HomeId,
   PlayerState,
+  QuizQuestion,
   SpeciesId,
   StudentGroup,
   SubjectId,
@@ -193,6 +194,8 @@ function AppContent() {
   const [hubUnit, setHubUnit] = useState<CurriculumUnit | null>(null);
   /** Konu sayfasından seçilen test; null ise özetle başlayan eski akış */
   const [lessonTestNo, setLessonTestNo] = useState<number | undefined | null>(null);
+  /** Yanlışlarım'dan açılan tekrar: bu sorular çözülür, ünite bitmiş sayılmaz */
+  const [reviewQuestions, setReviewQuestions] = useState<QuizQuestion[] | null>(null);
   const [growthCelebration, setGrowthCelebration] = useState<GrowthStage | null>(null);
   /** Bu oturumda yeni düşen yumurta sayısı; ders penceresi kapanınca kutlanır */
   const [eggNotice, setEggNotice] = useState(0);
@@ -364,6 +367,13 @@ function AppContent() {
   /** Konu sayfasından bir test başlat (testNo yoksa ünitenin mini testi). */
   const startHubTest = (unit: CurriculumUnit, testNo?: number) => {
     setLessonTestNo(testNo);
+    setReviewQuestions(null);
+    setActiveUnitModal(unit);
+  };
+
+  const startHubReview = (unit: CurriculumUnit, questions: QuizQuestion[]) => {
+    setLessonTestNo(undefined);
+    setReviewQuestions(questions);
     setActiveUnitModal(unit);
   };
 
@@ -456,6 +466,7 @@ function AppContent() {
   const handleCloseLesson = () => {
     setActiveUnitModal(null);
     setLessonTestNo(null);
+    setReviewQuestions(null);
     const pending = pendingSwimRef.current;
     if (!pending) return;
     pendingSwimRef.current = null;
@@ -966,6 +977,7 @@ function AppContent() {
                   answerLog={state.answerLog}
                   onBack={() => setHubUnit(null)}
                   onStartTest={(no) => startHubTest(hubUnit, no)}
+                  onStartReview={(qs) => startHubReview(hubUnit, qs)}
                 />
               ) : (
               /* Animated Waterway River Path */
@@ -1050,6 +1062,7 @@ function AppContent() {
           onCompleteUnit={handleCompleteUnit}
           testNo={lessonTestNo ?? undefined}
           skipSummary={lessonTestNo !== null}
+          reviewQuestions={reviewQuestions ?? undefined}
         />
       )}
 

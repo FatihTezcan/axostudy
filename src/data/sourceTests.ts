@@ -310,19 +310,29 @@ export interface TestScore {
   total: number;
 }
 
+/** Aynı soruya bundan uzun aradan sonra gelen cevap yeni denemedir (yanlışta bırakılıp çıkılan test). */
+const NEW_ATTEMPT_GAP_MS = 10 * 60 * 1000;
+
 /**
- * Her testin son deneme puanı. Yanlıştan sonra doğru şık seçilince iki kayıt düşer;
- * bir sorunun doğru kaydından sonraki ilk kaydı yeni bir denemedir. Puan, her sorunun
- * son denemesindeki ilk cevabıdır (ilk seferde doğru mu).
+ * Her kaynak sorusunun son denemesindeki ilk cevabı (ilk seferde doğru mu). Yanlıştan sonra
+ * doğru şık seçilince iki kayıt düşer; doğru kayıttan ya da uzun aradan sonraki ilk kayıt yeni denemedir.
  */
-export function testScores(unit: CurriculumUnit, answerLog: AnswerRecord[]): Map<number, TestScore> {
+function firstTryOfLatest(unit: CurriculumUnit, answerLog: AnswerRecord[]): Map<string, boolean> {
   const firstOfLast = new Map<string, boolean>();
-  const lastWasCorrect = new Map<string, boolean>();
+  const last = new Map<string, { correct: boolean; at: number }>();
   for (const a of answerLog) {
     if (a.unitId !== unit.id || !/-t\d+-\d+$/.test(a.questionId)) continue;
-    if (!firstOfLast.has(a.questionId) || lastWasCorrect.get(a.questionId)) firstOfLast.set(a.questionId, a.correct);
-    lastWasCorrect.set(a.questionId, a.correct);
+    const at = Date.parse(a.at);
+    const prev = last.get(a.questionId);
+    if (!prev || prev.correct || at - prev.at > NEW_ATTEMPT_GAP_MS) firstOfLast.set(a.questionId, a.correct);
+    last.set(a.questionId, { correct: a.correct, at });
   }
+  return firstOfLast;
+}
+
+/** Her testin son deneme puanı: her sorunun son denemesindeki ilk cevabı sayılır. */
+export function testScores(unit: CurriculumUnit, answerLog: AnswerRecord[]): Map<number, TestScore> {
+  const firstOfLast = firstTryOfLatest(unit, answerLog);
   const topics = topicsOfUnit(unit);
   const out = new Map<number, TestScore>();
   for (const no of testNumbers(topics)) {
@@ -336,6 +346,32 @@ export function testScores(unit: CurriculumUnit, answerLog: AnswerRecord[]): Map
     });
   }
   return out;
+}
+
+export interface WrongQuestion {
+  question: QuizQuestion;
+  testNo: number;
+  /** Listede gösterilecek tek satır */
+  preview: string;
+}
+
+/**
+ * "Yanlışlarım": son denemesinde ilk seferde bilinemeyen sorular, test sırasıyla.
+ * Tekrar çözülüp ilk seferde bilinince listeden çıkar.
+ */
+export function wrongQuestions(unit: CurriculumUnit, answerLog: AnswerRecord[]): WrongQuestion[] {
+  const firstOfLast = firstTryOfLatest(unit, answerLog);
+  const out: WrongQuestion[] = [];
+  for (const topic of topicsOfUnit(unit)) {
+    for (const test of topic.testler) {
+      for (const q of test.sorular) {
+        if (firstOfLast.get(q.id) !== false) continue;
+        const quiz = toQuizQuestion(q, topic);
+        if (quiz) out.push({ question: quiz, testNo: test.no, preview: plainPrompt(q.s) });
+      }
+    }
+  }
+  return out.sort((x, y) => x.testNo - y.testNo);
 }
 
 /** Ünitenin çalışma notları: her kaynak konusu için başlık ve markdown metni. */

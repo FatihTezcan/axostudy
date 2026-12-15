@@ -10,21 +10,26 @@ import {
   FileText,
   Gauge,
   RotateCcw,
+  XCircle,
 } from 'lucide-react';
-import type { AnswerRecord, CurriculumUnit, SubjectMeta } from '../types';
+import type { AnswerRecord, CurriculumUnit, QuizQuestion, SubjectMeta } from '../types';
 import {
   subjectPdfUrl,
   testScores,
   unitLevelCheck,
   unitNotes,
   unitTestNumbers,
+  wrongQuestions,
   type LevelStatus,
   type TestScore,
 } from '../data/sourceTests';
 import { Inline, RichText } from './RichText';
 import { soundEngine } from '../utils/sound';
 
-type HubTab = 'notlar' | 'testler' | 'seviye';
+type HubTab = 'notlar' | 'testler' | 'seviye' | 'yanlislar';
+
+/** Yanlışlarım'da bir seferde tekrar çözülen en çok soru */
+const REVIEW_SIZE = 12;
 
 // pdf.js ağır: yalnız PDF açılınca yüklensin
 const PdfViewer = lazy(() => import('./PdfViewer'));
@@ -56,6 +61,8 @@ interface UnitHubProps {
   onBack: () => void;
   /** testNo yoksa ünitenin kendi mini testi açılır */
   onStartTest: (testNo?: number) => void;
+  /** Yanlışlarım: verilen soruları tekrar çöz */
+  onStartReview: (questions: QuizQuestion[]) => void;
 }
 
 /* ---------- Çalışma notu: kaynaktaki kısa markdown ---------- */
@@ -238,6 +245,52 @@ const StatusChip: React.FC<{ status: LevelStatus }> = ({ status }) => (
     {STATUS_LABEL[status].text}
   </span>
 );
+
+/* ---------- Yanlışlarım ---------- */
+
+const WrongPanel: React.FC<{
+  wrong: ReturnType<typeof wrongQuestions>;
+  accent: string;
+  onStart: () => void;
+  onOpenTests: () => void;
+}> = ({ wrong, accent, onStart, onOpenTests }) => {
+  if (wrong.length === 0) {
+    return (
+      <div style={{ textAlign: 'center', padding: '18px 8px' }}>
+        <h3 style={{ margin: '0 0 6px', fontSize: 18 }}>Henüz yanlışın yok</h3>
+        <p style={{ margin: '0 auto 14px', maxWidth: 380, fontSize: 14, color: 'var(--ink-secondary)' }}>
+          Testlerde ilk seferde bilemediğin sorular burada toplanır. Tekrar çözüp ilk seferde bilince listeden çıkar.
+        </p>
+        <button type="button" className="btn-soft" onClick={onOpenTests}>
+          <ClipboardList size={15} /> Testlere git
+        </button>
+      </div>
+    );
+  }
+  const batch = Math.min(wrong.length, REVIEW_SIZE);
+  return (
+    <div>
+      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 12, flexWrap: 'wrap', marginBottom: 12 }}>
+        <p style={{ margin: 0, fontSize: 14, color: 'var(--ink-secondary)', maxWidth: 420 }}>
+          İlk seferde bilemediğin <strong>{wrong.length}</strong> soru. Tekrar çözüp ilk seferde bildiklerin listeden çıkar.
+        </p>
+        <button type="button" className="btn-primary" onClick={onStart}>
+          <RotateCcw size={15} /> {wrong.length > batch ? `İlk ${batch} soruyu çöz` : 'Hepsini tekrar çöz'}
+        </button>
+      </div>
+      <ol className="wrong-list">
+        {wrong.map((w) => (
+          <li key={w.question.id}>
+            <span className="wrong-test" style={{ color: accent }}>
+              Test {w.testNo}
+            </span>
+            <span className="wrong-text">{w.preview}</span>
+          </li>
+        ))}
+      </ol>
+    </div>
+  );
+};
 
 const LevelCheckPanel: React.FC<{
   unit: CurriculumUnit;
@@ -490,10 +543,11 @@ const CoverStack: React.FC<{
   </div>
   );
 
-export const UnitHub: React.FC<UnitHubProps> = ({ subject, unit, completed, answerLog, onBack, onStartTest }) => {
+export const UnitHub: React.FC<UnitHubProps> = ({ subject, unit, completed, answerLog, onBack, onStartTest, onStartReview }) => {
   const notes = useMemo(() => unitNotes(unit), [unit]);
   const tests = useMemo(() => unitTestNumbers(unit), [unit]);
   const scores = useMemo(() => testScores(unit, answerLog), [unit, answerLog]);
+  const wrong = useMemo(() => wrongQuestions(unit, answerLog), [unit, answerLog]);
   const levelCount = useMemo(() => unitLevelCheck(unit)?.questions.length ?? 0, [unit]);
   const pdfUrl = subjectPdfUrl(unit.subject);
   // null: içerik kartları; biri seçilince yalnız o açılır
@@ -539,6 +593,16 @@ export const UnitHub: React.FC<UnitHubProps> = ({ subject, unit, completed, answ
       bg: '#3A2552',
       color: '#B47AE8',
       show: levelCount > 0,
+    },
+    {
+      id: 'yanlislar',
+      title: 'Yanlışlarım',
+      meta: wrong.length > 0 ? `${wrong.length} soru tekrar bekliyor` : 'Henüz yanlış yok',
+      cover: 'YANLIŞLARIM',
+      icon: <XCircle size={20} />,
+      bg: '#4A2A26',
+      color: '#E8896F',
+      show: tests.length > 0,
     },
   ];
   const openCard = cards.find((c) => c.id === tab);
@@ -714,6 +778,15 @@ export const UnitHub: React.FC<UnitHubProps> = ({ subject, unit, completed, answ
                 </div>
               )}
             </div>
+          )}
+
+          {tab === 'yanlislar' && (
+            <WrongPanel
+              wrong={wrong}
+              accent={subject.accent}
+              onStart={() => onStartReview(wrong.slice(0, REVIEW_SIZE).map((w) => w.question))}
+              onOpenTests={() => setTab('testler')}
+            />
           )}
 
           {tab === 'seviye' && (
