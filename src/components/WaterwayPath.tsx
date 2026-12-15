@@ -426,6 +426,7 @@ export const WaterwayPath: React.FC<WaterwayPathProps> = ({
 
   return (
     <div
+      className="waterway-root"
       style={{
         position: 'relative',
         borderRadius: 18,

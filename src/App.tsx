@@ -555,7 +555,7 @@ export function App() {
 
         {navTab === 'patika' && (
           <div className="workspace-grid">
-            <section className="surface-card" style={{ padding: 18 }}>
+            <section className="surface-card path-panel">
               <div
                 style={{
                   display: 'flex',
@@ -580,6 +580,8 @@ export function App() {
                       <button
                         key={sub.id}
                         type="button"
+                        className="subject-tab"
+                        aria-pressed={isActive}
                         onClick={() => {
                           soundEngine.playSwimRipple();
                           setActiveSubjectId(sub.id);
