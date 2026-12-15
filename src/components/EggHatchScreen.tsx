@@ -64,7 +64,7 @@ export const EggHatchScreen: React.FC<EggHatchScreenProps> = ({
               Yol Arkadaşın Yumurtada!
             </h1>
             <p style={{ margin: '0 auto 20px', maxWidth: 400, color: 'var(--ink-secondary)', fontSize: 14.5 }}>
-              10 farklı aksolotl türünden hangisi çıkacak? Yumurtaya{' '}
+              Hangi aksolotl çıkacak? Yumurtaya{' '}
               <strong>{Math.max(0, 3 - taps)} kez</strong> dokunup çatlat!
             </p>
 
@@ -128,8 +128,8 @@ export const EggHatchScreen: React.FC<EggHatchScreenProps> = ({
               ))}
             </div>
 
-            <div style={{ fontSize: 12.5, color: 'var(--ink-muted)' }}>
-              Pembe, Vahşi, Altın, Albino, Siyah, Bakır, Mozaik, Benekli, Lavanta veya Parlayan…
+            <div className="font-display" style={{ fontSize: 22, fontWeight: 800, color: 'var(--brand-teal-dark)' }}>
+              Şansını dene!
             </div>
           </>
         ) : (

@@ -1,9 +1,10 @@
 import React from 'react';
 import { ArrowRight } from 'lucide-react';
 import { CURRICULUM_UNITS, SUBJECTS } from '../data/curriculum';
-import { SPECIES_LIST, SPECIES_MAP } from '../data/gameData';
+import { SPECIES_MAP } from '../data/gameData';
 import type { SpeciesId } from '../types';
 import { AxolotlAvatar } from './AxolotlAvatar';
+import { BrandMark } from './BrandMark';
 import { EggVisual } from './EggVisual';
 import { useEggHatch } from './useEggHatch';
 
@@ -21,13 +22,8 @@ export const EggHome: React.FC<EggHomeProps> = ({ initialName = '', onComplete }
     <div className="app-shell">
       <header className="top-bar">
         <div className="top-bar-inner">
-          <div>
-            <div className="font-display" style={{ fontSize: 19, fontWeight: 700, lineHeight: 1.05 }}>
-              axostudy
-            </div>
-            <div style={{ fontSize: 11.5, color: 'var(--ink-muted)', fontWeight: 700 }}>
-              5. Sınıf Eğitim Platformu
-            </div>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
+            <BrandMark species={hatchedSpecies} stage={1} />
           </div>
           <a href="#ogretmen" className="btn-soft" style={{ textDecoration: 'none' }}>
             Öğretmen paneli
@@ -58,7 +54,7 @@ export const EggHome: React.FC<EggHomeProps> = ({ initialName = '', onComplete }
             ) : (
               <>
                 <h1>Yol arkadaşın yumurtada!</h1>
-                <p className="tank-hero-meta">{SPECIES_LIST.length} farklı aksolotl türünden biri çıkacak</p>
+                <p className="egg-luck font-display">Şansını dene!</p>
                 <p className="tank-hero-lead">
                   Yumurtaya <strong>{Math.max(0, 3 - taps)} kez</strong> dokunup çatlat, kimin çıktığını
                   gör. İstersen önce adını yaz.

@@ -31,6 +31,7 @@ import type {
 } from './types';
 import { EggHatchScreen } from './components/EggHatchScreen';
 import { EggHome } from './components/EggHome';
+import { BrandMark } from './components/BrandMark';
 import { LandingPage } from './components/LandingPage';
 import { WelcomeScreen } from './components/WelcomeScreen';
 import { HomeView } from './components/HomeView';
@@ -438,20 +439,8 @@ export function App() {
               textAlign: 'left',
             }}
           >
-            <svg width="32" height="32" viewBox="0 0 36 36" aria-hidden="true">
-              <circle cx="18" cy="18" r="17" fill="#E3F2F3" stroke="#2A838E" strokeWidth="1.6" />
-              <path
-                d="M11 20 C11 14, 15 10, 18 8 C21 10, 25 14, 25 20 A7 7 0 0 1 11 20 Z"
-                fill="#2A838E"
-              />
-              <circle cx="15.5" cy="19.5" r="1.4" fill="#FFFFFF" />
-              <circle cx="20.5" cy="19.5" r="1.4" fill="#FFFFFF" />
-              <path d="M16 22.5 Q18 24 20 22.5" stroke="#FFFFFF" strokeWidth="1.3" fill="none" strokeLinecap="round" />
-            </svg>
+            <BrandMark species={state.species} stage={stage} />
             <div>
-              <div className="font-display" style={{ fontSize: 19, fontWeight: 700, lineHeight: 1.05, color: 'var(--ink-primary)' }}>
-                axostudy
-              </div>
               <div className="brand-sub" style={{ fontSize: 11.5, color: 'var(--ink-muted)', fontWeight: 700 }}>
                 {state.studentName ? `${state.studentName} · 5. Sınıf` : '5. Sınıf Eğitim Platformu'}
               </div>

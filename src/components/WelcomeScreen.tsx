@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { ChevronRight } from 'lucide-react';
 import { AxolotlAvatar } from './AxolotlAvatar';
+import { BrandMark } from './BrandMark';
 
 interface WelcomeScreenProps {
   onStudent: () => void;
@@ -24,7 +25,9 @@ export const WelcomeScreen: React.FC<WelcomeScreenProps> = ({ onStudent, onTeach
 
   return (
     <div className="welcome">
-      <div className="font-display welcome-logo">axostudy</div>
+      <div className="welcome-logo">
+        <BrandMark species={null} />
+      </div>
 
       <div className="welcome-grid">
         <section className="welcome-art" aria-label="Biliyor muydun?">

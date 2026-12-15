@@ -2256,3 +2256,71 @@ body::before {
 .egg-preview {
   opacity: 0.78;
 }
+
+/* Logo: aksolotl "axostudy" diye konuşuyor */
+.brand-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand-mark-axo {
+  position: relative;
+  flex: none;
+  width: var(--mark, 44px);
+  height: var(--mark, 44px);
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  border-radius: 50%;
+  background: #e3f3f0;
+  border: 2px solid #3de6c4;
+}
+
+.brand-mark-axo > * {
+  margin-top: 4%;
+  transform: translateX(-14%);
+}
+
+.brand-mark-bubble {
+  position: relative;
+  padding: 5px 14px 6px;
+  border-radius: 14px;
+  background: #f2fbf9;
+  color: #0a2a33;
+  font-size: 19px;
+  font-weight: 800;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+
+.brand-mark-bubble::before {
+  content: '';
+  position: absolute;
+  left: -5px;
+  top: 50%;
+  width: 11px;
+  height: 11px;
+  background: #f2fbf9;
+  transform: translateY(-50%) rotate(45deg);
+  border-radius: 2px;
+}
+
+.welcome-logo {
+  display: flex;
+  justify-content: center;
+}
+
+.egg-luck {
+  margin: 0 0 10px;
+  font-size: 26px;
+  font-weight: 800;
+  line-height: 1.1;
+  color: var(--glow);
+}
+
+@media (max-width: 760px) {
+  .top-bar .brand-mark {
+    zoom: 0.72;
+  }
+}

@@ -3,6 +3,7 @@ import { ArrowRight, Check } from 'lucide-react';
 import { CURRICULUM_UNITS, SUBJECTS } from '../data/curriculum';
 import { FEN_TRAITS, SPECIES_LIST, WARDROBE_ITEMS } from '../data/gameData';
 import { AxolotlAvatar } from './AxolotlAvatar';
+import { BrandMark } from './BrandMark';
 
 interface LandingPageProps {
   /** Daha önce yumurtasını çıkarmış biri tanıtımı yeniden açtıysa true. */
@@ -46,7 +47,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ returning, onStart }) 
     <div className="landing">
       <header className="landing-nav">
         <div className="landing-wrap landing-nav-inner">
-          <div className="font-display landing-logo">axostudy</div>
+          <BrandMark species={null} />
           <nav className="landing-links" aria-label="Sayfa bölümleri">
             <button type="button" onClick={() => scrollToId('nasil')}>
               Nasıl çalışır
