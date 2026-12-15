@@ -57,7 +57,9 @@ export const TeacherPanel: React.FC<TeacherPanelProps> = ({ groups, student, onC
       <header className="top-bar">
         <div className="top-bar-inner">
           <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
-            <BrandMark species={null} teacher />
+            <a href="#tanitim" className="brand-link" aria-label="axostudy tanıtım sayfasına dön" title="Tanıtım sayfası">
+              <BrandMark species={null} teacher />
+            </a>
             <div className="brand-sub" style={{ fontSize: 11.5, color: 'var(--ink-muted)', fontWeight: 700 }}>
               Öğretmen Paneli
             </div>

@@ -23,7 +23,9 @@ export const EggHome: React.FC<EggHomeProps> = ({ initialName = '', onComplete }
       <header className="top-bar">
         <div className="top-bar-inner">
           <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
-            <BrandMark species={hatchedSpecies} stage={1} />
+            <a href="#tanitim" className="brand-link" aria-label="axostudy tanıtım sayfasına dön" title="Tanıtım sayfası">
+              <BrandMark species={hatchedSpecies} stage={1} />
+            </a>
           </div>
           <a href="#ogretmen" className="btn-soft" style={{ textDecoration: 'none' }}>
             Öğretmen paneli

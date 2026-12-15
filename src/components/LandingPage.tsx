@@ -88,7 +88,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ returning, onStart }) 
 
           <div className="landing-hero-art" aria-hidden="true">
             <div className="landing-porthole">
-              <AxolotlAvatar species="pembe" stage={3} size={270} idleAnimate />
+              <AxolotlAvatar species="pembe" stage={2} size={270} idleAnimate />
             </div>
             <span className="landing-chip chip-a">
               <Check size={14} /> Geometrik Şekiller tamam
@@ -167,7 +167,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ returning, onStart }) 
             <ul className="landing-species" aria-label="Aksolotl türleri">
               {SPECIES_LIST.map((sp) => (
                 <li key={sp.id}>
-                  <AxolotlAvatar species={sp.id} stage={3} size={84} />
+                  <AxolotlAvatar species={sp.id} stage={2} size={84} />
                   <span>{sp.name.replace(' Aksolotl', '')}</span>
                 </li>
               ))}

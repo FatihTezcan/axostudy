@@ -26,7 +26,9 @@ export const WelcomeScreen: React.FC<WelcomeScreenProps> = ({ onStudent, onTeach
   return (
     <div className="welcome">
       <div className="welcome-logo">
-        <BrandMark species={null} />
+        <a href="#tanitim" className="brand-link" aria-label="axostudy tanıtım sayfasına dön" title="Tanıtım sayfası">
+          <BrandMark species={null} />
+        </a>
       </div>
 
       <div className="welcome-grid">

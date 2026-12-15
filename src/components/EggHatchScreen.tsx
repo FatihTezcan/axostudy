@@ -40,7 +40,10 @@ export const EggHatchScreen: React.FC<EggHatchScreenProps> = ({
         }}
       >
         {/* Product Mark */}
-        <div
+        <a
+          href="#tanitim"
+          title="Tanıtım sayfası"
+          aria-label="axostudy tanıtım sayfasına dön"
           style={{
             display: 'inline-flex',
             alignItems: 'center',
@@ -52,11 +55,12 @@ export const EggHatchScreen: React.FC<EggHatchScreenProps> = ({
             fontWeight: 700,
             fontSize: 13,
             marginBottom: 14,
+            textDecoration: 'none',
           }}
         >
           <Sparkles size={14} />
           axostudy · 5. Sınıf Su Patikası
-        </div>
+        </a>
 
         {!hatchedSpecies ? (
           <>

@@ -445,7 +445,11 @@ export function App() {
           {/* Brand Mark */}
           <button
             type="button"
-            onClick={() => setNavTab('anasayfa')}
+            onClick={() => {
+              window.location.hash = INTRO_HASH;
+            }}
+            aria-label="axostudy tanıtım sayfasına dön"
+            title="Tanıtım sayfası"
             style={{
               display: 'flex',
               alignItems: 'center',

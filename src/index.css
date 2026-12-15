@@ -2341,3 +2341,15 @@ body::before {
     zoom: 0.72;
   }
 }
+
+.brand-link {
+  display: inline-flex;
+  border-radius: 16px;
+  text-decoration: none;
+  color: inherit;
+}
+
+.brand-link:focus-visible {
+  outline: 3px solid var(--glow);
+  outline-offset: 3px;
+}
