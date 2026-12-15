@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useCallback, useEffect, useState } from 'react';
 import { Award, CheckCircle2, FlaskConical, Lightbulb, X, ArrowRight } from 'lucide-react';
 import type { AnswerRecord, CurriculumUnit, EquippedAccessories, GrowthStage, SpeciesId } from '../types';
 import { pickSourceTest } from '../data/sourceTests';
@@ -78,14 +78,25 @@ export const LessonModal: React.FC<LessonModalProps> = ({
     (pickSourceTest(unit, answerLog) ?? unit.questions).map(shuffleQuestion)
   );
 
+  // Test sürerken yanlışlıkla kapanıp ilerleme kaybolmasın: önce sor
+  const requestClose = useCallback(() => {
+    if (
+      step === 'quiz' &&
+      !window.confirm('Testten çıkarsan bu testteki cevapların kaybolur. Çıkmak istiyor musun?')
+    ) {
+      return;
+    }
+    onClose();
+  }, [onClose, step]);
+
   // Esc ile kapat
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') onClose();
+      if (e.key === 'Escape') requestClose();
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [onClose]);
+  }, [requestClose]);
 
   const currentQ = questions[qIndex];
 
@@ -112,9 +123,10 @@ export const LessonModal: React.FC<LessonModalProps> = ({
       setShowHint(false);
       setMissedCurrent(false);
     } else {
-      // Ödül ilk denemede doğru bilinen sorulara göre: 3 soruluk testte en çok 45, 12 soruluk testte 51
+      // Ödül ilk denemede doğru bilinen sorulara göre: 3 soruluk testte en çok 45, 12 soruluk testte 51.
+      // Biten ünitenin tekrarı token vermez; yoksa şıklara sırayla basarak sınırsız token toplanır.
       const perQuestion = Math.round(30 / questions.length);
-      const reward = alreadyCompleted ? 10 : firstTryCount * perQuestion + 15;
+      const reward = alreadyCompleted ? 0 : firstTryCount * perQuestion + 15;
       soundEngine.playHatchCelebration();
       setEarnedReward(reward);
       setStep('done');
@@ -135,7 +147,10 @@ export const LessonModal: React.FC<LessonModalProps> = ({
         justifyContent: 'center',
         padding: 16,
       }}
-      onClick={onClose}
+      // Test sürerken dışarı dokunmak pencereyi kapatmaz
+      onClick={() => {
+        if (step !== 'quiz') onClose();
+      }}
     >
       <div
         className="surface-card animate-pop-in"
@@ -154,7 +169,7 @@ export const LessonModal: React.FC<LessonModalProps> = ({
       >
         <button
           type="button"
-          onClick={onClose}
+          onClick={requestClose}
           aria-label="Kapat"
           style={{
             position: 'absolute',
@@ -179,7 +194,11 @@ export const LessonModal: React.FC<LessonModalProps> = ({
           <div style={{ fontSize: 12, fontWeight: 800, color: 'var(--brand-teal)', marginBottom: 4 }}>
             Ünite {unit.order} · {step === 'summary' ? 'Kısa Konu Özeti' : step === 'ready' ? 'Teste Hazırlık' : step === 'quiz' ? `Test (${qIndex + 1}/${questions.length})` : 'Ünite Tamamlandı!'}
           </div>
-          <h2 id="lesson-modal-title" style={{ margin: 0, fontSize: 22, color: 'var(--ink-primary)' }}>{unit.title}</h2>
+          <h2 id="lesson-modal-title" style={{ margin: 0, fontSize: 22, color: 'var(--ink-primary)' }}>{unit.shortTitle}</h2>
+          {/* Patika ve karne kısa adı kullanır; MEB tema adı altta */}
+          {unit.title !== unit.shortTitle && (
+            <div style={{ fontSize: 12.5, color: 'var(--ink-secondary)', marginTop: 2 }}>{unit.title}</div>
+          )}
         </div>
 
         {/* STEP 1: Summary */}
@@ -447,14 +466,22 @@ export const LessonModal: React.FC<LessonModalProps> = ({
               }}
             >
               <Award size={15} />
-              Ünite Rozeti Kazanıldı!
+              {alreadyCompleted ? 'Tekrar Tamamlandı!' : 'Ünite Rozeti Kazanıldı!'}
             </div>
 
-            <h3 style={{ margin: '0 0 6px', fontSize: 21 }}>Tebrikler, çok iyi iş çıkardın!</h3>
+            <h3 style={{ margin: '0 0 6px', fontSize: 21 }}>
+              {alreadyCompleted ? 'Aferin, konuyu pekiştirdin!' : 'Tebrikler, çok iyi iş çıkardın!'}
+            </h3>
             <p style={{ margin: '0 auto 16px', maxWidth: 400, fontSize: 14, color: 'var(--ink-secondary)' }}>
-              <strong>+{earnedReward} Token</strong> hesabına eklendi.{' '}
+              {alreadyCompleted ? (
+                <>Bu üniteyi daha önce bitirmiştin; token yalnızca ilk bitirişte verilir. </>
+              ) : (
+                <>
+                  <strong>+{earnedReward} Token</strong> hesabına eklendi.{' '}
+                </>
+              )}
               {questions.length} sorunun {firstTryCount} tanesini ilk denemede bildin.
-              {unit.fenIngredient && (
+              {!alreadyCompleted && unit.fenIngredient && (
                 <>
                   {' '}
                   Ayrıca Fen Laboratuvarı için <strong>{unit.fenIngredient.name}</strong> topladın!

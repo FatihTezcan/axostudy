@@ -3532,6 +3532,12 @@ body::before {
 .report-subject-head:active {
   transform: scale(0.99);
 }
+.report-subject-head.is-static {
+  cursor: default;
+}
+.report-subject-head.is-static:active {
+  transform: none;
+}
 .report-subject-name {
   grid-area: name;
   font-size: 17px;

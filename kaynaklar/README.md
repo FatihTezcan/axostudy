@@ -144,3 +144,30 @@ python3 kaynaklar/fen/pdf/kitap.py    # fen.json → soru bankası PDF'i (Chrome
 ### Öğretmen kontrolü bekleyenler
 
 - Soruların, çalışma notlarının ve Türkçe açıklamaların tamamı. Henüz bir İngilizce öğretmeni incelemedi.
+
+## Bilişim Teknolojileri ve Yazılım (5. sınıf)
+
+### Resmî kaynaklar (MEB)
+
+- [TYMM Bilişim Teknolojileri ve Yazılım dersi, 5. sınıf](https://tymm.meb.gov.tr/ogretim-programlari/bilisim-teknolojileri-ve-yazilim-dersi/6). Temalar:
+  - [1. Bilişim Teknolojilerinin Hayatımızdaki Yeri](https://tymm.meb.gov.tr/bilisim-teknolojileri-ve-yazilim-dersi/unite/674)
+  - [2. Dijital Ürün Tasarımı ve Geliştirme](https://tymm.meb.gov.tr/bilisim-teknolojileri-ve-yazilim-dersi/unite/675)
+  - [3. Bilgisayar Ağları ve İletişim](https://tymm.meb.gov.tr/bilisim-teknolojileri-ve-yazilim-dersi/unite/676)
+  - [4. Bilişim Etiği ve Siber Güvenlik](https://tymm.meb.gov.tr/bilisim-teknolojileri-ve-yazilim-dersi/unite/677)
+  - [5. Yapay Zekâ](https://tymm.meb.gov.tr/bilisim-teknolojileri-ve-yazilim-dersi/unite/678)
+  - [6. Yazılım Tasarımı ve Programlama](https://tymm.meb.gov.tr/bilisim-teknolojileri-ve-yazilim-dersi/unite/679)
+
+### Repodaki içerik
+
+| Dosya | Ne var |
+|---|---|
+| [kaynaklar/bilisim/README.md](bilisim/README.md) | İçeriğin açıklaması, düzenleme ve derleme talimatı |
+| [kaynaklar/bilisim/kaynak/](bilisim/kaynak/) | 6 temanın çalışma notları ve 4'er testi (düz metin, düzenlenebilir) |
+| [kaynaklar/bilisim/kaynak/seviye.md](bilisim/kaynak/seviye.md) | 18 soruluk seviye belirleme sınavı ve puanlama kuralları |
+| [kaynaklar/bilisim/gorsel/](bilisim/gorsel/) | Sorularda kullanılan 112 resim (SVG) |
+| [kaynaklar/bilisim/bilisim.json](bilisim/bilisim.json) | Uygulamanın kullanacağı derlenmiş veri (288 test sorusu + 18 seviye sorusu, 156'sı resimli) |
+| [kaynaklar/bilisim/pdf/bilisim-5-soru-bankasi.pdf](bilisim/pdf/bilisim-5-soru-bankasi.pdf) | Basılabilir konu özetli soru bankası |
+
+### Öğretmen kontrolü bekleyenler
+
+- Soruların, çalışma notlarının ve açıklamaların tamamı. Henüz bir bilişim öğretmeni incelemedi.
