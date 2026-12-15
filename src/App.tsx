@@ -614,8 +614,10 @@ function AppContent() {
             totalUnits={totalUnits}
             onOpenSubjectPath={(subId) => {
               soundEngine.playSwimRipple();
-              setActiveSubjectId(subId);
-              setNavTab('patika');
+              runWaterTransition(state.species, () => {
+                setActiveSubjectId(subId);
+                setNavTab('patika');
+              });
             }}
             onNavigateTab={(tab) => setNavTab(tab)}
             onFeed={handleFeed}
@@ -659,8 +661,9 @@ function AppContent() {
                         className="subject-tab"
                         aria-pressed={isActive}
                         onClick={() => {
+                          if (sub.id === activeSubjectId) return;
                           soundEngine.playSwimRipple();
-                          setActiveSubjectId(sub.id);
+                          runWaterTransition(state.species, () => setActiveSubjectId(sub.id));
                         }}
                         style={{
                           border: `1.5px solid ${isActive ? sub.accent : 'var(--border-hairline)'}`,
