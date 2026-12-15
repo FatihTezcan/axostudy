@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import {
   ClipboardCheck,
   Coins,
@@ -129,6 +129,8 @@ export function App() {
   const [state, setState] = useState<PlayerState>(loadState);
   const [navTab, setNavTab] = useState<'anasayfa' | 'patika' | 'lab' | 'hazine' | 'karne'>('anasayfa');
   const [activeSubjectId, setActiveSubjectId] = useState<SubjectId>('matematik');
+  // Test bitince aksolotl hemen değil, pencere kapanıp patika görününce yüzsün
+  const pendingSwimRef = useRef<{ subject: SubjectId; index: number } | null>(null);
   const [activeUnitModal, setActiveUnitModal] = useState<CurriculumUnit | null>(null);
   const [growthCelebration, setGrowthCelebration] = useState<GrowthStage | null>(null);
 
@@ -314,17 +316,32 @@ export function App() {
       const curIdx = unitsOfSub.findIndex((u) => u.id === unit.id);
       const nextNode = Math.min(unitsOfSub.length - 1, curIdx + 1);
 
+      pendingSwimRef.current = { subject: unit.subject, index: nextNode };
+
       return {
         ...prev,
         tokens: prev.tokens + earnedTokens,
         completedUnits: nextCompleted,
         collectedIngredients: nextIngredients,
-        currentNodeBySubject: {
-          ...prev.currentNodeBySubject,
-          [unit.subject]: nextNode,
-        },
       };
     });
+  };
+
+  /** Ders penceresi kapanınca patikaya geç, kısa bir bekleyişten sonra aksolotl sıradaki adaya yüzsün. */
+  const handleCloseLesson = () => {
+    setActiveUnitModal(null);
+    const pending = pendingSwimRef.current;
+    if (!pending) return;
+    pendingSwimRef.current = null;
+    setActiveSubjectId(pending.subject);
+    setNavTab('patika');
+    window.scrollTo(0, 0);
+    window.setTimeout(() => {
+      setState((prev) => ({
+        ...prev,
+        currentNodeBySubject: { ...prev.currentNodeBySubject, [pending.subject]: pending.index },
+      }));
+    }, 650);
   };
 
   const handleFeed = () => {
@@ -701,7 +718,7 @@ export function App() {
           stage={stage}
           equippedTraits={state.equippedTraits}
           equippedAccessory={state.equippedAccessory}
-          onClose={() => setActiveUnitModal(null)}
+          onClose={handleCloseLesson}
           onAnswer={handleAnswer}
           onCompleteUnit={handleCompleteUnit}
         />
