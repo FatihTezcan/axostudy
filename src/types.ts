@@ -1,10 +1,10 @@
 export type SpeciesId =
   | 'pembe'
-  | 'vahsi'
+  | 'galaksi'
   | 'altin'
   | 'albino'
   | 'siyah'
-  | 'bakir'
+  | 'gokmavisi'
   | 'mozaik'
   | 'benekli'
   | 'lavanta'

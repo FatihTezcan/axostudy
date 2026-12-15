@@ -97,6 +97,9 @@ const DEFAULT_STATE: PlayerState = {
   claimedAssignmentIds: [],
 };
 
+/** Kaldırılan türlerin eski kayıtları yeni türlere taşınır. */
+const LEGACY_SPECIES: Record<string, SpeciesId> = { vahsi: 'galaksi', bakir: 'gokmavisi' };
+
 function loadState(): PlayerState {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
@@ -110,6 +113,7 @@ function loadState(): PlayerState {
         ...(parsed.currentNodeBySubject || {}),
       },
     };
+    merged.species = LEGACY_SPECIES[merged.species] ?? merged.species;
     // Gentle daily streak update (never resets harshly on same day)
     const today = todayStr();
     if (merged.lastVisitDate !== today) {
