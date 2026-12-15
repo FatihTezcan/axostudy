@@ -2265,21 +2265,16 @@ body::before {
 }
 
 .brand-mark-axo {
-  position: relative;
   flex: none;
-  width: var(--mark, 44px);
-  height: var(--mark, 44px);
   display: grid;
   place-items: center;
-  overflow: hidden;
-  border-radius: 50%;
-  background: #e3f3f0;
-  border: 2px solid #3de6c4;
+  width: calc(var(--mark, 44px) * 1.35);
+  height: var(--mark, 44px);
 }
 
 .brand-mark-axo > * {
-  margin-top: 4%;
-  transform: translateX(-14%);
+  flex: none;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.3));
 }
 
 .brand-mark-bubble {
@@ -2292,6 +2287,28 @@ body::before {
   font-weight: 800;
   line-height: 1.1;
   white-space: nowrap;
+  transform-origin: left center;
+  animation: brand-talk 3.6s ease-in-out infinite;
+}
+
+@keyframes brand-talk {
+  0%,
+  70%,
+  100% {
+    transform: scale(1);
+  }
+  80% {
+    transform: scale(1.06);
+  }
+  90% {
+    transform: scale(0.98);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .brand-mark-bubble {
+    animation: none;
+  }
 }
 
 .brand-mark-bubble::before {

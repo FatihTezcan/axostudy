@@ -6,7 +6,7 @@ interface BrandMarkProps {
   /** Öğrencinin çıkardığı tür. Yumurta çatlamadan önce null: yumurta konuşur. */
   species: SpeciesId | null;
   stage?: GrowthStage;
-  /** Daire çapı (px). */
+  /** Aksolotlun kapladığı alanın yüksekliği (px). */
   size?: number;
 }
 
@@ -15,13 +15,13 @@ export const BrandMark: React.FC<BrandMarkProps> = ({ species, stage = 1, size =
   <span className="brand-mark" style={{ ['--mark' as string]: `${size}px` }}>
     <span className="brand-mark-axo" aria-hidden="true">
       {species ? (
-        <AxolotlAvatar species={species} stage={stage} size={size * 1.7} />
+        <AxolotlAvatar species={species} stage={stage} size={size * 1.35} />
       ) : (
         <img
           src={`${import.meta.env.BASE_URL}sprites/egg.png`}
           alt=""
-          width={size * 0.78}
-          height={size * 0.78}
+          width={size * 0.9}
+          height={size * 0.9}
         />
       )}
     </span>
