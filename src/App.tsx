@@ -26,11 +26,15 @@ import type {
   FenTrait,
   GroupAssignment,
   GrowthStage,
+  HomeCatalogItem,
+  HomeId,
   PlayerState,
   SpeciesId,
   StudentGroup,
   SubjectId,
   WardrobeItem,
+  YardCatalogItem,
+  YardItemId,
 } from './types';
 import { EggHatchScreen } from './components/EggHatchScreen';
 import { EggHome } from './components/EggHome';
@@ -97,6 +101,11 @@ const DEFAULT_STATE: PlayerState = {
   equippedAccessory: null,
   equippedAccessories: {},
   equippedAquarium: 'aq-nilufer',
+  unlockedHomes: ['shell'],
+  equippedHome: 'shell',
+  unlockedYardItems: ['lantern'],
+  equippedYardLeft: 'lantern',
+  equippedYardRight: null,
   studentId: createId(),
   answerLog: [],
   claimedAssignmentIds: [],
@@ -146,6 +155,7 @@ function loadState(): PlayerState {
 function AppContent() {
   const [state, setState] = useState<PlayerState>(loadState);
   const [navTab, setNavTab] = useState<'anasayfa' | 'patika' | 'lab' | 'hazine' | 'karne'>('anasayfa');
+  const [wardrobeInitialTab, setWardrobeInitialTab] = useState<'wardrobe' | 'home' | 'journal' | 'species'>('wardrobe');
   const [activeSubjectId, setActiveSubjectId] = useState<SubjectId>('matematik');
   // Test bitince aksolotl hemen değil, pencere kapanıp patika görününce yüzsün
   const pendingSwimRef = useRef<{ subject: SubjectId; index: number } | null>(null);
@@ -368,7 +378,7 @@ function AppContent() {
     }, 650);
   };
 
-  const handleFeed = () => {
+  const handleFeed = (inHabitat = false) => {
     const cost = 15;
     if (state.tokens < cost) return;
     const prevStage = getGrowthStage(state.growthXp);
@@ -382,7 +392,8 @@ function AppContent() {
       feedCount: prev.feedCount + 1,
     }));
 
-    if (nextStage > prevStage) {
+    // Yuvada beslerken evin içine girip çıkma evrim animasyonu oynar; modal üstünü kapatmasın
+    if (nextStage > prevStage && !inHabitat) {
       setTimeout(() => {
         soundEngine.playHatchCelebration();
         setGrowthCelebration(nextStage);
@@ -474,6 +485,47 @@ function AppContent() {
       ...prev,
       equippedAccessories: {},
       equippedAccessory: null,
+    }));
+  };
+
+  const handleUnlockHome = (home: HomeCatalogItem) => {
+    if (state.tokens < home.tokenCost) return;
+    setState((prev) => ({
+      ...prev,
+      tokens: prev.tokens - home.tokenCost,
+      unlockedHomes: prev.unlockedHomes.includes(home.id)
+        ? prev.unlockedHomes
+        : [...prev.unlockedHomes, home.id],
+      equippedHome: home.id,
+    }));
+  };
+
+  const handleEquipHome = (id: HomeId) => {
+    setState((prev) => ({ ...prev, equippedHome: id }));
+  };
+
+  const handleUnlockYardItem = (
+    item: YardCatalogItem,
+    targetSide: 'left' | 'right',
+    freeBySubject = false
+  ) => {
+    if (!freeBySubject && state.tokens < item.tokenCost) return;
+    setState((prev) => ({
+      ...prev,
+      tokens: freeBySubject ? prev.tokens : prev.tokens - item.tokenCost,
+      unlockedYardItems: prev.unlockedYardItems.includes(item.id)
+        ? prev.unlockedYardItems
+        : [...prev.unlockedYardItems, item.id],
+      equippedYardLeft: targetSide === 'left' ? item.id : prev.equippedYardLeft,
+      equippedYardRight: targetSide === 'right' ? item.id : prev.equippedYardRight,
+    }));
+  };
+
+  const handleEquipYardSide = (side: 'left' | 'right', id: YardItemId | null) => {
+    setState((prev) => ({
+      ...prev,
+      equippedYardLeft: side === 'left' ? id : prev.equippedYardLeft,
+      equippedYardRight: side === 'right' ? id : prev.equippedYardRight,
     }));
   };
 
@@ -664,8 +716,15 @@ function AppContent() {
                 setNavTab('patika');
               });
             }}
-            onNavigateTab={(tab) => setNavTab(tab)}
-            onFeed={handleFeed}
+            onNavigateTab={(tab) => {
+              if (tab === 'hazine') setWardrobeInitialTab('wardrobe');
+              setNavTab(tab);
+            }}
+            onOpenHomeCustomizer={() => {
+              setWardrobeInitialTab('home');
+              setNavTab('hazine');
+            }}
+            onFeed={() => handleFeed(true)}
             onSolveWord={handleSolveDailyWord}
             onSolveIdiom={handleSolveDailyIdiom}
             groups={groups}
@@ -758,10 +817,16 @@ function AppContent() {
         {navTab === 'hazine' && (
           <WardrobeView
             state={state}
+            initialTab={wardrobeInitialTab}
             onUnlockWardrobe={handleUnlockWardrobe}
             onEquipAccessory={handleEquipAccessory}
             onClearAllAccessories={handleClearAllAccessories}
             onEquipAquarium={(id) => setState((p) => ({ ...p, equippedAquarium: id }))}
+            onUnlockHome={handleUnlockHome}
+            onEquipHome={handleEquipHome}
+            onUnlockYardItem={handleUnlockYardItem}
+            onEquipYardSide={handleEquipYardSide}
+            onFeed={() => handleFeed(true)}
           />
         )}
 

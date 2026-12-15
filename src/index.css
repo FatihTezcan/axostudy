@@ -256,6 +256,71 @@ a:focus-visible {
   }
 }
 
+@keyframes habitat-heart-rise {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, 0) scale(0.5) rotate(-8deg);
+  }
+  20% {
+    opacity: 1;
+    transform: translate(-50%, -14px) scale(1.12) rotate(6deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -62px) scale(0.9) rotate(-6deg);
+  }
+}
+
+@keyframes habitat-crumb-pop {
+  0% {
+    opacity: 1;
+    transform: translate(0, 0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--cx, 16px), var(--cy, -18px)) scale(0.3);
+  }
+}
+
+@keyframes house-evo-wobble {
+  0%,
+  100% {
+    transform: translateX(-50%) scale(1, 1) rotate(0deg);
+  }
+  18% {
+    transform: translateX(-50%) scale(1.07, 0.93) rotate(-2.5deg);
+  }
+  42% {
+    transform: translateX(-50%) scale(0.95, 1.07) rotate(2.5deg);
+  }
+  66% {
+    transform: translateX(-50%) scale(1.05, 0.96) rotate(-1.5deg);
+  }
+  84% {
+    transform: translateX(-50%) scale(0.98, 1.03) rotate(1deg);
+  }
+}
+
+@keyframes evo-star-burst {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, 0) scale(0.4) rotate(0deg);
+  }
+  25% {
+    opacity: 1;
+    transform: translate(-50%, -22px) scale(1.2) rotate(35deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -78px) scale(0.6) rotate(95deg);
+  }
+}
+
+.house-evo-active {
+  transform-origin: center bottom;
+  animation: house-evo-wobble 0.62s ease-in-out infinite;
+}
+
 @keyframes star-twinkle {
   0%,
   100% {

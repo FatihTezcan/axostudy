@@ -1,7 +1,8 @@
 import React, { useEffect, useState } from 'react';
-import { ArrowRight, Heart, Waves } from 'lucide-react';
+import { ArrowRight, Cookie, Waves } from 'lucide-react';
 import { CURRICULUM_UNITS, SUBJECTS } from '../data/curriculum';
 import {
+  AXO_HOMES,
   GROWTH_THRESHOLDS,
   SPECIES_MAP,
   STAGE_LABELS,
@@ -10,6 +11,7 @@ import {
 import type { CurriculumUnit, GroupAssignment, PlayerState, StudentGroup, SubjectId } from '../types';
 import { AxolotlAvatar } from './AxolotlAvatar';
 import { DailySpotlight } from './DailySpotlight';
+import { HomeHabitatScene } from './HomeHabitatScene';
 import { StudentGroupsCard } from './StudentGroupsCard';
 import { useBursts } from './useBursts';
 import { soundEngine } from '../utils/sound';
@@ -19,6 +21,7 @@ interface HomeViewProps {
   totalUnits: number;
   onOpenSubjectPath: (subjectId: SubjectId) => void;
   onNavigateTab: (tab: 'patika' | 'lab' | 'hazine') => void;
+  onOpenHomeCustomizer: () => void;
   onFeed: () => void;
   onSolveWord: (id: string) => void;
   onSolveIdiom: (id: string) => void;
@@ -41,6 +44,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
   totalUnits,
   onOpenSubjectPath,
   onNavigateTab,
+  onOpenHomeCustomizer,
   onFeed,
   onSolveWord,
   onSolveIdiom,
@@ -53,11 +57,9 @@ export const HomeView: React.FC<HomeViewProps> = ({
   const stage = getGrowthStage(state.growthXp);
   const speciesInfo = SPECIES_MAP[state.species];
   const stageInfo = STAGE_LABELS[stage];
-  const canFeed = state.tokens >= 15;
   const [hop, setHop] = useState(0);
   const [saying, setSaying] = useState<{ key: number; text: string } | null>(null);
   const tapBursts = useBursts();
-  const feedBursts = useBursts();
 
   useEffect(() => {
     if (!saying) return;
@@ -68,7 +70,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
   const sayings = [
     state.studentName ? `Merhaba ${state.studentName}!` : 'Merhaba!',
     'Bugün hangi dersi çözelim?',
-    'Karnım zil çalıyor, beni besler misin?',
+    'Karnım zil çalıyor, yuvada kurabiye verir misin?',
     'Test çözdükçe büyüyorum!',
     'Blup blup!',
     'Seninle yüzmeyi çok seviyorum!',
@@ -85,9 +87,9 @@ export const HomeView: React.FC<HomeViewProps> = ({
     });
   };
 
-  const feed = () => {
-    if (canFeed) feedBursts.fire(7);
-    onFeed();
+  const scrollToHomeHabitat = () => {
+    const el = document.getElementById('aksolotl-yuvam');
+    if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
   };
 
   const nextThreshold =
@@ -134,9 +136,9 @@ export const HomeView: React.FC<HomeViewProps> = ({
               Ders Patikasına Dal
               <ArrowRight size={15} />
             </button>
-            <button type="button" className="btn-ghost-light" onClick={feed} disabled={!canFeed}>
-              <Heart size={15} />
-              Besle (15 Token)
+            <button type="button" className="btn-ghost-light" onClick={scrollToHomeHabitat}>
+              <Cookie size={15} />
+              Yuvada Besle
             </button>
           </div>
         </div>
@@ -174,16 +176,6 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 style={{ left: `${bu.x}%`, ['--s' as string]: `${bu.size}px`, ['--dur' as string]: `${bu.dur}ms` }}
               />
             ))}
-            {feedBursts.bursts.map((bu) => (
-              <Heart
-                key={bu.id}
-                className="burst-heart"
-                size={bu.size + 8}
-                fill="#ff7a93"
-                color="#ff7a93"
-                style={{ left: `${bu.x}%`, ['--dur' as string]: `${bu.dur}ms` }}
-              />
-            ))}
           </div>
           {saying && (
             <span key={saying.key} className="landing-say home-say" role="status">
@@ -191,6 +183,59 @@ export const HomeView: React.FC<HomeViewProps> = ({
             </span>
           )}
         </div>
+      </section>
+
+      {/* Su Altı Yuvam: aksolotl kendi evinin etrafında 2.5D yüzer, kurabiye yakalar ve evde evrimleşir */}
+      <section
+        id="aksolotl-yuvam"
+        className="surface-card"
+        aria-label="Aksolotl Yuvası"
+        style={{ padding: '20px 22px', display: 'flex', flexDirection: 'column', gap: 14 }}
+      >
+        <div
+          style={{
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'space-between',
+            flexWrap: 'wrap',
+            gap: 10,
+          }}
+        >
+          <div>
+            <h2 style={{ margin: 0, fontSize: 19, color: 'var(--ink-primary)' }}>
+              {AXO_HOMES.find((h) => h.id === state.equippedHome)?.name || 'Aksolotl Yuvam'}
+            </h2>
+            <div style={{ fontSize: 13, color: 'var(--ink-secondary)' }}>
+              Kurabiye atınca yakalayıp kalpler saçıyor; yeterince büyüyünce yuvasına girip
+              evrimleşiyor!
+            </div>
+          </div>
+          <button
+            type="button"
+            className="btn-soft"
+            onClick={onOpenHomeCustomizer}
+            style={{ padding: '7px 15px', fontSize: 13 }}
+          >
+            Yuvamı Süsle
+            <ArrowRight size={14} />
+          </button>
+        </div>
+
+        <HomeHabitatScene
+          species={state.species}
+          stage={stage}
+          homeId={state.equippedHome}
+          yardLeft={state.equippedYardLeft}
+          yardRight={state.equippedYardRight}
+          aquariumId={state.equippedAquarium}
+          equippedTraits={state.equippedTraits}
+          equippedAccessories={state.equippedAccessories}
+          height={290}
+          showFeedBar
+          tokens={state.tokens}
+          growthXp={state.growthXp}
+          onFeed={onFeed}
+        />
       </section>
 
       {/* Dersler derinlik ölçeği gibi: satır satır, ne kadar daldığın görünür */}
