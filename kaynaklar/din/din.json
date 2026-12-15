@@ -1,0 +1,3796 @@
+{
+ "ders": "din",
+ "ad": "Din Kültürü ve Ahlak Bilgisi",
+ "sinif": 5,
+ "kaynak": "MEB Türkiye Yüzyılı Maarif Modeli, Din Kültürü ve Ahlak Bilgisi Dersi (4-8. sınıf) öğretim programı, 5. sınıf (tymm.meb.gov.tr)",
+ "seviyeBelirleme": {
+  "aciklama": "Öğrenci uygulamaya ilk girdiğinde bir kez çözer. 5 ünitenin her birinden 3 soru (kolay, orta, zor), toplam 15 soru. Sorular okuldaki sırayla gelir, cevaplar sınav bitene kadar gösterilmez. Öğrenciye \"Bilmiyorsan boş bırak.\" denir; boş ve yanlış aynı sayılır.\n\n**Konu sonucu (her ünite için 3 sorudan doğru sayısı):**\n- **0 veya 1 doğru → Eksik:** Önce çalışma notu, sonra Test 1'den başlanır. Ana ekranda \"Önce bunlara bakalım\" listesinde en üstte gösterilir.\n- **2 doğru → Tekrar:** Çalışma notu önerilir, Test 2'den başlanabilir.\n- **3 doğru → Tamam:** Konu sona bırakılır, doğrudan Test 4 önerilir.\n\n**Önerilen konu sırası**\n1. Okulda işlenmiş ünitelerden **Eksik** olanlar. Doğru sayısı az olan önce gelir. Eşitse kolay soruyu yanlış yapılan ünite, yine eşitse okuldaki sıra önce gelir.\n2. Okulda işlenmiş ünitelerden **Tekrar** olanlar\n3. Okulda henüz işlenmemiş üniteler, okuldaki sırayla (\"Yakında okulda\" etiketiyle)\n\nOkulda henüz işlenmemiş bir ünitede 0 doğru beklenen bir durumdur. O ünite \"eksik\" diye gösterilmez, \"henüz işlenmedi\" diye gösterilir.\n\nTestlerde 12 sorudan 9 veya daha fazlasını doğru yapan öğrencinin o ünitedeki durumu bir üst seviyeye çıkar (Eksik → Tekrar → Tamam). Ünite başına 3 soru yalnızca ilk tahmindir.",
+  "puanlama": {
+   "konuBasinaSoru": 3,
+   "durumlar": {
+    "0": "eksik",
+    "1": "eksik",
+    "2": "tekrar",
+    "3": "tamam"
+   },
+   "baslangicTesti": {
+    "eksik": 1,
+    "tekrar": 2,
+    "tamam": 4
+   },
+   "oneriSirasi": [
+    "islenmis-eksik",
+    "islenmis-tekrar",
+    "islenmemis"
+   ],
+   "seviyeAtlamaTestEsigi": 9
+  },
+  "sorular": [
+   {
+    "s": "Allah'ın \"yaratan, yoktan var eden\" anlamına gelen ismi hangisidir?",
+    "c": [
+     "Rezzâk",
+     "Gafûr",
+     "Semî",
+     "Hâlık"
+    ],
+    "a": "Hâlık",
+    "x": "Hâlık, yaratan ve yoktan var eden demektir.",
+    "zorluk": "kolay",
+    "id": "seviye-01",
+    "konu": "din-1",
+    "kod": "DKAB.5.1.3"
+   },
+   {
+    "s": "Aşağıdakilerden hangisi evrendeki düzene örnek **değildir**?",
+    "c": [
+     "Ay'ın evrelerinin tekrar etmesi",
+     "Mevsimlerin her yıl sırayla gelmesi",
+     "Bir kalemin yere düşüp kırılması",
+     "Gece ile gündüzün art arda gelmesi"
+    ],
+    "a": "Bir kalemin yere düşüp kırılması",
+    "x": "Kalemin kırılması tek seferlik bir olaydır. Diğerleri düzenli tekrar eden olaylardır.",
+    "zorluk": "orta",
+    "id": "seviye-02",
+    "konu": "din-1",
+    "kod": "DKAB.5.1.1"
+   },
+   {
+    "s": "\"Her şey O'na muhtaçtır, O hiçbir şeye muhtaç değildir.\" Bu anlam hangi surede yer alır?",
+    "c": [
+     "Fatiha",
+     "Kevser",
+     "İhlas",
+     "Kureyş"
+    ],
+    "a": "İhlas",
+    "x": "İhlas suresindeki \"Allah sameddir\" ayeti bu anlamı taşır.",
+    "zorluk": "zor",
+    "id": "seviye-03",
+    "konu": "din-1",
+    "kod": "DKAB.5.1.4"
+   },
+   {
+    "s": "Aşağıdakilerden hangisi beş vakit namazdan biridir?",
+    "c": [
+     "Kuşluk",
+     "İkindi",
+     "Teravih",
+     "Vitir"
+    ],
+    "a": "İkindi",
+    "x": "Beş vakit sabah, öğle, ikindi, akşam ve yatsıdır.",
+    "zorluk": "kolay",
+    "id": "seviye-04",
+    "konu": "din-2",
+    "kod": "DKAB.5.2.1"
+   },
+   {
+    "s": "Aşağıdakilerden hangisi namazdan önce yerine getirilen şartlardan biridir?",
+    "c": [
+     "Kıbleye yönelmek",
+     "Secde",
+     "Kıraat",
+     "Rükû"
+    ],
+    "a": "Kıbleye yönelmek",
+    "x": "Kıbleye yönelmek hazırlık şartıdır. Rükû, secde ve kıraat namazın içindedir.",
+    "zorluk": "orta",
+    "id": "seviye-05",
+    "konu": "din-2",
+    "kod": "DKAB.5.2.2"
+   },
+   {
+    "s": "\"Selam bizim üzerimize ve Allah'ın iyi kullarının üzerine olsun.\" cümlesi hangi duanın anlamında yer alır?",
+    "c": [
+     "Rabbena",
+     "Sübhaneke",
+     "Tahiyyat",
+     "Kunut"
+    ],
+    "a": "Tahiyyat",
+    "x": "Bu cümle Tahiyyat duasının anlamındandır.",
+    "zorluk": "zor",
+    "id": "seviye-06",
+    "konu": "din-2",
+    "kod": "DKAB.5.2.4"
+   },
+   {
+    "s": "Kur'an-ı Kerim'in en küçük bölümüne ne ad verilir?",
+    "c": [
+     "Sure",
+     "Ayet",
+     "Cüz",
+     "Meal"
+    ],
+    "a": "Ayet",
+    "x": "Kur'an'ın en küçük bölümü ayettir.",
+    "zorluk": "kolay",
+    "id": "seviye-07",
+    "konu": "din-3",
+    "kod": "DKAB.5.3.1"
+   },
+   {
+    "s": "Kur'an-ı Kerim'in ayetlerinin başka bir dile çevirisine ne denir?",
+    "c": [
+     "Meal",
+     "Tefsir",
+     "Hafız",
+     "Mushaf"
+    ],
+    "a": "Meal",
+    "x": "Ayetlerin başka dile çevirisi mealdir.",
+    "zorluk": "orta",
+    "id": "seviye-08",
+    "konu": "din-3",
+    "kod": "DKAB.5.3.2"
+   },
+   {
+    "s": "\"Ölçü ve tartıyı tam yapın.\" ayeti Kur'an'ın hangi ana konusuna örnektir?",
+    "c": [
+     "Kıssalar",
+     "Ahlak",
+     "İbadet",
+     "Evren ve doğa"
+    ],
+    "a": "Ahlak",
+    "x": "Alışverişte dürüstlüğü öğütleyen ayet ahlak konusundadır.",
+    "zorluk": "zor",
+    "id": "seviye-09",
+    "konu": "din-3",
+    "kod": "DKAB.5.3.3"
+   },
+   {
+    "s": "Son peygamber kimdir?",
+    "c": [
+     "Hz. Âdem",
+     "Hz. İsa",
+     "Hz. Musa",
+     "Hz. Muhammed"
+    ],
+    "a": "Hz. Muhammed",
+    "x": "İlk peygamber Hz. Âdem, son peygamber Hz. Muhammed'dir.",
+    "zorluk": "kolay",
+    "id": "seviye-10",
+    "konu": "din-4",
+    "kod": "DKAB.5.4.1"
+   },
+   {
+    "s": "Kardeşleri tarafından kuyuya atılan, yıllar sonra onları affeden peygamber kimdir?",
+    "c": [
+     "Hz. Nuh",
+     "Hz. Eyüp",
+     "Hz. Yusuf",
+     "Hz. Yunus"
+    ],
+    "a": "Hz. Yusuf",
+    "x": "Hz. Yusuf affediciliğin örneğidir.",
+    "zorluk": "orta",
+    "id": "seviye-11",
+    "konu": "din-4",
+    "kod": "DKAB.5.4.2"
+   },
+   {
+    "s": "Kureyş suresine göre Allah'ın Kureyşlilere verdiği nimetler hangileridir?",
+    "c": [
+     "Büyük ordular ve kaleler vermek",
+     "Açlıktan doyurmak ve korkudan emin kılmak",
+     "Yağmur ve verimli tarlalar vermek",
+     "Uzun ömür ve sağlık vermek"
+    ],
+    "a": "Açlıktan doyurmak ve korkudan emin kılmak",
+    "x": "Surede \"onları açlıktan doyurdu, korkudan emin kıldı\" buyrulur.",
+    "zorluk": "zor",
+    "id": "seviye-12",
+    "konu": "din-4",
+    "kod": "DKAB.5.4.3"
+   },
+   {
+    "s": "Camide ezan okunan yüksek kuleye ne ad verilir?",
+    "c": [
+     "Minare",
+     "Minber",
+     "Kubbe",
+     "Mihrap"
+    ],
+    "a": "Minare",
+    "x": "Ezan minarede okunur.",
+    "zorluk": "kolay",
+    "id": "seviye-13",
+    "konu": "din-5",
+    "kod": "DKAB.5.5.2"
+   },
+   {
+    "s": "Mimar Sinan'ın ustalık eseri olan cami hangisidir?",
+    "c": [
+     "Selimiye Camii",
+     "Sultanahmet Camii",
+     "Şehzade Camii",
+     "Süleymaniye Camii"
+    ],
+    "a": "Selimiye Camii",
+    "x": "Ustalık eseri Selimiye, kalfalık Süleymaniye, çıraklık Şehzade'dir.",
+    "zorluk": "orta",
+    "id": "seviye-14",
+    "konu": "din-5",
+    "kod": "DKAB.5.5.3"
+   },
+   {
+    "s": "Külliyelerde yoksullara ücretsiz yemek verilen ve hastaların tedavi edildiği yapılar sırasıyla hangileridir?",
+    "c": [
+     "Medrese / Hamam",
+     "Sebil / İmaret",
+     "Darüşşifa / Medrese",
+     "İmaret / Darüşşifa"
+    ],
+    "a": "İmaret / Darüşşifa",
+    "x": "İmaret aşevi, darüşşifa hastanedir.",
+    "zorluk": "zor",
+    "id": "seviye-15",
+    "konu": "din-5",
+    "kod": "DKAB.5.5.1"
+   }
+  ]
+ },
+ "konular": [
+  {
+   "id": "din-1",
+   "ad": "Allah İnancı",
+   "unite": 1,
+   "uniteAd": "Allah İnancı",
+   "kodlar": [
+    "DKAB.5.1.1",
+    "DKAB.5.1.2",
+    "DKAB.5.1.3",
+    "DKAB.5.1.4"
+   ],
+   "haftalar": null,
+   "not": "### 1. Evrendeki mükemmel düzen\nEvrende her şey belli bir ölçüyle ve düzenle işler. Çevremize dikkatle baktığımızda bu düzeni görürüz.\n\n| Gözlem | Düzen nasıl görülür? |\n|---|---|\n| Gece ve gündüz | Dünya kendi ekseni etrafında döner, gece ve gündüz hep aynı sırayla gelir. |\n| Mevsimler | Dünya Güneş'in etrafında dolanır, mevsimler her yıl aynı sırayla tekrar eder. |\n| Su döngüsü | Su buharlaşır, bulut olur, yağmur ve kar olarak yeryüzüne geri döner. |\n| Dünya'nın yeri | Dünya, Güneş'e ne çok yakın ne çok uzaktır. Bu sayede canlılar yaşayabilir. |\n| İnsan vücudu | Kalp, akciğer ve diğer organlar birbiriyle uyum içinde çalışır. |\n\n- Düzende **ölçü** (her şeyin bir miktarı vardır), **uyum** (parçalar birbirine uyar) ve **süreklilik** (aynı işleyiş tekrar eder) vardır.\n- Tekrar eden olaylara **örüntü** denir: gece-gündüz, mevsimler, Ay'ın evreleri gibi.\n\n### 2. Allah'ın varlığı ve birliği\n- Düzenli bir şey kendi kendine oluşmaz. Bir yazının yazarı, bir binanın ustası olduğu gibi, evrendeki düzenin de bir yaratıcısı vardır.\n- Evrendeki her şey birbiriyle uyumludur. Eğer birden çok yaratıcı olsaydı bu uyum bozulurdu. Bu düzen, Allah'ın (cc) **bir** olduğunu gösterir.\n- **Tevhit:** Allah'ın (cc) bir olduğuna, eşi ve benzeri olmadığına inanmaktır. İslam'ın temelidir.\n- **Kelime-i tevhit:** \"Lâ ilâhe illallah Muhammedün resûlullah.\" Anlamı: Allah'tan başka ilah yoktur, Muhammed (sav) O'nun elçisidir.\n- Allah (cc) ezelîdir (başlangıcı yoktur) ve ebedîdir (sonu yoktur). Hiçbir şeye muhtaç değildir.\n\n### 3. Allah'ın güzel isimleri (Esmaül Hüsna)\nKur'an'da \"En güzel isimler Allah'ındır.\" (A'râf suresi, 180. ayet) buyrulur. Bu isimlere **Esmaül Hüsna** denir. Bir hadiste Allah'ın (cc) 99 isminden söz edilir.\n\n| İsim | Anlamı |\n|---|---|\n| Rahmân | Dünyada bütün canlılara merhamet eden |\n| Rahîm | Merhameti sonsuz olan, çok bağışlayan ve esirgeyen |\n| Hâlık | Yaratan, yoktan var eden |\n| Rezzâk | Bütün canlılara rızık veren |\n| Alîm | Her şeyi bilen |\n| Semî | Her şeyi işiten |\n| Basîr | Her şeyi gören |\n| Kadîr | Gücü her şeye yeten |\n| Gafûr | Günahları çok bağışlayan |\n| Vedûd | Kullarını çok seven |\n| Adl | Çok adaletli olan |\n\n- Allah'ın isimlerini öğrenmek O'nu daha iyi tanımamızı sağlar.\n- Bu isimler davranışlarımıza da yön verir: Rahîm ismini bilen merhametli olur, Adl ismini bilen adaletli davranır.\n- Bilgiyi doğrulamak için güvenilir kaynaklara bakılır: Kur'an meali, Diyanet yayınları, öğretmen.\n\n### 4. Bir sure öğreniyorum: İhlas suresi\n- Kur'an'ın **112.** suresidir, **4** ayettir, Mekke'de inmiştir. Tevhidi anlattığı için \"Tevhit suresi\" diye de bilinir.\n- **Okunuşu:** Kul hüvallâhü ehad. Allâhüs-samed. Lem yelid ve lem yûled. Ve lem yekün lehû küfüven ehad.\n- **Anlamı:** \"De ki: O Allah birdir. Allah sameddir (her şey O'na muhtaçtır, O hiçbir şeye muhtaç değildir). O doğurmamış ve doğurulmamıştır. Hiçbir şey O'nun dengi değildir.\"\n- **Özeti:** Allah birdir, her şey O'na muhtaçtır, O'nun eşi, çocuğu, anne babası ve benzeri yoktur.\n- **İhlas** kelimesi \"samimiyet, içtenlik\" demektir. Bu sure, Allah'a samimi bir kalple inanmayı öğretir.\n\n### Sık yapılan hatalar\n- Rahmân ile Rahîm'i karıştırmak: İkisi de merhamet anlatır. Rahmân dünyada bütün canlılara, Rahîm ise sonsuz merhameti anlatır.\n- \"Samed\" kelimesini \"tek\" sanmak: Samed, her şeyin O'na muhtaç olduğu, O'nun hiçbir şeye muhtaç olmadığı demektir. \"Bir\" anlamı \"ehad\" kelimesindedir.\n- İhlas suresinin ayet sayısını 3 sanmak: İhlas 4, Kevser 3 ayettir.",
+   "testler": [
+    {
+     "no": 1,
+     "sorular": [
+      {
+       "s": "Aşağıdakilerden hangisi evrendeki düzene örnektir?",
+       "c": [
+        "Gece ile gündüzün hep aynı sırayla gelmesi",
+        "Bir oyuncağın kırılıp bozulması",
+        "Bir defterin sayfalarının yırtılması",
+        "Yolda trafik sıkışıklığı olması"
+       ],
+       "a": "Gece ile gündüzün hep aynı sırayla gelmesi",
+       "x": "Gece ve gündüz, Dünya'nın dönüşüne bağlı olarak hep aynı sırayla gelir. Bu, evrendeki düzenin bir örneğidir.",
+       "zorluk": "kolay",
+       "id": "din-1-t1-01",
+       "kod": "DKAB.5.1.1"
+      },
+      {
+       "s": "Mevsimlerin her yıl aynı sırayla tekrar etmesi neyi gösterir?",
+       "c": [
+        "Mevsimlerin rastgele geldiğini",
+        "Dünya'nın hiç hareket etmediğini",
+        "Evrende bir düzen olduğunu",
+        "Havanın hep aynı kaldığını"
+       ],
+       "a": "Evrende bir düzen olduğunu",
+       "x": "İlkbahar, yaz, sonbahar ve kış her yıl aynı sırayla gelir. Bu düzenli tekrar, evrendeki düzeni gösterir.",
+       "zorluk": "kolay",
+       "id": "din-1-t1-02",
+       "kod": "DKAB.5.1.1"
+      },
+      {
+       "s": "Allah'ın bir olduğuna, eşi ve benzeri olmadığına inanmaya ne ad verilir?",
+       "c": [
+        "Tevhit",
+        "İbadet",
+        "Ahlak",
+        "Dua"
+       ],
+       "a": "Tevhit",
+       "x": "Allah'ın birliğine inanmak tevhittir. İslam inancının temelidir.",
+       "zorluk": "kolay",
+       "id": "din-1-t1-03",
+       "kod": "DKAB.5.1.2"
+      },
+      {
+       "s": "Allah'ın güzel isimlerine ne ad verilir?",
+       "c": [
+        "Ezan",
+        "Kelime-i tevhit",
+        "Esmaül Hüsna",
+        "Tahiyyat"
+       ],
+       "a": "Esmaül Hüsna",
+       "x": "Allah'ın en güzel isimlerine Esmaül Hüsna denir.",
+       "zorluk": "kolay",
+       "id": "din-1-t1-04",
+       "kod": "DKAB.5.1.3"
+      },
+      {
+       "s": "\"Rezzâk\" isminin anlamı hangisidir?",
+       "c": [
+        "Bütün canlılara rızık veren",
+        "Her şeyi işiten",
+        "Çok adaletli olan",
+        "Günahları bağışlayan"
+       ],
+       "a": "Bütün canlılara rızık veren",
+       "x": "Rezzâk, bütün canlılara rızık veren demektir.",
+       "zorluk": "kolay",
+       "id": "din-1-t1-05",
+       "kod": "DKAB.5.1.3"
+      },
+      {
+       "s": "İhlas suresi kaç ayettir?",
+       "c": [
+        "5",
+        "4",
+        "7",
+        "3"
+       ],
+       "a": "4",
+       "x": "İhlas suresi 4 ayettir. 3 ayetlik sure Kevser'dir.",
+       "zorluk": "kolay",
+       "id": "din-1-t1-06",
+       "kod": "DKAB.5.1.4"
+      },
+      {
+       "s": "Allah'ın \"her şeyi bilen\" anlamına gelen ismi hangisidir?",
+       "c": [
+        "Gafûr",
+        "Hâlık",
+        "Basîr",
+        "Alîm"
+       ],
+       "a": "Alîm",
+       "x": "Alîm her şeyi bilen, Basîr her şeyi gören, Hâlık yaratan, Gafûr bağışlayan demektir.",
+       "zorluk": "kolay",
+       "id": "din-1-t1-07",
+       "kod": "DKAB.5.1.3"
+      },
+      {
+       "s": "Aşağıdakilerden hangisinde vücudumuzdaki düzen anlatılmaktadır?",
+       "c": [
+        "İnsanların farklı boylarda olması",
+        "Organların birbiriyle uyum içinde çalışması",
+        "Saçların farklı renklerde olması",
+        "Kıyafetlerin mevsime göre değişmesi"
+       ],
+       "a": "Organların birbiriyle uyum içinde çalışması",
+       "x": "Kalp, akciğer ve diğer organlar birbirine uyumlu çalışır. Bu, vücudumuzdaki düzeni gösterir.",
+       "zorluk": "kolay",
+       "id": "din-1-t1-08",
+       "kod": "DKAB.5.1.1"
+      },
+      {
+       "s": "İhlas suresinin ana konusu hangisidir?",
+       "c": [
+        "Ticaret yolculukları",
+        "Peygamberlerin hayatı",
+        "Allah'ın bir olduğu",
+        "Namazın kılınışı"
+       ],
+       "a": "Allah'ın bir olduğu",
+       "x": "İhlas suresi Allah'ın bir olduğunu, eşi ve benzeri olmadığını anlatır.",
+       "zorluk": "kolay",
+       "id": "din-1-t1-09",
+       "kod": "DKAB.5.1.4"
+      },
+      {
+       "s": "\"Lâ ilâhe illallah Muhammedün resûlullah.\" sözüne ne ad verilir?",
+       "c": [
+        "Esmaül Hüsna",
+        "Kelime-i tevhit",
+        "Kamet",
+        "Tahiyyat duası"
+       ],
+       "a": "Kelime-i tevhit",
+       "x": "Bu söz kelime-i tevhittir. Allah'tan başka ilah olmadığını ve Hz. Muhammed'in O'nun elçisi olduğunu bildirir.",
+       "zorluk": "kolay",
+       "id": "din-1-t1-10",
+       "kod": "DKAB.5.1.2"
+      },
+      {
+       "s": "Su buharlaşır, bulut olur, sonra yağmur olarak yeryüzüne döner. Bu olay için hangisi söylenebilir?",
+       "c": [
+        "Yalnız bir kez yaşanmıştır",
+        "Sadece yaz aylarında görülür",
+        "Rastgele ve düzensiz gerçekleşir",
+        "Düzenli olarak tekrar eden bir döngüdür"
+       ],
+       "a": "Düzenli olarak tekrar eden bir döngüdür",
+       "x": "Su döngüsü sürekli ve aynı aşamalarla tekrar eder. Bu da evrendeki düzene örnektir.",
+       "zorluk": "orta",
+       "id": "din-1-t1-11",
+       "kod": "DKAB.5.1.1"
+      },
+      {
+       "s": "Allah'ın \"Basîr\" ismini bilen bir öğrenci hangi düşünceye varır?",
+       "c": [
+        "Allah adaletlidir",
+        "Allah rızık verendir",
+        "Allah her şeyi yaratmıştır",
+        "Allah her yaptığımı görür"
+       ],
+       "a": "Allah her yaptığımı görür",
+       "x": "Basîr, her şeyi gören demektir. Bu ismi bilen kişi, Allah'ın her yaptığını gördüğünü düşünür.",
+       "zorluk": "orta",
+       "id": "din-1-t1-12",
+       "kod": "DKAB.5.1.3"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "sorular": [
+      {
+       "s": "Dünya, Güneş'e daha yakın olsaydı aşırı sıcak, daha uzak olsaydı aşırı soğuk olurdu. Bu bilgi evrendeki düzenin hangi özelliğini gösterir?",
+       "c": [
+        "Güneş'in her gün yer değiştirdiğini",
+        "Dünya'nın düzensiz döndüğünü",
+        "Her şeyin belli bir ölçüyle yaratıldığını",
+        "Mevsimlerin sırasının değiştiğini"
+       ],
+       "a": "Her şeyin belli bir ölçüyle yaratıldığını",
+       "x": "Dünya, canlıların yaşayabileceği uzaklıktadır. Bu, her şeyin bir ölçüyle yaratıldığını gösterir.",
+       "zorluk": "orta",
+       "id": "din-1-t2-01",
+       "kod": "DKAB.5.1.1"
+      },
+      {
+       "s": "\"Bir resmi gören kişi onu bir ressamın yaptığını, bir binayı gören kişi onu bir ustanın yaptığını bilir.\" Bu örnekten hangi sonuca varılır?",
+       "c": [
+        "Resim yapmak çok zordur",
+        "Binalar ustalar tarafından yapılır",
+        "Her şey kendi kendine oluşur",
+        "Evrendeki düzenin de bir yaratıcısı vardır"
+       ],
+       "a": "Evrendeki düzenin de bir yaratıcısı vardır",
+       "x": "Düzenli ve sanatlı bir eser bir yapanı gösterir. Evrendeki düzen de Allah'ın varlığını gösterir.",
+       "zorluk": "orta",
+       "id": "din-1-t2-02",
+       "kod": "DKAB.5.1.2"
+      },
+      {
+       "s": "Allah'ın \"Hâlık\" ismi hangi anlamı taşır?",
+       "c": [
+        "Yaratan, yoktan var eden",
+        "Merhameti sonsuz olan",
+        "Her şeyi işiten",
+        "Kullarını çok seven"
+       ],
+       "a": "Yaratan, yoktan var eden",
+       "x": "Hâlık, yaratan ve yoktan var eden demektir.",
+       "zorluk": "orta",
+       "id": "din-1-t2-03",
+       "kod": "DKAB.5.1.3"
+      },
+      {
+       "s": "İhlas suresinde geçen \"Allah sameddir\" ifadesinin anlamı hangisidir?",
+       "c": [
+        "O, her şeyi işiten ve görendir",
+        "O doğurmamış ve doğurulmamıştır",
+        "Hiçbir şey O'nun dengi değildir",
+        "Her şey O'na muhtaçtır, O hiçbir şeye muhtaç değildir"
+       ],
+       "a": "Her şey O'na muhtaçtır, O hiçbir şeye muhtaç değildir",
+       "x": "\"Samed\", her şeyin Allah'a muhtaç olduğu, Allah'ın ise hiçbir şeye muhtaç olmadığı anlamına gelir.",
+       "zorluk": "orta",
+       "id": "din-1-t2-04",
+       "kod": "DKAB.5.1.4"
+      },
+      {
+       "s": "Evrendeki bütün varlıklar birbiriyle uyum içindedir. Bu uyum en çok hangi inancı destekler?",
+       "c": [
+        "Canlıların birbirinden habersiz olduğunu",
+        "Allah'ın bir olduğunu",
+        "Evrenin kendiliğinden oluştuğunu",
+        "Doğanın hiç değişmediğini"
+       ],
+       "a": "Allah'ın bir olduğunu",
+       "x": "Birden fazla yaratıcı olsaydı düzen bozulurdu. Evrendeki uyum Allah'ın birliğini gösterir.",
+       "zorluk": "orta",
+       "id": "din-1-t2-05",
+       "kod": "DKAB.5.1.2"
+      },
+      {
+       "s": "| İsim | Anlamı |\n|---|---|\n| Semî | ? |\nTabloda \"?\" yerine hangisi yazılmalıdır?",
+       "c": [
+        "Her şeyi işiten",
+        "Her şeyi bilen",
+        "Gücü her şeye yeten",
+        "Her şeyi gören"
+       ],
+       "a": "Her şeyi işiten",
+       "x": "Semî, her şeyi işiten demektir. Gören Basîr, bilen Alîm, gücü yeten Kadîr'dir.",
+       "zorluk": "orta",
+       "id": "din-1-t2-06",
+       "kod": "DKAB.5.1.3"
+      },
+      {
+       "s": "Aşağıdakilerden hangisi bir örüntü (düzenli tekrar) **değildir**?",
+       "c": [
+        "Mevsimlerin her yıl sırayla gelmesi",
+        "Ay'ın evrelerinin her ay tekrarlanması",
+        "Bir arkadaşın bir gün okula geç kalması",
+        "Gece ile gündüzün art arda gelmesi"
+       ],
+       "a": "Bir arkadaşın bir gün okula geç kalması",
+       "x": "Bir arkadaşın bir gün geç kalması tek seferlik bir olaydır. Diğerleri düzenli tekrarlanan örüntülerdir.",
+       "zorluk": "orta",
+       "id": "din-1-t2-07",
+       "kod": "DKAB.5.1.1"
+      },
+      {
+       "s": "İhlas kelimesinin anlamı hangisidir?",
+       "c": [
+        "Bilgi, öğrenme",
+        "Samimiyet, içtenlik",
+        "Bolluk, bereket",
+        "Yolculuk, gezi"
+       ],
+       "a": "Samimiyet, içtenlik",
+       "x": "İhlas, samimiyet ve içtenlik demektir. Sure, Allah'a samimi bir kalple inanmayı öğretir.",
+       "zorluk": "orta",
+       "id": "din-1-t2-08",
+       "kod": "DKAB.5.1.4"
+      },
+      {
+       "s": "Allah'ın güzel isimleri hakkında doğru bilgi edinmek isteyen bir öğrenci hangi kaynağa başvurmalıdır?",
+       "c": [
+        "Arkadaşının tahminleri",
+        "Adı bilinmeyen bir sosyal medya hesabı",
+        "Kaynağı belli olmayan bir video",
+        "Diyanet'in yayınladığı Kur'an meali"
+       ],
+       "a": "Diyanet'in yayınladığı Kur'an meali",
+       "x": "Güvenilir bilgi; Kur'an meali, Diyanet yayınları ve öğretmen gibi kaynaklardan edinilir.",
+       "zorluk": "orta",
+       "id": "din-1-t2-09",
+       "kod": "DKAB.5.1.3"
+      },
+      {
+       "s": "Allah'ın başlangıcının olmamasına ne denir?",
+       "c": [
+        "Ebedî olması",
+        "Basîr olması",
+        "Ezelî olması",
+        "Samed olması"
+       ],
+       "a": "Ezelî olması",
+       "x": "Ezelî başlangıcı olmayan, ebedî sonu olmayan demektir.",
+       "zorluk": "orta",
+       "id": "din-1-t2-10",
+       "kod": "DKAB.5.1.2"
+      },
+      {
+       "s": "\"O doğurmamış ve doğurulmamıştır.\" ayeti hangi sureden alınmıştır?",
+       "c": [
+        "Kevser",
+        "İhlas",
+        "Fatiha",
+        "Kureyş"
+       ],
+       "a": "İhlas",
+       "x": "Bu ayet İhlas suresinin 3. ayetidir.",
+       "zorluk": "orta",
+       "id": "din-1-t2-11",
+       "kod": "DKAB.5.1.4"
+      },
+      {
+       "s": "\"Allah, Rahîm'dir.\" diyen bir kişiden hangi davranış beklenir?",
+       "c": [
+        "Canlılara merhamet etmesi",
+        "Arkadaşını kırması",
+        "Sınavda kopya çekmesi",
+        "Hayvanlara eziyet etmesi"
+       ],
+       "a": "Canlılara merhamet etmesi",
+       "x": "Rahîm, merhameti sonsuz olandır. Bu ismi bilen kişi de merhametli davranmaya çalışır.",
+       "zorluk": "orta",
+       "id": "din-1-t2-12",
+       "kod": "DKAB.5.1.3"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "sorular": [
+      {
+       "s": "Bir öğrenci bir hafta boyunca gözlem yaparak şunları yazmıştır:\n- Güneş her gün doğudan doğup batıdan battı.\n- Okul bahçesindeki çiçekler sabah açıp akşam kapandı.\n- Akşam karanlık oldu, sabah aydınlandı.\nÖğrencinin bu gözlemlerinden varabileceği **en uygun** genelleme hangisidir?",
+       "c": [
+        "Güneş her gün farklı yerden doğar",
+        "Çiçekler yalnız sabah açar",
+        "Doğadaki olaylar her gün değişir",
+        "Doğadaki olaylar belli bir düzen içinde gerçekleşir"
+       ],
+       "a": "Doğadaki olaylar belli bir düzen içinde gerçekleşir",
+       "x": "Gözlemlerin hepsi düzenli tekrar eden olaylardır. Bunlardan doğada bir düzen olduğu genellemesine varılır.",
+       "zorluk": "zor",
+       "id": "din-1-t3-01",
+       "kod": "DKAB.5.1.1"
+      },
+      {
+       "s": "Bir sınıfta iki öğretmen aynı anda ders anlatmaya çalışsa, biri \"pencereyi açın\", diğeri \"kapatın\" dese sınıfta karışıklık çıkar. Bu örnek Allah'ın hangi özelliğini anlamaya yardım eder?",
+       "c": [
+        "Bütün canlılara rızık verdiğini",
+        "Her şeyi işittiğini",
+        "Günahları bağışladığını",
+        "Bir olmasının evrendeki düzeni sağladığını"
+       ],
+       "a": "Bir olmasının evrendeki düzeni sağladığını",
+       "x": "Tek bir yönetici olunca düzen olur. Evrendeki kusursuz düzen de Allah'ın bir olduğunu gösterir.",
+       "zorluk": "zor",
+       "id": "din-1-t3-02",
+       "kod": "DKAB.5.1.2"
+      },
+      {
+       "s": "Aşağıdaki eşleştirmelerden hangisi **yanlıştır**?",
+       "c": [
+        "Rezzâk → Rızık veren",
+        "Hâlık → Yaratan",
+        "Gafûr → Her şeyi gören",
+        "Vedûd → Kullarını çok seven"
+       ],
+       "a": "Gafûr → Her şeyi gören",
+       "x": "Gafûr, günahları çok bağışlayan demektir. Her şeyi gören anlamına gelen isim Basîr'dir.",
+       "zorluk": "zor",
+       "id": "din-1-t3-03",
+       "kod": "DKAB.5.1.3"
+      },
+      {
+       "s": "İhlas suresinin anlamını **değiştirmeden** yapılan özet hangisidir?",
+       "c": [
+        "Allah'a hamd edin, O'ndan yardım isteyin.",
+        "Allah'a namaz kılın ve kurban kesin.",
+        "Allah birdir, her şey O'na muhtaçtır, O'nun eşi ve benzeri yoktur.",
+        "İnsanlar kış ve yaz yolculukları yapmalıdır."
+       ],
+       "a": "Allah birdir, her şey O'na muhtaçtır, O'nun eşi ve benzeri yoktur.",
+       "x": "İhlas suresi Allah'ın birliğini, hiçbir şeye muhtaç olmadığını ve benzerinin olmadığını anlatır.",
+       "zorluk": "zor",
+       "id": "din-1-t3-04",
+       "kod": "DKAB.5.1.4"
+      },
+      {
+       "s": "Kalbimiz bir dakikada ortalama 70 kez atar. Biz uyurken bile durmadan çalışır ve vücudumuza kan pompalar. Bu bilgi aşağıdakilerden hangisine örnektir?",
+       "c": [
+        "İnsan vücudundaki düzen ve uyuma",
+        "Mevsimlerin oluşumuna",
+        "Dünya'nın Güneş'e uzaklığına",
+        "Su döngüsünün aşamalarına"
+       ],
+       "a": "İnsan vücudundaki düzen ve uyuma",
+       "x": "Kalbin hiç durmadan ve düzenli çalışması vücudumuzdaki düzenin bir örneğidir.",
+       "zorluk": "zor",
+       "id": "din-1-t3-05",
+       "kod": "DKAB.5.1.1"
+      },
+      {
+       "s": "Zeynep, Allah'ın \"Adl\" ismini öğrendikten sonra takım seçiminde arkadaşlarına eşit davranmaya karar verdi. Zeynep'in bu davranışı neyi gösterir?",
+       "c": [
+        "Allah'ın isimlerinin yalnız ezberlendiğini",
+        "Allah'ın isimlerini bilmenin davranışlarına yansıdığını",
+        "Takımların her zaman eşit olduğunu",
+        "Zeynep'in oyun oynamayı sevmediğini"
+       ],
+       "a": "Allah'ın isimlerini bilmenin davranışlarına yansıdığını",
+       "x": "Adl, çok adaletli olan demektir. Zeynep bu ismi öğrenince kendisi de adaletli davranmıştır.",
+       "zorluk": "zor",
+       "id": "din-1-t3-06",
+       "kod": "DKAB.5.1.3"
+      },
+      {
+       "s": "Tevhit inancına sahip bir kişi için aşağıdakilerden hangisi söylenemez?",
+       "c": [
+        "Allah'ın bir olduğuna inanır",
+        "Yardımı yalnız Allah'tan ister",
+        "Allah'ın bir benzerinin olduğuna inanır",
+        "Yalnız Allah'a ibadet eder"
+       ],
+       "a": "Allah'ın bir benzerinin olduğuna inanır",
+       "x": "Tevhide inanan kişi Allah'ın eşi ve benzeri olmadığına inanır.",
+       "zorluk": "zor",
+       "id": "din-1-t3-07",
+       "kod": "DKAB.5.1.2"
+      },
+      {
+       "s": "\"Hiçbir şey O'nun dengi değildir.\" ayetinden çıkarılabilecek sonuç hangisidir?",
+       "c": [
+        "Allah'ın yarattıkları birbirine benzer",
+        "İnsanlar birbirine denk değildir",
+        "Allah her şeyi bilir",
+        "Allah'ı hiçbir varlıkla kıyaslamak doğru değildir"
+       ],
+       "a": "Allah'ı hiçbir varlıkla kıyaslamak doğru değildir",
+       "x": "Allah'ın dengi ve benzeri yoktur. Bu yüzden hiçbir varlıkla karşılaştırılamaz.",
+       "zorluk": "zor",
+       "id": "din-1-t3-08",
+       "kod": "DKAB.5.1.4"
+      },
+      {
+       "s": "Aşağıdaki durumlardan hangisi Allah'ın \"Rezzâk\" ismiyle **en çok** ilgilidir?",
+       "c": [
+        "Fırtınada ağaçların sallanması",
+        "Arıların çiçeklerden besin bulması",
+        "Güneşin her gün doğması",
+        "Bir insanın hatasından dolayı af dilemesi"
+       ],
+       "a": "Arıların çiçeklerden besin bulması",
+       "x": "Rezzâk, rızık veren demektir. Arıların besin bulması rızıkla ilgilidir.",
+       "zorluk": "zor",
+       "id": "din-1-t3-09",
+       "kod": "DKAB.5.1.3"
+      },
+      {
+       "s": "Bir öğrenci evrendeki düzenle ilgili şu bilgileri topluyor:\nI. Ay, Dünya'nın etrafında düzenli dolanır.\nII. Arılar altıgen petek yapar.\nIII. Bazı günler hava bulutlu olur.\nHangileri düzenli tekrar eden bir örüntüyü gösterir?",
+       "c": [
+        "I ve II",
+        "II ve III",
+        "Yalnız III",
+        "I ve III"
+       ],
+       "a": "I ve II",
+       "x": "Ay'ın dolanması ve arıların hep altıgen petek yapması düzenli örüntülerdir. Havanın bazı günler bulutlu olması belli bir tekrar göstermez.",
+       "zorluk": "zor",
+       "id": "din-1-t3-10",
+       "kod": "DKAB.5.1.1"
+      },
+      {
+       "s": "İhlas suresi ile ilgili aşağıdaki bilgilerden hangisi **yanlıştır**?",
+       "c": [
+        "Medine'de inmiş 3 ayetlik bir suredir",
+        "Kur'an'ın 112. suresidir",
+        "Allah'ın birliğini anlatır",
+        "Tevhit suresi diye de bilinir"
+       ],
+       "a": "Medine'de inmiş 3 ayetlik bir suredir",
+       "x": "İhlas suresi Mekke'de inmiştir ve 4 ayettir.",
+       "zorluk": "zor",
+       "id": "din-1-t3-11",
+       "kod": "DKAB.5.1.4"
+      },
+      {
+       "s": "\"Bir harf bile yazarsız olmaz; o hâlde bu düzenli evren de yaratıcısız olamaz.\" Bu düşünce hangi konuyla ilgilidir?",
+       "c": [
+        "Namazın faydaları",
+        "Allah'ın varlığı",
+        "Peygamberlerin özellikleri",
+        "Kur'an'ın bölümleri"
+       ],
+       "a": "Allah'ın varlığı",
+       "x": "Bu düşünce, evrendeki düzenden yola çıkarak Allah'ın varlığına ulaşır.",
+       "zorluk": "zor",
+       "id": "din-1-t3-12",
+       "kod": "DKAB.5.1.2"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "sorular": [
+      {
+       "s": "Bir öğrenci hazırladığı tabloya şunları yazmıştır:\n| Gözlem | Tekrar süresi |\n|---|---|\n| Gece ve gündüz | 1 gün |\n| Ay'ın evreleri | Yaklaşık 1 ay |\n| Mevsimler | 1 yıl |\nBu tablodan çıkarılabilecek **en kapsamlı** sonuç hangisidir?",
+       "c": [
+        "Mevsimler gece ve gündüzden daha önemlidir",
+        "Bütün olaylar aynı sürede tekrar eder",
+        "Ay'ın evreleri her gün değişir",
+        "Evrendeki olaylar belli bir ölçü ve düzen içinde tekrar eder"
+       ],
+       "a": "Evrendeki olaylar belli bir ölçü ve düzen içinde tekrar eder",
+       "x": "Olayların süreleri farklıdır ama hepsi belli bir ölçüyle düzenli tekrar eder.",
+       "zorluk": "çok zor",
+       "id": "din-1-t4-01",
+       "kod": "DKAB.5.1.1"
+      },
+      {
+       "s": "Emre: \"Evrendeki her şey birbirine uyumlu çalışıyor.\" Selin: \"Öyleyse evreni yaratan ve yöneten tektir.\" Selin'in vardığı sonuç aşağıdakilerden hangisiyle **en çok** ilgilidir?",
+       "c": [
+        "Kur'an'ın iç düzeni",
+        "Tevhit inancı",
+        "Namazın faydaları",
+        "Camilerin bölümleri"
+       ],
+       "a": "Tevhit inancı",
+       "x": "Evrendeki uyumdan yaratıcının bir olduğu sonucuna varmak tevhit inancıyla ilgilidir.",
+       "zorluk": "çok zor",
+       "id": "din-1-t4-02",
+       "kod": "DKAB.5.1.2"
+      },
+      {
+       "s": "Öğretmen \"Allah'ın isimlerini davranışlarımıza nasıl yansıtırız?\" diye sordu. Hangi öğrencinin cevabı ile isim **uyuşmaz**?",
+       "c": [
+        "Ali: \"Allah Semî'dir, o yüzden kimseyi dinlemem.\"",
+        "Ece: \"Allah Gafûr'dur, ben de arkadaşlarımın hatalarını affederim.\"",
+        "Can: \"Allah Rahîm'dir, ben de hayvanlara merhamet ederim.\"",
+        "Defne: \"Allah Adl'dir, ben de herkese adil davranırım.\""
+       ],
+       "a": "Ali: \"Allah Semî'dir, o yüzden kimseyi dinlemem.\"",
+       "x": "Semî her şeyi işiten demektir. Bu ismi bilen biri başkalarını dinlemeye özen gösterir, dinlememeyi değil.",
+       "zorluk": "çok zor",
+       "id": "din-1-t4-03",
+       "kod": "DKAB.5.1.3"
+      },
+      {
+       "s": "I. Allah birdir.\nII. Her şey Allah'a muhtaçtır.\nIII. Allah'ın eşi ve benzeri yoktur.\nIV. Allah'a namaz kılınmalı ve kurban kesilmelidir.\nYukarıdakilerden hangileri İhlas suresinde yer alır?",
+       "c": [
+        "Yalnız IV",
+        "II ve IV",
+        "I ve IV",
+        "I, II ve III"
+       ],
+       "a": "I, II ve III",
+       "x": "IV. madde Kevser suresinin anlamıdır. İlk üçü İhlas suresinde yer alır.",
+       "zorluk": "çok zor",
+       "id": "din-1-t4-04",
+       "kod": "DKAB.5.1.4"
+      },
+      {
+       "s": "\"Arılar petek gözlerini hep altıgen yapar. Bu şekil en az balmumuyla en çok bal saklamayı sağlar.\" Bu bilgiden hangi sonuca varılır?",
+       "c": [
+        "Canlılarda da ölçülü ve amaçlı bir düzen vardır",
+        "Arılar her gün farklı şekilde petek yapar",
+        "Balmumu bal saklamaya uygun değildir",
+        "Altıgen şekil yalnız arılarda görülür"
+       ],
+       "a": "Canlılarda da ölçülü ve amaçlı bir düzen vardır",
+       "x": "Arıların hep aynı ve en verimli şekli kullanması, canlılardaki düzenin bir örneğidir.",
+       "zorluk": "çok zor",
+       "id": "din-1-t4-05",
+       "kod": "DKAB.5.1.1"
+      },
+      {
+       "s": "Bir öğrenci \"Allah'ın güzel isimleri\" konulu ödevi için şu adımları izliyor:\n1. Konuyu araştırıyor.\n2. Kur'an mealinden ve Diyanet yayınlarından bilgi topluyor.\n3. ?\n4. Bilgileri bir defter sayfasına kaydediyor.\n3. adımda yapması gereken hangisidir?",
+       "c": [
+        "Bilgileri kaynak göstermeden paylaşmak",
+        "Bilgileri arkadaşına kopyalatmak",
+        "Topladığı bilgileri öğretmeniyle doğrulamak",
+        "Ödevi yarıda bırakmak"
+       ],
+       "a": "Topladığı bilgileri öğretmeniyle doğrulamak",
+       "x": "Bilgi toplandıktan sonra kaydetmeden önce doğrulanır. Doğrulama için öğretmen gibi güvenilir kişilere başvurulur.",
+       "zorluk": "çok zor",
+       "id": "din-1-t4-06",
+       "kod": "DKAB.5.1.3"
+      },
+      {
+       "s": "Aşağıdaki ifadelerden hangisi Allah'ın varlığına gözlem yoluyla ulaşmaya örnektir?",
+       "c": [
+        "Bir kitapta okuduğu masalı arkadaşına anlatmak",
+        "Hava durumunu televizyondan izlemek",
+        "Yağmurun toprağı canlandırdığını görüp bu düzenin bir yaratıcısı olduğunu düşünmek",
+        "Bahçedeki çiçeklerin renklerini saymak"
+       ],
+       "a": "Yağmurun toprağı canlandırdığını görüp bu düzenin bir yaratıcısı olduğunu düşünmek",
+       "x": "Doğadaki bir düzeni gözleyip bu düzenden yaratıcıya ulaşmak, gözleme dayalı bir çıkarımdır.",
+       "zorluk": "çok zor",
+       "id": "din-1-t4-07",
+       "kod": "DKAB.5.1.2"
+      },
+      {
+       "s": "İhlas suresini okuyan Kerem şöyle dedi: \"Bundan sonra bir şey istediğimde önce Allah'a dua edeceğim.\" Kerem bu kararı **en çok** hangi ayetin anlamından etkilenerek vermiştir?",
+       "c": [
+        "Hiçbir şey O'nun dengi değildir",
+        "Allah sameddir (her şey O'na muhtaçtır)",
+        "O doğurmamış ve doğurulmamıştır",
+        "Kış ve yaz yolculuklarına alıştırdı"
+       ],
+       "a": "Allah sameddir (her şey O'na muhtaçtır)",
+       "x": "Her şeyin Allah'a muhtaç olduğunu bilen kişi ihtiyacını Allah'a dua ederek ister.",
+       "zorluk": "çok zor",
+       "id": "din-1-t4-08",
+       "kod": "DKAB.5.1.4"
+      },
+      {
+       "s": "\"Annem bana ve kardeşlerime hiç ayrım yapmadan aynı sevgiyle davranır. Bu bana Allah'ın bir ismini hatırlatıyor: Kullarını çok seven.\" Metinde sözü edilen isim hangisidir?",
+       "c": [
+        "Kadîr",
+        "Hâlık",
+        "Rezzâk",
+        "Vedûd"
+       ],
+       "a": "Vedûd",
+       "x": "Vedûd, kullarını çok seven demektir.",
+       "zorluk": "çok zor",
+       "id": "din-1-t4-09",
+       "kod": "DKAB.5.1.3"
+      },
+      {
+       "s": "Hangisi evrendeki düzen için kullanılan \"ölçü\" kavramına örnektir?",
+       "c": [
+        "Bir oyunun berabere bitmesi",
+        "Havadaki oksijen miktarının canlılar için uygun olması",
+        "Bir binanın boyanması",
+        "Bir öğrencinin defterini kaybetmesi"
+       ],
+       "a": "Havadaki oksijen miktarının canlılar için uygun olması",
+       "x": "Havada canlıların yaşamasına uygun miktarda oksijen bulunması, her şeyin bir ölçüyle yaratıldığını gösterir.",
+       "zorluk": "çok zor",
+       "id": "din-1-t4-10",
+       "kod": "DKAB.5.1.1"
+      },
+      {
+       "s": "İhlas suresini öğrenen Elif, namazlarında ve dualarında Allah'a karşı samimi olmaya özen gösteriyor. Elif'in bu davranışı surenin hangi yönüyle ilgilidir?",
+       "c": [
+        "Surenin adının samimiyet anlamına gelmesiyle",
+        "Surenin Medine'de inmesiyle",
+        "Surenin kısa olmasıyla",
+        "Surenin ticaretten söz etmesiyle"
+       ],
+       "a": "Surenin adının samimiyet anlamına gelmesiyle",
+       "x": "İhlas, samimiyet demektir. Elif sureyi kendi hayatı için anlamlı hâle getirmiştir.",
+       "zorluk": "çok zor",
+       "id": "din-1-t4-11",
+       "kod": "DKAB.5.1.4"
+      },
+      {
+       "s": "\"Evrendeki düzen kendi kendine oluşmuştur.\" diyen birine verilebilecek **en güçlü** cevap hangisidir?",
+       "c": [
+        "Evren çok büyüktür, bu yüzden düzeni anlaşılmaz.",
+        "Düzen yalnız bazı yerlerde vardır.",
+        "Karışık harfler kendiliğinden anlamlı bir kitap oluşturamaz, düzen bir yaratıcıyı gösterir.",
+        "Herkes istediği gibi düşünebilir."
+       ],
+       "a": "Karışık harfler kendiliğinden anlamlı bir kitap oluşturamaz, düzen bir yaratıcıyı gösterir.",
+       "x": "Düzenli bir şeyin kendiliğinden oluşmadığını gösteren örnek, evrendeki düzenin bir yaratıcısı olduğunu en iyi açıklar.",
+       "zorluk": "çok zor",
+       "id": "din-1-t4-12",
+       "kod": "DKAB.5.1.2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "din-2",
+   "ad": "Namaz",
+   "unite": 2,
+   "uniteAd": "Namaz",
+   "kodlar": [
+    "DKAB.5.2.1",
+    "DKAB.5.2.2",
+    "DKAB.5.2.3",
+    "DKAB.5.2.4"
+   ],
+   "haftalar": null,
+   "not": "### 1. Allah'ın huzurunda olmak: Namaz\n- **Namaz**, belirli vakitlerde, belirli hareket ve okumalarla Allah'a yapılan ibadettir. İslam'ın beş şartından biridir.\n- Ergenlik çağına gelmiş, akıl sağlığı yerinde olan her Müslüman'a **günde beş vakit** namaz farzdır.\n- Beş vakit namaz, Hz. Muhammed'e (sav) **Miraç** gecesinde farz kılınmıştır.\n- Namaz vakitleri: **sabah, öğle, ikindi, akşam, yatsı**. Namaz vakitlerini **ezan** haber verir.\n\n**Namazın çeşitleri**\n\n| Çeşit | Anlamı | Örnekler |\n|---|---|---|\n| Farz | Allah'ın kesin olarak emrettiği | Beş vakit namazın farzları, cuma namazı, cenaze namazı |\n| Vacip | Farz kadar kesin olmayan ama yapılması gereken | Vitir namazı, bayram namazları |\n| Nafile | Farz ve vacip dışında, gönüllü kılınan | Sünnetler, teravih, kuşluk ve teheccüt namazı |\n\n> **Not:** Cenaze namazı **farz-ı kifayedir**: Bir kısım Müslüman kılınca diğerlerinin üzerinden sorumluluk kalkar.\n\n**Beş vakit namazın rekâtları**\n\n| Vakit | İlk sünnet | Farz | Son sünnet | Vitir |\n|---|---|---|---|---|\n| Sabah | 2 | 2 | – | – |\n| Öğle | 4 | 4 | 2 | – |\n| İkindi | 4 | 4 | – | – |\n| Akşam | – | 3 | 2 | – |\n| Yatsı | 4 | 4 | 2 | 3 (vacip) |\n\n- Farzların toplamı **17** rekâttır (2 + 4 + 4 + 3 + 4).\n- **Rekât:** Ayakta durma, rükû ve iki secdeden oluşan namaz bölümüdür.\n\n### 2. Namazın kılınışı\nNamazın 12 farzı vardır. Bunların 6'sı namazdan önce (hazırlık), 6'sı namazın içinde yerine getirilir.\n\n| Hazırlık şartları (namazın dışındaki farzlar) | Kılınış şartları (namazın içindeki farzlar) |\n|---|---|\n| **Hadesten taharet:** Abdest almak, gerekiyorsa gusletmek | **İftitah tekbiri:** \"Allahu ekber\" diyerek namaza başlamak |\n| **Necasetten taharet:** Beden, elbise ve namaz yerinin temiz olması | **Kıyam:** Ayakta durmak |\n| **Setr-i avret:** Vücudun örtülmesi gereken yerlerini örtmek | **Kıraat:** Ayakta Kur'an'dan bir bölüm okumak |\n| **İstikbal-i kıble:** Kıbleye (Kâbe'ye) yönelmek | **Rükû:** Eller dizlerde, öne eğilmek |\n| **Vakit:** Namazı vaktinde kılmak | **Secde:** Alın, burun, eller, dizler ve ayak parmaklarını yere koymak |\n| **Niyet:** Hangi namazı kılacağını kalben belirlemek | **Ka'de-i ahîre:** Son oturuşta tahiyyatı okuyacak kadar oturmak |\n\n**Namazın kılınış sırası:** niyet → iftitah tekbiri → kıyam ve kıraat → rükû → secde → oturuş → selam\n\n- Namaz sağa ve sola **selam** verilerek bitirilir.\n- Cemaatle namazı kıldıran kişiye **imam**, ezan okuyan kişiye **müezzin** denir. Farz namazdan önce okunan çağrıya **kamet** denir.\n- **Abdestin farzları:** Yüzü yıkamak, kolları dirseklerle birlikte yıkamak, başın dörtte birini meshetmek, ayakları topuklarla birlikte yıkamak.\n\n### 3. Namazın insana kazandırdıkları\n- **Düzen ve zaman bilinci:** Günü vakitlere göre planlamayı öğretir.\n- **Temizlik:** Abdest ve temiz yer, elbise şartı temizliği alışkanlık hâline getirir.\n- **Kötülükten uzak durma:** \"Namaz, insanı hayâsızlıktan ve kötülükten alıkoyar.\" (Ankebût suresi, 45. ayet)\n- **Kardeşlik ve eşitlik:** Camide zengin-yoksul herkes aynı safta durur.\n- **Sabır, huzur ve şükür:** Kişi Allah'ı anar, nimetlere teşekkür eder.\n\n### 4. Bir dua öğreniyorum: Tahiyyat duası\n- Namazda **oturuşlarda** (ka'de) okunur.\n- **Okunuşu:** Ettehiyyâtü lillâhi vessalevâtü vettayyibât. Esselâmü aleyke eyyühen-nebiyyü ve rahmetullâhi ve berakâtüh. Esselâmü aleynâ ve alâ ibâdillâhis-sâlihîn. Eşhedü en lâ ilâhe illallâh ve eşhedü enne Muhammeden abdühû ve resûlüh.\n- **Anlamı:** \"Bütün dualar, ibadetler ve güzel sözler Allah'adır. Ey Peygamber! Allah'ın selamı, rahmeti ve bereketi senin üzerine olsun. Selam bizim üzerimize ve Allah'ın iyi kullarının üzerine olsun. Şahitlik ederim ki Allah'tan başka ilah yoktur. Yine şahitlik ederim ki Muhammed O'nun kulu ve elçisidir.\"\n- **Özeti:** Bütün ibadetler Allah'a aittir. Peygamberimize, kendimize ve iyi insanlara selam verilir. Allah'ın birliğine ve Hz. Muhammed'in peygamberliğine şahitlik edilir.\n\n### Sık yapılan hatalar\n- Vitir namazını farz sanmak: Vitir **vaciptir**.\n- Hazırlık şartlarıyla kılınış şartlarını karıştırmak: Abdest, kıble ve niyet namazdan önce; tekbir, kıyam, rükû, secde namazın içindedir.\n- Kamet ile ezanı karıştırmak: Ezan vakti haber verir, kamet farz namaza başlarken okunur.",
+   "testler": [
+    {
+     "no": 1,
+     "sorular": [
+      {
+       "s": "Müslümanlara günde kaç vakit namaz farzdır?",
+       "c": [
+        "4",
+        "5",
+        "7",
+        "3"
+       ],
+       "a": "5",
+       "x": "Sabah, öğle, ikindi, akşam ve yatsı olmak üzere günde beş vakit namaz farzdır.",
+       "zorluk": "kolay",
+       "id": "din-2-t1-01",
+       "kod": "DKAB.5.2.1"
+      },
+      {
+       "s": "Aşağıdakilerden hangisi namaz vakitlerinden biri **değildir**?",
+       "c": [
+        "Yatsı",
+        "İkindi",
+        "Akşam",
+        "Kuşluk vakti"
+       ],
+       "a": "Kuşluk vakti",
+       "x": "Beş vakit; sabah, öğle, ikindi, akşam ve yatsıdır. Kuşluk namazı nafiledir, beş vakitten biri değildir.",
+       "zorluk": "kolay",
+       "id": "din-2-t1-02",
+       "kod": "DKAB.5.2.1"
+      },
+      {
+       "s": "Namaza başlamak için abdest almak hangi şarta örnektir?",
+       "c": [
+        "İstikbal-i kıble",
+        "Hadesten taharet",
+        "Setr-i avret",
+        "Kıraat"
+       ],
+       "a": "Hadesten taharet",
+       "x": "Abdest ve gusülle temizlenmek hadesten taharettir.",
+       "zorluk": "kolay",
+       "id": "din-2-t1-03",
+       "kod": "DKAB.5.2.2"
+      },
+      {
+       "s": "Namaz kılarken hangi yöne dönülür?",
+       "c": [
+        "Kâbe'nin bulunduğu yöne (kıbleye)",
+        "Evin kapısına",
+        "En yakın camiye",
+        "Güneşin doğduğu yöne"
+       ],
+       "a": "Kâbe'nin bulunduğu yöne (kıbleye)",
+       "x": "Namazda Kâbe yönüne, yani kıbleye dönülür.",
+       "zorluk": "kolay",
+       "id": "din-2-t1-04",
+       "kod": "DKAB.5.2.2"
+      },
+      {
+       "s": "Tahiyyat duası namazın hangi bölümünde okunur?",
+       "c": [
+        "Oturuşlarda",
+        "Ayakta dururken",
+        "Rükûda",
+        "Secdede"
+       ],
+       "a": "Oturuşlarda",
+       "x": "Tahiyyat duası namazdaki oturuşlarda okunur.",
+       "zorluk": "kolay",
+       "id": "din-2-t1-05",
+       "kod": "DKAB.5.2.4"
+      },
+      {
+       "s": "Namaz vakitlerinin girdiğini haber veren çağrıya ne ad verilir?",
+       "c": [
+        "Selam",
+        "Kamet",
+        "Tekbir",
+        "Ezan"
+       ],
+       "a": "Ezan",
+       "x": "Ezan, namaz vaktinin girdiğini haber verir.",
+       "zorluk": "kolay",
+       "id": "din-2-t1-06",
+       "kod": "DKAB.5.2.1"
+      },
+      {
+       "s": "Namazın insana kazandırdığı alışkanlıklardan biri hangisidir?",
+       "c": [
+        "Temizlik",
+        "Kıskançlık",
+        "Tembellik",
+        "Savurganlık"
+       ],
+       "a": "Temizlik",
+       "x": "Abdest, temiz elbise ve temiz yer şartı temizliği alışkanlık hâline getirir.",
+       "zorluk": "kolay",
+       "id": "din-2-t1-07",
+       "kod": "DKAB.5.2.3"
+      },
+      {
+       "s": "Namaz nasıl bitirilir?",
+       "c": [
+        "Ayağa kalkılarak",
+        "Rükûya eğilerek",
+        "Sağa ve sola selam verilerek",
+        "Tekbir alınarak"
+       ],
+       "a": "Sağa ve sola selam verilerek",
+       "x": "Namaz, son oturuştan sonra sağa ve sola selam verilerek bitirilir.",
+       "zorluk": "kolay",
+       "id": "din-2-t1-08",
+       "kod": "DKAB.5.2.2"
+      },
+      {
+       "s": "Vitir namazının hükmü nedir?",
+       "c": [
+        "Farz",
+        "Nafile",
+        "Vacip",
+        "Sünnet"
+       ],
+       "a": "Vacip",
+       "x": "Vitir namazı vaciptir, yatsıdan sonra kılınır.",
+       "zorluk": "kolay",
+       "id": "din-2-t1-09",
+       "kod": "DKAB.5.2.1"
+      },
+      {
+       "s": "Cemaatle kılınan namazı kıldıran kişiye ne ad verilir?",
+       "c": [
+        "Müezzin",
+        "Hafız",
+        "Cemaat",
+        "İmam"
+       ],
+       "a": "İmam",
+       "x": "Namazı kıldıran kişi imamdır. Ezan okuyan kişi müezzindir.",
+       "zorluk": "kolay",
+       "id": "din-2-t1-10",
+       "kod": "DKAB.5.2.2"
+      },
+      {
+       "s": "Beş vakit namaz Hz. Muhammed'e hangi olay sırasında farz kılınmıştır?",
+       "c": [
+        "Mekke'nin fethi",
+        "Miraç",
+        "Hicret",
+        "Bedir Savaşı"
+       ],
+       "a": "Miraç",
+       "x": "Beş vakit namaz Miraç gecesinde farz kılınmıştır.",
+       "zorluk": "orta",
+       "id": "din-2-t1-11",
+       "kod": "DKAB.5.2.1"
+      },
+      {
+       "s": "Tahiyyat duasında kime selam verilir?",
+       "c": [
+        "Camideki cemaate",
+        "Yalnızca imama",
+        "Peygamberimize, kendimize ve Allah'ın iyi kullarına",
+        "Yalnızca anne ve babamıza"
+       ],
+       "a": "Peygamberimize, kendimize ve Allah'ın iyi kullarına",
+       "x": "Tahiyyat duasında Peygamberimize, kendimize ve Allah'ın iyi kullarına selam verilir.",
+       "zorluk": "orta",
+       "id": "din-2-t1-12",
+       "kod": "DKAB.5.2.4"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "sorular": [
+      {
+       "s": "Aşağıdakilerden hangisi **farz** olan bir namazdır?",
+       "c": [
+        "Cuma namazı",
+        "Teravih namazı",
+        "Vitir namazı",
+        "Bayram namazı"
+       ],
+       "a": "Cuma namazı",
+       "x": "Cuma namazı farzdır. Vitir ve bayram namazları vacip, teravih nafiledir.",
+       "zorluk": "orta",
+       "id": "din-2-t2-01",
+       "kod": "DKAB.5.2.1"
+      },
+      {
+       "s": "Sabah namazının farzı kaç rekâttır?",
+       "c": [
+        "1",
+        "2",
+        "3",
+        "4"
+       ],
+       "a": "2",
+       "x": "Sabah namazı 2 rekât sünnet ve 2 rekât farzdan oluşur.",
+       "zorluk": "orta",
+       "id": "din-2-t2-02",
+       "kod": "DKAB.5.2.1"
+      },
+      {
+       "s": "Aşağıdakilerden hangisi namazın **içindeki** farzlardan biridir?",
+       "c": [
+        "Niyet",
+        "Rükû",
+        "Kıbleye dönmek",
+        "Abdest"
+       ],
+       "a": "Rükû",
+       "x": "Rükû namazın içinde yapılır. Abdest, niyet ve kıbleye dönmek hazırlık şartlarıdır.",
+       "zorluk": "orta",
+       "id": "din-2-t2-03",
+       "kod": "DKAB.5.2.2"
+      },
+      {
+       "s": "\"Allahu ekber\" diyerek namaza başlamaya ne denir?",
+       "c": [
+        "İftitah tekbiri",
+        "Ka'de-i ahîre",
+        "Kamet",
+        "Kıraat"
+       ],
+       "a": "İftitah tekbiri",
+       "x": "Namaza \"Allahu ekber\" diyerek başlamak iftitah tekbiridir.",
+       "zorluk": "orta",
+       "id": "din-2-t2-04",
+       "kod": "DKAB.5.2.2"
+      },
+      {
+       "s": "\"Namaz, insanı hayâsızlıktan ve kötülükten alıkoyar.\" ayeti namazın hangi faydasını anlatır?",
+       "c": [
+        "Kötü davranışlardan uzak tutmasını",
+        "Arkadaş edinmeyi sağlamasını",
+        "Vücudu güçlendirmesini",
+        "Zengin olmayı sağlamasını"
+       ],
+       "a": "Kötü davranışlardan uzak tutmasını",
+       "x": "Ayet, namazın insanı kötülükten uzak tuttuğunu bildirir.",
+       "zorluk": "orta",
+       "id": "din-2-t2-05",
+       "kod": "DKAB.5.2.3"
+      },
+      {
+       "s": "Akşam namazının farzı kaç rekâttır?",
+       "c": [
+        "4",
+        "5",
+        "2",
+        "3"
+       ],
+       "a": "3",
+       "x": "Akşam namazının farzı 3 rekâttır. Ardından 2 rekât sünnet kılınır.",
+       "zorluk": "orta",
+       "id": "din-2-t2-06",
+       "kod": "DKAB.5.2.1"
+      },
+      {
+       "s": "Namazda ayakta durmaya ne ad verilir?",
+       "c": [
+        "Rükû",
+        "Secde",
+        "Kıyam",
+        "Kıraat"
+       ],
+       "a": "Kıyam",
+       "x": "Namazda ayakta durmak kıyamdır.",
+       "zorluk": "orta",
+       "id": "din-2-t2-07",
+       "kod": "DKAB.5.2.2"
+      },
+      {
+       "s": "Tahiyyat duasının son bölümünde neye şahitlik edilir?",
+       "c": [
+        "Namazın faydalarına",
+        "Kur'an'ın 114 sure olduğuna",
+        "Allah'ın birliğine ve Hz. Muhammed'in O'nun kulu ve elçisi olduğuna",
+        "Kâbe'nin Mekke'de olduğuna"
+       ],
+       "a": "Allah'ın birliğine ve Hz. Muhammed'in O'nun kulu ve elçisi olduğuna",
+       "x": "Duanın sonunda \"Allah'tan başka ilah olmadığına ve Muhammed'in O'nun kulu ve elçisi olduğuna\" şahitlik edilir.",
+       "zorluk": "orta",
+       "id": "din-2-t2-08",
+       "kod": "DKAB.5.2.4"
+      },
+      {
+       "s": "Camide herkesin aynı safta yan yana durması namazın hangi değerini öne çıkarır?",
+       "c": [
+        "Bencillik",
+        "Eşitlik ve kardeşlik",
+        "Yarışma",
+        "Gösteriş"
+       ],
+       "a": "Eşitlik ve kardeşlik",
+       "x": "Safta zengin-yoksul herkes yan yana durur. Bu eşitliği ve kardeşliği gösterir.",
+       "zorluk": "orta",
+       "id": "din-2-t2-09",
+       "kod": "DKAB.5.2.3"
+      },
+      {
+       "s": "Namaz kılınacak yerin, elbisenin ve bedenin temiz olmasına ne denir?",
+       "c": [
+        "Setr-i avret",
+        "Hadesten taharet",
+        "İstikbal-i kıble",
+        "Necasetten taharet"
+       ],
+       "a": "Necasetten taharet",
+       "x": "Beden, elbise ve yerin pislikten temiz olması necasetten taharettir.",
+       "zorluk": "orta",
+       "id": "din-2-t2-10",
+       "kod": "DKAB.5.2.2"
+      },
+      {
+       "s": "Bir kısım Müslüman kıldığında diğerlerinin üzerinden sorumluluğun kalktığı namaz hangisidir?",
+       "c": [
+        "Sabah namazı",
+        "Öğle namazı",
+        "Cuma namazı",
+        "Cenaze namazı"
+       ],
+       "a": "Cenaze namazı",
+       "x": "Cenaze namazı farz-ı kifayedir.",
+       "zorluk": "orta",
+       "id": "din-2-t2-11",
+       "kod": "DKAB.5.2.1"
+      },
+      {
+       "s": "Günde beş vakit namaz kılan bir kişi gününü vakitlere göre planlar. Bu durum namazın hangi kazanımına örnektir?",
+       "c": [
+        "Spor yapma",
+        "Çok konuşma",
+        "Zamanı düzenli kullanma",
+        "Para biriktirme"
+       ],
+       "a": "Zamanı düzenli kullanma",
+       "x": "Namaz vakitleri, günü düzenli planlama alışkanlığı kazandırır.",
+       "zorluk": "orta",
+       "id": "din-2-t2-12",
+       "kod": "DKAB.5.2.3"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "sorular": [
+      {
+       "s": "| Namaz | Hükmü |\n|---|---|\n| Teravih | ? |\n| Bayram namazı | Vacip |\n| Cuma namazı | Farz |\nTabloda \"?\" yerine hangisi yazılmalıdır?",
+       "c": [
+        "Vacip",
+        "Farz",
+        "Nafile",
+        "Farz-ı kifaye"
+       ],
+       "a": "Nafile",
+       "x": "Teravih namazı farz ve vacip değildir, gönüllü kılınan nafile bir namazdır.",
+       "zorluk": "zor",
+       "id": "din-2-t3-01",
+       "kod": "DKAB.5.2.1"
+      },
+      {
+       "s": "Aşağıdakilerden hangisi namazın **hazırlık** şartlarından biri **değildir**?",
+       "c": [
+        "Niyet",
+        "Vakit",
+        "Secde",
+        "Setr-i avret"
+       ],
+       "a": "Secde",
+       "x": "Secde namazın içinde yapılan bir farzdır. Diğerleri namazdan önce yerine getirilen şartlardır.",
+       "zorluk": "zor",
+       "id": "din-2-t3-02",
+       "kod": "DKAB.5.2.2"
+      },
+      {
+       "s": "Beş vakit namazın farzlarının toplamı kaç rekâttır?",
+       "c": [
+        "20",
+        "40",
+        "15",
+        "17"
+       ],
+       "a": "17",
+       "x": "2 + 4 + 4 + 3 + 4 = 17 rekât eder.",
+       "zorluk": "zor",
+       "id": "din-2-t3-03",
+       "kod": "DKAB.5.2.1"
+      },
+      {
+       "s": "\"Ey Peygamber! Allah'ın selamı, rahmeti ve bereketi senin üzerine olsun.\" Bu cümle hangi duanın anlamında yer alır?",
+       "c": [
+        "Rabbena",
+        "Sübhaneke",
+        "Kunut",
+        "Tahiyyat"
+       ],
+       "a": "Tahiyyat",
+       "x": "Bu cümle Tahiyyat duasının anlamındandır.",
+       "zorluk": "zor",
+       "id": "din-2-t3-04",
+       "kod": "DKAB.5.2.4"
+      },
+      {
+       "s": "Ahmet namaz kılarken rükûdan kalktıktan sonra hangi hareketi yapmalıdır?",
+       "c": [
+        "Abdest almak",
+        "İftitah tekbiri almak",
+        "Secdeye gitmek",
+        "Selam vermek"
+       ],
+       "a": "Secdeye gitmek",
+       "x": "Namazda rükûdan sonra secdeye gidilir.",
+       "zorluk": "zor",
+       "id": "din-2-t3-05",
+       "kod": "DKAB.5.2.2"
+      },
+      {
+       "s": "Bir öğrenci, namaz kılmaya başladıktan sonra odasını ve kıyafetlerini daha temiz tutmaya başladı. Bu durumun **en önemli** nedeni hangisidir?",
+       "c": [
+        "Namazın yalnız camide kılınması",
+        "Namazın temizliği şart koşması",
+        "Namazın sabah kılınması",
+        "Namazın uzun sürmesi"
+       ],
+       "a": "Namazın temizliği şart koşması",
+       "x": "Namaz için beden, elbise ve yer temizliği şarttır. Bu da temizliği alışkanlık hâline getirir.",
+       "zorluk": "zor",
+       "id": "din-2-t3-06",
+       "kod": "DKAB.5.2.3"
+      },
+      {
+       "s": "Aşağıdaki namazlardan hangisinin hükmü diğerlerinden **farklıdır**?",
+       "c": [
+        "Vitir namazı",
+        "Cuma namazı",
+        "Öğle namazının farzı",
+        "Sabah namazının farzı"
+       ],
+       "a": "Vitir namazı",
+       "x": "Vitir vaciptir. Diğerleri farzdır.",
+       "zorluk": "zor",
+       "id": "din-2-t3-07",
+       "kod": "DKAB.5.2.1"
+      },
+      {
+       "s": "Namazın kılınış sırasına göre boş bırakılan yere hangisi gelir?\nniyet → iftitah tekbiri → kıyam ve kıraat → ? → secde",
+       "c": [
+        "Abdest",
+        "Rükû",
+        "Selam",
+        "Ka'de-i ahîre"
+       ],
+       "a": "Rükû",
+       "x": "Kıyam ve kıraattan sonra rükûya eğilinir, sonra secdeye gidilir.",
+       "zorluk": "zor",
+       "id": "din-2-t3-08",
+       "kod": "DKAB.5.2.2"
+      },
+      {
+       "s": "Tahiyyat duasının anlamı için aşağıdakilerden hangisi söylenemez?",
+       "c": [
+        "Bütün ibadetlerin Allah'a ait olduğunu bildirir",
+        "Peygamberimize selam verir",
+        "Allah'ın birliğine şahitlik eder",
+        "Kâbe'nin yapılışını anlatır"
+       ],
+       "a": "Kâbe'nin yapılışını anlatır",
+       "x": "Tahiyyat duasında Kâbe'nin yapılışından söz edilmez.",
+       "zorluk": "zor",
+       "id": "din-2-t3-09",
+       "kod": "DKAB.5.2.4"
+      },
+      {
+       "s": "\"Namaz kılan kişi, günde beş kez Allah'ın huzurunda durduğunu hatırlar. Bu yüzden yalan söylemekten ve haksızlık yapmaktan kaçınır.\" Bu metinde namazın hangi etkisi vurgulanmaktadır?",
+       "c": [
+        "Bedeni güçlendirmesi",
+        "Ahlaki davranışları güzelleştirmesi",
+        "Bilgiyi artırması",
+        "Arkadaşlığı artırması"
+       ],
+       "a": "Ahlaki davranışları güzelleştirmesi",
+       "x": "Metinde namazın kişiyi kötü davranışlardan uzaklaştırdığı vurgulanır.",
+       "zorluk": "zor",
+       "id": "din-2-t3-10",
+       "kod": "DKAB.5.2.3"
+      },
+      {
+       "s": "Elbisesine çamur bulaşan Ali, namaz kılmadan önce elbisesini değiştirdi. Ali hangi şartı yerine getirmiştir?",
+       "c": [
+        "Necasetten taharet",
+        "İstikbal-i kıble",
+        "İftitah tekbiri",
+        "Vakit"
+       ],
+       "a": "Necasetten taharet",
+       "x": "Elbisenin temiz olması necasetten taharet şartıdır.",
+       "zorluk": "zor",
+       "id": "din-2-t3-11",
+       "kod": "DKAB.5.2.2"
+      },
+      {
+       "s": "Yatsı vaktinde kılınan namazların tamamı aşağıdakilerden hangisidir?",
+       "c": [
+        "4 sünnet, 4 farz, 2 son sünnet ve 3 vitir",
+        "3 farz ve 2 sünnet",
+        "4 sünnet ve 4 farz",
+        "2 sünnet ve 2 farz"
+       ],
+       "a": "4 sünnet, 4 farz, 2 son sünnet ve 3 vitir",
+       "x": "Yatsı; 4 sünnet, 4 farz, 2 son sünnet ve 3 rekât vitirden oluşur.",
+       "zorluk": "zor",
+       "id": "din-2-t3-12",
+       "kod": "DKAB.5.2.1"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "sorular": [
+      {
+       "s": "Bir öğrenci namazları şöyle gruplandırıyor:\n| 1. grup | 2. grup | 3. grup |\n|---|---|---|\n| Cuma namazı | Bayram namazı | Teravih |\n| Beş vakit farzlar | ? | Kuşluk namazı |\n\"?\" yerine yazılabilecek namaz ve grupların adları sırasıyla hangisidir?",
+       "c": [
+        "Teheccüt namazı / Vacip, farz, nafile",
+        "Cenaze namazı / Nafile, vacip, farz",
+        "Sabah namazının sünneti / Farz, nafile, vacip",
+        "Vitir namazı / Farz, vacip, nafile"
+       ],
+       "a": "Vitir namazı / Farz, vacip, nafile",
+       "x": "1. grup farz, 2. grup vacip, 3. grup nafiledir. Bayram namazı gibi vacip olan diğer namaz vitirdir.",
+       "zorluk": "çok zor",
+       "id": "din-2-t4-01",
+       "kod": "DKAB.5.2.1"
+      },
+      {
+       "s": "Öğretmen bir öğrencinin namaz kılışını gözlemleyip şu notu aldı: \"Abdestli, temiz elbiseli, kıbleye dönük. Niyet edip tekbirle başladı. Ancak namaz vakti girmeden kıldı.\" Öğrencinin eksik bıraktığı şart hangisidir?",
+       "c": [
+        "İstikbal-i kıble",
+        "Vakit",
+        "Niyet",
+        "Hadesten taharet"
+       ],
+       "a": "Vakit",
+       "x": "Namaz vakti girmeden kılınan namaz geçerli olmaz. Eksik şart vakittir.",
+       "zorluk": "çok zor",
+       "id": "din-2-t4-02",
+       "kod": "DKAB.5.2.2"
+      },
+      {
+       "s": "I. Günü düzenli planlama\nII. Temizlik alışkanlığı\nIII. Başkalarına karşı kibirli olma\nIV. Eşitlik ve kardeşlik duygusu\nYukarıdakilerden hangileri namazın insana kazandırdıkları arasında yer alır?",
+       "c": [
+        "I ve III",
+        "III ve IV",
+        "I, II ve IV",
+        "II ve III"
+       ],
+       "a": "I, II ve IV",
+       "x": "Kibirli olmak namazın kazandırdığı bir özellik değildir. Namaz alçakgönüllülüğü öğretir.",
+       "zorluk": "çok zor",
+       "id": "din-2-t4-03",
+       "kod": "DKAB.5.2.3"
+      },
+      {
+       "s": "Tahiyyat duasının anlamını **değiştirmeden** yapılmış özet hangisidir?",
+       "c": [
+        "Bu evin Rabbine ibadet edin, O sizi açlıktan doyurdu.",
+        "Rabbin için namaz kıl ve kurban kes, seni kötüleyenin soyu kesiktir.",
+        "Bütün ibadetler Allah'a aittir; Peygambere ve iyi kullara selam olsun; Allah birdir ve Muhammed O'nun elçisidir.",
+        "Allah birdir, doğurmamış ve doğurulmamıştır, hiçbir şey O'na denk değildir."
+       ],
+       "a": "Bütün ibadetler Allah'a aittir; Peygambere ve iyi kullara selam olsun; Allah birdir ve Muhammed O'nun elçisidir.",
+       "x": "İlk seçenek Tahiyyat duasının özetidir. Diğerleri sırasıyla İhlas, Kevser ve Kureyş surelerinin anlamlarıdır.",
+       "zorluk": "çok zor",
+       "id": "din-2-t4-04",
+       "kod": "DKAB.5.2.4"
+      },
+      {
+       "s": "Aşağıdaki eşleştirmelerden hangisi **yanlıştır**?",
+       "c": [
+        "Kıraat → Ayakta Kur'an'dan bir bölüm okumak",
+        "Ka'de-i ahîre → Namaza tekbirle başlamak",
+        "İstikbal-i kıble → Kıbleye yönelmek",
+        "Setr-i avret → Vücudun örtülmesi gereken yerlerini örtmek"
+       ],
+       "a": "Ka'de-i ahîre → Namaza tekbirle başlamak",
+       "x": "Ka'de-i ahîre son oturuştur. Tekbirle başlamak iftitah tekbiridir.",
+       "zorluk": "çok zor",
+       "id": "din-2-t4-05",
+       "kod": "DKAB.5.2.2"
+      },
+      {
+       "s": "\"Öğle namazının farzı ile ikindi namazının farzının rekât sayıları ...(1)... Sabah namazının farzı ise ...(2)... rekâttır.\" Boşluklara gelecek ifadeler sırasıyla hangisidir?",
+       "c": [
+        "eşittir / 3",
+        "farklıdır / 2",
+        "farklıdır / 4",
+        "eşittir / 2"
+       ],
+       "a": "eşittir / 2",
+       "x": "Öğle ve ikindi farzları 4'er rekâttır. Sabahın farzı 2 rekâttır.",
+       "zorluk": "çok zor",
+       "id": "din-2-t4-06",
+       "kod": "DKAB.5.2.1"
+      },
+      {
+       "s": "Cuma günü camiye giden Mehmet, safta öğretmeninin, bir esnafın ve bir öğrencinin yan yana durduğunu fark etti. Mehmet'in bu gözleminden varabileceği **en doğru** sonuç hangisidir?",
+       "c": [
+        "Safta herkes mesleğine göre dizilir",
+        "Camiye yalnız yetişkinler gelir",
+        "Namazda insanlar arasında ayrım yapılmaz",
+        "Cuma namazı yalnız camide öğrenilir"
+       ],
+       "a": "Namazda insanlar arasında ayrım yapılmaz",
+       "x": "Namazda herkes aynı safta durur. Bu, insanlar arasında ayrım yapılmadığını gösterir.",
+       "zorluk": "çok zor",
+       "id": "din-2-t4-07",
+       "kod": "DKAB.5.2.3"
+      },
+      {
+       "s": "Tahiyyat duasını öğrenen Zeynep \"Bundan sonra arkadaşlarımla karşılaştığımda onlara güzelce selam vereceğim.\" dedi. Zeynep'i bu karara yönelten duanın hangi bölümüdür?",
+       "c": [
+        "\"Muhammed O'nun kulu ve elçisidir.\"",
+        "\"Bütün dualar ve ibadetler Allah'adır.\"",
+        "\"Şahitlik ederim ki Allah'tan başka ilah yoktur.\"",
+        "\"Selam bizim üzerimize ve Allah'ın iyi kullarının üzerine olsun.\""
+       ],
+       "a": "\"Selam bizim üzerimize ve Allah'ın iyi kullarının üzerine olsun.\"",
+       "x": "Duada kendimize ve iyi insanlara selam verilir. Zeynep bu anlamı kendi hayatına taşımıştır.",
+       "zorluk": "çok zor",
+       "id": "din-2-t4-08",
+       "kod": "DKAB.5.2.4"
+      },
+      {
+       "s": "Namazın farzlarıyla ilgili aşağıdakilerden hangisi doğrudur?",
+       "c": [
+        "Namazın 12 farzı vardır; 6'sı namazdan önce, 6'sı namazın içinde yerine getirilir.",
+        "Namazın 6 farzı vardır ve hepsi namazın içindedir.",
+        "Abdest namazın içindeki farzlardandır.",
+        "Rükû ve secde namazdan önce yapılır."
+       ],
+       "a": "Namazın 12 farzı vardır; 6'sı namazdan önce, 6'sı namazın içinde yerine getirilir.",
+       "x": "Namazın 12 farzı vardır: 6 hazırlık şartı ve 6 kılınış şartı.",
+       "zorluk": "çok zor",
+       "id": "din-2-t4-09",
+       "kod": "DKAB.5.2.2"
+      },
+      {
+       "s": "Öğretmen \"Namaz neden önemlidir?\" diye sordu. Hangi öğrencinin cevabı namazın önemini **en kapsamlı** biçimde açıklar?",
+       "c": [
+        "Elif: \"Namazda arkadaşlarımızla buluşuruz.\"",
+        "Defne: \"Namaz, Allah'a kulluğumuzu gösterir; bizi temizliğe, düzene ve iyiliğe yönlendirir.\"",
+        "Can: \"Namaz kılınca vücudumuz hareket eder.\"",
+        "Mert: \"Namaz vakitleri saatimizi ayarlamamızı sağlar.\""
+       ],
+       "a": "Defne: \"Namaz, Allah'a kulluğumuzu gösterir; bizi temizliğe, düzene ve iyiliğe yönlendirir.\"",
+       "x": "Defne'nin cevabı hem ibadet yönünü hem de kişiye kazandırdıklarını birlikte ele alır.",
+       "zorluk": "çok zor",
+       "id": "din-2-t4-10",
+       "kod": "DKAB.5.2.1"
+      },
+      {
+       "s": "\"Bir adamın evinin önünden bir nehir aksa ve o kişi her gün beş kez bu nehirde yıkansa üzerinde kir kalır mı?\" Peygamberimiz bu benzetmeyle beş vakit namazı anlatmıştır. Bu benzetme namazın hangi yönünü vurgular?",
+       "c": [
+        "İnsanı manevi olarak arındırmasını",
+        "Uzun sürmesini",
+        "Nehir kenarında kılınmasını",
+        "Yalnız sabah kılınmasını"
+       ],
+       "a": "İnsanı manevi olarak arındırmasını",
+       "x": "Hadiste beş vakit namaz, insanı her gün temizleyen bir nehre benzetilmiştir.",
+       "zorluk": "çok zor",
+       "id": "din-2-t4-11",
+       "kod": "DKAB.5.2.3"
+      },
+      {
+       "s": "Aşağıdakilerden hangisi namaz kılarken yapılması gereken hareketlerin **doğru sırasıdır**?",
+       "c": [
+        "Tekbir → Kıyam → Rükû → Secde → Oturuş → Selam",
+        "Kıyam → Tekbir → Secde → Rükû → Selam → Oturuş",
+        "Rükû → Tekbir → Kıyam → Oturuş → Secde → Selam",
+        "Tekbir → Secde → Kıyam → Selam → Rükû → Oturuş"
+       ],
+       "a": "Tekbir → Kıyam → Rükû → Secde → Oturuş → Selam",
+       "x": "Namaz tekbirle başlar; kıyam, rükû, secde ve oturuştan sonra selamla biter.",
+       "zorluk": "çok zor",
+       "id": "din-2-t4-12",
+       "kod": "DKAB.5.2.2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "din-3",
+   "ad": "Kur'an-ı Kerim",
+   "unite": 3,
+   "uniteAd": "Kur'an-ı Kerim",
+   "kodlar": [
+    "DKAB.5.3.1",
+    "DKAB.5.3.2",
+    "DKAB.5.3.3",
+    "DKAB.5.3.4"
+   ],
+   "haftalar": null,
+   "not": "### 1. Kur'an-ı Kerim'in iç düzeni\n| Bölüm | Tanımı | Sayısı |\n|---|---|---|\n| **Ayet** | Kur'an'ın en küçük bölümü. Bir veya birkaç cümleden oluşur. | 6236 |\n| **Sure** | Ayetlerden oluşan, adı olan bölüm. | 114 |\n| **Cüz** | Yaklaşık 20 sayfalık bölüm. | 30 |\n\n- Ayetler bir araya gelerek sureleri, sureler bir araya gelerek Kur'an'ı oluşturur. Sıralama: **ayet → sure → Kur'an**.\n- **İlk sure** Fatiha, **son sure** Nas suresidir.\n- **En uzun sure** Bakara suresi (286 ayet), **en kısa sure** Kevser suresidir (3 ayet).\n- Kur'an'ın kitap hâline getirilmiş nüshasına **Mushaf** denir.\n- Mekke'de inen surelere **Mekki**, Medine'de inen surelere **Medeni** sureler denir.\n\n### 2. Kur'an-ı Kerim'in temel özellikleri\n- Kur'an, **Allah'ın sözüdür** (kelamullah). Vahiy meleği **Cebrail** aracılığıyla Hz. Muhammed'e indirilmiştir.\n- **İlk vahiy:** 610 yılında, Ramazan ayında, **Kadir gecesi**, Hira mağarasında geldi. İlk inen ayetler Alak suresinin ilk beş ayetidir. İlk emir **\"Oku!\"** dur.\n- Kur'an yaklaşık **23 yılda**, olaylara ve ihtiyaçlara göre parça parça indirilmiştir.\n- **Arapça** indirilmiştir. Anlamını öğrenmek için güvenilir **meal** ve **tefsirlerden** yararlanılır.\n- Bütün insanlığa gönderilmiş **son ilahi kitaptır**. Değiştirilmekten korunmuştur.\n- **Hz. Ebubekir** döneminde kitap hâline getirilmiş (Mushaf), **Hz. Osman** döneminde çoğaltılarak İslam şehirlerine gönderilmiştir.\n\n| Kavram | Anlamı |\n|---|---|\n| Vahiy | Allah'ın, mesajını peygamberlerine iletmesi |\n| Meal | Kur'an ayetlerinin başka bir dile çevirisi |\n| Tefsir | Kur'an ayetlerinin anlamını açıklayan eser |\n| Hafız | Kur'an'ın tamamını ezberleyen kişi |\n| Mukabele | Kur'an'ı birinin okuyup diğerlerinin takip etmesi |\n\n### 3. Kur'an-ı Kerim'in ana konuları\nKur'an, hayatı bütün yönleriyle ele alır. Ana konuları beş başlıkta toplanabilir:\n\n| Ana konu | Ne anlatır? | Örnek |\n|---|---|---|\n| **İnanç (iman)** | Allah'a, meleklere, kitaplara, peygamberlere, ahirete inanma | İhlas suresi Allah'ın birliğini anlatır. |\n| **İbadet** | Namaz, oruç, zekât, hac gibi ibadetler | Kevser suresinde namaz ve kurban emredilir. |\n| **Ahlak** | Doğruluk, adalet, sabır, yardımlaşma | \"Ölçü ve tartıyı tam yapın.\" |\n| **Kıssalar** | Peygamberlerin ve geçmiş toplumların ibretli hikâyeleri | Hz. Nuh, Hz. Yusuf, Hz. Musa kıssaları |\n| **Evren ve doğa** | Göklerin, yerin, canlıların yaratılışı ve düzeni | Gece ile gündüzün birbirini izlemesi |\n\n### 4. Bir sure öğreniyorum: Kevser suresi\n- Kur'an'ın **108.** suresidir, **3** ayettir, Mekke'de inmiştir. Kur'an'ın **en kısa** suresidir.\n- **Okunuşu:** İnnâ a'taynâ kel-kevser. Fesalli li rabbike venhar. İnne şânieke hüvel-ebter.\n- **Anlamı:** \"(Ey Muhammed!) Şüphesiz biz sana Kevser'i verdik. Öyleyse Rabbin için namaz kıl ve kurban kes. Asıl soyu kesik olan, sana kin besleyendir.\"\n- **Kevser:** Bol nimet, çok hayır demektir. Cennette bir havuzun adı olarak da açıklanmıştır.\n- **Özeti:** Allah, Peygamberimize pek çok nimet vermiştir. Bu nimetlere şükür için namaz kılınmalı ve kurban kesilmelidir.\n- **Hayatımıza yansıması:** Sahip olduğumuz nimetlerin farkına varmak ve şükretmek.\n\n### Sık yapılan hatalar\n- Ayet ile sureyi karıştırmak: Ayet en küçük bölümdür; sure, ayetlerden oluşur.\n- Meal ile Kur'an'ı aynı şey sanmak: Meal bir çeviridir, Kur'an'ın aslı Arapçadır.\n- En kısa sureyi İhlas sanmak: En kısa sure 3 ayetlik Kevser'dir.",
+   "testler": [
+    {
+     "no": 1,
+     "sorular": [
+      {
+       "s": "Kur'an-ı Kerim'in en küçük bölümüne ne ad verilir?",
+       "c": [
+        "Sure",
+        "Cüz",
+        "Mushaf",
+        "Ayet"
+       ],
+       "a": "Ayet",
+       "x": "Kur'an'ın en küçük bölümü ayettir.",
+       "zorluk": "kolay",
+       "id": "din-3-t1-01",
+       "kod": "DKAB.5.3.1"
+      },
+      {
+       "s": "Kur'an-ı Kerim'de kaç sure vardır?",
+       "c": [
+        "30",
+        "99",
+        "286",
+        "114"
+       ],
+       "a": "114",
+       "x": "Kur'an'da 114 sure vardır. 30, cüz sayısıdır.",
+       "zorluk": "kolay",
+       "id": "din-3-t1-02",
+       "kod": "DKAB.5.3.1"
+      },
+      {
+       "s": "Kur'an-ı Kerim hangi melek aracılığıyla indirilmiştir?",
+       "c": [
+        "Mikail",
+        "Azrail",
+        "Cebrail",
+        "İsrafil"
+       ],
+       "a": "Cebrail",
+       "x": "Vahiy meleği Cebrail'dir.",
+       "zorluk": "kolay",
+       "id": "din-3-t1-03",
+       "kod": "DKAB.5.3.2"
+      },
+      {
+       "s": "Kur'an-ı Kerim hangi dilde indirilmiştir?",
+       "c": [
+        "Farsça",
+        "Arapça",
+        "Türkçe",
+        "İbranice"
+       ],
+       "a": "Arapça",
+       "x": "Kur'an Arapça indirilmiştir.",
+       "zorluk": "kolay",
+       "id": "din-3-t1-04",
+       "kod": "DKAB.5.3.2"
+      },
+      {
+       "s": "Kevser suresi kaç ayettir?",
+       "c": [
+        "5",
+        "4",
+        "7",
+        "3"
+       ],
+       "a": "3",
+       "x": "Kevser suresi 3 ayettir ve Kur'an'ın en kısa suresidir.",
+       "zorluk": "kolay",
+       "id": "din-3-t1-05",
+       "kod": "DKAB.5.3.4"
+      },
+      {
+       "s": "Kur'an-ı Kerim'in ilk suresi hangisidir?",
+       "c": [
+        "Fatiha",
+        "Bakara",
+        "Nas",
+        "İhlas"
+       ],
+       "a": "Fatiha",
+       "x": "Kur'an'ın ilk suresi Fatiha, son suresi Nas'tır.",
+       "zorluk": "kolay",
+       "id": "din-3-t1-06",
+       "kod": "DKAB.5.3.1"
+      },
+      {
+       "s": "İlk vahiy nerede gelmiştir?",
+       "c": [
+        "Hira mağarasında",
+        "Sevr mağarasında",
+        "Kâbe'nin içinde",
+        "Medine'de"
+       ],
+       "a": "Hira mağarasında",
+       "x": "İlk vahiy Hira mağarasında gelmiştir.",
+       "zorluk": "kolay",
+       "id": "din-3-t1-07",
+       "kod": "DKAB.5.3.2"
+      },
+      {
+       "s": "Kur'an-ı Kerim'in tamamını ezberleyen kişiye ne ad verilir?",
+       "c": [
+        "Mütercim",
+        "Hafız",
+        "Müezzin",
+        "İmam"
+       ],
+       "a": "Hafız",
+       "x": "Kur'an'ın tamamını ezberleyen kişiye hafız denir.",
+       "zorluk": "kolay",
+       "id": "din-3-t1-08",
+       "kod": "DKAB.5.3.2"
+      },
+      {
+       "s": "Aşağıdakilerden hangisi Kur'an-ı Kerim'in ana konularından biridir?",
+       "c": [
+        "Moda",
+        "İbadet",
+        "Teknoloji",
+        "Spor"
+       ],
+       "a": "İbadet",
+       "x": "İnanç, ibadet, ahlak, kıssalar ve evren Kur'an'ın ana konularıdır.",
+       "zorluk": "kolay",
+       "id": "din-3-t1-09",
+       "kod": "DKAB.5.3.3"
+      },
+      {
+       "s": "Kevser kelimesinin anlamı hangisidir?",
+       "c": [
+        "Yolculuk, gezi",
+        "Samimiyet, içtenlik",
+        "Bol nimet, çok hayır",
+        "Selam, barış"
+       ],
+       "a": "Bol nimet, çok hayır",
+       "x": "Kevser, bol nimet ve çok hayır demektir.",
+       "zorluk": "kolay",
+       "id": "din-3-t1-10",
+       "kod": "DKAB.5.3.4"
+      },
+      {
+       "s": "Kur'an-ı Kerim kaç cüzden oluşur?",
+       "c": [
+        "30",
+        "40",
+        "20",
+        "114"
+       ],
+       "a": "30",
+       "x": "Kur'an 30 cüzdür. Her cüz yaklaşık 20 sayfadır.",
+       "zorluk": "orta",
+       "id": "din-3-t1-11",
+       "kod": "DKAB.5.3.1"
+      },
+      {
+       "s": "İlk inen ayetlerdeki ilk emir hangisidir?",
+       "c": [
+        "\"Bekle!\"",
+        "\"Dinle!\"",
+        "\"Oku!\"",
+        "\"Yaz!\""
+       ],
+       "a": "\"Oku!\"",
+       "x": "Alak suresinin ilk ayeti \"Oku!\" emriyle başlar.",
+       "zorluk": "orta",
+       "id": "din-3-t1-12",
+       "kod": "DKAB.5.3.2"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "sorular": [
+      {
+       "s": "Kur'an-ı Kerim'in en uzun suresi hangisidir?",
+       "c": [
+        "Bakara",
+        "Nas",
+        "Kevser",
+        "Fatiha"
+       ],
+       "a": "Bakara",
+       "x": "Bakara suresi 286 ayetiyle Kur'an'ın en uzun suresidir.",
+       "zorluk": "orta",
+       "id": "din-3-t2-01",
+       "kod": "DKAB.5.3.1"
+      },
+      {
+       "s": "Kur'an-ı Kerim ayetlerinin başka bir dile çevirisine ne ad verilir?",
+       "c": [
+        "Tefsir",
+        "Mushaf",
+        "Meal",
+        "Hadis"
+       ],
+       "a": "Meal",
+       "x": "Ayetlerin başka bir dile çevirisi mealdir. Tefsir, anlamı ayrıntılı açıklayan eserdir.",
+       "zorluk": "orta",
+       "id": "din-3-t2-02",
+       "kod": "DKAB.5.3.2"
+      },
+      {
+       "s": "Kur'an-ı Kerim'in indirilişi yaklaşık ne kadar sürmüştür?",
+       "c": [
+        "23 yıl",
+        "1 yıl",
+        "10 yıl",
+        "40 yıl"
+       ],
+       "a": "23 yıl",
+       "x": "Kur'an yaklaşık 23 yılda parça parça indirilmiştir.",
+       "zorluk": "orta",
+       "id": "din-3-t2-03",
+       "kod": "DKAB.5.3.2"
+      },
+      {
+       "s": "\"Ölçü ve tartıyı tam yapın.\" ayeti Kur'an'ın hangi ana konusuna örnektir?",
+       "c": [
+        "Kıssalar",
+        "Evren ve doğa",
+        "Ahlak",
+        "İnanç"
+       ],
+       "a": "Ahlak",
+       "x": "Alışverişte dürüst olmayı öğütleyen bu ayet ahlakla ilgilidir.",
+       "zorluk": "orta",
+       "id": "din-3-t2-04",
+       "kod": "DKAB.5.3.3"
+      },
+      {
+       "s": "Kevser suresinde Allah'a şükür için hangi iki ibadet emredilir?",
+       "c": [
+        "Dua etmek ve Kur'an okumak",
+        "Namaz kılmak ve kurban kesmek",
+        "Hacca gitmek ve sadaka vermek",
+        "Oruç tutmak ve zekât vermek"
+       ],
+       "a": "Namaz kılmak ve kurban kesmek",
+       "x": "Surede \"Rabbin için namaz kıl ve kurban kes.\" buyrulur.",
+       "zorluk": "orta",
+       "id": "din-3-t2-05",
+       "kod": "DKAB.5.3.4"
+      },
+      {
+       "s": "Kur'an-ı Kerim ilk kez kimin döneminde kitap hâline getirilmiştir?",
+       "c": [
+        "Hz. Osman",
+        "Hz. Ömer",
+        "Hz. Ali",
+        "Hz. Ebubekir"
+       ],
+       "a": "Hz. Ebubekir",
+       "x": "Kur'an, Hz. Ebubekir döneminde Mushaf hâline getirildi; Hz. Osman döneminde çoğaltıldı.",
+       "zorluk": "orta",
+       "id": "din-3-t2-06",
+       "kod": "DKAB.5.3.2"
+      },
+      {
+       "s": "Aşağıdaki sıralamalardan hangisi küçükten büyüğe doğrudur?",
+       "c": [
+        "Kur'an → Sure → Ayet",
+        "Ayet → Sure → Kur'an",
+        "Ayet → Kur'an → Sure",
+        "Sure → Ayet → Kur'an"
+       ],
+       "a": "Ayet → Sure → Kur'an",
+       "x": "Ayetler sureleri, sureler de Kur'an'ı oluşturur.",
+       "zorluk": "orta",
+       "id": "din-3-t2-07",
+       "kod": "DKAB.5.3.1"
+      },
+      {
+       "s": "Hz. Nuh'un gemisini anlatan ayetler Kur'an'ın hangi ana konusuyla ilgilidir?",
+       "c": [
+        "Kıssalar",
+        "İbadet",
+        "Evren ve doğa",
+        "Ahlak"
+       ],
+       "a": "Kıssalar",
+       "x": "Peygamberlerin ve geçmiş toplumların hikâyeleri kıssalardır.",
+       "zorluk": "orta",
+       "id": "din-3-t2-08",
+       "kod": "DKAB.5.3.3"
+      },
+      {
+       "s": "İlk vahiy hangi gecede gelmiştir?",
+       "c": [
+        "Miraç gecesi",
+        "Berat gecesi",
+        "Regaip gecesi",
+        "Kadir gecesi"
+       ],
+       "a": "Kadir gecesi",
+       "x": "İlk vahiy Ramazan ayında, Kadir gecesi gelmiştir.",
+       "zorluk": "orta",
+       "id": "din-3-t2-09",
+       "kod": "DKAB.5.3.2"
+      },
+      {
+       "s": "Kevser suresi Kur'an'ın kaçıncı suresidir?",
+       "c": [
+        "112",
+        "114",
+        "108",
+        "106"
+       ],
+       "a": "108",
+       "x": "Kevser 108., Kureyş 106., İhlas 112., Nas 114. suredir.",
+       "zorluk": "orta",
+       "id": "din-3-t2-10",
+       "kod": "DKAB.5.3.4"
+      },
+      {
+       "s": "Mekke'de inen surelere ne ad verilir?",
+       "c": [
+        "Uzun sure",
+        "Kısa sure",
+        "Medeni sure",
+        "Mekki sure"
+       ],
+       "a": "Mekki sure",
+       "x": "Mekke'de inen sureler Mekki, Medine'de inen sureler Medeni surelerdir.",
+       "zorluk": "orta",
+       "id": "din-3-t2-11",
+       "kod": "DKAB.5.3.1"
+      },
+      {
+       "s": "\"Gece ile gündüzün birbirini izlemesinde akıl sahipleri için dersler vardır.\" anlamındaki ayet hangi konuyla ilgilidir?",
+       "c": [
+        "Kıssalar",
+        "Evren ve doğa",
+        "Ahlak",
+        "İbadet"
+       ],
+       "a": "Evren ve doğa",
+       "x": "Ayet evrendeki düzene dikkat çeker.",
+       "zorluk": "orta",
+       "id": "din-3-t2-12",
+       "kod": "DKAB.5.3.3"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "sorular": [
+      {
+       "s": "| Bölüm | Sayısı |\n|---|---|\n| Sure | 114 |\n| Cüz | ? |\n| Ayet | 6236 |\nTabloda \"?\" yerine hangisi yazılmalıdır?",
+       "c": [
+        "20",
+        "99",
+        "23",
+        "30"
+       ],
+       "a": "30",
+       "x": "Kur'an 30 cüzdür.",
+       "zorluk": "zor",
+       "id": "din-3-t3-01",
+       "kod": "DKAB.5.3.1"
+      },
+      {
+       "s": "Aşağıdakilerden hangisi Kur'an-ı Kerim'in temel özelliklerinden biri **değildir**?",
+       "c": [
+        "Son ilahi kitap olması",
+        "Yalnız Araplara gönderilmiş olması",
+        "Allah'ın sözü olması",
+        "Değiştirilmekten korunmuş olması"
+       ],
+       "a": "Yalnız Araplara gönderilmiş olması",
+       "x": "Kur'an bütün insanlığa gönderilmiştir, yalnız Araplara değil.",
+       "zorluk": "zor",
+       "id": "din-3-t3-02",
+       "kod": "DKAB.5.3.2"
+      },
+      {
+       "s": "Bir öğrenci Kur'an'dan okuduğu ayetleri şu şekilde gruplandırıyor. Hangisi **yanlış** gruplanmıştır?",
+       "c": [
+        "\"Ölçü ve tartıyı tam yapın.\" → İbadet",
+        "Hz. Yusuf'un kuyuya atılması → Kıssalar",
+        "\"Namazı dosdoğru kılın.\" → İbadet",
+        "\"Allah birdir.\" → İnanç"
+       ],
+       "a": "\"Ölçü ve tartıyı tam yapın.\" → İbadet",
+       "x": "\"Ölçü ve tartıyı tam yapın.\" dürüstlükle ilgilidir, ahlak konusuna girer.",
+       "zorluk": "zor",
+       "id": "din-3-t3-03",
+       "kod": "DKAB.5.3.3"
+      },
+      {
+       "s": "Kevser suresinin anlamını **değiştirmeden** yapılmış özet hangisidir?",
+       "c": [
+        "Namaz insanı kötülükten alıkoyar.",
+        "Allah birdir, her şey O'na muhtaçtır.",
+        "Kureyş'e kış ve yaz yolculukları kolaylaştırılmıştır.",
+        "Allah, Peygamberimize bol nimet vermiştir; bu nimetler için namaz kılınmalı ve kurban kesilmelidir."
+       ],
+       "a": "Allah, Peygamberimize bol nimet vermiştir; bu nimetler için namaz kılınmalı ve kurban kesilmelidir.",
+       "x": "Kevser suresi verilen nimetleri ve şükür için yapılacak ibadetleri anlatır.",
+       "zorluk": "zor",
+       "id": "din-3-t3-04",
+       "kod": "DKAB.5.3.4"
+      },
+      {
+       "s": "\"Kur'an'ın anlamını anlamak isteyen biri ...(1)... okuyabilir, ayetlerin ayrıntılı açıklamasını öğrenmek için ise ...(2)... bakabilir.\" Boşluklara sırasıyla hangisi gelmelidir?",
+       "c": [
+        "tefsir / meale",
+        "meal / tefsire",
+        "Mushaf / hafıza",
+        "hadis / mukabeleye"
+       ],
+       "a": "meal / tefsire",
+       "x": "Meal çeviridir, tefsir ayetleri ayrıntılı açıklayan eserdir.",
+       "zorluk": "zor",
+       "id": "din-3-t3-05",
+       "kod": "DKAB.5.3.2"
+      },
+      {
+       "s": "Aşağıdaki bilgilerden hangisi **yanlıştır**?",
+       "c": [
+        "Kur'an'ın ilk suresi Fatiha'dır.",
+        "Kur'an'ın en kısa suresi İhlas suresidir.",
+        "Kur'an'ın son suresi Nas'tır.",
+        "Kur'an'ın en uzun suresi Bakara'dır."
+       ],
+       "a": "Kur'an'ın en kısa suresi İhlas suresidir.",
+       "x": "En kısa sure 3 ayetlik Kevser'dir. İhlas 4 ayettir.",
+       "zorluk": "zor",
+       "id": "din-3-t3-06",
+       "kod": "DKAB.5.3.1"
+      },
+      {
+       "s": "Kur'an'ın ana konularının çeşitli olması neyi gösterir?",
+       "c": [
+        "Kur'an'ın yalnız bilim kitabı olduğunu",
+        "Kur'an'ın yalnız ibadetleri anlattığını",
+        "Kur'an'ın hayatın her alanına yol gösterdiğini",
+        "Kur'an'ın yalnız geçmişten söz ettiğini"
+       ],
+       "a": "Kur'an'ın hayatın her alanına yol gösterdiğini",
+       "x": "İnançtan ahlaka, ibadetten evrene kadar pek çok konunun yer alması Kur'an'ın hayatı bütün yönleriyle ele aldığını gösterir.",
+       "zorluk": "zor",
+       "id": "din-3-t3-07",
+       "kod": "DKAB.5.3.3"
+      },
+      {
+       "s": "Kur'an-ı Kerim'in olaylara ve ihtiyaçlara göre parça parça indirilmesinin **en önemli** faydası hangisidir?",
+       "c": [
+        "Kur'an'ın daha kısa olması",
+        "Ayetlerin yalnız ezberlenmesi",
+        "İnsanların ayetleri kolayca öğrenip uygulayabilmesi",
+        "Kur'an'ın farklı dillerde inmesi"
+       ],
+       "a": "İnsanların ayetleri kolayca öğrenip uygulayabilmesi",
+       "x": "Parça parça inen ayetler, Müslümanların onları anlayıp hayatına uygulamasını kolaylaştırmıştır.",
+       "zorluk": "zor",
+       "id": "din-3-t3-08",
+       "kod": "DKAB.5.3.2"
+      },
+      {
+       "s": "Kevser suresini okuyan Ayşe, akşam yemeğinde ailesine \"Sahip olduğumuz nimetler için Allah'a şükredelim.\" dedi. Ayşe surenin anlamını nasıl kullanmıştır?",
+       "c": [
+        "Kendi hayatı için anlamlı hâle getirmiştir",
+        "Surenin ayet sayısını öğrenmiştir",
+        "Sureyi Arapça ezberlemiştir",
+        "Surenin nerede indiğini araştırmıştır"
+       ],
+       "a": "Kendi hayatı için anlamlı hâle getirmiştir",
+       "x": "Ayşe, nimetlere şükretme mesajını günlük hayatına taşımıştır.",
+       "zorluk": "zor",
+       "id": "din-3-t3-09",
+       "kod": "DKAB.5.3.4"
+      },
+      {
+       "s": "\"Hz. Osman döneminde çoğaltılarak İslam şehirlerine gönderilen Kur'an nüshası\" için kullanılan kavram hangisidir?",
+       "c": [
+        "Cüz",
+        "Meal",
+        "Tefsir",
+        "Mushaf"
+       ],
+       "a": "Mushaf",
+       "x": "Kitap hâline getirilmiş Kur'an nüshasına Mushaf denir.",
+       "zorluk": "zor",
+       "id": "din-3-t3-10",
+       "kod": "DKAB.5.3.1"
+      },
+      {
+       "s": "İlk vahiy ile ilgili aşağıdakilerden hangisi doğrudur?",
+       "c": [
+        "622 yılında, Medine'de, bir camide gelmiştir.",
+        "610 yılında, Kâbe'de, Kurban Bayramı'nda gelmiştir.",
+        "610 yılında, Ramazan ayında, Hira mağarasında gelmiştir.",
+        "632 yılında, Mekke'de, Miraç gecesi gelmiştir."
+       ],
+       "a": "610 yılında, Ramazan ayında, Hira mağarasında gelmiştir.",
+       "x": "İlk vahiy 610 yılında, Ramazan ayında, Kadir gecesi, Hira mağarasında gelmiştir.",
+       "zorluk": "zor",
+       "id": "din-3-t3-11",
+       "kod": "DKAB.5.3.2"
+      },
+      {
+       "s": "I. Melekler\nII. Namaz ve oruç\nIII. Doğruluk ve sabır\nYukarıdaki konular Kur'an'ın hangi ana konularına aittir?",
+       "c": [
+        "I. İnanç, II. İbadet, III. Ahlak",
+        "I. İnanç, II. Ahlak, III. İbadet",
+        "I. Ahlak, II. İbadet, III. İnanç",
+        "I. İbadet, II. İnanç, III. Kıssalar"
+       ],
+       "a": "I. İnanç, II. İbadet, III. Ahlak",
+       "x": "Meleklere inanmak inanç, namaz ve oruç ibadet, doğruluk ve sabır ahlak konusudur.",
+       "zorluk": "zor",
+       "id": "din-3-t3-12",
+       "kod": "DKAB.5.3.3"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "sorular": [
+      {
+       "s": "Öğretmen tahtaya şunu yazdı: \"Bina - Oda - Tuğla.\" Ardından Kur'an'ın iç düzenini bu örnekle karşılaştırmalarını istedi. Hangi eşleştirme **doğrudur**?",
+       "c": [
+        "Bina → Ayet, Oda → Kur'an, Tuğla → Sure",
+        "Bina → Sure, Oda → Ayet, Tuğla → Kur'an",
+        "Bina → Kur'an, Oda → Sure, Tuğla → Ayet",
+        "Bina → Kur'an, Oda → Ayet, Tuğla → Sure"
+       ],
+       "a": "Bina → Kur'an, Oda → Sure, Tuğla → Ayet",
+       "x": "En küçük parça ayettir (tuğla), ayetler sureyi (oda), sureler Kur'an'ı (bina) oluşturur.",
+       "zorluk": "çok zor",
+       "id": "din-3-t4-01",
+       "kod": "DKAB.5.3.1"
+      },
+      {
+       "s": "Bir öğrenci \"Kur'an'ın temel özellikleri\" konulu sunumuna şu bilgileri ekledi:\nI. Allah'ın sözüdür.\nII. Cebrail aracılığıyla indirilmiştir.\nIII. Bir defada, tek gecede indirilmiştir.\nIV. Bütün insanlığa gönderilmiştir.\nÖğretmen hangi bilginin düzeltilmesini istemelidir?",
+       "c": [
+        "I",
+        "II",
+        "IV",
+        "III"
+       ],
+       "a": "III",
+       "x": "Kur'an yaklaşık 23 yılda parça parça indirilmiştir.",
+       "zorluk": "çok zor",
+       "id": "din-3-t4-02",
+       "kod": "DKAB.5.3.2"
+      },
+      {
+       "s": "\"Kur'an'da peygamberlerin ve geçmiş toplumların hikâyeleri anlatılır. Bu hikâyeler, insanların ders çıkarması içindir.\" Bu metinde Kur'an'ın hangi ana konusu ve amacı anlatılmaktadır?",
+       "c": [
+        "Kıssalar / İbret almak",
+        "Evren / Doğayı tanımak",
+        "İnanç / Meleklere inanmak",
+        "İbadet / Namaz kılmak"
+       ],
+       "a": "Kıssalar / İbret almak",
+       "x": "Kıssalar, geçmişten ibret ve ders almamız için anlatılır.",
+       "zorluk": "çok zor",
+       "id": "din-3-t4-03",
+       "kod": "DKAB.5.3.3"
+      },
+      {
+       "s": "I. Mekke'de inmiştir.\nII. Kur'an'ın en kısa suresidir.\nIII. Allah'ın birliğini anlatır.\nIV. Namaz kılmayı ve kurban kesmeyi emreder.\nYukarıdakilerden hangileri Kevser suresi için doğrudur?",
+       "c": [
+        "I, II ve IV",
+        "Yalnız III",
+        "II ve III",
+        "I ve III"
+       ],
+       "a": "I, II ve IV",
+       "x": "Allah'ın birliğini anlatan İhlas suresidir. Diğer bilgiler Kevser suresi için doğrudur.",
+       "zorluk": "çok zor",
+       "id": "din-3-t4-04",
+       "kod": "DKAB.5.3.4"
+      },
+      {
+       "s": "Kur'an'ın değiştirilmeden bugüne ulaşmasında aşağıdakilerden hangisinin payı **yoktur**?",
+       "c": [
+        "Hz. Ebubekir döneminde Mushaf hâline getirilmesi",
+        "Ayetlerin farklı dillere çevrilip aslının unutulması",
+        "Pek çok sahabinin ayetleri ezberlemesi",
+        "Ayetlerin vahiy kâtiplerince yazılması"
+       ],
+       "a": "Ayetlerin farklı dillere çevrilip aslının unutulması",
+       "x": "Kur'an'ın aslı Arapça olarak korunmuştur. Ezber, yazı ve Mushaf onu korumuştur.",
+       "zorluk": "çok zor",
+       "id": "din-3-t4-05",
+       "kod": "DKAB.5.3.2"
+      },
+      {
+       "s": "Bir öğrenci Kur'an'ın ortasına yakın bir sayfayı açtı ve \"15. cüz\" yazısını gördü. Öğrencinin bu bilgiden çıkarabileceği **en doğru** sonuç hangisidir?",
+       "c": [
+        "Kur'an'ın ilk ayetine geldiğini",
+        "Kur'an'ın yaklaşık yarısına geldiğini",
+        "Kur'an'ın son suresine geldiğini",
+        "15. sureyi okuduğunu"
+       ],
+       "a": "Kur'an'ın yaklaşık yarısına geldiğini",
+       "x": "Kur'an 30 cüzdür. 15. cüz yaklaşık ortadır. Cüz ile sure aynı şey değildir.",
+       "zorluk": "çok zor",
+       "id": "din-3-t4-06",
+       "kod": "DKAB.5.3.1"
+      },
+      {
+       "s": "Aşağıdaki ayet anlamlarından hangisi diğerlerinden **farklı** bir ana konuya aittir?",
+       "c": [
+        "\"Namazı dosdoğru kılın, zekâtı verin.\"",
+        "\"İnsanlara güzel söz söyleyin.\"",
+        "\"Yalan sözden kaçının.\"",
+        "\"Sabredin, Allah sabredenlerle beraberdir.\""
+       ],
+       "a": "\"Namazı dosdoğru kılın, zekâtı verin.\"",
+       "x": "İlk ayet ibadetle, diğerleri ahlakla ilgilidir.",
+       "zorluk": "çok zor",
+       "id": "din-3-t4-07",
+       "kod": "DKAB.5.3.3"
+      },
+      {
+       "s": "\"Asıl soyu kesik olan, sana kin besleyendir.\" Kevser suresindeki bu ayetten çıkarılabilecek sonuç hangisidir?",
+       "c": [
+        "Kurban yalnız bayramda kesilir",
+        "Allah, Peygamberini kötüleyenlere karşı onu teselli etmiştir",
+        "Peygamberimizin hiç düşmanı olmamıştır",
+        "Namaz yalnız camide kılınır"
+       ],
+       "a": "Allah, Peygamberini kötüleyenlere karşı onu teselli etmiştir",
+       "x": "Ayet, Peygamberimizi kötüleyenlere karşı onun teselli edildiğini gösterir.",
+       "zorluk": "çok zor",
+       "id": "din-3-t4-08",
+       "kod": "DKAB.5.3.4"
+      },
+      {
+       "s": "Selim, Kur'an'daki bir ayetin anlamını merak etti. Önce bir sosyal medya paylaşımına baktı, sonra öğretmeninin önerisiyle Diyanet'in mealini ve tefsirini inceledi. Selim'in ikinci yaptığı davranışın doğru olmasının nedeni hangisidir?",
+       "c": [
+        "Daha hızlı sonuca ulaşmış olması",
+        "Arkadaşlarına paylaşım yapmış olması",
+        "Bilgiyi güvenilir kaynaktan doğrulamış olması",
+        "Ayeti Arapça ezberlemiş olması"
+       ],
+       "a": "Bilgiyi güvenilir kaynaktan doğrulamış olması",
+       "x": "Dinî bilgi, meal ve tefsir gibi güvenilir kaynaklardan öğretmen rehberliğinde doğrulanmalıdır.",
+       "zorluk": "çok zor",
+       "id": "din-3-t4-09",
+       "kod": "DKAB.5.3.2"
+      },
+      {
+       "s": "| Sure | Ayet sayısı |\n|---|---|\n| Bakara | 286 |\n| İhlas | 4 |\n| Kevser | 3 |\nBu tablodan hangisi çıkarılamaz?",
+       "c": [
+        "Bakara'nın tablodaki en uzun sure olduğu",
+        "Kevser'in İhlas'tan kısa olduğu",
+        "Surelerin ayet sayılarının farklı olabildiği",
+        "Kevser'in Medine'de indiği"
+       ],
+       "a": "Kevser'in Medine'de indiği",
+       "x": "Tabloda surelerin nerede indiğine dair bilgi yoktur. Ayrıca Kevser Mekke'de inmiştir.",
+       "zorluk": "çok zor",
+       "id": "din-3-t4-10",
+       "kod": "DKAB.5.3.1"
+      },
+      {
+       "s": "Öğretmen \"Kur'an'ın ana konuları\" için bir kavram haritası hazırlattı. Hangi öğrenci haritasına **yanlış** bir örnek koymuştur?",
+       "c": [
+        "Elif: İnanç → Ahirete inanmak",
+        "Arda: Ahlak → Komşuya iyilik",
+        "Ece: İbadet → Oruç tutmak",
+        "Can: Evren ve doğa → Hz. Musa'nın Firavun'a karşı mücadelesi"
+       ],
+       "a": "Can: Evren ve doğa → Hz. Musa'nın Firavun'a karşı mücadelesi",
+       "x": "Hz. Musa'nın mücadelesi kıssalar konusuna örnektir.",
+       "zorluk": "çok zor",
+       "id": "din-3-t4-11",
+       "kod": "DKAB.5.3.3"
+      },
+      {
+       "s": "Kevser suresinin mesajını günlük hayatına **en iyi** yansıtan öğrenci hangisidir?",
+       "c": [
+        "Sureyi ezberleyip anlamını öğrenmeyen Kaan",
+        "Nimetlerini başkalarına gösteriş için kullanan Ada",
+        "Sağlığı ve ailesi için her gün Allah'a şükreden ve ihtiyaç sahiplerine yardım eden Mert",
+        "Elindekileri az bulup sürekli şikâyet eden Deniz"
+       ],
+       "a": "Sağlığı ve ailesi için her gün Allah'a şükreden ve ihtiyaç sahiplerine yardım eden Mert",
+       "x": "Kevser suresi verilen nimetlere şükretmeyi öğütler. Mert bu mesajı hayatına yansıtmıştır.",
+       "zorluk": "çok zor",
+       "id": "din-3-t4-12",
+       "kod": "DKAB.5.3.4"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "din-4",
+   "ad": "Peygamber Kıssaları",
+   "unite": 4,
+   "uniteAd": "Peygamber Kıssaları",
+   "kodlar": [
+    "DKAB.5.4.1",
+    "DKAB.5.4.2",
+    "DKAB.5.4.3"
+   ],
+   "haftalar": null,
+   "not": "### 1. Peygamberlik\n- **Peygamber (resul, nebi):** Allah'ın, mesajını insanlara iletmek için seçtiği elçidir. Peygamberlere Allah'tan **vahiy** gelir.\n- Peygamberler **insandır**: Yer, içer, uyur, çalışır, aile hayatı yaşar. Bu yüzden insanlara örnek olurlar.\n- İlk peygamber **Hz. Âdem**, son peygamber **Hz. Muhammed**'dir. Hz. Muhammed'e \"son peygamber\" anlamında **Hâtemü'l-enbiya** denir.\n- Kur'an'da adı geçen **25** peygamber vardır.\n- **Neden peygamber gönderildi?** İnsanlara Allah'ı tanıtmak, doğru yolu göstermek, güzel ahlakı öğretmek ve örnek olmak için.\n\n**Peygamberlerin özellikleri**\n\n| Özellik | Anlamı |\n|---|---|\n| **Sıdk** | Doğru sözlü olmak, asla yalan söylememek |\n| **Emanet** | Güvenilir olmak |\n| **Fetanet** | Akıllı ve anlayışlı olmak |\n| **İsmet** | Günah işlemekten korunmuş olmak |\n| **Tebliğ** | Allah'tan gelen mesajı eksiksiz iletmek |\n\n**Kitap verilen peygamberler:** Tevrat → Hz. Musa, Zebur → Hz. Davud, İncil → Hz. İsa, Kur'an → Hz. Muhammed\n\n### 2. Peygamber kıssalarından öğütler\n**Kıssa:** Kur'an'da anlatılan, ders ve ibret alınması gereken gerçek hikâyelerdir.\n\n| Peygamber | Kıssada ne olur? | Öğüt |\n|---|---|---|\n| **Hz. Âdem** | Yasak ağacın meyvesinden yer, hatasını anlayınca tövbe eder. | Hata yapınca pişman olup özür dilemek, tövbe etmek |\n| **Hz. Nuh** | Uzun yıllar halkını doğruya çağırır. Allah'ın emriyle gemi yapar, inananlar tufandan kurtulur. | Sabır, kararlılık, Allah'a güven |\n| **Hz. İbrahim** | Putların bir şey yapamadığını sorgular, tek Allah'a inanır. Ateşe atılır, ateş ona serin olur. Misafirlerini güzel ağırlar. | Akıl yürütme, tevhit, cesaret, misafirperverlik |\n| **Hz. Yusuf** | Kardeşleri onu kuyuya atar. Yıllar sonra Mısır'da yönetici olur ve kardeşlerini affeder. | Sabır, dürüstlük, affedicilik |\n| **Hz. Musa** | Zalim Firavun'a karşı Allah'ın mesajını iletir. Kardeşi Hz. Harun ona yardımcı olur. | Zulme karşı durmak, haklıyı savunmak, kardeş dayanışması |\n| **Hz. Yunus** | Halkını terk edince balığın karnında kalır, Allah'a dua edip tövbe eder ve kurtulur. | Umudu kaybetmemek, dua ve tövbe |\n| **Hz. Eyüp** | Malını, sağlığını kaybeder ama sabreder, şükrünü bırakmaz. | Zorluklara sabır |\n| **Hz. Süleyman** | Ordusu geçerken bir karınca diğerlerini uyarır. Hz. Süleyman gülümser, Allah'a şükreder. | Canlılara saygı, şükür |\n\n- Kıssalar bize şunu öğretir: Peygamberler de zorluklar yaşadı. Sabır, dürüstlük ve Allah'a güvenle bu zorlukları aştılar.\n\n### 3. Bir sure öğreniyorum: Kureyş suresi\n- Kur'an'ın **106.** suresidir, **4** ayettir, Mekke'de inmiştir.\n- **Kureyş:** Hz. Muhammed'in de içinden çıktığı, Mekke'de yaşayan ve ticaretle uğraşan kabiledir. Kâbe'nin bakımı ve hacılara hizmet onlara aitti.\n- Kureyşliler **kışın Yemen'e, yazın Şam'a** ticaret kervanları düzenlerdi.\n- **Okunuşu:** Li îlâfi Kureyş. Îlâfihim rihleteş-şitâi ves-sayf. Felya'büdû rabbe hâzel-beyt. Ellezî et'amehüm min cû'in ve âmenehüm min havf.\n- **Anlamı:** \"Kureyş'i alıştırdığı için, onları kış ve yaz yolculuklarına alıştırdığı için, onlar da bu evin (Kâbe'nin) Rabbine ibadet etsinler. O Rab ki onları açlıktan kurtarıp doyurdu, korkudan da emin kıldı.\"\n- **Özeti:** Allah, Kureyşlilere ticaret yolculuklarında kolaylık, yiyecek ve güven vermiştir. Bu nimetlere karşılık yalnız O'na ibadet etmeleri istenir.\n- **Hayatımıza yansıması:** Doyduğumuz ve güvende olduğumuz için Allah'a şükretmek.\n\n### Sık yapılan hatalar\n- Peygamberlerin melek olduğunu sanmak: Peygamberler insandır, onlara vahyi melek getirir.\n- Kitap verilen peygamberleri karıştırmak: Zebur Hz. Davud'a, Tevrat Hz. Musa'ya verilmiştir.\n- Kureyş'i bir yer adı sanmak: Kureyş bir kabilenin adıdır, Mekke ise şehirdir.",
+   "testler": [
+    {
+     "no": 1,
+     "sorular": [
+      {
+       "s": "İlk peygamber kimdir?",
+       "c": [
+        "Hz. Âdem",
+        "Hz. Nuh",
+        "Hz. İbrahim",
+        "Hz. Muhammed"
+       ],
+       "a": "Hz. Âdem",
+       "x": "İlk peygamber Hz. Âdem, son peygamber Hz. Muhammed'dir.",
+       "zorluk": "kolay",
+       "id": "din-4-t1-01",
+       "kod": "DKAB.5.4.1"
+      },
+      {
+       "s": "Kur'an-ı Kerim'de adı geçen peygamber sayısı kaçtır?",
+       "c": [
+        "4",
+        "25",
+        "99",
+        "114"
+       ],
+       "a": "25",
+       "x": "Kur'an'da 25 peygamberin adı geçer.",
+       "zorluk": "kolay",
+       "id": "din-4-t1-02",
+       "kod": "DKAB.5.4.1"
+      },
+      {
+       "s": "Peygamberlerin doğru sözlü olmasına ne ad verilir?",
+       "c": [
+        "Sıdk",
+        "Emanet",
+        "Tebliğ",
+        "Fetanet"
+       ],
+       "a": "Sıdk",
+       "x": "Sıdk, doğru sözlü olmak demektir.",
+       "zorluk": "kolay",
+       "id": "din-4-t1-03",
+       "kod": "DKAB.5.4.1"
+      },
+      {
+       "s": "Allah'ın emriyle gemi yapan peygamber kimdir?",
+       "c": [
+        "Hz. Eyüp",
+        "Hz. Yusuf",
+        "Hz. Nuh",
+        "Hz. Süleyman"
+       ],
+       "a": "Hz. Nuh",
+       "x": "Hz. Nuh Allah'ın emriyle gemi yaptı, inananlar tufandan kurtuldu.",
+       "zorluk": "kolay",
+       "id": "din-4-t1-04",
+       "kod": "DKAB.5.4.2"
+      },
+      {
+       "s": "Kureyş suresi kaç ayettir?",
+       "c": [
+        "6",
+        "4",
+        "3",
+        "5"
+       ],
+       "a": "4",
+       "x": "Kureyş suresi 4 ayettir.",
+       "zorluk": "kolay",
+       "id": "din-4-t1-05",
+       "kod": "DKAB.5.4.3"
+      },
+      {
+       "s": "Kardeşleri tarafından kuyuya atılan peygamber kimdir?",
+       "c": [
+        "Hz. Musa",
+        "Hz. Yunus",
+        "Hz. Yusuf",
+        "Hz. Âdem"
+       ],
+       "a": "Hz. Yusuf",
+       "x": "Hz. Yusuf'u kardeşleri kuyuya atmıştır.",
+       "zorluk": "kolay",
+       "id": "din-4-t1-06",
+       "kod": "DKAB.5.4.2"
+      },
+      {
+       "s": "Hz. Musa'ya indirilen kutsal kitap hangisidir?",
+       "c": [
+        "Zebur",
+        "Tevrat",
+        "Kur'an",
+        "İncil"
+       ],
+       "a": "Tevrat",
+       "x": "Tevrat Hz. Musa'ya, Zebur Hz. Davud'a, İncil Hz. İsa'ya indirilmiştir.",
+       "zorluk": "kolay",
+       "id": "din-4-t1-07",
+       "kod": "DKAB.5.4.1"
+      },
+      {
+       "s": "Kur'an'da anlatılan, ders ve ibret alınacak gerçek hikâyelere ne ad verilir?",
+       "c": [
+        "Masal",
+        "Destan",
+        "Efsane",
+        "Kıssa"
+       ],
+       "a": "Kıssa",
+       "x": "Kur'an'daki ibretli gerçek hikâyelere kıssa denir.",
+       "zorluk": "kolay",
+       "id": "din-4-t1-08",
+       "kod": "DKAB.5.4.2"
+      },
+      {
+       "s": "Kureyş ne demektir?",
+       "c": [
+        "Bir ibadetin adı",
+        "Bir şehrin adı",
+        "Bir dağın adı",
+        "Mekke'de yaşayan bir kabilenin adı"
+       ],
+       "a": "Mekke'de yaşayan bir kabilenin adı",
+       "x": "Kureyş, Mekke'de yaşayan ve Peygamberimizin de içinden çıktığı kabiledir.",
+       "zorluk": "kolay",
+       "id": "din-4-t1-09",
+       "kod": "DKAB.5.4.3"
+      },
+      {
+       "s": "Hastalığına ve kayıplarına rağmen sabreden peygamber kimdir?",
+       "c": [
+        "Hz. Eyüp",
+        "Hz. Musa",
+        "Hz. Nuh",
+        "Hz. İbrahim"
+       ],
+       "a": "Hz. Eyüp",
+       "x": "Hz. Eyüp, sabrıyla örnek olmuş bir peygamberdir.",
+       "zorluk": "kolay",
+       "id": "din-4-t1-10",
+       "kod": "DKAB.5.4.2"
+      },
+      {
+       "s": "Peygamberlere Allah'ın mesajının iletilmesine ne ad verilir?",
+       "c": [
+        "Dua",
+        "Meal",
+        "Vahiy",
+        "Kıssa"
+       ],
+       "a": "Vahiy",
+       "x": "Allah'ın mesajını peygamberlerine iletmesine vahiy denir.",
+       "zorluk": "orta",
+       "id": "din-4-t1-11",
+       "kod": "DKAB.5.4.1"
+      },
+      {
+       "s": "Balığın karnında Allah'a dua edip tövbe eden peygamber kimdir?",
+       "c": [
+        "Hz. Eyüp",
+        "Hz. Âdem",
+        "Hz. Yusuf",
+        "Hz. Yunus"
+       ],
+       "a": "Hz. Yunus",
+       "x": "Hz. Yunus balığın karnında dua etmiş ve kurtulmuştur.",
+       "zorluk": "orta",
+       "id": "din-4-t1-12",
+       "kod": "DKAB.5.4.2"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "sorular": [
+      {
+       "s": "Peygamberlerin güvenilir olmasına ne ad verilir?",
+       "c": [
+        "Fetanet",
+        "İsmet",
+        "Emanet",
+        "Sıdk"
+       ],
+       "a": "Emanet",
+       "x": "Emanet, güvenilir olmak demektir.",
+       "zorluk": "orta",
+       "id": "din-4-t2-01",
+       "kod": "DKAB.5.4.1"
+      },
+      {
+       "s": "Son peygamber anlamına gelen ifade hangisidir?",
+       "c": [
+        "Kelime-i tevhit",
+        "Ehl-i beyt",
+        "Hâtemü'l-enbiya",
+        "Esmaül Hüsna"
+       ],
+       "a": "Hâtemü'l-enbiya",
+       "x": "Hz. Muhammed son peygamberdir; ona Hâtemü'l-enbiya denir.",
+       "zorluk": "orta",
+       "id": "din-4-t2-02",
+       "kod": "DKAB.5.4.1"
+      },
+      {
+       "s": "Hz. Âdem'in kıssasından çıkarılacak **en önemli** öğüt hangisidir?",
+       "c": [
+        "Hata yapınca pişman olup tövbe etmek",
+        "Gemi yapmayı öğrenmek",
+        "Zalim bir yöneticiye karşı durmak",
+        "Ticaret yolculuğuna çıkmak"
+       ],
+       "a": "Hata yapınca pişman olup tövbe etmek",
+       "x": "Hz. Âdem hatasını anlayınca tövbe etmiştir.",
+       "zorluk": "orta",
+       "id": "din-4-t2-03",
+       "kod": "DKAB.5.4.2"
+      },
+      {
+       "s": "Kureyşliler kışın ve yazın hangi yerlere ticaret yolculuğu yapardı?",
+       "c": [
+        "Kışın Şam'a, yazın Yemen'e",
+        "Kışın Yemen'e, yazın Şam'a",
+        "Kışın Mısır'a, yazın Irak'a",
+        "Kışın Medine'ye, yazın Taif'e"
+       ],
+       "a": "Kışın Yemen'e, yazın Şam'a",
+       "x": "Kureyşliler kışın Yemen'e, yazın Şam'a kervan düzenlerdi.",
+       "zorluk": "orta",
+       "id": "din-4-t2-04",
+       "kod": "DKAB.5.4.3"
+      },
+      {
+       "s": "Putların hiçbir şey yapamayacağını sorgulayarak tek Allah'a inanan peygamber kimdir?",
+       "c": [
+        "Hz. İbrahim",
+        "Hz. Yunus",
+        "Hz. Eyüp",
+        "Hz. Âdem"
+       ],
+       "a": "Hz. İbrahim",
+       "x": "Hz. İbrahim akıl yürüterek putların ilah olamayacağını göstermiştir.",
+       "zorluk": "orta",
+       "id": "din-4-t2-05",
+       "kod": "DKAB.5.4.2"
+      },
+      {
+       "s": "Peygamberlerin insan olmasının **en önemli** nedeni hangisidir?",
+       "c": [
+        "Zengin olabilmeleri",
+        "Uzun yaşayabilmeleri",
+        "Görünmez olabilmeleri",
+        "İnsanlara örnek olabilmeleri"
+       ],
+       "a": "İnsanlara örnek olabilmeleri",
+       "x": "Peygamberler insan olduğu için insanlar onların yaşayışını örnek alabilir.",
+       "zorluk": "orta",
+       "id": "din-4-t2-06",
+       "kod": "DKAB.5.4.1"
+      },
+      {
+       "s": "Hz. Musa'nın kıssasında ona yardımcı olan kardeşi kimdir?",
+       "c": [
+        "Hz. Davud",
+        "Hz. Harun",
+        "Hz. İsmail",
+        "Hz. Yusuf"
+       ],
+       "a": "Hz. Harun",
+       "x": "Hz. Harun, kardeşi Hz. Musa'ya yardımcı olmuştur.",
+       "zorluk": "orta",
+       "id": "din-4-t2-07",
+       "kod": "DKAB.5.4.2"
+      },
+      {
+       "s": "Kureyş suresinde sözü edilen \"bu ev\" neresidir?",
+       "c": [
+        "Hira mağarası",
+        "Mescid-i Nebevi",
+        "Kureyşlilerin evleri",
+        "Kâbe"
+       ],
+       "a": "Kâbe",
+       "x": "\"Bu evin Rabbi\" ifadesindeki ev Kâbe'dir.",
+       "zorluk": "orta",
+       "id": "din-4-t2-08",
+       "kod": "DKAB.5.4.3"
+      },
+      {
+       "s": "Peygamberlerin Allah'tan aldıkları mesajı eksiksiz iletmesine ne ad verilir?",
+       "c": [
+        "Tebliğ",
+        "İsmet",
+        "Emanet",
+        "Sıdk"
+       ],
+       "a": "Tebliğ",
+       "x": "Tebliğ, mesajı eksiksiz iletmektir.",
+       "zorluk": "orta",
+       "id": "din-4-t2-09",
+       "kod": "DKAB.5.4.1"
+      },
+      {
+       "s": "Hz. Süleyman'ın kıssasında bir karınca diğer karıncaları uyarır. Bu kıssa bize hangi değeri hatırlatır?",
+       "c": [
+        "Zalime karşı durmak",
+        "Canlılara saygı ve şükür",
+        "Ticarette dürüstlük",
+        "Misafirperverlik"
+       ],
+       "a": "Canlılara saygı ve şükür",
+       "x": "Hz. Süleyman karıncanın uyarısını duyunca gülümsemiş ve Allah'a şükretmiştir.",
+       "zorluk": "orta",
+       "id": "din-4-t2-10",
+       "kod": "DKAB.5.4.2"
+      },
+      {
+       "s": "Yıllar sonra Mısır'da kendisini kuyuya atan kardeşlerini affeden peygamber kimdir?",
+       "c": [
+        "Hz. Musa",
+        "Hz. İbrahim",
+        "Hz. Yusuf",
+        "Hz. Nuh"
+       ],
+       "a": "Hz. Yusuf",
+       "x": "Hz. Yusuf kardeşlerini affederek affediciliğe örnek olmuştur.",
+       "zorluk": "orta",
+       "id": "din-4-t2-11",
+       "kod": "DKAB.5.4.2"
+      },
+      {
+       "s": "Kureyş suresine göre Allah, Kureyşlilere hangi iki nimeti vermiştir?",
+       "c": [
+        "Büyük ordular ve kaleler vermiştir",
+        "Yağmur ve verimli tarlalar vermiştir",
+        "Zenginlik ve uzun ömür vermiştir",
+        "Açlıktan doyurmuş, korkudan emin kılmıştır"
+       ],
+       "a": "Açlıktan doyurmuş, korkudan emin kılmıştır",
+       "x": "Surede \"onları açlıktan doyurdu, korkudan emin kıldı\" buyrulur.",
+       "zorluk": "orta",
+       "id": "din-4-t2-12",
+       "kod": "DKAB.5.4.3"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "sorular": [
+      {
+       "s": "| Özellik | Anlamı |\n|---|---|\n| Fetanet | ? |\n| İsmet | Günahtan korunmuş olmak |\nTabloda \"?\" yerine hangisi yazılmalıdır?",
+       "c": [
+        "Doğru sözlü olmak",
+        "Mesajı iletmek",
+        "Güvenilir olmak",
+        "Akıllı ve anlayışlı olmak"
+       ],
+       "a": "Akıllı ve anlayışlı olmak",
+       "x": "Fetanet, akıllı ve anlayışlı olmak demektir.",
+       "zorluk": "zor",
+       "id": "din-4-t3-01",
+       "kod": "DKAB.5.4.1"
+      },
+      {
+       "s": "Aşağıdaki eşleştirmelerden hangisi **yanlıştır**?",
+       "c": [
+        "Zebur → Hz. Musa",
+        "Kur'an → Hz. Muhammed",
+        "Tevrat → Hz. Musa",
+        "İncil → Hz. İsa"
+       ],
+       "a": "Zebur → Hz. Musa",
+       "x": "Zebur Hz. Davud'a indirilmiştir.",
+       "zorluk": "zor",
+       "id": "din-4-t3-02",
+       "kod": "DKAB.5.4.1"
+      },
+      {
+       "s": "Hz. Nuh uzun yıllar boyunca halkını doğruya çağırdı. Çok azı ona inandı ama o vazgeçmedi. Bu kıssadan çıkarılabilecek öğüt hangisidir?",
+       "c": [
+        "Zorluk olunca hemen vazgeçmek",
+        "Doğru bildiği yolda sabırlı ve kararlı olmak",
+        "Herkesin fikrine uymak",
+        "Yalnız yaşamayı tercih etmek"
+       ],
+       "a": "Doğru bildiği yolda sabırlı ve kararlı olmak",
+       "x": "Hz. Nuh sabır ve kararlılığın örneğidir.",
+       "zorluk": "zor",
+       "id": "din-4-t3-03",
+       "kod": "DKAB.5.4.2"
+      },
+      {
+       "s": "Kureyş suresinin anlamını **değiştirmeden** yapılmış özet hangisidir?",
+       "c": [
+        "Allah Kureyşlilere yiyecek ve güven vermiştir; bu yüzden yalnız O'na ibadet etmelidirler.",
+        "Allah Peygamberimize bol nimet vermiştir; namaz kılın ve kurban kesin.",
+        "Allah birdir, doğurmamış ve doğurulmamıştır.",
+        "Bütün ibadetler Allah'adır; Peygambere selam olsun."
+       ],
+       "a": "Allah Kureyşlilere yiyecek ve güven vermiştir; bu yüzden yalnız O'na ibadet etmelidirler.",
+       "x": "Kureyş suresi, verilen yiyecek ve güven nimetlerine karşılık Allah'a ibadeti öğütler.",
+       "zorluk": "zor",
+       "id": "din-4-t3-04",
+       "kod": "DKAB.5.4.3"
+      },
+      {
+       "s": "\"Ateşe atıldığında Allah ateşe 'serin ve esenlik ol' diye emretti.\" Bu olay hangi peygamberin kıssasında yer alır?",
+       "c": [
+        "Hz. Musa",
+        "Hz. Yusuf",
+        "Hz. Yunus",
+        "Hz. İbrahim"
+       ],
+       "a": "Hz. İbrahim",
+       "x": "Hz. İbrahim ateşe atılmış, ateş ona serin olmuştur.",
+       "zorluk": "zor",
+       "id": "din-4-t3-05",
+       "kod": "DKAB.5.4.2"
+      },
+      {
+       "s": "\"Peygamberler yer, içer, çalışır ve aile hayatı yaşar.\" Bu bilgiden hangi sonuca varılır?",
+       "c": [
+        "Peygamberler melektir",
+        "Peygamberler sonsuza kadar yaşar",
+        "Peygamberler insandır",
+        "Peygamberler vahiy almaz"
+       ],
+       "a": "Peygamberler insandır",
+       "x": "Bu özellikler peygamberlerin insan olduğunu gösterir.",
+       "zorluk": "zor",
+       "id": "din-4-t3-06",
+       "kod": "DKAB.5.4.1"
+      },
+      {
+       "s": "Aşağıdaki kıssa-öğüt eşleştirmelerinden hangisi **yanlıştır**?",
+       "c": [
+        "Hz. Yusuf → Affedicilik",
+        "Hz. Eyüp → Zalim yöneticiye karşı durmak",
+        "Hz. Yunus → Umudu kaybetmemek",
+        "Hz. İbrahim → Misafirperverlik"
+       ],
+       "a": "Hz. Eyüp → Zalim yöneticiye karşı durmak",
+       "x": "Hz. Eyüp sabrın örneğidir. Zalime karşı durmak Hz. Musa'nın kıssasında öne çıkar.",
+       "zorluk": "zor",
+       "id": "din-4-t3-07",
+       "kod": "DKAB.5.4.2"
+      },
+      {
+       "s": "Kureyş suresinde \"kış ve yaz yolculukları\" ifadesiyle anlatılan nedir?",
+       "c": [
+        "Savaş seferleri",
+        "Göç yolculukları",
+        "Hac yolculukları",
+        "Kureyşlilerin ticaret kervanları"
+       ],
+       "a": "Kureyşlilerin ticaret kervanları",
+       "x": "Kureyşliler kışın Yemen'e, yazın Şam'a ticaret yolculuğu yapardı.",
+       "zorluk": "zor",
+       "id": "din-4-t3-08",
+       "kod": "DKAB.5.4.3"
+      },
+      {
+       "s": "Peygamberlerin gönderilme amaçları arasında aşağıdakilerden hangisi yer almaz?",
+       "c": [
+        "Güzel ahlakı öğretmek",
+        "İnsanları zengin etmek",
+        "İnsanlara Allah'ı tanıtmak",
+        "Doğru yolu göstermek"
+       ],
+       "a": "İnsanları zengin etmek",
+       "x": "Peygamberler insanlara doğru yolu ve güzel ahlakı öğretmek için gönderilmiştir.",
+       "zorluk": "zor",
+       "id": "din-4-t3-09",
+       "kod": "DKAB.5.4.1"
+      },
+      {
+       "s": "Bir öğrenci arkadaşının eşyasını kırdığını fark edince hemen özür diledi ve bir daha dikkatli olacağını söyledi. Bu öğrencinin davranışı hangi peygamberin kıssasındaki öğütle benzerlik gösterir?",
+       "c": [
+        "Hz. Âdem",
+        "Hz. Süleyman",
+        "Hz. Nuh",
+        "Hz. Eyüp"
+       ],
+       "a": "Hz. Âdem",
+       "x": "Hz. Âdem hatasını anlayınca pişman olup tövbe etmiştir.",
+       "zorluk": "zor",
+       "id": "din-4-t3-10",
+       "kod": "DKAB.5.4.2"
+      },
+      {
+       "s": "Kureyş suresi ile ilgili aşağıdakilerden hangisi **yanlıştır**?",
+       "c": [
+        "Kâbe'den söz eder",
+        "106. suredir",
+        "Medine'de inmiştir",
+        "4 ayettir"
+       ],
+       "a": "Medine'de inmiştir",
+       "x": "Kureyş suresi Mekke'de inmiştir.",
+       "zorluk": "zor",
+       "id": "din-4-t3-11",
+       "kod": "DKAB.5.4.3"
+      },
+      {
+       "s": "Hz. Yusuf kardeşlerine güç sahibi olduğu bir dönemde kötülük yapmadı, onları affetti. Bu davranış **en çok** hangi değerle ilgilidir?",
+       "c": [
+        "Cömertlik",
+        "Cesaret",
+        "Affedicilik",
+        "Çalışkanlık"
+       ],
+       "a": "Affedicilik",
+       "x": "Hz. Yusuf kendisine kötülük yapanları affetmiştir.",
+       "zorluk": "zor",
+       "id": "din-4-t3-12",
+       "kod": "DKAB.5.4.2"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "sorular": [
+      {
+       "s": "Bir öğrenci peygamberlerin özelliklerini davranışlarla eşleştiriyor. Hangisi **doğru** eşleştirilmiştir?",
+       "c": [
+        "Hiç yalan söylememek → Tebliğ",
+        "Mesajı insanlara eksiksiz iletmek → Fetanet",
+        "Akıllı ve anlayışlı olmak → Sıdk",
+        "Kendisine bırakılan parayı sahibine eksiksiz geri vermek → Emanet"
+       ],
+       "a": "Kendisine bırakılan parayı sahibine eksiksiz geri vermek → Emanet",
+       "x": "Güvenilir olmak ve emaneti korumak emanet sıfatıdır.",
+       "zorluk": "çok zor",
+       "id": "din-4-t4-01",
+       "kod": "DKAB.5.4.1"
+      },
+      {
+       "s": "I. Hz. Nuh → Sabır ve kararlılık\nII. Hz. Musa → Haklıyı savunmak\nIII. Hz. Yunus → Dua ve tövbe\nIV. Hz. Süleyman → Canlılara saygı\nYukarıdaki eşleştirmelerden hangileri doğrudur?",
+       "c": [
+        "I, II, III ve IV",
+        "I ve III",
+        "Yalnız I",
+        "II ve IV"
+       ],
+       "a": "I, II, III ve IV",
+       "x": "Eşleştirmelerin hepsi kıssalardaki öğütlerle uyumludur.",
+       "zorluk": "çok zor",
+       "id": "din-4-t4-02",
+       "kod": "DKAB.5.4.2"
+      },
+      {
+       "s": "Kureyş suresini okuyan Berk şöyle düşündü: \"Her gün sofrada yemeğim var, evimde güvendeyim. Bunlar için Allah'a teşekkür etmeliyim.\" Berk sureyi nasıl yorumlamıştır?",
+       "c": [
+        "Surenin ayet sayısını öğrenmiştir",
+        "Surede anılan nimetleri kendi hayatıyla ilişkilendirmiştir",
+        "Surenin Arapça okunuşunu öğrenmiştir",
+        "Kureyş kabilesinin tarihini ezberlemiştir"
+       ],
+       "a": "Surede anılan nimetleri kendi hayatıyla ilişkilendirmiştir",
+       "x": "Berk, doyurma ve güven nimetlerini kendi hayatına uyarlayarak sureyi anlamlı hâle getirmiştir.",
+       "zorluk": "çok zor",
+       "id": "din-4-t4-03",
+       "kod": "DKAB.5.4.3"
+      },
+      {
+       "s": "\"Allah, insanlara doğru yolu göstermeleri için her topluma peygamber göndermiştir. Peygamberler de insanların içinden seçilmiştir.\" Bu metne göre peygamberlerin insanların içinden seçilmesinin nedeni hangisi olabilir?",
+       "c": [
+        "Peygamberlerin hiç zorluk yaşamaması",
+        "Peygamberlerin vahye ihtiyaç duymaması",
+        "İnsanların onları anlayıp örnek alabilmesi",
+        "İnsanların peygamberleri tanımaması"
+       ],
+       "a": "İnsanların onları anlayıp örnek alabilmesi",
+       "x": "İnsanların içinden çıkan peygamberler, onların dilini ve hayatını bilir; bu yüzden örnek alınabilir.",
+       "zorluk": "çok zor",
+       "id": "din-4-t4-04",
+       "kod": "DKAB.5.4.1"
+      },
+      {
+       "s": "Okulda bazı öğrenciler bir arkadaşlarına haksızlık yapıyordu. Elif korkmadan öğretmene durumu anlattı ve arkadaşını savundu. Elif'in davranışı hangi peygamberin kıssasındaki öğüde **en uygundur**?",
+       "c": [
+        "Hz. Âdem",
+        "Hz. Yunus",
+        "Hz. Eyüp",
+        "Hz. Musa"
+       ],
+       "a": "Hz. Musa",
+       "x": "Hz. Musa zalim Firavun'a karşı durmuş, haklıyı savunmuştur.",
+       "zorluk": "çok zor",
+       "id": "din-4-t4-05",
+       "kod": "DKAB.5.4.2"
+      },
+      {
+       "s": "\"Kureyş'i alıştırdığı için, onları kış ve yaz yolculuklarına alıştırdığı için...\" Bu ayetlerde Kureyşlilere hatırlatılan nedir?",
+       "c": [
+        "Kureyşlilerin Mekke'den göç etmesi gerektiği",
+        "Ticaretin günah olduğu",
+        "Yolculuk yapmanın yasak olduğu",
+        "Ticaret yolculuklarının Allah'ın lütfuyla güvenli ve kolay olduğu"
+       ],
+       "a": "Ticaret yolculuklarının Allah'ın lütfuyla güvenli ve kolay olduğu",
+       "x": "Ayetler, ticaret yolculuklarındaki kolaylığın Allah'ın bir nimeti olduğunu hatırlatır.",
+       "zorluk": "çok zor",
+       "id": "din-4-t4-06",
+       "kod": "DKAB.5.4.3"
+      },
+      {
+       "s": "Aşağıdakilerden hangisi peygamberlik için söylenemez?",
+       "c": [
+        "Kişinin çok çalışarak kazanabileceği bir görevdir",
+        "Hz. Âdem ile başlayıp Hz. Muhammed ile sona ermiştir",
+        "Allah'ın seçtiği kişilere verilen bir görevdir",
+        "Peygamberlere vahiy gelir"
+       ],
+       "a": "Kişinin çok çalışarak kazanabileceği bir görevdir",
+       "x": "Peygamberlik çalışarak kazanılmaz, Allah'ın seçtiği kişilere verilen bir görevdir.",
+       "zorluk": "çok zor",
+       "id": "din-4-t4-07",
+       "kod": "DKAB.5.4.1"
+      },
+      {
+       "s": "Hz. Yunus, Hz. Eyüp ve Hz. Yusuf'un kıssalarında ortak olan öğüt hangisidir?",
+       "c": [
+        "Ticaretle zengin olmak",
+        "Zorluklar karşısında sabredip Allah'a güvenmek",
+        "Gemi yapmayı öğrenmek",
+        "Putları kırmak"
+       ],
+       "a": "Zorluklar karşısında sabredip Allah'a güvenmek",
+       "x": "Üç peygamber de büyük zorluklar yaşamış, sabredip Allah'a güvenmiştir.",
+       "zorluk": "çok zor",
+       "id": "din-4-t4-08",
+       "kod": "DKAB.5.4.2"
+      },
+      {
+       "s": "Aşağıdaki surelerden hangisinin konusu diğerlerinden **farklıdır**?",
+       "c": [
+        "Kureyş: Bir kabileye verilen yiyecek ve güven nimetleri",
+        "İhlas: Her şeyin Allah'a muhtaç olduğu",
+        "İhlas: Allah'ın bir olduğu",
+        "İhlas: Allah'ın eşi ve benzeri olmadığı"
+       ],
+       "a": "Kureyş: Bir kabileye verilen yiyecek ve güven nimetleri",
+       "x": "Üç seçenek İhlas suresinin konusudur. Kureyş suresi ise nimetler ve şükürden söz eder.",
+       "zorluk": "çok zor",
+       "id": "din-4-t4-09",
+       "kod": "DKAB.5.4.3"
+      },
+      {
+       "s": "\"Hz. İbrahim, yıldıza, Ay'a ve Güneş'e bakıp 'Batıp kaybolanları sevmem.' dedi ve onları yaratan Allah'a yöneldi.\" Bu kıssada öne çıkan özellik hangisidir?",
+       "c": [
+        "Gemi yapmak",
+        "Kardeşlerini affetmek",
+        "Akıl yürüterek doğruyu bulmak",
+        "Ticaretle uğraşmak"
+       ],
+       "a": "Akıl yürüterek doğruyu bulmak",
+       "x": "Hz. İbrahim gözlem ve akıl yürütmeyle tek Allah'a ulaşmıştır.",
+       "zorluk": "çok zor",
+       "id": "din-4-t4-10",
+       "kod": "DKAB.5.4.2"
+      },
+      {
+       "s": "Peygamberimiz peygamberlikten önce de dürüstlüğüyle tanınır, Mekkeliler ona \"Muhammedü'l-Emin\" (güvenilir Muhammed) derdi. Bu durum peygamberlerin hangi iki özelliğini birlikte gösterir?",
+       "c": [
+        "İsmet ve tebliğ",
+        "Sıdk ve emanet",
+        "Fetanet ve tebliğ",
+        "Tebliğ ve fetanet"
+       ],
+       "a": "Sıdk ve emanet",
+       "x": "Dürüstlük sıdk, güvenilirlik emanet sıfatıdır.",
+       "zorluk": "çok zor",
+       "id": "din-4-t4-11",
+       "kod": "DKAB.5.4.1"
+      },
+      {
+       "s": "Öğretmen \"Kıssalar neden anlatılır?\" diye sordu. Hangi öğrencinin cevabı **en doğrudur**?",
+       "c": [
+        "Kaan: \"Yalnız eğlenmek ve vakit geçirmek için.\"",
+        "Ece: \"Peygamberlerin isimlerini ezberlemek için.\"",
+        "Ada: \"Geçmişte yaşananlardan ders alıp kendi hayatımızı güzelleştirmek için.\"",
+        "Arda: \"Masal anlatmayı öğrenmek için.\""
+       ],
+       "a": "Ada: \"Geçmişte yaşananlardan ders alıp kendi hayatımızı güzelleştirmek için.\"",
+       "x": "Kıssalar gerçek olaylardır ve ibret almak için anlatılır.",
+       "zorluk": "çok zor",
+       "id": "din-4-t4-12",
+       "kod": "DKAB.5.4.2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "din-5",
+   "ad": "Mimarimizde Dinî Motifler",
+   "unite": 5,
+   "uniteAd": "Mimarimizde Dinî Motifler",
+   "kodlar": [
+    "DKAB.5.5.1",
+    "DKAB.5.5.2",
+    "DKAB.5.5.3"
+   ],
+   "haftalar": null,
+   "not": "### 1. Dinin mimarimize etkisi\nDin, insanların yaşadığı şehirleri ve yaptığı yapıları etkiler. İslam'ın mimarimize etkisi en çok **cami** ve **külliyelerde** görülür.\n\n- **Cami:** Müslümanların cemaatle namaz kıldığı, cuma ve bayram namazlarının kılındığı ibadet yeridir.\n- **Mescit:** Cuma namazı kılınmayan, genellikle küçük ibadet yeridir. İlk mescit, Peygamberimizin Medine'ye giderken yaptırdığı **Kuba Mescidi**'dir.\n- **Külliye:** Caminin çevresinde kurulan yapılar topluluğudur.\n\n| Külliyedeki yapı | Ne işe yarar? |\n|---|---|\n| Medrese | Eğitim yapılan okul |\n| İmaret | Yoksullara ücretsiz yemek verilen aşevi |\n| Darüşşifa | Hastaların tedavi edildiği hastane |\n| Kütüphane | Kitapların saklandığı ve okunduğu yer |\n| Hamam | Temizlik yeri |\n| Sebil | Gelip geçenlere ücretsiz su dağıtılan yapı |\n\n- Vakıflar sayesinde çeşme, köprü, han ve kervansaray gibi hayır eserleri de yapılmıştır.\n\n**Dinî motif ve süsleme sanatları**\n\n| Sanat | Nedir? |\n|---|---|\n| **Hat** | Arap harfleriyle güzel yazı yazma sanatı. Camilerde ayetler ve Allah'ın isimleri yazılır. |\n| **Çini** | Desenli, sırlı, pişirilmiş kil levhalarla duvarları süsleme sanatı |\n| **Tezhip** | Kitap sayfalarını altın yaldız ve boyayla süsleme sanatı |\n| **Kündekâri** | Ahşap parçaları çivi ve tutkal kullanmadan birbirine geçirme sanatı (minber ve kapılarda) |\n| **Kalem işi** | Kubbe ve duvarlara fırçayla yapılan süslemeler |\n| **Taş işçiliği** | Taşa oyularak yapılan süslemeler |\n\n- İslam sanatında genellikle **bitki** (lale, karanfil, rumi) ve **geometrik** desenler ile **yazı** kullanılır.\n\n### 2. Caminin bölümleri\n| Bölüm | Görevi |\n|---|---|\n| **Mihrap** | Kıble yönünü gösteren, imamın namaz kıldırdığı oyuk bölüm |\n| **Minber** | Cuma ve bayram hutbelerinin okunduğu merdivenli, yüksek yer |\n| **Kürsü** | Vaaz verilen, oturularak konuşulan yer |\n| **Minare** | Ezan okunan yüksek kule |\n| **Şerefe** | Minarenin etrafını çeviren balkon |\n| **Kubbe** | Caminin yarım küre biçimindeki üst örtüsü |\n| **Müezzin mahfili** | Müezzinin kamet getirdiği yüksekçe bölüm |\n| **Son cemaat yeri** | Caminin giriş önündeki revaklı bölüm. Sonradan gelenler burada da namaz kılabilir. |\n| **Şadırvan** | Avluda bulunan, abdest alınan musluklu yapı |\n| **Avlu** | Caminin önündeki açık, çevresi duvarla çevrili alan |\n\n### 3. Kültürümüzdeki cami örnekleri\n| Cami | Yeri | Öne çıkan özellikleri |\n|---|---|---|\n| **Selimiye Camii** | Edirne | Mimar Sinan'ın **ustalık eseri**. Dev kubbesi ve 4 ince minaresiyle ünlüdür. UNESCO Dünya Mirası Listesi'ndedir. |\n| **Süleymaniye Camii** | İstanbul | Mimar Sinan'ın **kalfalık eseri**. Büyük bir külliyenin merkezindedir. |\n| **Şehzade Camii** | İstanbul | Mimar Sinan'ın **çıraklık eseri** |\n| **Sultanahmet Camii** | İstanbul | **6 minaresi** ve iç mekândaki mavi çinileri vardır. Mimarı Sedefkâr Mehmet Ağa'dır. |\n| **Bursa Ulu Camii** | Bursa | **20 kubbesi** ve duvarlarındaki büyük hat yazılarıyla bilinir. |\n| **Divriği Ulu Camii ve Darüşşifası** | Sivas | Taş kapılarındaki eşsiz taş işçiliğiyle ünlüdür. UNESCO Dünya Mirası Listesi'ndedir. |\n\n**Üç kutsal mescit:** Mescid-i Haram (Mekke, ortasında Kâbe bulunur), Mescid-i Nebevi (Medine, Peygamber Mescidi), Mescid-i Aksa (Kudüs).\n\n- **Mimar Sinan:** Osmanlı'nın en büyük mimarıdır. Yüzlerce eser yapmıştır.\n- Camiler karşılaştırılırken **yeri, mimarı, minare ve kubbe sayısı, süslemeleri** ve **çevresindeki yapılar** dikkate alınır.\n\n### Sık yapılan hatalar\n- Mihrap ile minberi karıştırmak: Mihrap imamın namaz kıldırdığı oyuk, minber hutbe okunan merdivenli yerdir.\n- Mimar Sinan'ın eserlerini karıştırmak: Çıraklık Şehzade, kalfalık Süleymaniye, ustalık Selimiye.\n- Şadırvan ile sebili karıştırmak: Şadırvan abdest yeri, sebil ücretsiz su dağıtılan yerdir.",
+   "testler": [
+    {
+     "no": 1,
+     "sorular": [
+      {
+       "s": "Camide ezan okunan yüksek kuleye ne ad verilir?",
+       "c": [
+        "Kubbe",
+        "Mihrap",
+        "Minare",
+        "Kürsü"
+       ],
+       "a": "Minare",
+       "x": "Ezan minarede okunur.",
+       "zorluk": "kolay",
+       "id": "din-5-t1-01",
+       "kod": "DKAB.5.5.2"
+      },
+      {
+       "s": "Camide abdest alınan yere ne ad verilir?",
+       "c": [
+        "Mihrap",
+        "Şerefe",
+        "Minber",
+        "Şadırvan"
+       ],
+       "a": "Şadırvan",
+       "x": "Şadırvan, abdest alınan musluklu yapıdır.",
+       "zorluk": "kolay",
+       "id": "din-5-t1-02",
+       "kod": "DKAB.5.5.2"
+      },
+      {
+       "s": "Cuma ve bayram hutbelerinin okunduğu merdivenli yüksek yere ne ad verilir?",
+       "c": [
+        "Minber",
+        "Mihrap",
+        "Avlu",
+        "Kürsü"
+       ],
+       "a": "Minber",
+       "x": "Hutbe minberde okunur.",
+       "zorluk": "kolay",
+       "id": "din-5-t1-03",
+       "kod": "DKAB.5.5.2"
+      },
+      {
+       "s": "Selimiye Camii hangi şehrimizdedir?",
+       "c": [
+        "İstanbul",
+        "Bursa",
+        "Edirne",
+        "Sivas"
+       ],
+       "a": "Edirne",
+       "x": "Selimiye Camii Edirne'dedir.",
+       "zorluk": "kolay",
+       "id": "din-5-t1-04",
+       "kod": "DKAB.5.5.3"
+      },
+      {
+       "s": "Arap harfleriyle güzel yazı yazma sanatına ne ad verilir?",
+       "c": [
+        "Ebru",
+        "Hat",
+        "Çini",
+        "Tezhip"
+       ],
+       "a": "Hat",
+       "x": "Güzel yazı sanatına hat denir.",
+       "zorluk": "kolay",
+       "id": "din-5-t1-05",
+       "kod": "DKAB.5.5.1"
+      },
+      {
+       "s": "Kıble yönünü gösteren ve imamın namaz kıldırdığı bölüm hangisidir?",
+       "c": [
+        "Minber",
+        "Mihrap",
+        "Şadırvan",
+        "Minare"
+       ],
+       "a": "Mihrap",
+       "x": "Mihrap kıble yönünü gösterir.",
+       "zorluk": "kolay",
+       "id": "din-5-t1-06",
+       "kod": "DKAB.5.5.2"
+      },
+      {
+       "s": "Selimiye Camii'nin mimarı kimdir?",
+       "c": [
+        "Mimar Sinan",
+        "Mimar Kemaleddin",
+        "Sedefkâr Mehmet Ağa",
+        "Davut Ağa"
+       ],
+       "a": "Mimar Sinan",
+       "x": "Selimiye, Mimar Sinan'ın ustalık eseridir.",
+       "zorluk": "kolay",
+       "id": "din-5-t1-07",
+       "kod": "DKAB.5.5.3"
+      },
+      {
+       "s": "Caminin çevresinde kurulan medrese, imaret, hamam gibi yapıların hepsine birden ne denir?",
+       "c": [
+        "Külliye",
+        "Mahalle",
+        "Avlu",
+        "Kervansaray"
+       ],
+       "a": "Külliye",
+       "x": "Caminin çevresindeki yapılar topluluğuna külliye denir.",
+       "zorluk": "kolay",
+       "id": "din-5-t1-08",
+       "kod": "DKAB.5.5.1"
+      },
+      {
+       "s": "Caminin yarım küre biçimindeki üst örtüsüne ne ad verilir?",
+       "c": [
+        "Şerefe",
+        "Mihrap",
+        "Avlu",
+        "Kubbe"
+       ],
+       "a": "Kubbe",
+       "x": "Caminin üst örtüsü kubbedir.",
+       "zorluk": "kolay",
+       "id": "din-5-t1-09",
+       "kod": "DKAB.5.5.2"
+      },
+      {
+       "s": "Altı minaresiyle bilinen cami hangisidir?",
+       "c": [
+        "Bursa Ulu Camii",
+        "Sultanahmet Camii",
+        "Şehzade Camii",
+        "Selimiye Camii"
+       ],
+       "a": "Sultanahmet Camii",
+       "x": "Sultanahmet Camii'nin 6 minaresi vardır.",
+       "zorluk": "kolay",
+       "id": "din-5-t1-10",
+       "kod": "DKAB.5.5.3"
+      },
+      {
+       "s": "Külliyede yoksullara ücretsiz yemek verilen yere ne ad verilir?",
+       "c": [
+        "Darüşşifa",
+        "Sebil",
+        "Medrese",
+        "İmaret"
+       ],
+       "a": "İmaret",
+       "x": "İmaret, ücretsiz yemek dağıtılan aşevidir.",
+       "zorluk": "orta",
+       "id": "din-5-t1-11",
+       "kod": "DKAB.5.5.1"
+      },
+      {
+       "s": "Minarenin etrafını çeviren balkona ne ad verilir?",
+       "c": [
+        "Kürsü",
+        "Mahfil",
+        "Şerefe",
+        "Revak"
+       ],
+       "a": "Şerefe",
+       "x": "Minaredeki balkona şerefe denir.",
+       "zorluk": "orta",
+       "id": "din-5-t1-12",
+       "kod": "DKAB.5.5.2"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "sorular": [
+      {
+       "s": "Desenli, sırlı ve pişirilmiş kil levhalarla duvarları süsleme sanatı hangisidir?",
+       "c": [
+        "Çini",
+        "Kündekâri",
+        "Tezhip",
+        "Hat"
+       ],
+       "a": "Çini",
+       "x": "Bu tanım çini sanatına aittir.",
+       "zorluk": "orta",
+       "id": "din-5-t2-01",
+       "kod": "DKAB.5.5.1"
+      },
+      {
+       "s": "Camide vaaz verilen yere ne ad verilir?",
+       "c": [
+        "Şadırvan",
+        "Minber",
+        "Mihrap",
+        "Kürsü"
+       ],
+       "a": "Kürsü",
+       "x": "Vaaz kürsüde, hutbe minberde verilir.",
+       "zorluk": "orta",
+       "id": "din-5-t2-02",
+       "kod": "DKAB.5.5.2"
+      },
+      {
+       "s": "Mimar Sinan'ın \"kalfalık eserim\" dediği cami hangisidir?",
+       "c": [
+        "Selimiye Camii",
+        "Süleymaniye Camii",
+        "Sultanahmet Camii",
+        "Şehzade Camii"
+       ],
+       "a": "Süleymaniye Camii",
+       "x": "Çıraklık Şehzade, kalfalık Süleymaniye, ustalık Selimiye'dir.",
+       "zorluk": "orta",
+       "id": "din-5-t2-03",
+       "kod": "DKAB.5.5.3"
+      },
+      {
+       "s": "Külliyede hastaların tedavi edildiği yapıya ne ad verilir?",
+       "c": [
+        "Darüşşifa",
+        "İmaret",
+        "Medrese",
+        "Hamam"
+       ],
+       "a": "Darüşşifa",
+       "x": "Darüşşifa hastane demektir.",
+       "zorluk": "orta",
+       "id": "din-5-t2-04",
+       "kod": "DKAB.5.5.1"
+      },
+      {
+       "s": "Caminin giriş önündeki, sonradan gelenlerin namaz kılabildiği revaklı bölüme ne ad verilir?",
+       "c": [
+        "Kürsü",
+        "Mihrap",
+        "Müezzin mahfili",
+        "Son cemaat yeri"
+       ],
+       "a": "Son cemaat yeri",
+       "x": "Caminin girişindeki revaklı bölüm son cemaat yeridir.",
+       "zorluk": "orta",
+       "id": "din-5-t2-05",
+       "kod": "DKAB.5.5.2"
+      },
+      {
+       "s": "Divriği Ulu Camii ve Darüşşifası hangi özelliğiyle ünlüdür?",
+       "c": [
+        "Altı minaresi",
+        "Taş kapılarındaki eşsiz taş işçiliği",
+        "Yirmi kubbesi",
+        "Mavi çinileri"
+       ],
+       "a": "Taş kapılarındaki eşsiz taş işçiliği",
+       "x": "Divriği Ulu Camii taş kapılarındaki süslemeleriyle ünlüdür.",
+       "zorluk": "orta",
+       "id": "din-5-t2-06",
+       "kod": "DKAB.5.5.3"
+      },
+      {
+       "s": "Ahşap parçaları çivi ve tutkal kullanmadan birbirine geçirme sanatı hangisidir?",
+       "c": [
+        "Hat",
+        "Kalem işi",
+        "Kündekâri",
+        "Çini"
+       ],
+       "a": "Kündekâri",
+       "x": "Bu sanat kündekâridir. Minber ve kapılarda görülür.",
+       "zorluk": "orta",
+       "id": "din-5-t2-07",
+       "kod": "DKAB.5.5.1"
+      },
+      {
+       "s": "Yirmi kubbesi ve büyük hat yazılarıyla bilinen cami hangisidir?",
+       "c": [
+        "Divriği Ulu Camii",
+        "Süleymaniye Camii",
+        "Selimiye Camii",
+        "Bursa Ulu Camii"
+       ],
+       "a": "Bursa Ulu Camii",
+       "x": "Bursa Ulu Camii 20 kubbesi ve hat yazılarıyla bilinir.",
+       "zorluk": "orta",
+       "id": "din-5-t2-08",
+       "kod": "DKAB.5.5.3"
+      },
+      {
+       "s": "Müezzinin kamet getirdiği yüksekçe bölüme ne ad verilir?",
+       "c": [
+        "Şerefe",
+        "Son cemaat yeri",
+        "Müezzin mahfili",
+        "Minber"
+       ],
+       "a": "Müezzin mahfili",
+       "x": "Müezzin mahfili, müezzinin bulunduğu yüksek bölümdür.",
+       "zorluk": "orta",
+       "id": "din-5-t2-09",
+       "kod": "DKAB.5.5.2"
+      },
+      {
+       "s": "İlk mescit hangisidir?",
+       "c": [
+        "Bursa Ulu Camii",
+        "Selimiye Camii",
+        "Kuba Mescidi",
+        "Mescid-i Aksa"
+       ],
+       "a": "Kuba Mescidi",
+       "x": "Peygamberimiz Medine'ye giderken Kuba Mescidi'ni yaptırmıştır.",
+       "zorluk": "orta",
+       "id": "din-5-t2-10",
+       "kod": "DKAB.5.5.1"
+      },
+      {
+       "s": "Ortasında Kâbe'nin bulunduğu mescit hangisidir?",
+       "c": [
+        "Mescid-i Haram",
+        "Mescid-i Aksa",
+        "Kuba Mescidi",
+        "Mescid-i Nebevi"
+       ],
+       "a": "Mescid-i Haram",
+       "x": "Kâbe, Mekke'deki Mescid-i Haram'ın ortasındadır.",
+       "zorluk": "orta",
+       "id": "din-5-t2-11",
+       "kod": "DKAB.5.5.3"
+      },
+      {
+       "s": "Kitap sayfalarını altın yaldız ve boyayla süsleme sanatına ne ad verilir?",
+       "c": [
+        "Kündekâri",
+        "Tezhip",
+        "Çini",
+        "Hat"
+       ],
+       "a": "Tezhip",
+       "x": "Tezhip, kitap süsleme sanatıdır.",
+       "zorluk": "orta",
+       "id": "din-5-t2-12",
+       "kod": "DKAB.5.5.1"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "sorular": [
+      {
+       "s": "| Bölüm | Görevi |\n|---|---|\n| Minber | Hutbe okunur |\n| ? | Kıble yönünü gösterir |\n| Minare | Ezan okunur |\nTabloda \"?\" yerine hangisi yazılmalıdır?",
+       "c": [
+        "Kürsü",
+        "Şadırvan",
+        "Mihrap",
+        "Kubbe"
+       ],
+       "a": "Mihrap",
+       "x": "Kıble yönünü gösteren bölüm mihraptır.",
+       "zorluk": "zor",
+       "id": "din-5-t3-01",
+       "kod": "DKAB.5.5.2"
+      },
+      {
+       "s": "Aşağıdakilerden hangisi külliyelerin topluma sağladığı faydalardan biri **değildir**?",
+       "c": [
+        "Eğitim verilmesi",
+        "Ücretli eğlence yeri olması",
+        "Yoksullara yemek dağıtılması",
+        "Hastaların tedavi edilmesi"
+       ],
+       "a": "Ücretli eğlence yeri olması",
+       "x": "Külliyeler eğitim, sağlık ve yardım hizmeti veren hayır kurumlarıdır.",
+       "zorluk": "zor",
+       "id": "din-5-t3-02",
+       "kod": "DKAB.5.5.1"
+      },
+      {
+       "s": "Mimar Sinan'ın eserlerinin çıraklık, kalfalık ve ustalık sırasına göre dizilişi hangisidir?",
+       "c": [
+        "Şehzade → Selimiye → Süleymaniye",
+        "Şehzade → Süleymaniye → Selimiye",
+        "Selimiye → Süleymaniye → Şehzade",
+        "Süleymaniye → Şehzade → Selimiye"
+       ],
+       "a": "Şehzade → Süleymaniye → Selimiye",
+       "x": "Çıraklık Şehzade, kalfalık Süleymaniye, ustalık Selimiye'dir.",
+       "zorluk": "zor",
+       "id": "din-5-t3-03",
+       "kod": "DKAB.5.5.3"
+      },
+      {
+       "s": "Cuma günü camiye giden Mert, imamın namaz kıldırmadan önce merdivenli yüksek bir yere çıkıp konuşma yaptığını gördü. İmamın çıktığı yer ve yaptığı konuşma sırasıyla hangisidir?",
+       "c": [
+        "Kürsü / Ezan",
+        "Minare / Kamet",
+        "Minber / Hutbe",
+        "Mihrap / Vaaz"
+       ],
+       "a": "Minber / Hutbe",
+       "x": "Cuma günü hutbe, merdivenli minberde okunur.",
+       "zorluk": "zor",
+       "id": "din-5-t3-04",
+       "kod": "DKAB.5.5.2"
+      },
+      {
+       "s": "Camilerin duvarlarında ayetlerin ve Allah'ın isimlerinin güzel yazıyla yazılması hangi sanatın mimariye yansımasıdır?",
+       "c": [
+        "Hat",
+        "Taş işçiliği",
+        "Çini",
+        "Kündekâri"
+       ],
+       "a": "Hat",
+       "x": "Ayetlerin güzel yazıyla yazılması hat sanatıdır.",
+       "zorluk": "zor",
+       "id": "din-5-t3-05",
+       "kod": "DKAB.5.5.1"
+      },
+      {
+       "s": "Aşağıdaki cami-şehir eşleştirmelerinden hangisi **yanlıştır**?",
+       "c": [
+        "Divriği Ulu Camii → Bursa",
+        "Selimiye Camii → Edirne",
+        "Süleymaniye Camii → İstanbul",
+        "Sultanahmet Camii → İstanbul"
+       ],
+       "a": "Divriği Ulu Camii → Bursa",
+       "x": "Divriği Ulu Camii Sivas'tadır.",
+       "zorluk": "zor",
+       "id": "din-5-t3-06",
+       "kod": "DKAB.5.5.3"
+      },
+      {
+       "s": "Bir camiye girerken sırasıyla avlu, şadırvan, son cemaat yeri ve harim (iç mekân) görülür. Abdest almak isteyen biri hangi bölümde durmalıdır?",
+       "c": [
+        "Son cemaat yeri",
+        "Mihrap",
+        "Minber",
+        "Şadırvan"
+       ],
+       "a": "Şadırvan",
+       "x": "Abdest şadırvanda alınır.",
+       "zorluk": "zor",
+       "id": "din-5-t3-07",
+       "kod": "DKAB.5.5.2"
+      },
+      {
+       "s": "\"Çeşme, köprü, han ve kervansaray gibi yapılar, insanlara karşılıksız hizmet için kurulan kuruluşlar sayesinde yapılmıştır.\" Metinde sözü edilen kuruluşlar hangisidir?",
+       "c": [
+        "Vakıflar",
+        "Fabrikalar",
+        "Şirketler",
+        "Bankalar"
+       ],
+       "a": "Vakıflar",
+       "x": "Vakıflar, hayır amacıyla kurulup topluma hizmet eden kuruluşlardır.",
+       "zorluk": "zor",
+       "id": "din-5-t3-08",
+       "kod": "DKAB.5.5.1"
+      },
+      {
+       "s": "İç mekânındaki mavi çinileri nedeniyle yabancıların \"Mavi Cami\" dediği cami hangisidir?",
+       "c": [
+        "Bursa Ulu Camii",
+        "Sultanahmet Camii",
+        "Selimiye Camii",
+        "Şehzade Camii"
+       ],
+       "a": "Sultanahmet Camii",
+       "x": "Sultanahmet Camii mavi çinileriyle ünlüdür.",
+       "zorluk": "zor",
+       "id": "din-5-t3-09",
+       "kod": "DKAB.5.5.3"
+      },
+      {
+       "s": "Mihrap ile minber arasındaki fark hangisinde doğru verilmiştir?",
+       "c": [
+        "Mihrapta ezan okunur, minberde abdest alınır.",
+        "Mihrap dışarıda, minber minarenin içindedir.",
+        "Mihrapta vaaz verilir, minberde kamet getirilir.",
+        "Mihrapta imam namaz kıldırır, minberde hutbe okunur."
+       ],
+       "a": "Mihrapta imam namaz kıldırır, minberde hutbe okunur.",
+       "x": "Mihrap namaz kıldırılan oyuk, minber hutbe okunan merdivenli yerdir.",
+       "zorluk": "zor",
+       "id": "din-5-t3-10",
+       "kod": "DKAB.5.5.2"
+      },
+      {
+       "s": "İslam sanatındaki süslemelerde en çok hangi desenler kullanılır?",
+       "c": [
+        "Yalnız hayvan figürleri",
+        "Fotoğraflar ve heykeller",
+        "Bitki, geometrik desenler ve yazı",
+        "Yalnız insan resimleri"
+       ],
+       "a": "Bitki, geometrik desenler ve yazı",
+       "x": "İslam sanatında bitki, geometrik desen ve yazı yaygındır.",
+       "zorluk": "zor",
+       "id": "din-5-t3-11",
+       "kod": "DKAB.5.5.1"
+      },
+      {
+       "s": "Aşağıdakilerden hangisi üç kutsal mescitten biri **değildir**?",
+       "c": [
+        "Mescid-i Haram",
+        "Mescid-i Aksa",
+        "Mescid-i Nebevi",
+        "Selimiye Camii"
+       ],
+       "a": "Selimiye Camii",
+       "x": "Üç kutsal mescit Mescid-i Haram, Mescid-i Nebevi ve Mescid-i Aksa'dır.",
+       "zorluk": "zor",
+       "id": "din-5-t3-12",
+       "kod": "DKAB.5.5.3"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "sorular": [
+      {
+       "s": "| Cami | Şehir | Minare | Öne çıkan özellik |\n|---|---|---|---|\n| Selimiye | Edirne | 4 | Mimar Sinan'ın ustalık eseri |\n| Sultanahmet | İstanbul | 6 | Mavi çiniler |\nTabloya göre hangisi **söylenemez**?",
+       "c": [
+        "Selimiye, Mimar Sinan'ın ustalık eseridir.",
+        "Sultanahmet'in minare sayısı Selimiye'den fazladır.",
+        "İki caminin de mimarı Mimar Sinan'dır.",
+        "İki cami farklı şehirlerdedir."
+       ],
+       "a": "İki caminin de mimarı Mimar Sinan'dır.",
+       "x": "Tabloda Sultanahmet'in mimarı yazmaz. Ayrıca Sultanahmet'in mimarı Sedefkâr Mehmet Ağa'dır.",
+       "zorluk": "çok zor",
+       "id": "din-5-t4-01",
+       "kod": "DKAB.5.5.3"
+      },
+      {
+       "s": "Bir külliyede sabah medresede ders okuyan öğrenciler, öğlen imarette yemek yer, hastalar darüşşifada tedavi edilirdi. Bu bilgi dinin mimariye etkisini hangi yönden gösterir?",
+       "c": [
+        "Dinî yapıların eğitim, yardımlaşma ve sağlık hizmetlerini bir araya getirmesi",
+        "Camilerin yalnız süsleme için yapılması",
+        "Medreselerin camiden uzak yapılması",
+        "Külliyelerin yalnız padişahlara hizmet etmesi"
+       ],
+       "a": "Dinî yapıların eğitim, yardımlaşma ve sağlık hizmetlerini bir araya getirmesi",
+       "x": "Külliyeler cami çevresinde eğitim, sağlık ve yardım hizmetlerini bir araya getirmiştir.",
+       "zorluk": "çok zor",
+       "id": "din-5-t4-02",
+       "kod": "DKAB.5.5.1"
+      },
+      {
+       "s": "I. Minare → Ezan okunur.\nII. Kürsü → Hutbe okunur.\nIII. Şadırvan → Abdest alınır.\nIV. Mihrap → Kıble yönünü gösterir.\nYukarıdaki eşleştirmelerden hangisi **yanlıştır**?",
+       "c": [
+        "I",
+        "IV",
+        "II",
+        "III"
+       ],
+       "a": "II",
+       "x": "Kürsüde vaaz verilir, hutbe minberde okunur.",
+       "zorluk": "çok zor",
+       "id": "din-5-t4-03",
+       "kod": "DKAB.5.5.2"
+      },
+      {
+       "s": "Öğretmen iki camiyi karşılaştırmak için şu ölçütleri verdi: yeri, mimarı, kubbe sayısı. Hangi öğrencinin karşılaştırması bu ölçütlere **uygundur**?",
+       "c": [
+        "Ali: \"İki camiyi de ziyaret etmek istiyorum.\"",
+        "Ece: \"Bursa Ulu Camii Bursa'dadır ve 20 kubbesi vardır; Selimiye Edirne'dedir, Mimar Sinan yapmıştır ve büyük tek kubbesi vardır.\"",
+        "Defne: \"Camilerde namaz kılınır.\"",
+        "Can: \"Bursa Ulu Camii çok güzel, Selimiye de çok güzel.\""
+       ],
+       "a": "Ece: \"Bursa Ulu Camii Bursa'dadır ve 20 kubbesi vardır; Selimiye Edirne'dedir, Mimar Sinan yapmıştır ve büyük tek kubbesi vardır.\"",
+       "x": "Ece verilen ölçütlerle karşılaştırma yapmıştır.",
+       "zorluk": "çok zor",
+       "id": "din-5-t4-04",
+       "kod": "DKAB.5.5.3"
+      },
+      {
+       "s": "Bir ahşap minberin parçaları çivi kullanılmadan birbirine geçirilmiştir. Kapısının üstünde güzel yazıyla bir ayet, duvarda ise desenli mavi levhalar vardır. Bu caminin süslemelerinde hangi sanatlar bir arada kullanılmıştır?",
+       "c": [
+        "Tezhip, ebru ve minyatür",
+        "Kündekâri, hat ve çini",
+        "Kalem işi, tezhip ve ebru",
+        "Taş işçiliği, minyatür ve tezhip"
+       ],
+       "a": "Kündekâri, hat ve çini",
+       "x": "Çivisiz ahşap kündekâri, güzel yazı hat, desenli mavi levhalar çinidir.",
+       "zorluk": "çok zor",
+       "id": "din-5-t4-05",
+       "kod": "DKAB.5.5.1"
+      },
+      {
+       "s": "Cemaate geç kalan Ahmet, camiye girdiğinde içerisi dolmuştu. Ahmet namaz kılmak için caminin hangi bölümünü kullanabilir?",
+       "c": [
+        "Minber",
+        "Şerefe",
+        "Mihrap",
+        "Son cemaat yeri"
+       ],
+       "a": "Son cemaat yeri",
+       "x": "Son cemaat yeri, sonradan gelenlerin namaz kılabildiği bölümdür.",
+       "zorluk": "çok zor",
+       "id": "din-5-t4-06",
+       "kod": "DKAB.5.5.2"
+      },
+      {
+       "s": "\"Bu caminin taş kapıları dantel gibi işlenmiştir. Yanında bir de hastane vardır. UNESCO Dünya Mirası Listesi'ndedir.\" Metinde tanıtılan eser hangisidir?",
+       "c": [
+        "Divriği Ulu Camii ve Darüşşifası",
+        "Bursa Ulu Camii",
+        "Şehzade Camii",
+        "Sultanahmet Camii"
+       ],
+       "a": "Divriği Ulu Camii ve Darüşşifası",
+       "x": "Taş işçiliği, darüşşifa ve UNESCO listesi Divriği Ulu Camii'yi anlatır.",
+       "zorluk": "çok zor",
+       "id": "din-5-t4-07",
+       "kod": "DKAB.5.5.3"
+      },
+      {
+       "s": "Aşağıdaki yapılardan hangisi dinin mimariye etkisine örnek **olamaz**?",
+       "c": [
+        "Cami çevresindeki bir medrese",
+        "Yolculara ücretsiz su dağıtılan bir sebil",
+        "Vakıf eliyle yapılmış bir köprü",
+        "Bir alışveriş merkezinin otoparkı"
+       ],
+       "a": "Bir alışveriş merkezinin otoparkı",
+       "x": "Sebil, vakıf köprüsü ve medrese dinî değerlerin etkisiyle yapılmıştır. Otopark böyle bir yapı değildir.",
+       "zorluk": "çok zor",
+       "id": "din-5-t4-08",
+       "kod": "DKAB.5.5.1"
+      },
+      {
+       "s": "Bir caminin planında şu bölümler numaralanmıştır: 1. Mihrap, 2. Minber, 3. Kürsü, 4. Şadırvan. Cuma namazı öncesi okunan hutbe ve namazın kıldırılması sırasıyla hangi numaralı bölümlerde yapılır?",
+       "c": [
+        "1 ve 2",
+        "2 ve 1",
+        "3 ve 4",
+        "4 ve 3"
+       ],
+       "a": "2 ve 1",
+       "x": "Hutbe minberde (2), namaz mihrapta (1) kıldırılır.",
+       "zorluk": "çok zor",
+       "id": "din-5-t4-09",
+       "kod": "DKAB.5.5.2"
+      },
+      {
+       "s": "Mescid-i Haram, Mescid-i Nebevi ve Mescid-i Aksa için ortak olan özellik hangisidir?",
+       "c": [
+        "Üçünün de altı minareli olması",
+        "Üçünü de Mimar Sinan'ın yapması",
+        "Müslümanlar için kutsal üç mescit olmaları",
+        "Üçünün de Mekke'de olması"
+       ],
+       "a": "Müslümanlar için kutsal üç mescit olmaları",
+       "x": "Bu üç mescit Müslümanlarca kutsal sayılır. Mekke, Medine ve Kudüs'te bulunurlar.",
+       "zorluk": "çok zor",
+       "id": "din-5-t4-10",
+       "kod": "DKAB.5.5.3"
+      },
+      {
+       "s": "\"Osmanlı şehirlerinde mahalleler genellikle bir caminin çevresinde kurulurdu. Cami, mahallenin buluşma ve yardımlaşma merkeziydi.\" Bu metinden hangi sonuca varılabilir?",
+       "c": [
+        "Mahallelerde hiç cami yoktu.",
+        "İnsanlar camilere yalnız bayramda giderdi.",
+        "Camiler yalnız şehir dışında yapılırdı.",
+        "Cami, şehir ve mahalle hayatının merkezinde yer almıştır."
+       ],
+       "a": "Cami, şehir ve mahalle hayatının merkezinde yer almıştır.",
+       "x": "Metne göre cami, mahalle hayatını ve şehrin yapısını etkileyen bir merkezdir.",
+       "zorluk": "çok zor",
+       "id": "din-5-t4-11",
+       "kod": "DKAB.5.5.1"
+      },
+      {
+       "s": "Mimar Sinan ile ilgili aşağıdakilerden hangisi **yanlıştır**?",
+       "c": [
+        "Sultanahmet Camii'nin mimarıdır.",
+        "Selimiye Camii'ni yapmıştır.",
+        "Süleymaniye Camii'ni yapmıştır.",
+        "Osmanlı'nın en büyük mimarlarındandır."
+       ],
+       "a": "Sultanahmet Camii'nin mimarıdır.",
+       "x": "Sultanahmet Camii'nin mimarı Sedefkâr Mehmet Ağa'dır.",
+       "zorluk": "çok zor",
+       "id": "din-5-t4-12",
+       "kod": "DKAB.5.5.3"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
