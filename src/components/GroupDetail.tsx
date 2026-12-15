@@ -1,7 +1,8 @@
 import React, { useState } from 'react';
 import { Archive, ArchiveRestore, ArrowLeft, CheckCircle2, Copy, Plus, Send } from 'lucide-react';
 import { CURRICULUM_UNITS, SUBJECTS } from '../data/curriculum';
-import type { GroupMember, GroupMessage, PlayerState, StudentGroup } from '../types';
+import { SOURCE_PROMPTS, sourceTestSize } from '../data/sourceTests';
+import type { CurriculumUnit, GroupMember, GroupMessage, PlayerState, StudentGroup } from '../types';
 import {
   UNITS_BY_ID,
   answersInSubjects,
@@ -22,9 +23,16 @@ interface GroupDetailProps {
   onChange: (group: StudentGroup) => void;
 }
 
-const QUESTION_PROMPTS = new Map(
-  [...UNITS_BY_ID.values()].flatMap((u) => u.questions.map((q) => [q.id, q.prompt] as const))
-);
+const QUESTION_PROMPTS = new Map([
+  ...[...UNITS_BY_ID.values()].flatMap((u) => u.questions.map((q) => [q.id, q.prompt] as const)),
+  ...SOURCE_PROMPTS,
+]);
+
+/** Ödevde seçilebilecek en çok soru: kaynak testi varsa onun uzunluğu, yoksa mini test. */
+function maxQuestionsOf(unit: CurriculumUnit | undefined): number {
+  if (!unit) return 1;
+  return sourceTestSize(unit) ?? unit.questions.length;
+}
 
 const cardStyle: React.CSSProperties = { padding: '18px 20px', minWidth: 0 };
 const headingStyle: React.CSSProperties = { margin: '0 0 10px', fontSize: 17 };
@@ -50,7 +58,7 @@ export const GroupDetail: React.FC<GroupDetailProps> = ({ group, student, onChan
   const [openMemberId, setOpenMemberId] = useState<string | null>(null);
   const [reportMemberId, setReportMemberId] = useState<string | null>(null);
   const [unitId, setUnitId] = useState(groupUnits[0].id);
-  const [questionCount, setQuestionCount] = useState(groupUnits[0].questions.length);
+  const [questionCount, setQuestionCount] = useState(maxQuestionsOf(groupUnits[0]));
   const [dueDate, setDueDate] = useState(today);
   const [messageKind, setMessageKind] = useState<GroupMessage['kind']>('duyuru');
   const [messageText, setMessageText] = useState('');
@@ -489,7 +497,7 @@ export const GroupDetail: React.FC<GroupDetailProps> = ({ group, student, onChan
                   value={unitId}
                   onChange={(e) => {
                     setUnitId(e.target.value);
-                    setQuestionCount(UNITS_BY_ID.get(e.target.value)?.questions.length ?? 1);
+                    setQuestionCount(maxQuestionsOf(UNITS_BY_ID.get(e.target.value)));
                   }}
                 >
                   {subjects.map((s) => (
@@ -511,8 +519,8 @@ export const GroupDetail: React.FC<GroupDetailProps> = ({ group, student, onChan
                     value={questionCount}
                     onChange={(e) => setQuestionCount(Number(e.target.value))}
                   >
-                    {selectedUnit.questions.map((q, i) => (
-                      <option key={q.id} value={i + 1}>
+                    {Array.from({ length: maxQuestionsOf(selectedUnit) }, (_, i) => (
+                      <option key={i} value={i + 1}>
                         {i + 1}
                       </option>
                     ))}

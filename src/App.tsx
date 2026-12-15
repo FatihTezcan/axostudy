@@ -653,6 +653,8 @@ export function App() {
         <LessonModal
           unit={activeUnitModal}
           alreadyCompleted={state.completedUnits.includes(activeUnitModal.id)}
+          answerLog={state.answerLog}
+          studentName={state.studentName}
           species={state.species}
           stage={stage}
           equippedTraits={state.equippedTraits}

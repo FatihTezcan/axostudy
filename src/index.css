@@ -1393,3 +1393,101 @@ body::before {
   background: rgba(255, 255, 255, 0.1);
   border-color: #eafcf8;
 }
+
+/* Teste başlamadan önce aksolotl heyecanla zıplar */
+.test-ready-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.test-ready-bubble {
+  position: relative;
+  max-width: 320px;
+  padding: 10px 16px;
+  border-radius: 16px;
+  border: 1.5px solid var(--border-hairline);
+  background: #ffffff;
+  color: var(--ink-primary);
+  font-size: 14.5px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.test-ready-bubble::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: -8px;
+  width: 14px;
+  height: 14px;
+  background: #ffffff;
+  border-right: 1.5px solid var(--border-hairline);
+  border-bottom: 1.5px solid var(--border-hairline);
+  transform: translateX(-50%) rotate(45deg);
+}
+
+.test-ready-axo {
+  margin-top: 14px;
+  animation: test-hop 1.15s cubic-bezier(0.33, 0, 0.2, 1) infinite;
+}
+
+.test-ready-shadow {
+  width: 90px;
+  height: 10px;
+  margin-top: -4px;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(7, 42, 53, 0.28), transparent);
+  animation: test-hop-shadow 1.15s cubic-bezier(0.33, 0, 0.2, 1) infinite;
+}
+
+@keyframes test-hop {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  45% {
+    transform: translateY(-16px);
+  }
+}
+
+@keyframes test-hop-shadow {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  45% {
+    transform: scale(0.7);
+    opacity: 0.55;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .test-ready-axo,
+  .test-ready-shadow {
+    animation: none;
+  }
+}
+
+/* Kaynak sorularındaki tablolar */
+.rich-table {
+  border-collapse: collapse;
+  font-size: 13.5px;
+  font-weight: 500;
+}
+
+.rich-table th,
+.rich-table td {
+  padding: 6px 12px;
+  border: 1px solid var(--border-hairline);
+  text-align: center;
+  white-space: nowrap;
+}
+
+.rich-table th {
+  background: var(--brand-teal-soft);
+  color: var(--ink-primary);
+  font-weight: 700;
+}

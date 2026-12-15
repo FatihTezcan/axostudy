@@ -1,6 +1,8 @@
 import React, { useEffect, useState } from 'react';
 import { Award, CheckCircle2, FlaskConical, Lightbulb, X, ArrowRight } from 'lucide-react';
-import type { CurriculumUnit, GrowthStage, SpeciesId } from '../types';
+import type { AnswerRecord, CurriculumUnit, GrowthStage, SpeciesId } from '../types';
+import { pickSourceTest } from '../data/sourceTests';
+import { Inline, RichText } from './RichText';
 import { AxolotlAvatar } from './AxolotlAvatar';
 import { soundEngine } from '../utils/sound';
 
@@ -21,6 +23,8 @@ function shuffleQuestion(q: CurriculumUnit['questions'][number]) {
 interface LessonModalProps {
   unit: CurriculumUnit;
   alreadyCompleted: boolean;
+  answerLog: AnswerRecord[];
+  studentName: string;
   species: SpeciesId;
   stage: GrowthStage;
   equippedTraits: string[];
@@ -33,6 +37,8 @@ interface LessonModalProps {
 export const LessonModal: React.FC<LessonModalProps> = ({
   unit,
   alreadyCompleted,
+  answerLog,
+  studentName,
   species,
   stage,
   equippedTraits,
@@ -41,13 +47,17 @@ export const LessonModal: React.FC<LessonModalProps> = ({
   onAnswer,
   onCompleteUnit,
 }) => {
-  const [step, setStep] = useState<'summary' | 'quiz' | 'done'>('summary');
+  const [step, setStep] = useState<'summary' | 'ready' | 'quiz' | 'done'>('summary');
   const [qIndex, setQIndex] = useState(0);
   const [selectedIdx, setSelectedIdx] = useState<number | null>(null);
   const [showHint, setShowHint] = useState(false);
-  const [correctCount, setCorrectCount] = useState(0);
+  const [firstTryCount, setFirstTryCount] = useState(0);
+  const [missedCurrent, setMissedCurrent] = useState(false);
   const [earnedReward, setEarnedReward] = useState(0);
-  const [questions] = useState(() => unit.questions.map(shuffleQuestion));
+  // Kaynaktaki (kaynaklar/) test; ünitenin kaynağı yoksa eski mini test
+  const [questions] = useState(() =>
+    (pickSourceTest(unit, answerLog) ?? unit.questions).map(shuffleQuestion)
+  );
 
   // Esc ile kapat
   useEffect(() => {
@@ -68,10 +78,11 @@ export const LessonModal: React.FC<LessonModalProps> = ({
     if (idx === currentQ.correctIndex) {
       soundEngine.playCorrect();
       setShowHint(false);
-      setCorrectCount((c) => c + 1);
+      if (!missedCurrent) setFirstTryCount((c) => c + 1);
     } else {
       soundEngine.playGentleHint();
       setShowHint(true);
+      setMissedCurrent(true);
     }
   };
 
@@ -80,8 +91,11 @@ export const LessonModal: React.FC<LessonModalProps> = ({
       setQIndex((i) => i + 1);
       setSelectedIdx(null);
       setShowHint(false);
+      setMissedCurrent(false);
     } else {
-      const reward = alreadyCompleted ? 10 : correctCount * 10 + 15;
+      // Ödül ilk denemede doğru bilinen sorulara göre: 3 soruluk testte en çok 45, 12 soruluk testte 51
+      const perQuestion = Math.round(30 / questions.length);
+      const reward = alreadyCompleted ? 10 : firstTryCount * perQuestion + 15;
       soundEngine.playHatchCelebration();
       setEarnedReward(reward);
       setStep('done');
@@ -144,7 +158,7 @@ export const LessonModal: React.FC<LessonModalProps> = ({
         {/* Header */}
         <div style={{ paddingRight: 36, marginBottom: 16 }}>
           <div style={{ fontSize: 12, fontWeight: 800, color: 'var(--brand-teal)', marginBottom: 4 }}>
-            Ünite {unit.order} · {step === 'summary' ? 'Kısa Konu Özeti' : step === 'quiz' ? `Mini Test (${qIndex + 1}/${questions.length})` : 'Ünite Tamamlandı!'}
+            Ünite {unit.order} · {step === 'summary' ? 'Kısa Konu Özeti' : step === 'ready' ? 'Teste Hazırlık' : step === 'quiz' ? `Test (${qIndex + 1}/${questions.length})` : 'Ünite Tamamlandı!'}
           </div>
           <h2 id="lesson-modal-title" style={{ margin: 0, fontSize: 22, color: 'var(--ink-primary)' }}>{unit.title}</h2>
         </div>
@@ -210,8 +224,45 @@ export const LessonModal: React.FC<LessonModalProps> = ({
               <button type="button" className="btn-soft" onClick={onClose}>
                 Şimdilik Kapat
               </button>
-              <button type="button" className="btn-primary" onClick={() => setStep('quiz')}>
-                Mini Teste Geç ({questions.length} Soru)
+              <button type="button" className="btn-primary" onClick={() => setStep('ready')}>
+                Hadi Teste! ({questions.length} Soru)
+                <ArrowRight size={15} />
+              </button>
+            </div>
+          </div>
+        )}
+
+        {/* STEP 1.5: Aksolotl heyecanla teste çağırır */}
+        {step === 'ready' && (
+          <div style={{ textAlign: 'center', padding: '4px 0 2px' }}>
+            <div className="test-ready-stage">
+              <div className="test-ready-bubble animate-pop-in">
+                Hazırım, hazırım! Sen de hazırsan başlıyoruz!
+              </div>
+              <div className="test-ready-axo">
+                <AxolotlAvatar
+                  species={species}
+                  stage={stage}
+                  equippedTraits={equippedTraits}
+                  equippedAccessory={equippedAccessory}
+                  size={150}
+                  idleAnimate
+                />
+              </div>
+              <div className="test-ready-shadow" aria-hidden="true" />
+            </div>
+            <h3 style={{ margin: '0 0 6px', fontSize: 26 }}>
+              Hadi Teste{studentName ? `, ${studentName}` : ''}!
+            </h3>
+            <p style={{ margin: '0 auto 18px', maxWidth: 380, fontSize: 14, color: 'var(--ink-secondary)' }}>
+              {questions.length} soru seni bekliyor. Takılırsan ipucu çıkar, yanlış yapmak serbest!
+            </p>
+            <div style={{ display: 'flex', justifyContent: 'center', gap: 10, flexWrap: 'wrap' }}>
+              <button type="button" className="btn-soft" onClick={() => setStep('summary')}>
+                Özete dön
+              </button>
+              <button type="button" className="btn-primary" autoFocus onClick={() => setStep('quiz')}>
+                Başlayalım!
                 <ArrowRight size={15} />
               </button>
             </div>
@@ -249,7 +300,7 @@ export const LessonModal: React.FC<LessonModalProps> = ({
                 marginBottom: 14,
               }}
             >
-              {currentQ.prompt}
+              <RichText text={currentQ.prompt} />
             </div>
 
             <div style={{ display: 'flex', flexDirection: 'column', gap: 9, marginBottom: 16 }}>
@@ -258,7 +309,7 @@ export const LessonModal: React.FC<LessonModalProps> = ({
                 const isWrongSelected = selectedIdx === idx && idx !== currentQ.correctIndex;
                 return (
                   <button
-                    key={opt}
+                    key={idx}
                     type="button"
                     onClick={() => handleSelectOption(idx)}
                     style={{
@@ -287,7 +338,9 @@ export const LessonModal: React.FC<LessonModalProps> = ({
                       transition: 'all 0.14s ease',
                     }}
                   >
-                    <span>{opt}</span>
+                    <span>
+                      <Inline text={opt} />
+                    </span>
                     {isCorrectSelected && <CheckCircle2 size={18} color="#388E64" />}
                   </button>
                 );
@@ -310,16 +363,16 @@ export const LessonModal: React.FC<LessonModalProps> = ({
                 }}
               >
                 <Lightbulb size={16} style={{ flexShrink: 0, marginTop: 2 }} />
-                <span>İpucu: {currentQ.hint}</span>
+                <span>
+                  İpucu: <Inline text={currentQ.hint} />
+                </span>
               </div>
             )}
 
             {selectedIdx === currentQ.correctIndex && (
               <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 10 }}>
                 <span style={{ fontSize: 13.5, fontWeight: 800, color: 'var(--accent-sage)' }}>
-                  {alreadyCompleted
-                    ? 'Harika! Doğru cevap.'
-                    : 'Harika! Bu cevap için testi bitirince +10 Token alacaksın.'}
+                  {missedCurrent ? 'Doğru cevap! Bir sonrakinde ilk denemede bulursun.' : 'Harika! İlk denemede bildin.'}
                 </span>
                 <button type="button" className="btn-primary" onClick={handleNextQuestion}>
                   {qIndex < questions.length - 1 ? 'Sonraki Soru' : 'Testi Bitir'}
@@ -364,7 +417,8 @@ export const LessonModal: React.FC<LessonModalProps> = ({
 
             <h3 style={{ margin: '0 0 6px', fontSize: 21 }}>Tebrikler, çok iyi iş çıkardın!</h3>
             <p style={{ margin: '0 auto 16px', maxWidth: 400, fontSize: 14, color: 'var(--ink-secondary)' }}>
-              <strong>+{earnedReward} Token</strong> hesabına eklendi.
+              <strong>+{earnedReward} Token</strong> hesabına eklendi.{' '}
+              {questions.length} sorunun {firstTryCount} tanesini ilk denemede bildin.
               {unit.fenIngredient && (
                 <>
                   {' '}
