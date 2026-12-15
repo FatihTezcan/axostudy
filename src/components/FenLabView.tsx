@@ -504,10 +504,10 @@ export const FenLabView: React.FC<FenLabViewProps> = ({
                   >
                     {equipped ? (
                       <>
-                        <Check size={14} /> Takılı (Çıkar)
+                        <Check size={14} /> Çıkar
                       </>
                     ) : (
-                      'Sis ile Maskota Tak'
+                      'Ekle'
                     )}
                   </button>
                 ) : (
