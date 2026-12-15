@@ -37,7 +37,7 @@ const COVER_FILES = import.meta.glob('../assets/kapaklar/*.jpg', {
 const COVERS: Record<string, string> = Object.fromEntries(
   Object.entries(COVER_FILES).map(([path, url]) => [path.replace(/^.*\/|\.jpg$/g, ''), url])
 );
-const COVER_ORDER = ['matematik', 'fen', 'turkce', 'sosyal', 'ingilizce', 'din'];
+const COVER_ORDER = ['matematik', 'fen', 'turkce', 'sosyal', 'ingilizce', 'din', 'bilisim'];
 
 /** Öndeki kapak bu dersin, arkadakiler sıradaki iki dersin kitabı. */
 function coverTrio(subjectId: string): string[] | null {

@@ -4,6 +4,7 @@ import turkceJson from '../../kaynaklar/turkce/turkce.json';
 import sosyalJson from '../../kaynaklar/sosyal/sosyal.json';
 import ingilizceJson from '../../kaynaklar/ingilizce/ingilizce.json';
 import dinJson from '../../kaynaklar/din/din.json';
+import bilisimJson from '../../kaynaklar/bilisim/bilisim.json';
 import type { AnswerRecord, CurriculumUnit, QuizQuestion } from '../types';
 
 /**
@@ -91,7 +92,7 @@ function prepare(raw: unknown): SourceSubject {
 }
 
 /** Testleri, notları ve seviye tespiti kaynaktan gelen dersler. */
-const SOURCES = [fenJson, matematikJson, turkceJson, sosyalJson, ingilizceJson, dinJson].map(prepare);
+const SOURCES = [fenJson, matematikJson, turkceJson, sosyalJson, ingilizceJson, dinJson, bilisimJson].map(prepare);
 
 /** Bir testteki soru sayısı. Çok konulu Fen ünitelerinde de toplam bu kadar olur. */
 export const TEST_LENGTH = 12;
@@ -354,7 +355,7 @@ export function unitLevelCheck(unit: CurriculumUnit): LevelCheck | null {
   };
 }
 
-const PDF_URLS = import.meta.glob('../../kaynaklar/{matematik,fen,turkce,sosyal,ingilizce,din}/pdf/*-soru-bankasi.pdf', {
+const PDF_URLS = import.meta.glob('../../kaynaklar/{matematik,fen,turkce,sosyal,ingilizce,din,bilisim}/pdf/*-soru-bankasi.pdf', {
   query: '?url',
   import: 'default',
   eager: true,

@@ -5,7 +5,7 @@
 ## Özellikler
 - **Yumurta Çatlatma & 10 Rastgele Aksolotl Türü:** Pembe, Vahşi, Altın, Albino, Siyah, Bakır, Mozaik, Benekli, Lavanta ve Parlayan.
 - **Anasayfa:** Karşılama, aksolotl akvaryumu, görünür alanda **Günün Kelimesi (İngilizce)** ve **Günün Deyimi (Türkçe)** kartları ile derslerin hızlı geçiş kartları.
-- **Su Patikası:** 6 dersin (Matematik, Fen Bilimleri, Türkçe, Sosyal Bilgiler, İngilizce, Din Kültürü) konu adacıkları arasında suya dalıp yüzerek ilerleyen pürüzsüz animasyon. Adaya tıklayınca konu sayfası açılır: çalışma notları, kaynaklar/ soru bankasından 4 test (PDF görüntüleme ve indirme içinde) ve seviye tespit sınavı.
+- **Su Patikası:** 7 dersin (Matematik, Fen Bilimleri, Türkçe, Sosyal Bilgiler, İngilizce, Din Kültürü, Bilişim) konu adacıkları arasında suya dalıp yüzerek ilerleyen pürüzsüz animasyon. Adaya tıklayınca konu sayfası açılır: çalışma notları, kaynaklar/ soru bankasından 4 test (PDF görüntüleme ve indirme içinde) ve seviye tespit sınavı.
 - **Besleme & 3 Büyüme Evresi:** Kazanılan tokenlarla aksolotlu besleyip Yavru → Genç → Büyük evrelerine büyütme.
 - **Fen Laboratuvarı:** 7 Fen ünitesine bağlı görsel özellikleri deney tüpünde gizemli sis perdesiyle karıştırıp maskota ekleme.
 - **Hazine Köşesi:** Aksesuarlar, akvaryum ortamları, biriken Kelime & Deyim Defteri ve 10 aksolotl türü atlası.

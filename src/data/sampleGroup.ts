@@ -34,7 +34,7 @@ export function createSampleGroup(groups: StudentGroup[]): StudentGroup {
       joinedAt: at,
       sampleProgress: {
         completedUnits: units.map((u) => u.id),
-        currentNodeBySubject: { matematik: mathDone, fen: fenDone, turkce: 0, sosyal: 0, ingilizce: 0, din: 0 },
+        currentNodeBySubject: { matematik: mathDone, fen: fenDone, turkce: 0, sosyal: 0, ingilizce: 0, din: 0, bilisim: 0 },
         lastVisitDate: localDay(new Date(at)),
         answerLog,
       },

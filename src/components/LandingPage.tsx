@@ -155,7 +155,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ returning, onStart }) 
           <div className="landing-hero-copy">
             <h1 className="font-display">Çalıştıkça büyüyen bir aksolotlun var.</h1>
             <p className="landing-lead">
-              5. sınıf Matematik, Fen, Türkçe, Sosyal, İngilizce ve Din Kültürü. Konu özeti, testler ve karne
+              5. sınıf Matematik, Fen, Türkçe, Sosyal, İngilizce, Din Kültürü ve Bilişim. Konu özeti, testler ve karne
               bir arada. Sen çalışırsın, aksolotlun büyür.
             </p>
             <div className="landing-cta-row">
