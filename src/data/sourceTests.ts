@@ -9,7 +9,7 @@ import type { AnswerRecord, CurriculumUnit, QuizQuestion } from '../types';
 /**
  * kaynaklar/ klasöründeki derlenmiş soru bankası (her konuda 4 test x 12 soru).
  * Dersteki "Hadi Teste!" bu sorulardan gelir; kaynağı olmayan üniteler
- * (Sosyal, İngilizce, Lab Güvenliği) eski mini testi kullanır. Din Kültürü de kaynaktan gelir.
+ * (Fen'deki Lab Güvenliği) eski mini testi kullanır.
  */
 
 interface SourceQuestion {
@@ -90,22 +90,18 @@ function prepare(raw: unknown): SourceSubject {
   };
 }
 
-/** Testleri uygulamaya bağlı dersler. Sosyal ve İngilizce testlerinde görsel var, onlar henüz bağlı değil. */
-const SOURCES = [fenJson, matematikJson, turkceJson, dinJson].map(prepare);
-
-/** Notlar ve PDF için bütün derslerin kaynağı. */
-const NOTE_SOURCES = [...SOURCES, ...[sosyalJson, ingilizceJson].map(prepare)];
+/** Testleri, notları ve seviye tespiti kaynaktan gelen dersler. */
+const SOURCES = [fenJson, matematikJson, turkceJson, sosyalJson, ingilizceJson, dinJson].map(prepare);
 
 /** Bir testteki soru sayısı. Çok konulu Fen ünitelerinde de toplam bu kadar olur. */
 export const TEST_LENGTH = 12;
 
 const TOPICS_BY_SUBJECT = new Map(SOURCES.map((s) => [s.ders, s.konular]));
-const NOTE_TOPICS_BY_SUBJECT = new Map(NOTE_SOURCES.map((s) => [s.ders, s.konular]));
 const SUBJECT_BY_ID = new Map(SOURCES.map((s) => [s.ders, s]));
 
 /** Ünite → ona bağlı kaynak konuları. Kaynağı olmayan ünite için boş liste. */
-function topicsOfUnit(unit: CurriculumUnit, from = TOPICS_BY_SUBJECT): SourceTopic[] {
-  const topics = from.get(unit.subject);
+function topicsOfUnit(unit: CurriculumUnit): SourceTopic[] {
+  const topics = TOPICS_BY_SUBJECT.get(unit.subject);
   if (!topics) return [];
   if (unit.subject === 'fen') {
     // fen-3 ünitesi = kaynaktaki unite: 3 olan tüm konular
@@ -318,7 +314,7 @@ export function touchedTestNumbers(unit: CurriculumUnit, answerLog: AnswerRecord
 
 /** Ünitenin çalışma notları: her kaynak konusu için başlık ve markdown metni. */
 export function unitNotes(unit: CurriculumUnit): { title: string; text: string }[] {
-  return topicsOfUnit(unit, NOTE_TOPICS_BY_SUBJECT)
+  return topicsOfUnit(unit)
     .filter((t) => t.not)
     .map((t) => ({ title: t.ad, text: t.not as string }));
 }
