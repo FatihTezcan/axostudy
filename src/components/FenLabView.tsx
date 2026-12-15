@@ -42,7 +42,8 @@ export const FenLabView: React.FC<FenLabViewProps> = ({
   const runMistTransformation = (
     trait: FenTrait,
     applyAction: () => void,
-    message: string
+    message: string,
+    celebrate = true
   ) => {
     clearTimers();
     setSelectedTrait(trait);
@@ -66,7 +67,8 @@ export const FenLabView: React.FC<FenLabViewProps> = ({
     const t3 = window.setTimeout(() => {
       setLabPhase('revealed');
       setJustRevealedName(message);
-      soundEngine.playHatchCelebration();
+      if (celebrate) soundEngine.playHatchCelebration();
+      else soundEngine.playSplash(1.1);
     }, 1780);
 
     const t4 = window.setTimeout(() => {
@@ -98,9 +100,13 @@ export const FenLabView: React.FC<FenLabViewProps> = ({
         `${trait.name} yeniden aktifleştirildi!`
       );
     } else {
-      soundEngine.playSplash(1.1);
-      onToggleTrait(trait.id);
-      setJustRevealedName(null);
+      // Çıkarırken de aynı sis perdesi: özellik sisin arkasında sessizce kalkar
+      runMistTransformation(
+        trait,
+        () => onToggleTrait(trait.id),
+        `${trait.name} sislerin arasında çıkarıldı!`,
+        false
+      );
     }
   };
 
@@ -151,6 +157,7 @@ export const FenLabView: React.FC<FenLabViewProps> = ({
               stage={stage}
               equippedTraits={state.equippedTraits}
               equippedAccessory={state.equippedAccessory}
+              equippedAccessories={state.equippedAccessories}
               size={186}
               idleAnimate
             />
@@ -498,10 +505,10 @@ export const FenLabView: React.FC<FenLabViewProps> = ({
                   >
                     {equipped ? (
                       <>
-                        <Check size={14} /> Takılı (Çıkar)
+                        <Check size={14} /> Çıkar
                       </>
                     ) : (
-                      'Sis ile Maskota Tak'
+                      'Ekle'
                     )}
                   </button>
                 ) : (

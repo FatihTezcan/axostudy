@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import {
   ClipboardCheck,
   Coins,
@@ -16,10 +16,13 @@ import { CURRICULUM_UNITS, SUBJECTS } from './data/curriculum';
 import {
   SPECIES_MAP,
   STAGE_LABELS,
+  WARDROBE_ITEMS,
   getGrowthStage,
 } from './data/gameData';
 import type {
+  AccessorySlot,
   CurriculumUnit,
+  EquippedAccessories,
   FenTrait,
   GroupAssignment,
   GrowthStage,
@@ -30,6 +33,11 @@ import type {
   WardrobeItem,
 } from './types';
 import { EggHatchScreen } from './components/EggHatchScreen';
+import { EggHome } from './components/EggHome';
+import { BrandMark } from './components/BrandMark';
+import { WaterHost, runWaterTransition } from './components/WaterTransition';
+import { LandingPage } from './components/LandingPage';
+import { WelcomeScreen } from './components/WelcomeScreen';
 import { HomeView } from './components/HomeView';
 import { WaterwayPath } from './components/WaterwayPath';
 import { BuddyPanel } from './components/BuddyPanel';
@@ -52,6 +60,10 @@ import {
 
 const STORAGE_KEY = 'axostudy_state_v1';
 const TEACHER_HASH = '#ogretmen';
+const INTRO_HASH = '#tanitim';
+const INTRO_SEEN_KEY = 'axostudy_intro_seen';
+const ROLE_KEY = 'axostudy_role';
+const WIDE_QUERY = '(min-width: 861px)';
 
 function todayStr() {
   // UTC değil yerel gün: TR saatiyle 00:00-03:00 arası dün sayılmasın
@@ -83,11 +95,15 @@ const DEFAULT_STATE: PlayerState = {
   equippedTraits: [],
   unlockedWardrobe: ['aq-nilufer'],
   equippedAccessory: null,
+  equippedAccessories: {},
   equippedAquarium: 'aq-nilufer',
   studentId: createId(),
   answerLog: [],
   claimedAssignmentIds: [],
 };
+
+/** Kaldırılan türlerin eski kayıtları yeni türlere taşınır. */
+const LEGACY_SPECIES: Record<string, SpeciesId> = { vahsi: 'galaksi', bakir: 'gokmavisi' };
 
 function loadState(): PlayerState {
   try {
@@ -102,6 +118,16 @@ function loadState(): PlayerState {
         ...(parsed.currentNodeBySubject || {}),
       },
     };
+    merged.species = LEGACY_SPECIES[merged.species] ?? merged.species;
+    // Migrate legacy single equippedAccessory into multi-slot equippedAccessories
+    const slots: EquippedAccessories = { ...(parsed.equippedAccessories || {}) };
+    if (merged.equippedAccessory && Object.keys(slots).length === 0) {
+      const legacyItem = WARDROBE_ITEMS.find((w) => w.id === merged.equippedAccessory);
+      if (legacyItem?.slot) {
+        slots[legacyItem.slot] = legacyItem.id;
+      }
+    }
+    merged.equippedAccessories = slots;
     // Gentle daily streak update (never resets harshly on same day)
     const today = todayStr();
     if (merged.lastVisitDate !== today) {
@@ -117,19 +143,34 @@ function loadState(): PlayerState {
   }
 }
 
-export function App() {
+function AppContent() {
   const [state, setState] = useState<PlayerState>(loadState);
   const [navTab, setNavTab] = useState<'anasayfa' | 'patika' | 'lab' | 'hazine' | 'karne'>('anasayfa');
   const [activeSubjectId, setActiveSubjectId] = useState<SubjectId>('matematik');
+  // Test bitince aksolotl hemen değil, pencere kapanıp patika görününce yüzsün
+  const pendingSwimRef = useRef<{ subject: SubjectId; index: number } | null>(null);
   const [activeUnitModal, setActiveUnitModal] = useState<CurriculumUnit | null>(null);
   const [growthCelebration, setGrowthCelebration] = useState<GrowthStage | null>(null);
 
   const [groups, setGroups] = useState<StudentGroup[]>(loadGroups);
   const [teacherMode, setTeacherMode] = useState(() => window.location.hash === TEACHER_HASH);
+  // Tanıtım sayfası: ilk ziyarette bir kez, sonra #tanitim adresinden her zaman
+  const [introHash, setIntroHash] = useState(() => window.location.hash === INTRO_HASH);
+  const [introSeen, setIntroSeen] = useState(() => localStorage.getItem(INTRO_SEEN_KEY) === '1');
+  // Geniş ekranda yumurta ana sayfada çatlar, telefonda ayrı kart olarak
+  const [isWide, setIsWide] = useState(() => window.matchMedia(WIDE_QUERY).matches);
+  useEffect(() => {
+    const mq = window.matchMedia(WIDE_QUERY);
+    const onChange = () => setIsWide(mq.matches);
+    mq.addEventListener('change', onChange);
+    return () => mq.removeEventListener('change', onChange);
+  }, []);
+  const [roleChosen, setRoleChosen] = useState(() => localStorage.getItem(ROLE_KEY) === 'ogrenci');
 
   useEffect(() => {
     const onHashChange = () => {
       setTeacherMode(window.location.hash === TEACHER_HASH);
+      setIntroHash(window.location.hash === INTRO_HASH);
       window.scrollTo(0, 0);
     };
     // Öğretmen ve öğrenci ekranı ayrı sekmelerde açıkken birbirinin verisini ezmesin
@@ -176,20 +217,59 @@ export function App() {
     return <TeacherPanel groups={groups} student={state} onChangeGroups={setGroups} />;
   }
 
+  if (introHash || (!state.hatched && !introSeen)) {
+    return (
+      <LandingPage
+        returning={state.hatched}
+        onStart={() =>
+          runWaterTransition(state.hatched ? state.species : 'pembe', () => {
+            localStorage.setItem(INTRO_SEEN_KEY, '1');
+            setIntroSeen(true);
+            if (window.location.hash === INTRO_HASH) {
+              window.history.replaceState(null, '', window.location.pathname + window.location.search);
+              setIntroHash(false);
+            }
+            window.scrollTo(0, 0);
+          })
+        }
+      />
+    );
+  }
+
+  // Tanıtımdan sonra: öğrenci mi öğretmen mi?
+  if (!state.hatched && !roleChosen) {
+    return (
+      <WelcomeScreen
+        onStudent={() =>
+          runWaterTransition('pembe', () => {
+            localStorage.setItem(ROLE_KEY, 'ogrenci');
+            setRoleChosen(true);
+          })
+        }
+        onTeacher={() => {
+          window.location.hash = TEACHER_HASH;
+        }}
+      />
+    );
+  }
+
   // First-time egg hatching experience
   if (!state.hatched) {
+    const Hatch = isWide ? EggHome : EggHatchScreen;
     return (
-      <EggHatchScreen
+      <Hatch
         initialName={state.studentName}
-        onComplete={(species: SpeciesId, studentName: string) => {
-          setNavTab('anasayfa');
-          setState((prev) => ({
-            ...prev,
-            hatched: true,
-            species,
-            studentName,
-          }));
-        }}
+        onComplete={(species: SpeciesId, studentName: string) =>
+          runWaterTransition(species, () => {
+            setNavTab('anasayfa');
+            setState((prev) => ({
+              ...prev,
+              hatched: true,
+              species,
+              studentName,
+            }));
+          })
+        }
       />
     );
   }
@@ -260,17 +340,32 @@ export function App() {
       const curIdx = unitsOfSub.findIndex((u) => u.id === unit.id);
       const nextNode = Math.min(unitsOfSub.length - 1, curIdx + 1);
 
+      pendingSwimRef.current = { subject: unit.subject, index: nextNode };
+
       return {
         ...prev,
         tokens: prev.tokens + earnedTokens,
         completedUnits: nextCompleted,
         collectedIngredients: nextIngredients,
-        currentNodeBySubject: {
-          ...prev.currentNodeBySubject,
-          [unit.subject]: nextNode,
-        },
       };
     });
+  };
+
+  /** Ders penceresi kapanınca patikaya geç, kısa bir bekleyişten sonra aksolotl sıradaki adaya yüzsün. */
+  const handleCloseLesson = () => {
+    setActiveUnitModal(null);
+    const pending = pendingSwimRef.current;
+    if (!pending) return;
+    pendingSwimRef.current = null;
+    setActiveSubjectId(pending.subject);
+    setNavTab('patika');
+    window.scrollTo(0, 0);
+    window.setTimeout(() => {
+      setState((prev) => ({
+        ...prev,
+        currentNodeBySubject: { ...prev.currentNodeBySubject, [pending.subject]: pending.index },
+      }));
+    }, 650);
   };
 
   const handleFeed = () => {
@@ -339,14 +434,46 @@ export function App() {
 
   const handleUnlockWardrobe = (item: WardrobeItem) => {
     if (state.tokens < item.tokenCost) return;
+    setState((prev) => {
+      const nextAccessories: EquippedAccessories =
+        item.category === 'accessory' && item.slot
+          ? { ...prev.equippedAccessories, [item.slot]: item.id }
+          : prev.equippedAccessories;
+      return {
+        ...prev,
+        tokens: prev.tokens - item.tokenCost,
+        unlockedWardrobe: prev.unlockedWardrobe.includes(item.id)
+          ? prev.unlockedWardrobe
+          : [...prev.unlockedWardrobe, item.id],
+        equippedAccessory: item.category === 'accessory' ? item.id : prev.equippedAccessory,
+        equippedAccessories: nextAccessories,
+        equippedAquarium: item.category === 'aquarium' ? item.id : prev.equippedAquarium,
+      };
+    });
+  };
+
+  const handleEquipAccessory = (slot: AccessorySlot, id: string | null) => {
+    setState((prev) => {
+      const next: EquippedAccessories = { ...prev.equippedAccessories };
+      if (id) {
+        next[slot] = id;
+      } else {
+        delete next[slot];
+      }
+      const firstEquipped = Object.values(next).find(Boolean) ?? null;
+      return {
+        ...prev,
+        equippedAccessories: next,
+        equippedAccessory: firstEquipped,
+      };
+    });
+  };
+
+  const handleClearAllAccessories = () => {
     setState((prev) => ({
       ...prev,
-      tokens: prev.tokens - item.tokenCost,
-      unlockedWardrobe: prev.unlockedWardrobe.includes(item.id)
-        ? prev.unlockedWardrobe
-        : [...prev.unlockedWardrobe, item.id],
-      equippedAccessory: item.category === 'accessory' ? item.id : prev.equippedAccessory,
-      equippedAquarium: item.category === 'aquarium' ? item.id : prev.equippedAquarium,
+      equippedAccessories: {},
+      equippedAccessory: null,
     }));
   };
 
@@ -374,7 +501,11 @@ export function App() {
           {/* Brand Mark */}
           <button
             type="button"
-            onClick={() => setNavTab('anasayfa')}
+            onClick={() => {
+              window.location.hash = INTRO_HASH;
+            }}
+            aria-label="axostudy tanıtım sayfasına dön"
+            title="Tanıtım sayfası"
             style={{
               display: 'flex',
               alignItems: 'center',
@@ -385,20 +516,8 @@ export function App() {
               textAlign: 'left',
             }}
           >
-            <svg width="32" height="32" viewBox="0 0 36 36" aria-hidden="true">
-              <circle cx="18" cy="18" r="17" fill="#E3F2F3" stroke="#2A838E" strokeWidth="1.6" />
-              <path
-                d="M11 20 C11 14, 15 10, 18 8 C21 10, 25 14, 25 20 A7 7 0 0 1 11 20 Z"
-                fill="#2A838E"
-              />
-              <circle cx="15.5" cy="19.5" r="1.4" fill="#FFFFFF" />
-              <circle cx="20.5" cy="19.5" r="1.4" fill="#FFFFFF" />
-              <path d="M16 22.5 Q18 24 20 22.5" stroke="#FFFFFF" strokeWidth="1.3" fill="none" strokeLinecap="round" />
-            </svg>
+            <BrandMark species={state.species} stage={stage} />
             <div>
-              <div className="font-display" style={{ fontSize: 19, fontWeight: 700, lineHeight: 1.05, color: 'var(--ink-primary)' }}>
-                axostudy
-              </div>
               <div className="brand-sub" style={{ fontSize: 11.5, color: 'var(--ink-muted)', fontWeight: 700 }}>
                 {state.studentName ? `${state.studentName} · 5. Sınıf` : '5. Sınıf Eğitim Platformu'}
               </div>
@@ -464,7 +583,9 @@ export function App() {
               }}
             >
               <Coins size={14} />
-              {state.tokens}
+              <span key={state.tokens} className="token-pop">
+                {state.tokens}
+              </span>
             </div>
 
             <div
@@ -531,15 +652,17 @@ export function App() {
       </header>
 
       {/* Main Content Canvas */}
-      <main className="main-canvas">
+      <main key={navTab} className="main-canvas">
         {navTab === 'anasayfa' && (
           <HomeView
             state={state}
             totalUnits={totalUnits}
             onOpenSubjectPath={(subId) => {
               soundEngine.playSwimRipple();
-              setActiveSubjectId(subId);
-              setNavTab('patika');
+              runWaterTransition(state.species, () => {
+                setActiveSubjectId(subId);
+                setNavTab('patika');
+              });
             }}
             onNavigateTab={(tab) => setNavTab(tab)}
             onFeed={handleFeed}
@@ -583,8 +706,9 @@ export function App() {
                         className="subject-tab"
                         aria-pressed={isActive}
                         onClick={() => {
+                          if (sub.id === activeSubjectId) return;
                           soundEngine.playSwimRipple();
-                          setActiveSubjectId(sub.id);
+                          runWaterTransition(state.species, () => setActiveSubjectId(sub.id));
                         }}
                         style={{
                           border: `1.5px solid ${isActive ? sub.accent : 'var(--border-hairline)'}`,
@@ -614,6 +738,7 @@ export function App() {
                 stage={stage}
                 equippedTraits={state.equippedTraits}
                 equippedAccessory={state.equippedAccessory}
+                equippedAccessories={state.equippedAccessories}
                 onArriveAndSelectUnit={handleArriveAndSelectUnit}
               />
             </section>
@@ -634,7 +759,8 @@ export function App() {
           <WardrobeView
             state={state}
             onUnlockWardrobe={handleUnlockWardrobe}
-            onEquipAccessory={(id) => setState((p) => ({ ...p, equippedAccessory: id }))}
+            onEquipAccessory={handleEquipAccessory}
+            onClearAllAccessories={handleClearAllAccessories}
             onEquipAquarium={(id) => setState((p) => ({ ...p, equippedAquarium: id }))}
           />
         )}
@@ -653,11 +779,14 @@ export function App() {
         <LessonModal
           unit={activeUnitModal}
           alreadyCompleted={state.completedUnits.includes(activeUnitModal.id)}
+          answerLog={state.answerLog}
+          studentName={state.studentName}
           species={state.species}
           stage={stage}
           equippedTraits={state.equippedTraits}
           equippedAccessory={state.equippedAccessory}
-          onClose={() => setActiveUnitModal(null)}
+          equippedAccessories={state.equippedAccessories}
+          onClose={handleCloseLesson}
           onAnswer={handleAnswer}
           onCompleteUnit={handleCompleteUnit}
         />
@@ -716,6 +845,7 @@ export function App() {
                 stage={growthCelebration}
                 equippedTraits={state.equippedTraits}
                 equippedAccessory={state.equippedAccessory}
+                equippedAccessories={state.equippedAccessories}
                 size={190}
                 idleAnimate
               />
@@ -736,3 +866,12 @@ export function App() {
 }
 
 export default App;
+
+export function App() {
+  return (
+    <>
+      <AppContent />
+      <WaterHost />
+    </>
+  );
+}

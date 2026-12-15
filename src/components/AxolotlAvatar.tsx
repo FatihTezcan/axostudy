@@ -1,5 +1,7 @@
 import React, { useId } from 'react';
-import type { GrowthStage, SpeciesId } from '../types';
+import type { AccessorySlot, EquippedAccessories, GrowthStage, SpeciesId } from '../types';
+import { WARDROBE_ITEMS } from '../data/gameData';
+import { AccessoryGraphic } from './AccessoryArt';
 
 interface AxolotlAvatarProps {
   species: SpeciesId;
@@ -7,9 +9,23 @@ interface AxolotlAvatarProps {
   mode?: 'stand' | 'swim';
   equippedTraits?: string[];
   equippedAccessory?: string | null;
+  equippedAccessories?: EquippedAccessories;
   size?: number;
   idleAnimate?: boolean;
   className?: string;
+}
+
+function resolveAccessories(
+  equippedAccessories?: EquippedAccessories,
+  legacySingle?: string | null
+): EquippedAccessories {
+  const result: EquippedAccessories = { ...(equippedAccessories || {}) };
+  if (legacySingle) {
+    const item = WARDROBE_ITEMS.find((w) => w.id === legacySingle);
+    const slot: AccessorySlot = item?.slot ?? 'head';
+    if (!result[slot]) result[slot] = legacySingle;
+  }
+  return result;
 }
 
 export const AxolotlAvatar: React.FC<AxolotlAvatarProps> = ({
@@ -18,6 +34,7 @@ export const AxolotlAvatar: React.FC<AxolotlAvatarProps> = ({
   mode = 'stand',
   equippedTraits = [],
   equippedAccessory = null,
+  equippedAccessories,
   size = 180,
   idleAnimate = false,
   className = '',
@@ -30,16 +47,27 @@ export const AxolotlAvatar: React.FC<AxolotlAvatarProps> = ({
       : `${baseUrl}sprites/${species}/stage${stage}.png`;
 
   const hasTrait = (id: string) => equippedTraits.includes(id);
+  const worn = resolveAccessories(equippedAccessories, equippedAccessory);
 
   // Exact measured per-stage anatomical anchor coordinates in 200x200 viewBox space
   const anchors =
     mode === 'swim'
       ? {
-          headX: 130,
-          crownY: 64,
+          headX: 132,
+          crownY: 66,
+          headScale: 0.78,
+          headTilt: 10,
+          flowerX: 152,
+          flowerY: 74,
+          flowerTilt: 18,
+          eyeX: 136,
           eyeY: 94,
-          eyeSpread: 18,
-          neckY: 122,
+          eyeSpread: 17,
+          eyeScale: 0.8,
+          eyeTilt: 8,
+          neckX: 120,
+          neckY: 120,
+          neckScale: 0.75,
           shoulderX: 100,
           shoulderY: 100,
           gillCenterY: 82,
@@ -52,10 +80,20 @@ export const AxolotlAvatar: React.FC<AxolotlAvatarProps> = ({
       : stage === 1
       ? {
           headX: 114,
-          crownY: 16,
+          crownY: 18,
+          headScale: 1.08,
+          headTilt: -4,
+          flowerX: 146,
+          flowerY: 31,
+          flowerTilt: 22,
+          eyeX: 116,
           eyeY: 59,
           eyeSpread: 25,
-          neckY: 104,
+          eyeScale: 1.06,
+          eyeTilt: -2,
+          neckX: 114,
+          neckY: 103,
+          neckScale: 0.96,
           shoulderX: 110,
           shoulderY: 108,
           gillCenterY: 54,
@@ -68,10 +106,20 @@ export const AxolotlAvatar: React.FC<AxolotlAvatarProps> = ({
       : stage === 2
       ? {
           headX: 112,
-          crownY: 36,
-          eyeY: 68,
+          crownY: 37,
+          headScale: 0.95,
+          headTilt: -4,
+          flowerX: 138,
+          flowerY: 47,
+          flowerTilt: 18,
+          eyeX: 113,
+          eyeY: 67,
           eyeSpread: 20,
-          neckY: 102,
+          eyeScale: 0.93,
+          eyeTilt: -2,
+          neckX: 112,
+          neckY: 101,
+          neckScale: 0.88,
           shoulderX: 110,
           shoulderY: 108,
           gillCenterY: 58,
@@ -84,9 +132,19 @@ export const AxolotlAvatar: React.FC<AxolotlAvatarProps> = ({
       : {
           headX: 84,
           crownY: 34,
-          eyeY: 60,
+          headScale: 0.94,
+          headTilt: 3,
+          flowerX: 110,
+          flowerY: 45,
+          flowerTilt: 18,
+          eyeX: 84,
+          eyeY: 59,
           eyeSpread: 19,
+          eyeScale: 0.9,
+          eyeTilt: 2,
+          neckX: 84,
           neckY: 94,
+          neckScale: 0.92,
           shoulderX: 86,
           shoulderY: 104,
           gillCenterY: 54,
@@ -154,7 +212,7 @@ export const AxolotlAvatar: React.FC<AxolotlAvatarProps> = ({
           </radialGradient>
         </defs>
 
-        {/* Yıldızlı Ay Parıltısı: Soft moonlit halo behind silhouette */}
+        {/* Yıldızlı Ay Parıltısı */}
         {hasTrait('yildizli') && (
           <g className="animate-aura">
             <circle cx={anchors.headX} cy={anchors.gillCenterY + 30} r="76" fill={`url(#moonAura-${uid})`} />
@@ -172,7 +230,7 @@ export const AxolotlAvatar: React.FC<AxolotlAvatarProps> = ({
           </g>
         )}
 
-        {/* Parlayan Solungaçlar: Soft fan-shaped bioluminescent glow hugging both gill clusters */}
+        {/* Parlayan Solungaçlar */}
         {hasTrait('parlayan-solungac') && (
           <g className="animate-aura">
             <ellipse
@@ -194,7 +252,7 @@ export const AxolotlAvatar: React.FC<AxolotlAvatarProps> = ({
           </g>
         )}
 
-        {/* Buz & Isı Aurası: Harmonious dual-elemental soft mist swirling behind */}
+        {/* Buz & Isı Aurası */}
         {hasTrait('buz-ates') && (
           <g className="animate-aura">
             <ellipse cx={anchors.headX - 36} cy={anchors.shoulderY + 8} rx="44" ry="48" fill={`url(#iceAura-${uid})`} />
@@ -216,10 +274,9 @@ export const AxolotlAvatar: React.FC<AxolotlAvatarProps> = ({
           </g>
         )}
 
-        {/* Rüzgâr Kanatları: Anatomically anchored cel-shaded aquatic fairy-fin wings matching character ink outlines */}
+        {/* Rüzgâr Kanatları */}
         {hasTrait('kanat') && mode === 'stand' && (
           <g transform={`translate(${anchors.shoulderX - 102}, ${anchors.shoulderY - 118})`}>
-            {/* Left Wing */}
             <g className="animate-wing-left">
               <path
                 d="M84 118 C64 92, 30 82, 18 100 C11 111, 20 124, 34 126 C24 134, 28 147, 46 146 C62 145, 76 136, 86 128 Z"
@@ -236,7 +293,6 @@ export const AxolotlAvatar: React.FC<AxolotlAvatarProps> = ({
                 strokeLinecap="round"
               />
             </g>
-            {/* Right Wing */}
             <g className="animate-wing-right">
               <path
                 d="M120 118 C140 92, 174 82, 186 100 C193 111, 184 124, 170 126 C180 134, 176 147, 158 146 C142 145, 128 136, 118 128 Z"
@@ -297,7 +353,7 @@ export const AxolotlAvatar: React.FC<AxolotlAvatarProps> = ({
         }}
       />
 
-      {/* FRONT LAYER SVG: Smooth, anatomically contoured traits & cozy accessories */}
+      {/* FRONT LAYER SVG: Fen Lab traits + Multi-slot calibrated cel-shaded accessories */}
       <svg
         viewBox="0 0 200 200"
         style={{
@@ -315,17 +371,13 @@ export const AxolotlAvatar: React.FC<AxolotlAvatarProps> = ({
             <stop offset="50%" stopColor="#B8ECF9" stopOpacity="0.78" />
             <stop offset="100%" stopColor="#FCE7A2" stopOpacity="0.82" />
           </linearGradient>
-          <linearGradient id={`beretGrad-${uid}`} x1="0%" y1="0%" x2="0%" y2="100%">
-            <stop offset="0%" stopColor="#F2B077" />
-            <stop offset="100%" stopColor="#D67F45" />
-          </linearGradient>
           <linearGradient id={`leafGrad-${uid}`} x1="0%" y1="0%" x2="100%" y2="100%">
             <stop offset="0%" stopColor="#9CE2A6" />
             <stop offset="100%" stopColor="#4FA868" />
           </linearGradient>
         </defs>
 
-        {/* Renk Değiştiren Pullar: Delicate pearlescent crescent scales hugging the belly contour */}
+        {/* Renk Değiştiren Pullar */}
         {hasTrait('pul') && (
           <g opacity="0.82" className="animate-aura" style={{ transformOrigin: `${anchors.bellyX}px ${anchors.bellyY}px` }}>
             <path
@@ -347,7 +399,7 @@ export const AxolotlAvatar: React.FC<AxolotlAvatarProps> = ({
           </g>
         )}
 
-        {/* Parlayan Solungaçlar: Tiny bioluminescent light motes drifting off the gill tips */}
+        {/* Parlayan Solungaçlar */}
         {hasTrait('parlayan-solungac') && (
           <g>
             <circle className="animate-twinkle" cx={anchors.headX - anchors.gillSpread - 8} cy={anchors.gillCenterY - 18} r="3" fill="#B5FFF3" />
@@ -357,7 +409,7 @@ export const AxolotlAvatar: React.FC<AxolotlAvatarProps> = ({
           </g>
         )}
 
-        {/* Yıldızlı Ay Parıltısı: Refined 4-point celestial star glints & soft crescent accent */}
+        {/* Yıldızlı Ay Parıltısı */}
         {hasTrait('yildizli') && (
           <g>
             <path
@@ -382,7 +434,7 @@ export const AxolotlAvatar: React.FC<AxolotlAvatarProps> = ({
           </g>
         )}
 
-        {/* Buz & Isı Aurası: Delicate floating frost diamond & warm ember tear */}
+        {/* Buz & Isı Aurası */}
         {hasTrait('buz-ates') && (
           <g>
             <path
@@ -405,7 +457,7 @@ export const AxolotlAvatar: React.FC<AxolotlAvatarProps> = ({
           </g>
         )}
 
-        {/* Kıvılcımlı Kuyruk: Sleek cel-shaded electric arcs hugging the tail fin curve */}
+        {/* Kıvılcımlı Kuyruk */}
         {hasTrait('kivilcim') && (
           <g transform={`translate(${anchors.tailX}, ${anchors.tailY})`}>
             <circle cx="0" cy="0" r="18" fill="rgba(255, 229, 117, 0.32)" filter="blur(5px)" />
@@ -430,16 +482,10 @@ export const AxolotlAvatar: React.FC<AxolotlAvatarProps> = ({
           </g>
         )}
 
-        {/* Doğa Filizi Tacı: Snug curved botanical crown hugging the exact top of the head */}
+        {/* Doğa Filizi Tacı (Fen Lab) */}
         {hasTrait('geri-donusum') && (
           <g transform={`translate(${anchors.headX}, ${anchors.crownY + 2})`}>
-            <path
-              d="M-24 6 Q0 -4 24 6"
-              fill="none"
-              stroke="#467A4F"
-              strokeWidth="2.8"
-              strokeLinecap="round"
-            />
+            <path d="M-24 6 Q0 -4 24 6" fill="none" stroke="#467A4F" strokeWidth="2.8" strokeLinecap="round" />
             <path
               d="M-14 2 C-24 -8, -12 -15, -4 -3 C-2 0, -8 4, -14 2 Z"
               fill={`url(#leafGrad-${uid})`}
@@ -465,82 +511,42 @@ export const AxolotlAvatar: React.FC<AxolotlAvatarProps> = ({
           </g>
         )}
 
-        {/* Hazine Köşesi Accessories — Contoured cleanly to the character's head/eyes/neck */}
-        {equippedAccessory === 'acc-beret' && (
-          <g transform={`translate(${anchors.headX}, ${anchors.crownY + 3}) rotate(-6)`}>
-            <path
-              d="M-27 5 C-28 -10, -10 -15, 2 -14 C16 -13, 28 -5, 26 6 C14 11, -14 11, -27 5 Z"
-              fill={`url(#beretGrad-${uid})`}
-              stroke="#5D3247"
-              strokeWidth="2.3"
-              strokeLinejoin="round"
-            />
-            <path
-              d="M-22 4 Q0 9 21 4"
-              fill="none"
-              stroke="#5D3247"
-              strokeWidth="2"
-              strokeLinecap="round"
-            />
-            <path d="M0 -14 L3 -19" stroke="#5D3247" strokeWidth="2.4" strokeLinecap="round" />
+        {/* ====== MULTI-SLOT CALIBRATED ACCESSORIES ====== */}
+
+        {/* SLOT 1: NECK (Bowtie / Scarf) */}
+        {worn.neck && mode === 'stand' && (
+          <g transform={`translate(${anchors.neckX}, ${anchors.neckY}) scale(${anchors.neckScale})`}>
+            <AccessoryGraphic id={worn.neck} uid={`${uid}-neck`} />
           </g>
         )}
 
-        {equippedAccessory === 'acc-glasses' && mode === 'stand' && (
-          <g transform={`translate(${anchors.headX}, ${anchors.eyeY})`}>
-            <circle cx={-anchors.eyeSpread} cy="0" r="12" fill="rgba(255,255,255,0.22)" stroke="#485B68" strokeWidth="2.3" />
-            <circle cx={anchors.eyeSpread} cy="0" r="12" fill="rgba(255,255,255,0.22)" stroke="#485B68" strokeWidth="2.3" />
-            <path d={`M${-anchors.eyeSpread + 12} -1 Q0 -4 ${anchors.eyeSpread - 12} -1`} fill="none" stroke="#485B68" strokeWidth="2.3" strokeLinecap="round" />
+        {/* SLOT 2: EYES (Glasses / Diving Goggles — goggles also stay on while swimming!) */}
+        {worn.eyes && (mode === 'stand' || worn.eyes === 'acc-goggles') && (
+          <g
+            transform={`translate(${anchors.eyeX}, ${anchors.eyeY}) rotate(${anchors.eyeTilt}) scale(${anchors.eyeScale})`}
+          >
+            <AccessoryGraphic
+              id={worn.eyes}
+              uid={`${uid}-eyes`}
+              eyeSpread={anchors.eyeSpread / anchors.eyeScale}
+            />
           </g>
         )}
 
-        {equippedAccessory === 'acc-bowtie' && mode === 'stand' && (
-          <g transform={`translate(${anchors.headX}, ${anchors.neckY})`}>
-            <path
-              d="M-3 0 C-10 -8, -19 -8, -18 0 C-19 8, -10 8, -3 0 Z"
-              fill="#E87387"
-              stroke="#5D3247"
-              strokeWidth="2.1"
-              strokeLinejoin="round"
-            />
-            <path
-              d="M3 0 C10 -8, 19 -8, 18 0 C19 8, 10 8, 3 0 Z"
-              fill="#E87387"
-              stroke="#5D3247"
-              strokeWidth="2.1"
-              strokeLinejoin="round"
-            />
-            <circle cx="0" cy="0" r="4.5" fill="#F7A2B1" stroke="#5D3247" strokeWidth="2.1" />
+        {/* SLOT 3: HEAD (Beret / Captain Cap / Lotus Flower — stays securely on in stand & swim!) */}
+        {worn.head && worn.head === 'acc-flower' && (
+          <g
+            transform={`translate(${anchors.flowerX}, ${anchors.flowerY}) rotate(${anchors.flowerTilt}) scale(${anchors.headScale * 0.92})`}
+          >
+            <AccessoryGraphic id="acc-flower" uid={`${uid}-head`} />
           </g>
         )}
 
-        {equippedAccessory === 'acc-flower' && (
-          <g transform={`translate(${anchors.headX + 25}, ${anchors.crownY + 13}) rotate(12)`}>
-            <circle cx="0" cy="-6" r="5.5" fill="#FCD4E0" stroke="#6E3B4E" strokeWidth="1.7" />
-            <circle cx="6" cy="-1" r="5.5" fill="#F8BACD" stroke="#6E3B4E" strokeWidth="1.7" />
-            <circle cx="3.5" cy="6" r="5.5" fill="#FCD4E0" stroke="#6E3B4E" strokeWidth="1.7" />
-            <circle cx="-3.5" cy="6" r="5.5" fill="#F8BACD" stroke="#6E3B4E" strokeWidth="1.7" />
-            <circle cx="-6" cy="-1" r="5.5" fill="#FCD4E0" stroke="#6E3B4E" strokeWidth="1.7" />
-            <circle cx="0" cy="1" r="4.2" fill="#F8D46B" stroke="#7A5A1E" strokeWidth="1.5" />
-          </g>
-        )}
-
-        {equippedAccessory === 'acc-scarf' && mode === 'stand' && (
-          <g transform={`translate(${anchors.headX}, ${anchors.neckY - 2})`}>
-            <path
-              d="M-23 -1 Q0 9 23 -1 C25 6, 21 11, 15 13 Q0 18 -15 13 C-21 11, -25 6, -23 -1 Z"
-              fill="#77B4CF"
-              stroke="#3B5B6E"
-              strokeWidth="2.2"
-              strokeLinejoin="round"
-            />
-            <path
-              d="M9 9 L16 24 C13 26, 8 26, 5 24 L2 11 Z"
-              fill="#62A0BD"
-              stroke="#3B5B6E"
-              strokeWidth="2.2"
-              strokeLinejoin="round"
-            />
+        {worn.head && worn.head !== 'acc-flower' && (
+          <g
+            transform={`translate(${anchors.headX}, ${anchors.crownY + (worn.head === 'acc-captain' ? 1 : 3)}) rotate(${anchors.headTilt}) scale(${anchors.headScale})`}
+          >
+            <AccessoryGraphic id={worn.head} uid={`${uid}-head`} />
           </g>
         )}
       </svg>

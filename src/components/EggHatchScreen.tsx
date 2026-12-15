@@ -1,9 +1,10 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { Sparkles, ArrowRight } from 'lucide-react';
-import { SPECIES_LIST, SPECIES_MAP } from '../data/gameData';
+import { SPECIES_MAP } from '../data/gameData';
 import type { SpeciesId } from '../types';
 import { AxolotlAvatar } from './AxolotlAvatar';
-import { soundEngine } from '../utils/sound';
+import { EggVisual } from './EggVisual';
+import { useEggHatch } from './useEggHatch';
 
 interface EggHatchScreenProps {
   initialName?: string;
@@ -14,28 +15,7 @@ export const EggHatchScreen: React.FC<EggHatchScreenProps> = ({
   initialName = '',
   onComplete,
 }) => {
-  const [name, setName] = useState(initialName);
-  const [taps, setTaps] = useState(0);
-  const [wobbleKey, setWobbleKey] = useState(0);
-  const [hatchedSpecies, setHatchedSpecies] = useState<SpeciesId | null>(null);
-
-  const handleEggTap = () => {
-    if (hatchedSpecies || taps >= 3) return;
-    const nextTaps = taps + 1;
-    setTaps(nextTaps);
-    setWobbleKey((k) => k + 1);
-
-    if (nextTaps < 3) {
-      soundEngine.playCrack();
-    } else {
-      const randomSpecies =
-        SPECIES_LIST[Math.floor(Math.random() * SPECIES_LIST.length)].id;
-      soundEngine.playHatchCelebration();
-      setTimeout(() => {
-        setHatchedSpecies(randomSpecies);
-      }, 280);
-    }
-  };
+  const { name, setName, taps, wobbleKey, hatchedSpecies, handleEggTap } = useEggHatch(initialName);
 
   const speciesInfo = hatchedSpecies ? SPECIES_MAP[hatchedSpecies] : null;
 
@@ -60,7 +40,10 @@ export const EggHatchScreen: React.FC<EggHatchScreenProps> = ({
         }}
       >
         {/* Product Mark */}
-        <div
+        <a
+          href="#tanitim"
+          title="Tanıtım sayfası"
+          aria-label="axostudy tanıtım sayfasına dön"
           style={{
             display: 'inline-flex',
             alignItems: 'center',
@@ -72,11 +55,12 @@ export const EggHatchScreen: React.FC<EggHatchScreenProps> = ({
             fontWeight: 700,
             fontSize: 13,
             marginBottom: 14,
+            textDecoration: 'none',
           }}
         >
           <Sparkles size={14} />
           axostudy · 5. Sınıf Su Patikası
-        </div>
+        </a>
 
         {!hatchedSpecies ? (
           <>
@@ -84,7 +68,7 @@ export const EggHatchScreen: React.FC<EggHatchScreenProps> = ({
               Yol Arkadaşın Yumurtada!
             </h1>
             <p style={{ margin: '0 auto 20px', maxWidth: 400, color: 'var(--ink-secondary)', fontSize: 14.5 }}>
-              10 farklı aksolotl türünden hangisi çıkacak? Yumurtaya{' '}
+              Hangi aksolotl çıkacak? Yumurtaya{' '}
               <strong>{Math.max(0, 3 - taps)} kez</strong> dokunup çatlat!
             </p>
 
@@ -129,48 +113,7 @@ export const EggHatchScreen: React.FC<EggHatchScreenProps> = ({
                 transition: 'transform 0.15s ease',
               }}
             >
-              <div
-                key={wobbleKey}
-                className={wobbleKey > 0 ? 'animate-egg-wobble' : 'animate-egg-float'}
-                style={{ position: 'relative', width: 175, height: 175 }}
-              >
-                <img
-                  src={`${import.meta.env.BASE_URL}sprites/egg.png`}
-                  alt="Aksolotl yumurtası"
-                  draggable={false}
-                  style={{ width: '100%', height: '100%', objectFit: 'contain' }}
-                />
-
-                {/* Progressive glowing crack lines */}
-                {taps >= 1 && (
-                  <svg
-                    viewBox="0 0 180 180"
-                    style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', pointerEvents: 'none' }}
-                  >
-                    <path
-                      d="M72 78 L86 90 L78 104 L94 114"
-                      fill="none"
-                      stroke="#6E3B4E"
-                      strokeWidth="3"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                    />
-                    {taps >= 2 && (
-                      <>
-                        <path
-                          d="M110 68 L96 86 L108 98 L95 114"
-                          fill="none"
-                          stroke="#6E3B4E"
-                          strokeWidth="3.2"
-                          strokeLinecap="round"
-                          strokeLinejoin="round"
-                        />
-                        <circle cx="92" cy="94" r="18" fill="#FFF7D1" opacity="0.55" filter="blur(6px)" />
-                      </>
-                    )}
-                  </svg>
-                )}
-              </div>
+              <EggVisual taps={taps} wobbleKey={wobbleKey} size={175} />
             </button>
 
             {/* Tap Progress Dots */}
@@ -189,8 +132,8 @@ export const EggHatchScreen: React.FC<EggHatchScreenProps> = ({
               ))}
             </div>
 
-            <div style={{ fontSize: 12.5, color: 'var(--ink-muted)' }}>
-              Pembe, Vahşi, Altın, Albino, Siyah, Bakır, Mozaik, Benekli, Lavanta veya Parlayan…
+            <div className="font-display" style={{ fontSize: 22, fontWeight: 800, color: 'var(--brand-teal-dark)' }}>
+              Şansını dene!
             </div>
           </>
         ) : (

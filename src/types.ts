@@ -1,10 +1,10 @@
 export type SpeciesId =
   | 'pembe'
-  | 'vahsi'
+  | 'galaksi'
   | 'altin'
   | 'albino'
   | 'siyah'
-  | 'bakir'
+  | 'gokmavisi'
   | 'mozaik'
   | 'benekli'
   | 'lavanta'
@@ -94,10 +94,15 @@ export interface FenTrait {
   tokenCost: number;
 }
 
+export type AccessorySlot = 'head' | 'eyes' | 'neck';
+
+export type EquippedAccessories = Partial<Record<AccessorySlot, string>>;
+
 export interface WardrobeItem {
   id: string;
   name: string;
   category: 'accessory' | 'aquarium';
+  slot?: AccessorySlot;
   description: string;
   tokenCost: number;
   previewColor: string;
@@ -122,6 +127,7 @@ export interface PlayerState {
   equippedTraits: string[];
   unlockedWardrobe: string[];
   equippedAccessory: string | null;
+  equippedAccessories: EquippedAccessories;
   equippedAquarium: string;
   studentId: string;
   answerLog: AnswerRecord[];

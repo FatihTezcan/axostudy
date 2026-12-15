@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import { ArrowRight, Heart, Waves } from 'lucide-react';
 import { CURRICULUM_UNITS, SUBJECTS } from '../data/curriculum';
 import {
@@ -11,6 +11,8 @@ import type { CurriculumUnit, GroupAssignment, PlayerState, StudentGroup, Subjec
 import { AxolotlAvatar } from './AxolotlAvatar';
 import { DailySpotlight } from './DailySpotlight';
 import { StudentGroupsCard } from './StudentGroupsCard';
+import { useBursts } from './useBursts';
+import { soundEngine } from '../utils/sound';
 
 interface HomeViewProps {
   state: PlayerState;
@@ -52,6 +54,41 @@ export const HomeView: React.FC<HomeViewProps> = ({
   const speciesInfo = SPECIES_MAP[state.species];
   const stageInfo = STAGE_LABELS[stage];
   const canFeed = state.tokens >= 15;
+  const [hop, setHop] = useState(0);
+  const [saying, setSaying] = useState<{ key: number; text: string } | null>(null);
+  const tapBursts = useBursts();
+  const feedBursts = useBursts();
+
+  useEffect(() => {
+    if (!saying) return;
+    const t = window.setTimeout(() => setSaying(null), 2600);
+    return () => window.clearTimeout(t);
+  }, [saying]);
+
+  const sayings = [
+    state.studentName ? `Merhaba ${state.studentName}!` : 'Merhaba!',
+    'Bugün hangi dersi çözelim?',
+    'Karnım zil çalıyor, beni besler misin?',
+    'Test çözdükçe büyüyorum!',
+    'Blup blup!',
+    'Seninle yüzmeyi çok seviyorum!',
+  ];
+
+  const tapAxolotl = () => {
+    setHop((h) => h + 1);
+    tapBursts.fire(6);
+    soundEngine.playBubbles();
+    setSaying((prev) => {
+      let text = sayings[Math.floor(Math.random() * sayings.length)];
+      if (prev && text === prev.text) text = sayings[(sayings.indexOf(text) + 1) % sayings.length];
+      return { key: (prev?.key ?? 0) + 1, text };
+    });
+  };
+
+  const feed = () => {
+    if (canFeed) feedBursts.fire(7);
+    onFeed();
+  };
 
   const nextThreshold =
     stage === 1
@@ -97,7 +134,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
               Ders Patikasına Dal
               <ArrowRight size={15} />
             </button>
-            <button type="button" className="btn-ghost-light" onClick={onFeed} disabled={!canFeed}>
+            <button type="button" className="btn-ghost-light" onClick={feed} disabled={!canFeed}>
               <Heart size={15} />
               Besle (15 Token)
             </button>
@@ -112,15 +149,47 @@ export const HomeView: React.FC<HomeViewProps> = ({
             className="tank-porthole"
             style={{ background: AQUARIUM_BG[state.equippedAquarium] || AQUARIUM_BG['aq-nilufer'] }}
           >
-            <AxolotlAvatar
-              species={state.species}
-              stage={stage}
-              equippedTraits={state.equippedTraits}
-              equippedAccessory={state.equippedAccessory}
-              size={stage === 1 ? 190 : stage === 2 ? 210 : 226}
-              idleAnimate
-            />
+            <button
+              type="button"
+              className="home-tap"
+              onClick={tapAxolotl}
+              aria-label="Aksolotluna dokun, sana bir şey söyleyecek"
+            >
+              <span key={hop} className={hop ? 'landing-hop' : ''} style={{ display: 'grid' }}>
+                <AxolotlAvatar
+                  species={state.species}
+                  stage={stage}
+                  equippedTraits={state.equippedTraits}
+                  equippedAccessory={state.equippedAccessory}
+                  equippedAccessories={state.equippedAccessories}
+                  size={stage === 1 ? 190 : stage === 2 ? 210 : 226}
+                  idleAnimate
+                />
+              </span>
+            </button>
+            {tapBursts.bursts.map((bu) => (
+              <i
+                key={bu.id}
+                className="burst-bubble"
+                style={{ left: `${bu.x}%`, ['--s' as string]: `${bu.size}px`, ['--dur' as string]: `${bu.dur}ms` }}
+              />
+            ))}
+            {feedBursts.bursts.map((bu) => (
+              <Heart
+                key={bu.id}
+                className="burst-heart"
+                size={bu.size + 8}
+                fill="#ff7a93"
+                color="#ff7a93"
+                style={{ left: `${bu.x}%`, ['--dur' as string]: `${bu.dur}ms` }}
+              />
+            ))}
           </div>
+          {saying && (
+            <span key={saying.key} className="landing-say home-say" role="status">
+              {saying.text}
+            </span>
+          )}
         </div>
       </section>
 

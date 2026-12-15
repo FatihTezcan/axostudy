@@ -4,6 +4,7 @@ import { SUBJECTS } from '../data/curriculum';
 import { createSampleGroup } from '../data/sampleGroup';
 import type { PlayerState, StudentGroup, SubjectId } from '../types';
 import { createGroupCode, createId } from '../utils/classroom';
+import { BrandMark } from './BrandMark';
 import { GroupDetail } from './GroupDetail';
 
 interface TeacherPanelProps {
@@ -55,11 +56,11 @@ export const TeacherPanel: React.FC<TeacherPanelProps> = ({ groups, student, onC
     <div className="app-shell">
       <header className="top-bar">
         <div className="top-bar-inner">
-          <div>
-            <div className="font-display" style={{ fontSize: 19, fontWeight: 700, lineHeight: 1.05 }}>
-              axostudy
-            </div>
-            <div style={{ fontSize: 11.5, color: 'var(--ink-muted)', fontWeight: 700 }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
+            <a href="#tanitim" className="brand-link" aria-label="axostudy tanıtım sayfasına dön" title="Tanıtım sayfası">
+              <BrandMark species={null} teacher />
+            </a>
+            <div className="brand-sub" style={{ fontSize: 11.5, color: 'var(--ink-muted)', fontWeight: 700 }}>
               Öğretmen Paneli
             </div>
           </div>

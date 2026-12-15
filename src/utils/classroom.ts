@@ -1,4 +1,5 @@
 import { CURRICULUM_UNITS, SUBJECTS } from '../data/curriculum';
+import { SOURCE_PROMPTS, sourceTestIds } from '../data/sourceTests';
 import type {
   AnswerRecord,
   CurriculumUnit,
@@ -176,7 +177,10 @@ function buildUnitReport(unit: CurriculumUnit, progress: StudentProgress): UnitR
   const pct = successPct(correct, wrong);
   // Yeni yumurta completedUnits'i sıfırlar; tüm soruları çözülmüş konu yine de bitmiştir
   const done =
-    progress.completedUnits.includes(unit.id) || unit.questions.every((q) => solved.has(q.id));
+    progress.completedUnits.includes(unit.id) ||
+    unit.questions.every((q) => solved.has(q.id)) ||
+    // kaynak testi olan ünitede, test varyantlarından biri baştan sona çözüldüyse de bitmiştir
+    sourceTestIds(unit).some((ids) => ids.length > 0 && ids.every((id) => solved.has(id)));
   const last = answers.at(-1);
   return {
     id: unit.id,
@@ -187,7 +191,13 @@ function buildUnitReport(unit: CurriculumUnit, progress: StudentProgress): UnitR
     pct,
     needsReview: pct !== null && pct < REVIEW_BELOW_PCT,
     lastStudied: last ? localDay(new Date(last.at)) : null,
-    hardQuestions: unit.questions.filter((q) => missed.has(q.id)).map((q) => q.prompt),
+    hardQuestions: [
+      ...unit.questions.filter((q) => missed.has(q.id)).map((q) => q.prompt),
+      ...[...missed].flatMap((id) => {
+        const prompt = SOURCE_PROMPTS.get(id);
+        return prompt ? [prompt] : [];
+      }),
+    ],
   };
 }
 
