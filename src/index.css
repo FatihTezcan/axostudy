@@ -369,6 +369,21 @@ a:focus-visible {
   gap: 16px;
 }
 
+.path-island:focus {
+  outline: none;
+}
+.path-island:focus-visible > ellipse:first-child {
+  stroke: var(--brand-teal);
+  stroke-width: 3;
+}
+
+.top-nav {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
 .main-canvas {
   max-width: 1240px;
   width: 100%;
@@ -570,7 +585,7 @@ a:focus-visible {
   .lab-grid,
   .wardrobe-grid,
   .home-hero-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
@@ -582,6 +597,21 @@ a:focus-visible {
     flex-wrap: wrap;
     padding-top: 8px;
     padding-bottom: 8px;
+    row-gap: 6px;
+  }
+  /* Mobilde menü tek satır, yatay kaydırılır; marka ve sayaçlar üst satırda kalır */
+  .top-nav {
+    order: 1;
+    width: 100%;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .top-nav::-webkit-scrollbar {
+    display: none;
+  }
+  .top-nav > button {
+    flex-shrink: 0;
   }
   .main-canvas {
     padding: 14px 14px 36px;

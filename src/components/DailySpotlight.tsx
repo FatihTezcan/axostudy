@@ -3,6 +3,12 @@ import { BookOpen, CheckCircle2, ChevronRight, Sparkles } from 'lucide-react';
 import { DAILY_IDIOMS, DAILY_WORDS } from '../data/gameData';
 import { soundEngine } from '../utils/sound';
 
+/** Yerel takvim gününe göre 1970'ten bu yana geçen gün sayısı. */
+function localDayNumber(): number {
+  const now = new Date();
+  return Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86_400_000);
+}
+
 interface DailySpotlightProps {
   solvedWordIds: string[];
   solvedIdiomIds: string[];
@@ -16,8 +22,9 @@ export const DailySpotlight: React.FC<DailySpotlightProps> = ({
   onSolveWord,
   onSolveIdiom,
 }) => {
-  const [wordIdx, setWordIdx] = useState(0);
-  const [idiomIdx, setIdiomIdx] = useState(0);
+  // Her gün (yerel tarih) başka bir kelime ve deyimle başla
+  const [wordIdx, setWordIdx] = useState(() => localDayNumber() % DAILY_WORDS.length);
+  const [idiomIdx, setIdiomIdx] = useState(() => localDayNumber() % DAILY_IDIOMS.length);
 
   const [wordQuizOpen, setWordQuizOpen] = useState(false);
   const [wordFeedback, setWordFeedback] = useState<'none' | 'correct' | 'retry'>('none');

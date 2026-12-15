@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Award, CheckCircle2, FlaskConical, Lightbulb, X, ArrowRight } from 'lucide-react';
 import type { CurriculumUnit, GrowthStage, SpeciesId } from '../types';
 import { AxolotlAvatar } from './AxolotlAvatar';
@@ -13,7 +13,8 @@ interface LessonModalProps {
   equippedAccessory: string | null;
   onClose: () => void;
   onAnswer: (unit: CurriculumUnit, questionId: string, correct: boolean) => void;
-  onCompleteUnit: (unit: CurriculumUnit, earnedTokens: number) => void;
+  /** İlk denemede doğru cevap sayısını alır, verilen tokeni döndürür. */
+  onCompleteUnit: (unit: CurriculumUnit, firstTryCorrect: number) => number;
 }
 
 export const LessonModal: React.FC<LessonModalProps> = ({
@@ -31,7 +32,7 @@ export const LessonModal: React.FC<LessonModalProps> = ({
   const [qIndex, setQIndex] = useState(0);
   const [selectedIdx, setSelectedIdx] = useState<number | null>(null);
   const [showHint, setShowHint] = useState(false);
-  const [correctCount, setCorrectCount] = useState(0);
+  const [firstTryCorrect, setFirstTryCorrect] = useState(0);
   const [earnedReward, setEarnedReward] = useState(0);
 
   const currentQ = unit.questions[qIndex];
@@ -53,7 +54,8 @@ export const LessonModal: React.FC<LessonModalProps> = ({
     if (idx === currentQ.correctIndex) {
       soundEngine.playCorrect();
       setShowHint(false);
-      setCorrectCount((c) => c + 1);
+      // Token yalnızca ilk denemede bulunan doğru cevaptan gelir
+      if (selectedIdx === null) setFirstTryCorrect((c) => c + 1);
     } else {
       soundEngine.playGentleHint();
       setShowHint(true);
@@ -66,13 +68,27 @@ export const LessonModal: React.FC<LessonModalProps> = ({
       setSelectedIdx(null);
       setShowHint(false);
     } else {
-      const reward = alreadyCompleted ? 10 : correctCount * 10 + 15;
       soundEngine.playHatchCelebration();
-      setEarnedReward(reward);
+      setEarnedReward(onCompleteUnit(unit, firstTryCorrect));
       setStep('done');
-      onCompleteUnit(unit, reward);
     }
   };
+
+  const dialogRef = useRef<HTMLDivElement>(null);
+  const onCloseRef = useRef(onClose);
+  onCloseRef.current = onClose;
+  useEffect(() => {
+    const previouslyFocused = document.activeElement as HTMLElement | null;
+    dialogRef.current?.focus();
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') onCloseRef.current();
+    };
+    window.addEventListener('keydown', onKey);
+    return () => {
+      window.removeEventListener('keydown', onKey);
+      previouslyFocused?.focus();
+    };
+  }, []);
 
   return (
     <div
@@ -90,6 +106,11 @@ export const LessonModal: React.FC<LessonModalProps> = ({
       onClick={onClose}
     >
       <div
+        ref={dialogRef}
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="lesson-modal-title"
+        tabIndex={-1}
         className="surface-card animate-pop-in"
         style={{
           maxWidth: 600,
@@ -128,7 +149,7 @@ export const LessonModal: React.FC<LessonModalProps> = ({
           <div style={{ fontSize: 12, fontWeight: 800, color: 'var(--brand-teal)', marginBottom: 4 }}>
             Ünite {unit.order} · {step === 'summary' ? 'Kısa Konu Özeti' : step === 'quiz' ? `Mini Test (${qIndex + 1}/${unit.questions.length})` : 'Ünite Tamamlandı!'}
           </div>
-          <h2 style={{ margin: 0, fontSize: 22, color: 'var(--ink-primary)' }}>{unit.title}</h2>
+          <h2 id="lesson-modal-title" style={{ margin: 0, fontSize: 22, color: 'var(--ink-primary)' }}>{unit.title}</h2>
         </div>
 
         {/* STEP 1: Summary */}
@@ -345,7 +366,13 @@ export const LessonModal: React.FC<LessonModalProps> = ({
 
             <h3 style={{ margin: '0 0 6px', fontSize: 21 }}>Tebrikler, çok iyi iş çıkardın!</h3>
             <p style={{ margin: '0 auto 16px', maxWidth: 400, fontSize: 14, color: 'var(--ink-secondary)' }}>
-              <strong>+{earnedReward} Token</strong> hesabına eklendi.
+              {earnedReward > 0 ? (
+                <>
+                  <strong>+{earnedReward} Token</strong> hesabına eklendi.
+                </>
+              ) : alreadyCompleted ? (
+                <>Bu üniteyi daha önce bitirdiğin için bu sefer token verilmedi, ama tekrar etmek harika!</>
+              ) : null}
               {unit.fenIngredient && (
                 <>
                   {' '}

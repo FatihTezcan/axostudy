@@ -473,7 +473,9 @@ export const WaterwayPath: React.FC<WaterwayPathProps> = ({
       </div>
 
       {/* Interactive SVG Waterway Canvas */}
-      <div style={{ position: 'relative', width: '100%' }}>
+      {/* Dar ekranlarda patika küçülmek yerine yatay kaydırılır; konu adları okunur kalır */}
+      <div style={{ width: '100%', overflowX: 'auto' }}>
+      <div style={{ position: 'relative', width: '100%', minWidth: 620 }}>
         <svg
           viewBox={`0 0 ${layout.width} ${layout.height}`}
           style={{ display: 'block', width: '100%', height: 'auto' }}
@@ -551,6 +553,14 @@ export const WaterwayPath: React.FC<WaterwayPathProps> = ({
               <g
                 key={unit.id}
                 onClick={() => handleNodeClick(unit, idx)}
+                onKeyDown={(e) => {
+                  if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    handleNodeClick(unit, idx);
+                  }
+                }}
+                tabIndex={0}
+                className="path-island"
                 style={{ cursor: phase === 'idle' ? 'pointer' : 'default' }}
                 role="button"
                 aria-label={`${unit.title} konusuna git`}
@@ -647,12 +657,12 @@ export const WaterwayPath: React.FC<WaterwayPathProps> = ({
                     x="0"
                     y="4"
                     textAnchor="middle"
-                    fontSize="11.5"
+                    fontSize="12.5"
                     fontWeight="700"
                     fill="#243138"
                   >
-                    {unit.shortTitle.length > 21
-                      ? unit.shortTitle.slice(0, 20) + '…'
+                    {unit.shortTitle.length > 20
+                      ? unit.shortTitle.slice(0, 19) + '…'
                       : unit.shortTitle}
                   </text>
                 </g>
@@ -770,6 +780,7 @@ export const WaterwayPath: React.FC<WaterwayPathProps> = ({
             </div>
           </foreignObject>
         </svg>
+      </div>
       </div>
 
       {/* Subtle footer tip */}

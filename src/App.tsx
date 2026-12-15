@@ -246,7 +246,9 @@ export function App() {
     );
   };
 
-  const handleCompleteUnit = (unit: CurriculumUnit, earnedTokens: number) => {
+  /** Ödül kuralının tek yeri: ilk denemede doğru her soru 10, ilk bitiriş +15; tekrar bitiriş token vermez. */
+  const handleCompleteUnit = (unit: CurriculumUnit, firstTryCorrect: number): number => {
+    const earnedTokens = state.completedUnits.includes(unit.id) ? 0 : firstTryCorrect * 10 + 15;
     setState((prev) => {
       const alreadyDone = prev.completedUnits.includes(unit.id);
       const nextCompleted = alreadyDone ? prev.completedUnits : [...prev.completedUnits, unit.id];
@@ -270,6 +272,7 @@ export function App() {
         },
       };
     });
+    return earnedTokens;
   };
 
   const handleFeed = () => {
@@ -350,7 +353,7 @@ export function App() {
   };
 
   const handleNewEgg = () => {
-    if (window.confirm('Yeni bir yumurta çatlatıp rastgele başka bir aksolotl türüyle başlamak ister misin?')) {
+    if (window.confirm('Yeni bir yumurta çatlatırsan şunlar silinir:\n\n• Tüm tokenlerin\n• Bitirdiğin üniteler ve patikadaki ilerlemen\n• Kazandığın eşyalar, özellikler ve laboratuvar malzemeleri\n• Aksolotlunun büyümesi ve günlük serin\n\nCevap geçmişin ve grup görevlerin korunur. Devam etmek istiyor musun?')) {
       setState({
         ...DEFAULT_STATE,
         studentName: state.studentName,
@@ -403,7 +406,7 @@ export function App() {
           </button>
 
           {/* Primary Navigation */}
-          <nav aria-label="Ana menü" style={{ display: 'flex', alignItems: 'center', gap: 6, flexWrap: 'wrap' }}>
+          <nav aria-label="Ana menü" className="top-nav">
             {[
               { id: 'anasayfa', label: 'Anasayfa', icon: Home },
               { id: 'patika', label: 'Su Patikası', icon: Waves },
