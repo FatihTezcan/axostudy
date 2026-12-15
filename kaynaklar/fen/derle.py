@@ -22,6 +22,9 @@ Her konu dosyası (kaynak/fen-X-Y.md) şu biçimde yazılır:
        - yanlış
        > açıklama
 
+Resim ayrı satırda yazılır: ![açıklama](gorsel/ad.svg). Şık da resim olabilir.
+Resimleri gorsel.py üretir (python3 kaynaklar/fen/gorsel.py).
+
 Doğru şık her zaman "+" ile ve ilk sırada yazılır; derleyici şıkları
 her testte A-B-C-D eşit dağılacak şekilde (sabit tohumla) karıştırır.
 
@@ -41,6 +44,7 @@ def hata(dosya, msg):
 
 
 SORU_BAS = re.compile(r'^(\d+)\.\s+\[([^\]]+)\]\s*(.*)$')
+RESIM = re.compile(r'!\[[^\]]*\]\((gorsel/[a-z0-9-]+\.svg)\)')
 
 
 def sorulari_oku(satirlar, dosya, bolum):
@@ -90,7 +94,17 @@ def soru_derle(q, dosya, bolum, konum):
     yanlis = q['yanlis'][:]
     random.Random(tohum(dosya, bolum, str(q['no']))).shuffle(yanlis)
     yanlis.insert(konum, q['dogru'])
-    return {'s': '\n'.join(q['kok']).strip(), 'c': yanlis, 'a': q['dogru'], 'x': q['x'] or ''}
+    s = '\n'.join(q['kok']).strip()
+    d = {'s': s, 'c': yanlis, 'a': q['dogru'], 'x': q['x'] or ''}
+    resimler = RESIM.findall('\n'.join([s] + siklar))
+    if (s + ''.join(siklar)).count('![') != len(resimler):
+        hata(dosya, f'{bolum} s{q["no"]}: resim satırı hatalı')
+    for r in resimler:
+        if not (KOK / r).exists():
+            hata(dosya, f'{bolum} s{q["no"]}: {r} yok (python3 gorsel.py çalıştır)')
+    if resimler:
+        d['gorsel'] = resimler
+    return d
 
 
 def konumlar(n, *t):
@@ -206,9 +220,12 @@ def main():
         'kaynak': 'MEB 2026-2027 Fen Bilimleri 5. sınıf taslak çerçeve yıllık planı (TYMM)',
         'seviyeBelirleme': seviye, 'konular': konular,
     }
-    (KOK / 'fen.json').write_text(json.dumps(cikti, ensure_ascii=False, indent=1), encoding='utf-8')
+    with open(KOK / 'fen.json', 'w', encoding='utf-8', newline='\n') as f:
+        f.write(json.dumps(cikti, ensure_ascii=False, indent=1))
+    hepsi = [q for k in konular for t in k['testler'] for q in t['sorular']] + seviye['sorular']
     toplam = sum(len(t['sorular']) for k in konular for t in k['testler'])
-    print(f'fen.json yazıldı: {len(konular)} konu, {toplam} test sorusu, seviye belirleme {len(seviye["sorular"])} soru')
+    resimli = sum('gorsel' in q for q in hepsi)
+    print(f'fen.json yazıldı: {len(konular)} konu, {toplam} test sorusu, seviye belirleme {len(seviye["sorular"])} soru, resimli {resimli}')
 
 
 if __name__ == '__main__':

@@ -38,13 +38,15 @@ haftalar: 6
    - Ay, Dünya, Güneş
    - Güneş, Ay, Dünya
    > Güneş en büyük, Ay en küçük olanıdır.
-2. [FB.5.1.4] Gece ve gündüzün oluşmasının nedeni hangisidir?
+2. [FB.5.1.4] Görselde Güneş ışınlarının geldiği Dünya ve Dünya'nın bir hareketi gösterilmiştir. Gece ve gündüzün oluşmasının nedeni hangisidir?
+   ![Soldan Güneş ışınları gelen Dünya: sol yarısı aydınlık, sağ yarısı karanlık; Dünya'nın önünde dönme oku](gorsel/gece-gunduz.svg)
    + Dünya'nın kendi ekseni etrafında dönmesi
    - Dünya'nın Güneş etrafında dolanması
    - Ay'ın Dünya etrafında dolanması
    - Güneş'in Dünya etrafında dolanması
    > Dünya döndükçe Güneş'e bakan yarıda gündüz, diğer yarıda gece olur.
-3. [FB.5.1.4] Dünya, Güneş'in etrafında bir turunu yaklaşık ne kadar sürede tamamlar?
+3. [FB.5.1.4] Görselde Dünya'nın Güneş etrafındaki hareketi gösterilmiştir. Dünya, Güneş'in etrafında bir turunu yaklaşık ne kadar sürede tamamlar?
+   ![Ortada Güneş, çevresindeki yörüngede Dünya ve dolanma yönünü gösteren ok](gorsel/dunya-yorunge.svg)
    + 1 yıl
    - 1 gün
    - 1 hafta
@@ -92,13 +94,15 @@ haftalar: 6
    - Dünya'nın etrafında dolanmak
    - Dünya ile birlikte Güneş'in etrafında dolanmak
    > Güneş Sistemi'nin merkezinde Güneş bulunur; Ay sabit durmaz.
-11. [FB.5.1.4] Dünya'nın Güneş'e bakan tarafında ne yaşanır?
+11. [FB.5.1.4] Görselde Güneş ışınlarının geldiği Dünya üzerinde K ve L noktaları işaretlenmiştir. Dünya'nın Güneş'e bakan tarafındaki K noktasında ne yaşanır?
+   ![Soldan Güneş ışınları gelen Dünya; aydınlık tarafta K, karanlık tarafta L noktası](gorsel/dunya-kl.svg)
    + Gündüz
    - Gece
    - Ay tutulması
    - Yeni Ay
    > Güneş ışığı alan yarıda gündüz yaşanır.
-12. [FB.5.1.4] Bir model ile ilgili hangisi doğrudur?
+12. [FB.5.1.4] Görseldeki küre, Dünya'nın bir modelidir. Bir model ile ilgili hangisi doğrudur?
+   ![Ayaklı bir küre: Dünya'nın küçültülmüş modeli](gorsel/kure.svg)
    + Gerçek bir şeyi daha basit ve küçük olarak temsil eder.
    - Gerçek şeyin aynısıdır.
    - Hiçbir zaman değiştirilemez.
@@ -124,13 +128,15 @@ haftalar: 6
    - Bir karpuz kadar
    - Pilates topunun yarısı kadar
    > Güneş'in çapı Dünya'nın çapının yaklaşık 109 katıdır.
-4. [FB.5.1.4] Ali modelinde Ay için bir basketbol topu, Dünya için bir tenis topu kullanıyor. Modelindeki hata nedir?
+4. [FB.5.1.4] Ali'nin Güneş, Dünya ve Ay modelinde kullandığı iki malzeme görselde verilmiştir. Modelindeki hata nedir?
+   ![Ali'nin modelindeki iki malzeme: Ay için basketbol topu, Dünya için tenis topu](gorsel/ali-model.svg)
    + Ay, Dünya'dan büyük gösterilmiştir.
    - Dünya, Ay'dan büyük gösterilmiştir.
    - Toplar yuvarlak seçilmiştir.
    - Hiçbir hata yoktur.
    > Gerçekte Dünya, Ay'dan yaklaşık 4 kat büyüktür (çap olarak).
-5. [FB.5.1.4] Türkiye'de öğlen saatlerinde gündüz yaşanırken Dünya'nın tam öbür tarafındaki bir ülkede ne yaşanır?
+5. [FB.5.1.4] Görselde Türkiye ve Dünya'nın tam öbür tarafındaki bir ülke işaretlenmiştir. Türkiye'de öğlen saatlerinde gündüz yaşanırken işaretli ülkede ne yaşanır?
+   ![Soldan Güneş ışınları gelen Dünya; aydınlık tarafta Türkiye, tam öbür tarafta soru işaretli bir ülke](gorsel/dunya-iki-ulke.svg)
    + Gece
    - Gündüz
    - Sabah
@@ -142,7 +148,8 @@ haftalar: 6
    - Yaklaşık 1 milyon
    - Hiç sığmaz
    > Dünya'nın hacmi Ay'ın hacminin yaklaşık 50 katıdır.
-7. [FB.5.1.4] Ay ve Güneş gökyüzünde yaklaşık aynı büyüklükte görünür. Bunun nedeni hangisidir?
+7. [FB.5.1.4] Görselde gözden çıkan iki çizgi hem Ay'ın hem de Güneş'in kenarlarına değiyor; bu yüzden Ay ve Güneş gökyüzünde yaklaşık aynı büyüklükte görünür. Bunun nedeni hangisidir?
+   ![Gözden çıkan iki çizgi yakındaki küçük Ay'ın ve çok uzaktaki büyük Güneş'in kenarlarına değiyor (ölçekli değil)](gorsel/ay-gunes-aci.svg)
    + Güneş, Ay'dan çok büyük olduğu kadar çok da uzaktır.
    - Ay ile Güneş aynı büyüklüktedir.
    - Ay, Güneş'ten büyüktür.
@@ -180,7 +187,8 @@ haftalar: 6
    > Dünya, Güneş etrafındaki bir turunu 1 yılda tamamlar.
 
 ## Test 3
-1. [FB.5.1.4] Bir öğrenci el feneri ile karanlık odada bir küreyi aydınlatıp küreyi kendi etrafında döndürüyor. Bu deney hangi olayı modellemektedir?
+1. [FB.5.1.4] Bir öğrenci görseldeki gibi karanlık odada el feneri ile bir küreyi aydınlatıp küreyi kendi etrafında döndürüyor. Bu deney hangi olayı modellemektedir?
+   ![Karanlık odada el feneriyle aydınlatılan küre; kürenin fenere bakan yüzü aydınlık, öbür yüzü karanlık; küre dönüyor](gorsel/fener-kure.svg)
    + Gece ve gündüzün oluşmasını
    - Ay'ın evrelerini
    - Bir yılın oluşmasını
@@ -192,13 +200,15 @@ haftalar: 6
    - Ay, Dünya'dan büyük yapılmalıdır.
    - Model hiç değiştirilmemelidir.
    > Güneş, Dünya'dan çok büyük olduğu için Dünya ve Ay çok küçük malzemelerle (nohut, toplu iğne başı) gösterilmelidir.
-3. [FB.5.1.4] Bir modelde üç öğrenci rol alıyor: Biri ortada duruyor, ikincisi onun etrafında büyük bir çember çiziyor, üçüncüsü de ikincinin etrafında küçük çemberler çiziyor. Üçüncü öğrenci neyi temsil eder?
+3. [FB.5.1.4] Bir modelde üç öğrenci görseldeki gibi rol alıyor: 1. öğrenci ortada duruyor, 2. öğrenci onun etrafında büyük bir çember çiziyor, 3. öğrenci de 2. öğrencinin etrafında küçük çemberler çiziyor. 3. öğrenci neyi temsil eder?
+   ![Üç öğrencinin modeli (üstten): 1 ortada, 2 büyük çember üzerinde, 3 de 2’nin çevresindeki küçük çemberde](gorsel/rol-model.svg)
    + Ay
    - Güneş
    - Dünya
    - Bir yıldız
    > Ortadaki Güneş, onun etrafında dolanan Dünya, Dünya'nın etrafında dolanan Ay'dır.
-4. [FB.5.1.4] Tablo: Gök cismi A: Kendi ışığını üretir, en büyüktür. Gök cismi B: Kendi etrafında 1 günde döner. Gök cismi C: B'nin etrafında dolanır. A, B ve C sırasıyla hangileridir?
+4. [FB.5.1.4] Görseldeki tabloda üç gök cisminin özellikleri verilmiştir. A, B ve C sırasıyla hangileridir?
+   ![Gök cismi tablosu: A kendi ışığını üretir ve en büyüktür; B kendi etrafında 1 günde döner; C, B’nin etrafında dolanır](gorsel/gok-cismi-tablo.svg)
    + Güneş, Dünya, Ay
    - Dünya, Güneş, Ay
    - Ay, Dünya, Güneş
@@ -216,7 +226,8 @@ haftalar: 6
    - Ay'ın kraterlerinin sayısı
    - Ay'ın yüzeyindeki buz miktarı
    > Modelde büyüklük oranlarının doğru olması için Ay'ın Dünya'ya göre büyüklüğü bilinmelidir.
-7. [FB.5.1.4] Bir öğrenci modelinde Ay'ı Güneş'in etrafında, Dünya'yı da Ay'ın etrafında dolandırıyor. Bu modeldeki yanlışlık nedir?
+7. [FB.5.1.4] Bir öğrencinin modeli görseldeki gibidir. Bu modeldeki yanlışlık nedir?
+   ![Bir öğrencinin modeli: ortada Güneş, Güneş'in etrafında Ay, Ay'ın etrafında Dünya dolanıyor](gorsel/yanlis-model.svg)
    + Ay, Dünya'nın etrafında dolanmalıdır.
    - Güneş, Ay'ın etrafında dolanmalıdır.
    - Dünya hareket etmemelidir.
@@ -254,13 +265,16 @@ haftalar: 6
    > Ay, Dünya etrafındaki bir turunu yaklaşık 27 günde tamamlar.
 
 ## Test 4
-1. [FB.5.1.4] Defne'nin modeli: Güneş = karpuz, Dünya = portakal, Ay = mandalina. Arkadaşı Emre modele "Güneş'in içine yaklaşık 1 milyon 300 bin Dünya sığar." bilgisini hatırlatıyor. Defne modelini nasıl yenilemelidir?
+1. [FB.5.1.4] Defne'nin Güneş, Dünya ve Ay modeli görseldeki gibidir.
+   ![Defne'nin modeli: Güneş için karpuz, Dünya için portakal, Ay için mandalina](gorsel/defne-model.svg)
+   Arkadaşı Emre modele "Güneş'in içine yaklaşık 1 milyon 300 bin Dünya sığar." bilgisini hatırlatıyor. Defne modelini nasıl yenilemelidir?
    + Dünya ve Ay'ı karpuza göre çok daha küçük malzemelerle değiştirmelidir.
    - Güneş'i portakal ile değiştirmelidir.
    - Ay'ı karpuz ile değiştirmelidir.
    - Modelini değiştirmesine gerek yoktur.
    > Güneş ile Dünya arasındaki büyüklük farkı çok fazladır; portakal bunu yansıtmaz.
-2. [FB.5.1.4] Bir öğrenci el feneri (Güneş) ve dönen bir küre (Dünya) ile model kuruyor. Kürenin üzerine Türkiye'yi gösteren bir çıkartma yapıştırıyor. Çıkartma ışığı görmeyen tarafa geçtiğinde Türkiye'de ne olur?
+2. [FB.5.1.4] Bir öğrenci el feneri (Güneş) ve dönen bir küre (Dünya) ile model kuruyor. Kürenin üzerine Türkiye'yi gösteren bir işaret yapıştırıyor. Küre dönerken işaret görseldeki gibi ışığı görmeyen tarafa geçtiğinde Türkiye'de ne olur?
+   ![El feneriyle aydınlatılan dönen küre; Türkiye’yi gösteren kırmızı işaret kürenin ışık almayan tarafında](gorsel/fener-kure-isaret.svg)
    + Gece başlar.
    - Gündüz başlar.
    - Yıl biter.
@@ -296,7 +310,8 @@ haftalar: 6
    - 365
    - 52
    > Ay bir turunu yaklaşık 27 günde tamamlar; 365 ÷ 27 ≈ 13.
-8. [FB.5.1.4] Modeller ile ilgili Zeynep: "Model gerçeğin aynısıdır." Burak: "Model yeni bilgilerle yenilenebilir." Selin: "Modelin sınırlılıkları olabilir." Hangi öğrencilerin ifadesi doğrudur?
+8. [FB.5.1.4] Üç öğrenci modeller hakkında görseldeki görüşleri bildiriyor. Hangi öğrencilerin ifadesi doğrudur?
+   ![Zeynep, Burak ve Selin modeller hakkında konuşma balonlarında görüş bildiriyor](gorsel/model-tartisma.svg)
    + Burak ve Selin
    - Yalnız Zeynep
    - Zeynep ve Burak

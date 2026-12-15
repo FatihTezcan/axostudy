@@ -46,12 +46,12 @@ haftalar: 10-11
    - Sıcaklık
    - Hacim
    > Ağırlık, cisme etki eden yer çekimi kuvvetidir.
-3. [FB.5.2.3] Kütle hangi araçla ölçülür?
-   + Eşit kollu terazi
-   - Dinamometre
-   - Termometre
-   - Cetvel
-   > Kütle eşit kollu terazi ile ölçülür.
+3. [FB.5.2.3] Kütle aşağıdaki araçlardan hangisiyle ölçülür?
+   + ![İki kefeli, ortadan dayanaklı ölçme aracı](gorsel/arac-terazi.svg)
+   - ![Halkalı, içinde yay ve ölçek bulunan, altında kanca olan ölçme aracı](gorsel/arac-dinamometre.svg)
+   - ![Kırmızı sıvılı, dereceli cam boru şeklindeki ölçme aracı](gorsel/arac-termometre.svg)
+   - ![Üzerinde santimetre çizgileri olan düz ölçme aracı](gorsel/arac-cetvel.svg)
+   > Kütle eşit kollu terazi ile ölçülür. Dinamometre ağırlığı (kuvveti), termometre sıcaklığı, cetvel uzunluğu ölçer.
 4. [FB.5.2.3] Ağırlık hangi araçla ölçülür?
    + Dinamometre
    - Eşit kollu terazi
@@ -70,7 +70,8 @@ haftalar: 10-11
    - Gram (g)
    - Litre (L)
    > Ağırlık bir kuvvettir; birimi newtondur.
-7. [FB.5.2.3] Bir cisim Dünya'dan Ay'a götürüldüğünde hangisi değişmez?
+7. [FB.5.2.3] Görseldeki 3 kg'lık kutu Dünya'dan Ay'a götürülüyor. Kutunun hangi özelliği değişmez?
+   ![Dünya'daki 3 kg'lık kutu Ay'a götürülüyor; Ay'daki kutunun üzerinde soru işareti](gorsel/dunya-ay-kutu.svg)
    + Kütlesi
    - Ağırlığı
    - Dinamometrede gösterdiği değer
@@ -94,7 +95,8 @@ haftalar: 10-11
    - Hiç değişmez.
    - Terazi ile ölçülür.
    > Ağırlık yer çekimi kuvvetidir.
-11. [FB.5.2.3] Bir cismin Ay'daki ağırlığı Dünya'dakinin yaklaşık ne kadarıdır?
+11. [FB.5.2.3] Görselde aynı cisim Dünya'da ve Ay'da dinamometre ile ölçülmüştür. Buna göre bir cismin Ay'daki ağırlığı Dünya'dakinin yaklaşık ne kadarıdır?
+   ![Aynı cisim Dünya'da dinamometreyle 60 N, Ay'da 10 N ölçülüyor](gorsel/dinamometre-dunya-ay.svg)
    + Altıda biri
    - İki katı
    - Aynısı
@@ -120,7 +122,8 @@ haftalar: 10-11
    - Kütle dinamometreyle, ağırlık teraziyle ölçülür.
    - Kütlenin birimi N, ağırlığın birimi kg'dır.
    > Kütle sabit, ağırlık yere göre değişkendir.
-3. [FB.5.2.3] Eşit kollu terazinin iki kefesine konulan cisimler dengede ise ne söylenebilir?
+3. [FB.5.2.3] Görseldeki eşit kollu terazinin kefelerine konulan cisimler dengededir. Bu cisimler için ne söylenebilir?
+   ![Eşit kollu terazinin bir kefesinde elma, öbür kefesinde armut; terazi dengede](gorsel/terazi-denge.svg)
    + Kütleleri eşittir.
    - Hacimleri eşittir.
    - Renkleri aynıdır.
@@ -138,7 +141,8 @@ haftalar: 10-11
    - 18 kg
    - 0 kg
    > Kütle yere göre değişmez.
-6. [FB.5.2.3] Ay'da yürüyen astronotların zıplayarak kolayca ilerlemesinin nedeni nedir?
+6. [FB.5.2.3] Görselde Ay'da yürüyen bir astronot zıplayarak kolayca ilerliyor. Bunun nedeni nedir?
+   ![Ay yüzeyinde zıplayarak ilerleyen astronot; zıplama yolu kesik çizgiyle gösterilmiş](gorsel/astronot-zipla.svg)
    + Ay'da ağırlıklarının Dünya'dakinden az olması
    - Ay'da kütlelerinin artması
    - Ay'da kütlelerinin sıfır olması
@@ -168,7 +172,8 @@ haftalar: 10-11
    - Eşit kollu terazi ile ölçülür.
    - Birimi kg veya g'dır.
    > Kütle yere göre değişmez.
-11. [FB.5.2.3] Bir cismin Dünya'daki ağırlığı 60 N'dur. Aynı cismin Ay'daki ağırlığı yaklaşık kaç N olur?
+11. [FB.5.2.3] Görseldeki cismin Dünya'daki ağırlığı dinamometreyle ölçülmüştür. Aynı cismin Ay'daki ağırlığı yaklaşık kaç N olur?
+   ![Dünya'da dinamometreye asılan cisim; dinamometre 60 N gösteriyor](gorsel/dinamometre-60n.svg)
    + 10 N
    - 60 N
    - 360 N
@@ -200,13 +205,15 @@ haftalar: 10-11
    - İkisi de
    - Hiçbiri
    > Kütle terazi ile, ağırlık dinamometre ile ölçülür; Mert araçları karıştırmıştır.
-4. [FB.5.2.3] Eşit kollu terazinin bir kefesine elma, diğerine 200 g'lık kütle konuluyor. Terazi elmanın olduğu tarafa doğru eğiliyor. Elmanın kütlesi için ne söylenebilir?
+4. [FB.5.2.3] Eşit kollu terazinin bir kefesine elma, diğerine 200 g'lık kütle konuluyor. Terazi görseldeki gibi elmanın olduğu tarafa doğru eğiliyor. Elmanın kütlesi için ne söylenebilir?
+   ![Eşit kollu terazinin sol kefesinde elma, sağ kefesinde 200 g'lık ağırlık; terazi elmanın olduğu tarafa eğilmiş](gorsel/terazi-elma-200.svg)
    + 200 g'dan fazladır.
    - 200 g'dan azdır.
    - Tam 200 g'dır.
    - Ölçülemez.
    > Terazi kütlesi büyük olan tarafa eğilir.
-5. [FB.5.2.3] İki kutu aynı yerde dinamometreyle ölçülüyor: A kutusu 30 N, B kutusu 15 N. Kütleleri için ne söylenebilir?
+5. [FB.5.2.3] A ve B kutuları aynı yerde görseldeki gibi dinamometreyle ölçülüyor. Kütleleri için ne söylenebilir?
+   ![Aynı yerde dinamometreyle ölçülen iki kutu: A kutusu 30 N, B kutusu 15 N](gorsel/iki-kutu-ab.svg)
    + A'nın kütlesi B'ninkinden büyüktür.
    - B'nin kütlesi A'nınkinden büyüktür.
    - Kütleleri eşittir.
@@ -218,7 +225,8 @@ haftalar: 10-11
    - Ölçümün yapıldığı saat
    - Cismin sahibinin adı
    > Yer değişince ağırlık değişir, kütle değişmez.
-7. [FB.5.2.3] Tablo: Dünya'da 12 N gelen bir oyuncak Ay'da 2 N geliyor. Bu veriye göre hangi çıkarım yapılabilir?
+7. [FB.5.2.3] Bir oyuncağın Dünya'da ve Ay'da ölçülen ağırlıkları görseldeki tabloda verilmiştir. Bu veriye göre hangi çıkarım yapılabilir?
+   ![Bir oyuncağın ağırlığı: Dünya'da 12 N, Ay'da 2 N](gorsel/oyuncak-tablo.svg)
    + Ay'ın çekim etkisi Dünya'nınkinden azdır.
    - Oyuncağın kütlesi Ay'da azalmıştır.
    - Dinamometre bozuktur.
@@ -236,7 +244,8 @@ haftalar: 10-11
    - İkisi de değil
    - Hacim
    > Ağırlık, cisme etki eden yer çekimi kuvvetidir.
-10. [FB.5.2.3] Bir öğrenci evde banyo baskülüne çıkıp "38" okuyor. Bu baskülün gösterdiği değer günlük hayatta hangi büyüklük olarak kullanılır?
+10. [FB.5.2.3] Bir öğrenci evde banyo baskülüne çıkıp görseldeki değeri okuyor. Bu baskülün gösterdiği değer günlük hayatta hangi büyüklük olarak kullanılır?
+   ![Banyo baskülü; ekranında 38 yazıyor](gorsel/baskul.svg)
    + Kütle (kg)
    - Kuvvet (N)
    - Sıcaklık (°C)
@@ -256,13 +265,15 @@ haftalar: 10-11
    > Aynı yerde kütlesi büyük olan cisim daha ağırdır; diğer seçenekler farklılıklardır.
 
 ## Test 4
-1. [FB.5.2.3] Bir uzay görevinde astronotun Dünya'daki ölçümleri: kütle 70 kg, ağırlık 700 N. Ay'daki ölçümleri ile ilgili hangisi doğrudur?
+1. [FB.5.2.3] Bir uzay görevindeki astronotun Dünya'daki ölçümleri görseldeki tabloda verilmiştir. Ay'daki ölçümleri ile ilgili hangisi doğrudur?
+   ![Astronotun ölçümleri: Dünya'da kütle 70 kg, ağırlık 700 N; Ay'da kütle ve ağırlık soru işareti](gorsel/astronot-tablo.svg)
    + Kütle 70 kg, ağırlık yaklaşık 117 N
    - Kütle yaklaşık 12 kg, ağırlık 700 N
    - Kütle 70 kg, ağırlık 700 N
    - Kütle yaklaşık 12 kg, ağırlık yaklaşık 117 N
    > Kütle değişmez; ağırlık yaklaşık altıda birine iner (700 ÷ 6 ≈ 117).
-2. [FB.5.2.3] Ayşe: "Ay'a giden astronot zayıflar, kütlesi azalır." Kerem: "Astronotun sadece ağırlığı azalır." Bu tartışmada kim haklıdır ve neden?
+2. [FB.5.2.3] Ayşe ve Kerem, Ay'a giden bir astronot hakkında görseldeki gibi tartışıyor. Bu tartışmada kim haklıdır ve neden?
+   ![Ayşe ve Kerem astronotun kütlesi ve ağırlığı hakkında konuşuyor](gorsel/kutle-tartisma.svg)
    + Kerem; madde miktarı değişmez, sadece çekim kuvveti azalır.
    - Ayşe; Ay'da insanlar zayıflar.
    - İkisi de; kütle ve ağırlık aynı şeydir.
@@ -280,7 +291,8 @@ haftalar: 10-11
    - İkisinin ağırlığı eşitlenir.
    - İkisinin de ağırlığı sıfır olur.
    > İkisinin ağırlığı da aynı oranda azalır; sıralama değişmez.
-5. [FB.5.2.3] Bir öğrenci kütle ve ağırlıkla ilgili kavram haritası hazırlıyor. "Yer çekimi kuvveti" kutusu hangi kavrama bağlanmalıdır?
+5. [FB.5.2.3] Bir öğrenci kütle ve ağırlıkla ilgili görseldeki kavram haritasını hazırlıyor. "Yer çekimi kuvveti" kutusu hangi kavrama bağlanmalıdır?
+   ![Kavram haritası: Kütle (kg, eşit kollu terazi) ve Ağırlık (N, dinamometre) kutuları; ayrıca hangi kavrama bağlanacağı soru işaretiyle gösterilen Yer çekimi kuvveti kutusu](gorsel/kavram-haritasi-kutle.svg)
    + Ağırlık
    - Kütle
    - Eşit kollu terazi

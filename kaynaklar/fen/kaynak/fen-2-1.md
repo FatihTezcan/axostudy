@@ -37,12 +37,12 @@ haftalar: 7-10
    - Hacim
    - Sıcaklık
    > İtme ya da çekme etkisine kuvvet denir.
-2. [FB.5.2.1] Kuvvet hangi araçla ölçülür?
-   + Dinamometre
-   - Termometre
-   - Eşit kollu terazi
-   - Cetvel
-   > Kuvvet dinamometre ile ölçülür.
+2. [FB.5.2.1] Kuvvet aşağıdaki araçlardan hangisiyle ölçülür?
+   + ![Halkalı, içinde yay ve ölçek bulunan, altında kanca olan ölçme aracı](gorsel/arac-dinamometre.svg)
+   - ![Kırmızı sıvılı, dereceli cam boru şeklindeki ölçme aracı](gorsel/arac-termometre.svg)
+   - ![İki kefeli, ortadan dayanaklı ölçme aracı](gorsel/arac-terazi.svg)
+   - ![Üzerinde santimetre çizgileri olan düz ölçme aracı](gorsel/arac-cetvel.svg)
+   > Kuvvet, içinde yay bulunan dinamometre ile ölçülür. Termometre sıcaklığı, eşit kollu terazi kütleyi, cetvel uzunluğu ölçer.
 3. [FB.5.2.1] Kuvvetin birimi nedir?
    + Newton (N)
    - Kilogram (kg)
@@ -61,7 +61,8 @@ haftalar: 7-10
    - Alışveriş arabasını ileri itmek
    - Duvara dayanmak
    > Kapıyı kendine doğru açarken onu çekeriz.
-6. [FB.5.2.1] Hamuru elimizle sıktığımızda kuvvet hamurda hangi değişikliğe neden olur?
+6. [FB.5.2.1] Görseldeki gibi hamuru elimizle sıktığımızda kuvvet hamurda hangi değişikliğe neden olur?
+   ![Önce yuvarlak bir oyun hamuru, sonra elle sıkılıp ezilmiş ve basıklaşmış hamur](gorsel/hamur.svg)
    + Şeklini değiştirir.
    - Rengini değiştirir.
    - Kütlesini artırır.
@@ -79,7 +80,8 @@ haftalar: 7-10
    - Hiç değişmez.
    - Kopar.
    > Uygulanan kuvvet arttıkça yay daha çok uzar.
-9. [FB.5.2.1] Büyük kuvvetleri ölçmek için nasıl bir dinamometre seçilmelidir?
+9. [FB.5.2.1] Görselde yayları farklı iki dinamometre verilmiştir. Büyük kuvvetleri ölçmek için nasıl bir dinamometre seçilmelidir?
+   ![İki dinamometre: A’nın yayı ince, B’nin yayı kalın](gorsel/dinamometre-ab-yay.svg)
    + Kalın yaylı
    - İnce yaylı
    - Yaysız
@@ -105,7 +107,8 @@ haftalar: 7-10
    > Kuvvet hız, yön ve şekil değiştirebilir ama cismi yok etmez.
 
 ## Test 2
-1. [FB.5.2.1] Futbolcunun gelen topa kafa vurup topu başka yöne göndermesi kuvvetin hangi etkisidir?
+1. [FB.5.2.1] Görselde futbolcu gelen topa kafa vurup topu başka yöne gönderiyor. Bu, kuvvetin hangi etkisidir?
+   ![Futbolcu gelen topa kafa vuruyor; topun geliş yolu ve çarpıştıktan sonra başka yöne giden yolu oklarla gösterilmiş](gorsel/kafa-vurus.svg)
    + Yön değiştirme
    - Şekil değiştirme
    - Duran cismi hareket ettirme
@@ -117,7 +120,8 @@ haftalar: 7-10
    - İkisi eşit uzar
    - Hiçbiri uzamaz
    > İnce yay aynı kuvvetle daha çok uzar.
-3. [FB.5.2.1] Bir dinamometre en fazla 10 N ölçebiliyor. 30 N'luk bir kuvvet ölçülmek istenirse ne olabilir?
+3. [FB.5.2.1] Görseldeki dinamometre en fazla 10 N ölçebiliyor. Bu dinamometreyle yanındaki 30 N'luk kutunun ağırlığı ölçülmek istenirse ne olabilir?
+   ![En çok 10 N ölçebilen dinamometre ve yanında 30 N ağırlığında bir kutu](gorsel/dinamometre-10n-30n.svg)
    + Yay aşırı uzayıp bozulabilir.
    - Dinamometre daha doğru ölçer.
    - Yay kısalır.
@@ -153,7 +157,8 @@ haftalar: 7-10
    - Ölçeği newton ile bölmelendirilmiştir.
    - Kuvvet ölçmek için kullanılır.
    > Kütle eşit kollu terazi ile ölçülür; dinamometre kuvvet ölçer.
-9. [FB.5.2.2] Ali lastik bantla dinamometre yapıyor. Lastiğe ilk bilyeyi asınca lastik 2 cm, ikinci bilyeyi asınca toplam 4 cm uzuyor. Üç bilye asarsa lastiğin toplamda yaklaşık ne kadar uzamasını bekler?
+9. [FB.5.2.2] Ali lastik bantla görseldeki dinamometre modelini yapıyor. Lastiğe bir bilye asınca lastik 2 cm, iki bilye asınca toplam 4 cm uzuyor. Üç bilye asarsa lastiğin toplamda yaklaşık ne kadar uzamasını bekler?
+   ![Lastikli dinamometre modeli: 0 bilyede uzama yok, 1 bilyede 2 cm, 2 bilyede 4 cm uzama; 3 bilyede soru işareti](gorsel/lastik-bilye.svg)
    + 6 cm
    - 2 cm
    - 4 cm
@@ -185,7 +190,8 @@ haftalar: 7-10
    - Su şişesi
    - Silgi
    > En büyük değeri gösteren cisim yayı en çok uzatır.
-2. [FB.5.2.1] Bir dinamometrenin ölçeği 0'dan 10 N'a kadar bölmelendirilmiştir ve iki çizgi arası 1 N'dur. İbre 7. çizgide duruyorsa ölçülen kuvvet ne kadardır?
+2. [FB.5.2.1] Görseldeki dinamometrenin ölçeği 0'dan 10 N'a kadar bölmelendirilmiştir ve iki çizgi arası 1 N'dur. Dinamometrenin ölçtüğü kuvvet ne kadardır?
+   ![Ölçeği 0-10 N arasında, iki çizgi arası 1 N olan dinamometre; ibre bir çizginin hizasında](gorsel/dinamometre-7.svg)
    + 7 N
    - 1 N
    - 10 N
@@ -203,7 +209,8 @@ haftalar: 7-10
    - İkisi de hiç uzamaz.
    - İkisi eşit uzar.
    > İnce yay daha az kuvvetle daha çok uzar.
-5. [FB.5.2.1] Bir öğrenci dinamometreyle ölçüm yaparken ibrenin başlangıçta 1 N'u gösterdiğini fark etmeden ölçüm yapıp 5 N okuyor. Cismin gerçek ağırlığı kaç N'dur?
+5. [FB.5.2.1] Bir öğrenci dinamometreyle ölçüm yaparken ibrenin başlangıçta sıfırda olmadığını fark etmiyor. Dinamometrenin boşkenki ve cisim asıldıktan sonraki hâli görseldeki gibidir. Cismin gerçek ağırlığı kaç N'dur?
+   ![Aynı dinamometrenin boşken ibresi 1’i, cisim asılınca 5’i gösteriyor](gorsel/dinamometre-sifir.svg)
    + 4 N
    - 5 N
    - 6 N
@@ -221,7 +228,8 @@ haftalar: 7-10
    - Bir oyuncak arabayı çekmek için gereken kuvveti ölçmek
    - Bir kutunun ağırlığını ölçmek
    > Sıcaklık termometre ile ölçülür.
-8. [FB.5.2.2] Öğrencinin yaptığı lastikli dinamometre, gerçek dinamometrenin 3 N gösterdiği cisim için 5 N gösteriyor. Öğrenci ne yapmalıdır?
+8. [FB.5.2.2] Bir öğrenci aynı cismi görseldeki gibi gerçek bir dinamometreye ve kendi yaptığı lastikli dinamometre modeline asıyor. Öğrenci ne yapmalıdır?
+   ![Aynı cisim gerçek dinamometreye asılınca 3 N, öğrencinin lastikli modeline asılınca 5 N gösteriyor](gorsel/model-gercek.svg)
    + Modelinin ölçeğini gerçek dinamometreye göre yeniden düzenlemelidir.
    - Kendi modelinin doğru olduğunu kabul etmelidir.
    - Gerçek dinamometreyi atmalıdır.
@@ -233,7 +241,8 @@ haftalar: 7-10
    - Yayın renginin değişmesi
    - Yayın mıknatıslanması
    > Yaylar belli bir kuvvete kadar esnektir; sınır aşılırsa şekilleri bozulur.
-10. [FB.5.2.1] Bir market arabasına aynı yönde iki kişi kuvvet uygularsa ne olur?
+10. [FB.5.2.1] Görseldeki gibi bir market arabasına aynı yönde iki kişi kuvvet uygularsa ne olur?
+   ![İki çocuk bir market arabasını aynı yöne doğru itiyor; iki kuvvet oku da aynı yönde](gorsel/market-arabasi.svg)
    + Araba tek kişinin ittiğinden daha kolay hareket eder.
    - Araba hiç hareket etmez.
    - Araba ters yöne gider.
@@ -253,13 +262,15 @@ haftalar: 7-10
    > Dinamometre esnek bir parçanın uzamasına dayanır; ip neredeyse uzamaz.
 
 ## Test 4
-1. [FB.5.2.1] Ece 2 N, 3 N ve 20 N'luk kuvvetleri ölçecek. Elinde en çok 5 N ölçen ince yaylı (A) ve en çok 50 N ölçen kalın yaylı (B) iki dinamometre var. Hangi seçim doğrudur?
+1. [FB.5.2.1] Ece 2 N, 3 N ve 20 N'luk kuvvetleri ölçecek. Elindeki iki dinamometre görselde verilmiştir. Hangi seçim doğrudur?
+   ![İki dinamometre: A ince yaylı, en çok 5 N ölçer; B kalın yaylı, en çok 50 N ölçer](gorsel/iki-dinamometre-ab.svg)
    + 2 N ve 3 N için A, 20 N için B
    - Hepsi için A
    - 2 N için B, 3 N ve 20 N için A
    - Hiçbiri için dinamometre kullanılmaz
    > Küçük kuvvetler ince yayla hassas ölçülür; 20 N A'nın sınırını aşar.
-2. [FB.5.2.2] Tablo (lastikli model): 1 bilye → 2 cm, 2 bilye → 4 cm, 3 bilye → 6 cm, 4 bilye → 15 cm. 4. ölçümdeki ani değişiklik neyi gösterir?
+2. [FB.5.2.2] Bir öğrencinin lastikli dinamometre modelinden aldığı veriler görseldeki grafikte verilmiştir. 4. ölçümdeki ani değişiklik neyi gösterir?
+   ![Lastikli model: 1 bilyede 2 cm, 2 bilyede 4 cm, 3 bilyede 6 cm, 4 bilyede 15 cm uzama](gorsel/lastik-sutun.svg)
    + Lastiğin esneklik sınırına yaklaşıldığını, daha kalın lastik gerektiğini
    - Ölçümlerin hepsinin yanlış olduğunu
    - Bilyelerin hafiflediğini
@@ -289,7 +300,8 @@ haftalar: 7-10
    - Kartonun çok süslü olması
    - Lastiğin rengi
    > Eşit birimler için eşit kütleli cisimler gerekir.
-7. [FB.5.2.1] Bir cisim dinamometreye asıldığında ibre 4 ile 5 arasında tam ortada duruyor (bölmeler 1 N). Ölçülen değer yaklaşık nedir?
+7. [FB.5.2.1] Görseldeki dinamometrede bölmeler 1 N'dur ve ibre iki çizginin tam ortasında duruyor. Ölçülen değer yaklaşık nedir?
+   ![Bölmeleri 1 N olan dinamometre; ibre iki çizginin tam ortasında](gorsel/dinamometre-45.svg)
    + 4,5 N
    - 4 N
    - 5 N

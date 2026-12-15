@@ -60,7 +60,8 @@ haftalar: 13-15
    - Dinamometre
    - Termometre
    > Mikroskop küçük yapıları büyüterek görmemizi sağlar.
-3. [FB.5.3.1] Hücrenin yönetim merkezi olan kısım hangisidir?
+3. [FB.5.3.1] Görseldeki hücrede soru işaretiyle gösterilen kısım hücrenin yönetim merkezidir. Bu kısım hangisidir?
+   ![Hayvan hücresi; ortadaki yuvarlak yapı soru işaretli bir çizgiyle gösterilmiş](gorsel/hucre-cekirdek-ok.svg)
    + Çekirdek
    - Hücre zarı
    - Sitoplazma
@@ -78,7 +79,8 @@ haftalar: 13-15
    - Koful
    - Kloroplast
    > Mitokondri besinlerden enerji üretir.
-6. [FB.5.3.1] Sadece bitki hücresinde bulunan ve besin üreten organel hangisidir?
+6. [FB.5.3.1] Görseldeki bitki hücresinde 1 ile gösterilen, sadece bitki hücresinde bulunan ve besin üreten organel hangisidir?
+   ![Bitki hücresi; içindeki küçük yeşil yapılardan biri 1 numarayla gösterilmiş](gorsel/bitki-kloroplast-ok.svg)
    + Kloroplast
    - Mitokondri
    - Ribozom
@@ -114,7 +116,8 @@ haftalar: 13-15
    - Doku → Hücre → Organ → Organizma → Sistem
    - Organizma → Sistem → Hücre → Doku → Organ
    > Yapılar küçükten büyüğe bu sırayla bir araya gelir.
-12. [FB.5.3.1] Su ve çeşitli maddeleri depolayan organel hangisidir?
+12. [FB.5.3.1] Görseldeki bitki hücresinde 1 ile gösterilen, su ve çeşitli maddeleri depolayan organel hangisidir?
+   ![Bitki hücresi; ortadaki büyük, içi sıvı dolu yapı 1 numarayla gösterilmiş](gorsel/bitki-koful-ok.svg)
    + Koful
    - Ribozom
    - Mitokondri
@@ -122,7 +125,8 @@ haftalar: 13-15
    > Koful hücrede depolama görevi yapar.
 
 ## Test 2
-1. [FB.5.3.1] Bitki hücresinin köşeli görünmesinin nedeni hangisidir?
+1. [FB.5.3.1] Görselde bir bitki hücresi ile bir hayvan hücresi verilmiştir. Bitki hücresinin köşeli görünmesinin nedeni hangisidir?
+   ![Solda köşeli bitki hücresi, sağda yuvarlak hayvan hücresi](gorsel/bitki-hayvan-hucre.svg)
    + Hücre duvarının bulunması
    - Çekirdeğinin olmaması
    - Mitokondrisinin olmaması
@@ -158,7 +162,8 @@ haftalar: 13-15
    - Farklı organizmaların
    - Sadece kemiklerin
    > Sistem, birlikte çalışan organlardan oluşur (ağız, yemek borusu, mide...).
-7. [FB.5.3.2] Hücre-doku-organ-sistem-organizma ilişkisi "ev-mahalle-ilçe-il-ülke" ile benzetiliyor. "Mahalle" hangisine karşılık gelir?
+7. [FB.5.3.2] Görselde hücre-doku-organ-sistem-organizma ilişkisi "ev-mahalle-ilçe-il-ülke" ile benzetilmiştir. "Mahalle" hangisine karşılık gelir?
+   ![Benzetme: ev, mahalle, ilçe, il, ülke dizisinin altında hücre, soru işareti, soru işareti, soru işareti, organizma dizisi](gorsel/benzetme-zincir.svg)
    + Doku
    - Hücre
    - Organ
@@ -188,7 +193,8 @@ haftalar: 13-15
    - Organ
    - Sistem
    > Sistemlerin bir araya gelmesiyle oluşan canlıya organizma denir.
-12. [FB.5.3.1] Hücre duvarı ile hücre zarı için hangisi doğrudur?
+12. [FB.5.3.1] Görseldeki bitki hücresinde 1 ile hücre duvarı, 2 ile hücre zarı gösterilmiştir. Hücre duvarı ile hücre zarı için hangisi doğrudur?
+   ![Bitki hücresi; en dıştaki kalın tabaka 1, onun hemen içindeki ince tabaka 2 numarayla gösterilmiş](gorsel/bitki-duvar-zar.svg)
    + Bitki hücresinde ikisi de bulunur, hücre duvarı zarın dışındadır.
    - İkisi aynı yapıdır.
    - Hayvan hücresinde ikisi de bulunur.
@@ -196,17 +202,19 @@ haftalar: 13-15
    > Bitki hücresinde hücre zarının dışında ayrıca hücre duvarı vardır.
 
 ## Test 3
-1. [FB.5.3.1] Mikroskopla incelenen bir hücrede hücre duvarı ve kloroplast görülüyor. Bu hücre hangi canlıya ait olabilir?
+1. [FB.5.3.1] Mikroskopla incelenen bir örnekte görseldeki hücreler görülüyor; hücrelerde hücre duvarı ve kloroplast var. Bu hücreler hangi canlıya ait olabilir?
+   ![Mikroskopta görülen hücreler: köşeli, kalın duvarlı ve içlerinde yeşil küçük taneler var](gorsel/mikroskop-yaprak.svg)
    + Ispanak yaprağı
    - İnsan yanağı
    - Kedi derisi
    - Balık kası
    > Hücre duvarı ve kloroplast bitki hücresine özgüdür.
-2. [FB.5.3.1] Bir öğrencinin bitki ve hayvan hücresi karşılaştırma tablosunda hangi satır yanlıştır?
-   + Mitokondri: sadece bitki hücresinde
-   - Hücre duvarı: sadece bitki hücresinde
-   - Sentrozom: sadece hayvan hücresinde
-   - Çekirdek: her ikisinde
+2. [FB.5.3.1] Bir öğrencinin bitki ve hayvan hücresi karşılaştırma tablosu görseldeki gibidir. Tablonun hangi satırı yanlıştır?
+   ![Öğrencinin tablosu: çekirdek bitki hücresinde var, hayvan hücresinde var; hücre duvarı bitkide var, hayvanda yok; mitokondri bitkide var, hayvanda yok; sentrozom bitkide yok, hayvanda var](gorsel/hucre-karsilastirma-tablo.svg)
+   + Mitokondri satırı
+   - Hücre duvarı satırı
+   - Sentrozom satırı
+   - Çekirdek satırı
    > Mitokondri hem bitki hem hayvan hücresinde bulunur.
 3. [FB.5.3.1] Bir hücrede çok sayıda küçük koful bulunuyor, hücre duvarı yok. Bu hücre için ne söylenebilir?
    + Hayvan hücresidir.
@@ -214,7 +222,8 @@ haftalar: 13-15
    - Kloroplastı vardır.
    - Çekirdeği yoktur.
    > Küçük ve çok sayıda koful ile hücre duvarının olmaması hayvan hücresinin özelliğidir.
-4. [FB.5.3.2] Kavram eşleştirme: I. Kas hücresi II. Kas dokusu III. Kalp IV. Dolaşım sistemi. Bu yapıları küçükten büyüğe doğru hangi sıra verir?
+4. [FB.5.3.2] Görselde dört yapı verilmiştir: I. Kas hücresi, II. Kas dokusu, III. Kalp, IV. Dolaşım sistemi. Bu yapıları küçükten büyüğe doğru hangi sıra verir?
+   ![Dört yapı: I tek bir kas hücresi, II yan yana kas hücrelerinden oluşan kas dokusu, III kalp, IV kalp ve damarlardan oluşan dolaşım sistemi](gorsel/kas-yapilar.svg)
    + I, II, III, IV
    - II, I, III, IV
    - IV, III, II, I
@@ -238,7 +247,8 @@ haftalar: 13-15
    - Hücre kloroplast üretmeye başlar.
    - Hücre hiçbir şekilde etkilenmez.
    > Çekirdek yönetim merkezidir; olmadan hücre yaşamını sürdüremez.
-8. [FB.5.3.1] Mikroskopta görüntü bulanık görünüyorsa öğrenci hangi parçayı kullanmalıdır?
+8. [FB.5.3.1] Mikroskopta görüntü bulanık görünüyorsa öğrenci görseldeki mikroskobun hangi parçasını kullanmalıdır?
+   ![Mikroskop ve parçaları: göz merceği, mercek, tabla, ayar vidası, ışık kaynağı](gorsel/mikroskop.svg)
    + Ayar vidalarını
    - Lameli
    - Tablayı
@@ -270,13 +280,15 @@ haftalar: 13-15
    > Toprak altındaki ya da ışık almayan bitki bölümlerinde kloroplast bulunmayabilir.
 
 ## Test 4
-1. [FB.5.3.1] Elif mikroskopta iki örnek inceliyor. A: köşeli hücreler, yeşil küçük yapılar var. B: yuvarlak hücreler, yeşil yapı yok. A ve B sırasıyla hangisi olabilir?
+1. [FB.5.3.1] Elif mikroskopta iki örnek inceliyor; gördükleri görseldeki gibidir. A ve B sırasıyla hangisi olabilir?
+   ![Mikroskopta görülen iki örnek: A’da köşeli hücreler ve yeşil küçük yapılar, B’de yuvarlak hücreler, yeşil yapı yok](gorsel/mikroskop-ab.svg)
    + A: yaprak hücresi, B: yanak hücresi
    - A: yanak hücresi, B: yaprak hücresi
    - A ve B: yanak hücresi
    - A ve B: yaprak hücresi
    > Köşeli şekil ve kloroplast bitkiye; yuvarlak şekil ve kloroplast yokluğu hayvana işaret eder.
-2. [FB.5.3.1] Bir hücre modelinde kullanılan malzemeler: dış kutu = ayakkabı kutusu, içindeki poşet = zar, ceviz = çekirdek, yeşil boncuklar = kloroplast, büyük su balonu = koful. Bu model hangi hücreyi temsil eder?
+2. [FB.5.3.1] Bir öğrencinin hücre modeli görseldeki gibidir: dış kutu = ayakkabı kutusu, içindeki poşet = zar, ceviz = çekirdek, yeşil boncuklar = kloroplast, büyük su balonu = koful. Bu model hangi hücreyi temsil eder?
+   ![Hücre modeli: dış kısım ayakkabı kutusu, içinde poşet, poşetin içinde ceviz, yeşil boncuklar ve büyük su balonu](gorsel/hucre-modeli-kutu.svg)
    + Bitki hücresi
    - Hayvan hücresi
    - Hem bitki hem hayvan hücresi
@@ -330,7 +342,8 @@ haftalar: 13-15
    - Hücre duvarı
    - Büyük koful
    > Tüm canlılar enerjiye ihtiyaç duyar; mitokondri hem bitki hem hayvan hücresinde vardır.
-11. [FB.5.3.1] Bir hücreyle ilgili veriler: hücre zarı var, hücre duvarı yok, sentrozom var, kloroplast yok. Bu hücre hangi canlıya aittir?
+11. [FB.5.3.1] Bir hücreyle ilgili veriler görseldeki tabloda verilmiştir. Bu hücre hangi canlıya aittir?
+   ![Bir hücreyle ilgili veriler: hücre zarı var, hücre duvarı yok, sentrozom var, kloroplast yok](gorsel/hucre-veri-tablo.svg)
    + Kedi
    - Papatya
    - Elma ağacı
