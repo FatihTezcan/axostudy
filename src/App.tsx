@@ -399,7 +399,7 @@ export function App() {
               <div className="font-display" style={{ fontSize: 19, fontWeight: 700, lineHeight: 1.05, color: 'var(--ink-primary)' }}>
                 axostudy
               </div>
-              <div style={{ fontSize: 11.5, color: 'var(--ink-muted)', fontWeight: 700 }}>
+              <div className="brand-sub" style={{ fontSize: 11.5, color: 'var(--ink-muted)', fontWeight: 700 }}>
                 {state.studentName ? `${state.studentName} · 5. Sınıf` : '5. Sınıf Eğitim Platformu'}
               </div>
             </div>
@@ -408,11 +408,11 @@ export function App() {
           {/* Primary Navigation */}
           <nav aria-label="Ana menü" className="top-nav">
             {[
-              { id: 'anasayfa', label: 'Anasayfa', icon: Home },
-              { id: 'patika', label: 'Su Patikası', icon: Waves },
-              { id: 'lab', label: 'Fen Laboratuvarı', icon: FlaskConical },
-              { id: 'hazine', label: 'Hazine Köşesi', icon: Heart },
-              { id: 'karne', label: 'Karnem', icon: ClipboardCheck },
+              { id: 'anasayfa', label: 'Anasayfa', short: 'Anasayfa', icon: Home },
+              { id: 'patika', label: 'Su Patikası', short: 'Patika', icon: Waves },
+              { id: 'lab', label: 'Fen Laboratuvarı', short: 'Lab', icon: FlaskConical },
+              { id: 'hazine', label: 'Hazine Köşesi', short: 'Hazine', icon: Heart },
+              { id: 'karne', label: 'Karnem', short: 'Karne', icon: ClipboardCheck },
             ].map((item) => {
               const Icon = item.icon;
               const active = navTab === item.id;
@@ -438,7 +438,8 @@ export function App() {
                   }}
                 >
                   <Icon size={15} />
-                  {item.label}
+                  <span className="nav-long">{item.label}</span>
+                  <span className="nav-short">{item.short}</span>
                 </button>
               );
             })}
