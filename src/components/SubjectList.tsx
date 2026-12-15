@@ -8,7 +8,7 @@ interface SubjectListProps {
   onOpenSubject: (subjectId: SubjectId) => void;
 }
 
-/** 5 dersin satırları: sıradaki ünite ve ilerleme. Anasayfa ve Su Patikası ders listesi ortak kullanır. */
+/** Derslerin satırları: sıradaki ünite ve ilerleme. Anasayfa ve Su Patikası ders listesi ortak kullanır. */
 export const SubjectList: React.FC<SubjectListProps> = ({ completedUnits, onOpenSubject }) => (
   <ul className="depth-list">
     {SUBJECTS.map((sub) => {

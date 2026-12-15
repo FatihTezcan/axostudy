@@ -42,9 +42,9 @@ import { LandingPage } from './components/LandingPage';
 import { WelcomeScreen } from './components/WelcomeScreen';
 import { HomeView } from './components/HomeView';
 import { WaterwayPath } from './components/WaterwayPath';
-import { BuddyPanel } from './components/BuddyPanel';
 import { SubjectList } from './components/SubjectList';
 import { LessonModal } from './components/LessonModal';
+import { UnitHub } from './components/UnitHub';
 import { FenLabView } from './components/FenLabView';
 import { WardrobeView } from './components/WardrobeView';
 import { AxolotlAvatar } from './components/AxolotlAvatar';
@@ -92,6 +92,7 @@ const DEFAULT_STATE: PlayerState = {
     turkce: 0,
     sosyal: 0,
     ingilizce: 0,
+    din: 0,
   },
   solvedDailyWordIds: [],
   solvedDailyIdiomIds: [],
@@ -161,6 +162,10 @@ function AppContent() {
   // Test bitince aksolotl hemen değil, pencere kapanıp patika görününce yüzsün
   const pendingSwimRef = useRef<{ subject: SubjectId; index: number } | null>(null);
   const [activeUnitModal, setActiveUnitModal] = useState<CurriculumUnit | null>(null);
+  /** Patikada açık olan konu sayfası (notlar, testler, seviye tespit, PDF) */
+  const [hubUnit, setHubUnit] = useState<CurriculumUnit | null>(null);
+  /** Konu sayfasından seçilen test; null ise özetle başlayan eski akış */
+  const [lessonTestNo, setLessonTestNo] = useState<number | undefined | null>(null);
   const [growthCelebration, setGrowthCelebration] = useState<GrowthStage | null>(null);
   /** Bu oturumda yeni düşen yumurta sayısı; ders penceresi kapanınca kutlanır */
   const [eggNotice, setEggNotice] = useState(0);
@@ -235,6 +240,7 @@ function AppContent() {
   /** Menüden Su Patikası'na her girişte ders listesi gelir. */
   const goToTab = (tab: typeof navTab) => {
     if (tab === 'patika') setActiveSubjectId(null);
+    setHubUnit(null);
     if (tab === 'hazine') setHazineTab(state.eggs.length > 0 ? 'axolotls' : 'wardrobe');
     setNavTab(tab);
   };
@@ -324,8 +330,14 @@ function AppContent() {
       },
     }));
     if (openModal) {
-      setActiveUnitModal(unit);
+      setHubUnit(unit);
     }
+  };
+
+  /** Konu sayfasından bir test başlat (testNo yoksa ünitenin mini testi). */
+  const startHubTest = (unit: CurriculumUnit, testNo?: number) => {
+    setLessonTestNo(testNo);
+    setActiveUnitModal(unit);
   };
 
   const handleAnswer = (unit: CurriculumUnit, questionId: string, correct: boolean) => {
@@ -416,9 +428,12 @@ function AppContent() {
   /** Ders penceresi kapanınca patikaya geç, kısa bir bekleyişten sonra aksolotl sıradaki adaya yüzsün. */
   const handleCloseLesson = () => {
     setActiveUnitModal(null);
+    setLessonTestNo(null);
     const pending = pendingSwimRef.current;
     if (!pending) return;
     pendingSwimRef.current = null;
+    // Ünite bitti: konu sayfasından patikaya dön, aksolotl sıradaki adaya yüzsün
+    setHubUnit(null);
     setActiveSubjectId(pending.subject);
     setNavTab('patika');
     window.scrollTo(0, 0);
@@ -759,7 +774,7 @@ function AppContent() {
         )}
 
         {navTab === 'patika' && !activeSubject && (
-          <div className="workspace-grid">
+          <div className="workspace-single">
             <section className="surface-card depth-panel" aria-label="Dersler">
               <header className="depth-head">
                 <h1 style={{ margin: 0, fontSize: 21 }}>Dersler</h1>
@@ -767,13 +782,11 @@ function AppContent() {
               </header>
               <SubjectList completedUnits={state.completedUnits} onOpenSubject={openSubjectPath} />
             </section>
-
-            <BuddyPanel state={state} totalUnits={totalUnits} onFeed={handleFeed} />
           </div>
         )}
 
         {navTab === 'patika' && activeSubject && (
-          <div className="workspace-grid">
+          <div className="workspace-single">
             <section className="surface-card path-panel">
               <div
                 style={{
@@ -871,7 +884,18 @@ function AppContent() {
                 </div>
               </div>
 
-              {/* Animated Waterway River Path */}
+              {hubUnit && hubUnit.subject === activeSubject.id ? (
+                <UnitHub
+                  key={hubUnit.id}
+                  subject={activeSubject}
+                  unit={hubUnit}
+                  completed={state.completedUnits.includes(hubUnit.id)}
+                  answerLog={state.answerLog}
+                  onBack={() => setHubUnit(null)}
+                  onStartTest={(no) => startHubTest(hubUnit, no)}
+                />
+              ) : (
+              /* Animated Waterway River Path */
               <WaterwayPath
                 subject={activeSubject}
                 units={CURRICULUM_UNITS[activeSubject.id]}
@@ -884,9 +908,8 @@ function AppContent() {
                 equippedAccessories={state.equippedAccessories}
                 onArriveAndSelectUnit={handleArriveAndSelectUnit}
               />
+              )}
             </section>
-
-            <BuddyPanel state={state} totalUnits={totalUnits} onFeed={handleFeed} />
           </div>
         )}
 
@@ -947,6 +970,8 @@ function AppContent() {
           onClose={handleCloseLesson}
           onAnswer={handleAnswer}
           onCompleteUnit={handleCompleteUnit}
+          testNo={lessonTestNo ?? undefined}
+          skipSummary={lessonTestNo !== null}
         />
       )}
 
