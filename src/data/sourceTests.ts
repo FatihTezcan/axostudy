@@ -19,6 +19,8 @@ interface SourceQuestion {
 
 interface SourceTopic {
   id: string;
+  ad: string; // konu adı
+  not: string; // konu notu (başlıklı bölümler)
   unite: number;
   testler: { no: number; sorular: SourceQuestion[] }[];
 }
@@ -46,10 +48,103 @@ function topicsOfUnit(unit: CurriculumUnit): SourceTopic[] {
   return topics.filter((t) => t.id === unit.id);
 }
 
-function toQuizQuestion(q: SourceQuestion): QuizQuestion | null {
+/** Eşleştirme için: küçük harf, noktalama yok, boşlukları sadeleştirilmiş metin. */
+const norm = (s: string) =>
+  s
+    .toLocaleLowerCase('tr')
+    .replace(/[^a-zçğıöşü0-9]+/g, ' ')
+    .trim();
+
+/** Dört harften uzun sözcüklerin ilk beş harfi (ek farklarını yutar). */
+const stems = (s: string) =>
+  new Set(
+    norm(s)
+      .split(' ')
+      .filter((w) => w.length >= 4)
+      .map((w) => w.slice(0, 5))
+  );
+
+interface NoteSection {
+  title: string;
+  stems: Set<string>;
+}
+
+const SECTIONS = new Map<string, NoteSection[]>();
+
+/** Konu notunu başlıklarına göre bölümlere ayırır (### Başlık veya satırın tamamı **Kalın**). */
+function sectionsOf(topic: SourceTopic): NoteSection[] {
+  const cached = SECTIONS.get(topic.id);
+  if (cached) return cached;
+  const out: NoteSection[] = [];
+  let title: string | null = null;
+  let body: string[] = [];
+  const flush = () => {
+    if (title) out.push({ title, stems: stems(body.join(' ')) });
+  };
+  for (const line of (topic.not ?? '').split('\n')) {
+    const m = /^\s*(?:#{1,4}\s+(.+?)|\*\*([^*]{2,60})\*\*)\s*$/.exec(line);
+    const heading = m ? (m[1] ?? m[2]).replace(/\*\*/g, '').replace(/^\d+\.\s*/, '').trim() : null;
+    if (heading && !/[.:?!=]$/.test(heading) && !heading.includes('=')) {
+      flush();
+      title = heading;
+      body = [];
+    } else {
+      body.push(line);
+    }
+  }
+  flush();
+  SECTIONS.set(topic.id, out);
+  return out;
+}
+
+/** Bir ifade doğru cevabı ele veriyorsa true; ipucuna konmaz. */
+function leaksAnswer(text: string, answer: string): boolean {
+  const t = norm(text);
+  const a = norm(answer);
+  if (!t || a.length < 3) return false;
+  return t.includes(a) || (t.length >= 4 && a.includes(t));
+}
+
+/**
+ * Cevabı söylemeyen, gidilecek yolu gösteren ipucu: konu ve (varsa) konu notunun
+ * ilgili bölümü. Kaynaktaki açıklama (q.x) cevabı içerdiği için öğrenciye gösterilmez;
+ * yalnızca hangi bölümle ilgili olduğunu bulmak için kullanılır.
+ */
+function routeHint(q: SourceQuestion, topic: SourceTopic): string {
+  const wanted = stems(`${q.s} ${q.a} ${q.x}`);
+  let best: NoteSection | null = null;
+  let bestScore = 3; // en az 4 ortak sözcük
+  let secondScore = 0;
+  for (const sec of sectionsOf(topic)) {
+    let score = 0;
+    for (const w of sec.stems) if (wanted.has(w)) score++;
+    if (score > bestScore) {
+      secondScore = bestScore;
+      best = sec;
+      bestScore = score;
+    } else if (score > secondScore) {
+      secondScore = score;
+    }
+  }
+  // Eşleşme net değilse bölüm gösterme (yanlış yere yönlendirmesin)
+  if (best && bestScore - secondScore < 2) best = null;
+  const topicOk = !leaksAnswer(topic.ad, q.a);
+  const sectionOk = best !== null && !leaksAnswer(best.title, q.a);
+  const finish = 'Sonra bilmediğin şıkları teker teker ele.';
+  if (sectionOk && best) {
+    return topicOk
+      ? `Bu soru “${topic.ad}” konusundaki “${best.title}” bölümüyle ilgili. Önce o bölümü hatırla. ${finish}`
+      : `Bu soru “${best.title}” bölümüyle ilgili. Önce o bölümü hatırla. ${finish}`;
+  }
+  return topicOk
+    ? `Bu soru “${topic.ad}” konusundan. Önce konunun ana fikirlerini hatırla. ${finish}`
+    : `Önce konunun ana fikirlerini hatırla. ${finish}`;
+}
+
+function toQuizQuestion(q: SourceQuestion, topic: SourceTopic): QuizQuestion | null {
   const correctIndex = q.c.indexOf(q.a);
   if (correctIndex < 0) return null; // bozuk kayıt: teste hiç koyma
-  return { id: q.id, prompt: q.s, options: q.c, correctIndex, hint: q.x };
+  return { id: q.id, prompt: q.s, options: q.c, correctIndex, hint: routeHint(q, topic) };
 }
 
 /** Bir ünitenin test no'suna göre soru listesi (çok konuluysa konulara eşit dağıtılır). */
@@ -61,7 +156,7 @@ function buildTest(topics: SourceTopic[], testNo: number): QuizQuestion[] {
     const quota = base + (i < extra ? 1 : 0);
     const test = topic.testler.find((t) => t.no === testNo);
     for (const q of (test?.sorular ?? []).slice(0, quota)) {
-      const quiz = toQuizQuestion(q);
+      const quiz = toQuizQuestion(q, topic);
       if (quiz) out.push(quiz);
     }
   });

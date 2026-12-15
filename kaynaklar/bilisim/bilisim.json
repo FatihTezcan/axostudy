@@ -1,0 +1,5092 @@
+{
+ "ders": "bilisim",
+ "ad": "Bilişim Teknolojileri ve Yazılım",
+ "sinif": 5,
+ "kaynak": "MEB Türkiye Yüzyılı Maarif Modeli, Bilişim Teknolojileri ve Yazılım Dersi 5. sınıf tema sayfaları (tymm.meb.gov.tr)",
+ "seviyeBelirleme": {
+  "aciklama": "Öğrenci uygulamaya ilk girdiğinde bir kez çözer. 6 temanın her birinden 3 soru (kolay, orta, zor), toplam 18 soru. Sorular okuldaki sırayla gelir, cevaplar sınav bitene kadar gösterilmez. Öğrenciye \"Bilmiyorsan boş bırak.\" denir; boş ve yanlış aynı sayılır.\n\n**Konu sonucu (her tema için 3 sorudan doğru sayısı):**\n- **0 veya 1 doğru → Eksik:** Önce çalışma notu, sonra Test 1'den başlanır. Ana ekranda \"Önce bunlara bakalım\" listesinde en üstte gösterilir.\n- **2 doğru → Tekrar:** Çalışma notu önerilir, Test 2'den başlanabilir.\n- **3 doğru → Tamam:** Konu sona bırakılır, doğrudan Test 4 önerilir.\n\n**Önerilen konu sırası**\n1. Okulda işlenmiş temalardan **Eksik** olanlar. Doğru sayısı az olan önce gelir. Eşitse kolay soruyu yanlış yapılan tema, yine eşitse okuldaki sıra önce gelir.\n2. Okulda işlenmiş temalardan **Tekrar** olanlar\n3. Okulda henüz işlenmemiş temalar, okuldaki sırayla (\"Yakında okulda\" etiketiyle)\n\nOkulda henüz işlenmemiş bir temada 0 doğru beklenen bir durumdur. O tema \"eksik\" diye gösterilmez, \"henüz işlenmedi\" diye gösterilir.\n\nTestlerde 12 sorudan 9 veya daha fazlasını doğru yapan öğrencinin o temadaki durumu bir üst seviyeye çıkar (Eksik → Tekrar → Tamam). Tema başına 3 soru yalnızca ilk tahmindir.",
+  "puanlama": {
+   "konuBasinaSoru": 3,
+   "durumlar": {
+    "0": "eksik",
+    "1": "eksik",
+    "2": "tekrar",
+    "3": "tamam"
+   },
+   "baslangicTesti": {
+    "eksik": 1,
+    "tekrar": 2,
+    "tamam": 4
+   },
+   "oneriSirasi": [
+    "islenmis-eksik",
+    "islenmis-tekrar",
+    "islenmemis"
+   ],
+   "seviyeAtlamaTestEsigi": 9
+  },
+  "sorular": [
+   {
+    "s": "![Klavye](gorsel/ik-klavye.svg)\nBilgisayara yazı yazmak için kullanılan bu donanım nedir?",
+    "c": [
+     "Ekran",
+     "Yazıcı",
+     "Klavye",
+     "Hoparlör"
+    ],
+    "a": "Klavye",
+    "x": "Harf ve rakamlar klavyeyle girilir.",
+    "zorluk": "kolay",
+    "gorsel": [
+     "gorsel/ik-klavye.svg"
+    ],
+    "id": "seviye-01",
+    "konu": "bil-1",
+    "kod": "BTY.5.1.5"
+   },
+   {
+    "s": "\"ödev.docx\" dosyasının hem masaüstünde hem flaş bellekte bulunması isteniyor. Hangi işlem yapılır?",
+    "c": [
+     "Sil",
+     "Kopyala ve yapıştır",
+     "Kes ve yapıştır",
+     "Yeniden adlandır"
+    ],
+    "a": "Kopyala ve yapıştır",
+    "x": "Kopyalama, dosyanın aynısını ikinci bir yere koyar.",
+    "zorluk": "orta",
+    "id": "seviye-02",
+    "konu": "bil-1",
+    "kod": "BTY.5.1.6"
+   },
+   {
+    "s": "Doruk, yıllar önce yazdığı bir yorumun hâlâ internette olduğunu gördü. Bu durum hangi kavramla açıklanır?",
+    "c": [
+     "Dosya uzantısı",
+     "Ergonomi",
+     "İşletim sistemi",
+     "Dijital ayak izi"
+    ],
+    "a": "Dijital ayak izi",
+    "x": "İnternette bıraktığımız izler uzun süre kalabilir.",
+    "zorluk": "zor",
+    "id": "seviye-03",
+    "konu": "bil-1",
+    "kod": "BTY.5.1.3"
+   },
+   {
+    "s": "Kitap özeti yazmak için hangi program **en uygundur**?",
+    "c": [
+     "Kelime işlemci",
+     "Video oynatıcı",
+     "Müzik çalar",
+     "Hesap makinesi"
+    ],
+    "a": "Kelime işlemci",
+    "x": "Yazı yazma ve düzenleme kelime işlemciyle yapılır.",
+    "zorluk": "kolay",
+    "id": "seviye-04",
+    "konu": "bil-2",
+    "kod": "BTY.5.2.4"
+   },
+   {
+    "s": "![Bir fotoğrafın önceki ve sonraki hâli: yalnız evin olduğu bölüm kalmış](gorsel/kirpma.svg)\nFotoğrafın yalnız evin olduğu bölümü kalmıştır. Yapılan işlem hangisidir?",
+    "c": [
+     "Parlaklık",
+     "Kırpma",
+     "Yazı ekleme",
+     "Döndürme"
+    ],
+    "a": "Kırpma",
+    "x": "Kırpma, istenmeyen kenarları keser.",
+    "zorluk": "orta",
+    "gorsel": [
+     "gorsel/kirpma.svg"
+    ],
+    "id": "seviye-05",
+    "konu": "bil-2",
+    "kod": "BTY.5.2.1"
+   },
+   {
+    "s": "Bir slaytta 15 satır küçük yazı var ve arkadan okunmuyor. **En iyi** düzeltme hangisidir?",
+    "c": [
+     "Zemini yazıyla aynı renk yapmak",
+     "Yazıyı kısa maddelere bölüp büyütmek",
+     "Slayta beş animasyon eklemek",
+     "Yazıyı biraz daha küçültmek"
+    ],
+    "a": "Yazıyı kısa maddelere bölüp büyütmek",
+    "x": "Slaytta az ve büyük yazı olmalıdır.",
+    "zorluk": "zor",
+    "id": "seviye-06",
+    "konu": "bil-2",
+    "kod": "BTY.5.2.6"
+   },
+   {
+    "s": "İnternete kablo olmadan bağlanmayı sağlayan hangisidir?",
+    "c": [
+     "Wi-Fi",
+     "Ethernet kablosu",
+     "Yazıcı",
+     "Flaş bellek"
+    ],
+    "a": "Wi-Fi",
+    "x": "Wi-Fi kablosuz bağlantıdır.",
+    "zorluk": "kolay",
+    "id": "seviye-07",
+    "konu": "bil-3",
+    "kod": "BTY.5.3.2"
+   },
+   {
+    "s": "![Ev ağı: modeme masaüstü bilgisayar kabloyla, tablet ve telefon dalga işaretiyle bağlı](gorsel/ev-agi.svg)\nModem kapatılırsa ne olur?",
+    "c": [
+     "Yalnız telefon internete giremez",
+     "Hiçbir şey değişmez",
+     "Yalnız bilgisayar internete giremez",
+     "Üç cihaz da modemden internete giremez"
+    ],
+    "a": "Üç cihaz da modemden internete giremez",
+    "x": "Üç cihaz da internete modem üzerinden bağlanıyor.",
+    "zorluk": "orta",
+    "gorsel": [
+     "gorsel/ev-agi.svg"
+    ],
+    "id": "seviye-08",
+    "konu": "bil-3",
+    "kod": "BTY.5.3.1"
+   },
+   {
+    "s": "![Üç internet kaynağının özellikleri](gorsel/kaynaklar.svg)\nB sitesine neden **güvenilmez**?",
+    "c": [
+     "Yazarı ve kaynağı belli değildir",
+     "Reklamı yoktur",
+     "Tarihi eskidir",
+     "Çok kısa yazılmıştır"
+    ],
+    "a": "Yazarı ve kaynağı belli değildir",
+    "x": "B'nin tarihi güncel ama yazarı belli değil, kaynak göstermiyor ve reklamı çok.",
+    "zorluk": "zor",
+    "gorsel": [
+     "gorsel/kaynaklar.svg"
+    ],
+    "id": "seviye-09",
+    "konu": "bil-3",
+    "kod": "BTY.5.3.3"
+   },
+   {
+    "s": "Hangisi internette **paylaşılmamalıdır**?",
+    "c": [
+     "Parola",
+     "En sevilen renk",
+     "Bir bilmece",
+     "Hava durumu"
+    ],
+    "a": "Parola",
+    "x": "Parola yalnız bize aittir.",
+    "zorluk": "kolay",
+    "id": "seviye-10",
+    "konu": "bil-4",
+    "kod": "BTY.5.4.2"
+   },
+   {
+    "s": "Sınıf grubunda alay edilen bir arkadaşını gören öğrenci ne yapmalıdır?",
+    "c": [
+     "Mesajlara gülmeli",
+     "Konuyu görmezden gelmeli",
+     "Destek olup bir yetişkine söylemeli",
+     "Alay edenle kavga etmeli"
+    ],
+    "a": "Destek olup bir yetişkine söylemeli",
+    "x": "Siber zorbalık bir yetişkinin yardımıyla durdurulur.",
+    "zorluk": "orta",
+    "id": "seviye-11",
+    "konu": "bil-4",
+    "kod": "BTY.5.4.1"
+   },
+   {
+    "s": "Bir hastane sistemi çöktü, doktorlar hasta kayıtlarını iki saat **açamadı**. Kayıtlarda değişiklik yok. Hangi bileşen bozulmuştur?",
+    "c": [
+     "Erişilebilirlik",
+     "Bütünlük",
+     "Ergonomi",
+     "Gizlilik"
+    ],
+    "a": "Erişilebilirlik",
+    "x": "İzni olan kişiler gerektiğinde bilgiye ulaşamamıştır.",
+    "zorluk": "zor",
+    "id": "seviye-12",
+    "konu": "bil-4",
+    "kod": "BTY.5.4.2"
+   },
+   {
+    "s": "Hangisi yapay zekâdan yararlanır?",
+    "c": [
+     "Cetvel",
+     "Konuşmamızı anlayan asistan",
+     "Kâğıt harita",
+     "Kurşun kalem"
+    ],
+    "a": "Konuşmamızı anlayan asistan",
+    "x": "Asistan sesi tanır ve cevap üretir.",
+    "zorluk": "kolay",
+    "id": "seviye-13",
+    "konu": "bil-5",
+    "kod": "BTY.5.5.1"
+   },
+   {
+    "s": "Yapay zekâ, ödev için bir tarih bilgisi verdi. Öğrenci ne yapmalıdır?",
+    "c": [
+     "Tarihi kendisi uydurmalı",
+     "Bilgiyi hemen yazmalı",
+     "Adresini de yazıp tekrar sormalı",
+     "Bilgiyi başka kaynaktan kontrol etmeli"
+    ],
+    "a": "Bilgiyi başka kaynaktan kontrol etmeli",
+    "x": "Yapay zekâ yanılabilir.",
+    "zorluk": "orta",
+    "id": "seviye-14",
+    "konu": "bil-5",
+    "kod": "BTY.5.5.2"
+   },
+   {
+    "s": "Yalnız kırmızı gül fotoğrafıyla eğitilen model, beyaz güle \"gül değil\" dedi. Bu sorun nasıl çözülür?",
+    "c": [
+     "Daha çok kırmızı gül eklenir",
+     "Beyaz güller kırmızı sayılır",
+     "Farklı renkte gül fotoğrafları eklenir",
+     "Bütün etiketler silinir"
+    ],
+    "a": "Farklı renkte gül fotoğrafları eklenir",
+    "x": "Model görmediği rengi tanıyamaz. Veriler çeşitlendirilmelidir.",
+    "zorluk": "zor",
+    "id": "seviye-15",
+    "konu": "bil-5",
+    "kod": "BTY.5.5.1"
+   },
+   {
+    "s": "Tost yapma adımları karışmıştır: \"I. Tostu pişir. II. Ekmeğin arasına peynir koy. III. Tostu ye.\" Doğru sıra hangisidir?",
+    "c": [
+     "I – II – III",
+     "II – III – I",
+     "II – I – III",
+     "III – II – I"
+    ],
+    "a": "II – I – III",
+    "x": "Önce hazırlanır, sonra pişirilir, en son yenir.",
+    "zorluk": "kolay",
+    "id": "seviye-16",
+    "konu": "bil-6",
+    "kod": "BTY.5.6.1"
+   },
+   {
+    "s": "![Blok kodu](gorsel/blok-puan.svg)\nProgramın sonunda puan kaç olur?",
+    "c": [
+     "2",
+     "10",
+     "5",
+     "7"
+    ],
+    "a": "10",
+    "x": "Puan 5 kez 2 artar: 10.",
+    "zorluk": "orta",
+    "gorsel": [
+     "gorsel/blok-puan.svg"
+    ],
+    "id": "seviye-17",
+    "konu": "bil-6",
+    "kod": "BTY.5.6.3"
+   },
+   {
+    "s": "![Robot ızgarası: robot sol altta yukarı bakıyor, yıldız sağ üstte](gorsel/robot-2.svg)\nRobot \"2 ilerle, sağa dön, 1 ilerle\" komutlarını yaptı. Yıldıza ulaşması için ne eklenmelidir?",
+    "c": [
+     "Sola dön",
+     "Sağa dön",
+     "2 ilerle",
+     "1 ilerle"
+    ],
+    "a": "1 ilerle",
+    "x": "Robot yıldızla aynı satırda, onun bir kare solundadır ve ona bakıyor.",
+    "zorluk": "zor",
+    "gorsel": [
+     "gorsel/robot-2.svg"
+    ],
+    "id": "seviye-18",
+    "konu": "bil-6",
+    "kod": "BTY.5.6.4"
+   }
+  ]
+ },
+ "konular": [
+  {
+   "id": "bil-1",
+   "ad": "Bilişim Teknolojilerinin Hayatımızdaki Yeri",
+   "unite": 1,
+   "uniteAd": "Bilişim Teknolojilerinin Hayatımızdaki Yeri",
+   "kodlar": [
+    "BTY.5.1.1",
+    "BTY.5.1.2",
+    "BTY.5.1.3",
+    "BTY.5.1.4",
+    "BTY.5.1.5",
+    "BTY.5.1.6"
+   ],
+   "haftalar": null,
+   "not": "### 1. Bilişim teknolojileri\n**Bilişim teknolojileri:** Bilgiyi toplamaya, işlemeye, saklamaya ve paylaşmaya yarayan araçlar ve programlar.\n\n| Dün | Bugün | Ortak amaç |\n|---|---|---|\n| Daktilo | Bilgisayar | Yazı yazmak |\n| Çevirmeli telefon | Akıllı telefon | Konuşmak |\n| Mektup | E-posta | Haber göndermek |\n\nKullanıldığı alanlar: eğitim, sağlık, ulaşım, bankacılık, tarım, güvenlik, sanat ve eğlence.\n\n### 2. Dijital sağlık\n- **Ergonomi:** Araçları vücudumuza uygun biçimde kullanmak. Sırt dik, ayaklar yerde, ekran göz hizasında olur.\n- Sık sık mola ver, molada uzağa bak. Uyumadan önce ekranı kapat.\n- **Dijital bağımlılık:** Ekranı bırakamamak; uyku, ders ve arkadaşlığın bundan zarar görmesi.\n\n### 3. Dijital vatandaşlık\n- **Dijital kimlik:** İnternette bizi tanıtan bilgiler (kullanıcı adı, profil, hesaplar).\n- **Dijital ayak izi:** İnternette bıraktığımız izler (yorum, arama, fotoğraf, konum).\n- Uygulamalar: **e-Devlet** (resmî işlemler), **e-Nabız** (sağlık kayıtları), **MHRS** (hastane randevusu), **EBA** (dersler).\n\n### 4. Yapay zekâ\n**Yapay zekâ:** Makinelerin öğrenme, tanıma, karar verme gibi işleri yapabilmesi. İnsanın zekâsına **doğal zekâ** denir. Yapay zekâ yanlış cevap da verebilir.\n\n### 5. Bilgisayar sistemi\n- **Donanım:** Elle dokunabildiğimiz parçalar. **Yazılım:** Programlar. **İşletim sistemi:** Bilgisayarı yöneten ana yazılım.\n\n| Giriş birimi | Çıkış birimi | Depolama birimi |\n|---|---|---|\n| klavye, fare, mikrofon | ekran, yazıcı, hoparlör | sabit disk, flaş bellek |\n\n### 6. Dosya ve klasör\n- **Dosya:** Kaydedilmiş bilgi. **Klasör:** Dosyaları düzenli tutan bölüm.\n- **Uzantı** dosyanın türünü gösterir: .docx (belge), .jpg ve .png (resim), .mp3 (ses), .mp4 (video), .zip (sıkıştırılmış).\n- **Kopyala:** İki yerde olur. **Kes:** Yeni yere taşınır. **Sıkıştırma:** Dosya az yer kaplar, kolay gönderilir.\n\n> **Örnek:** Klavyeden yazarsın (giriş), işlemci işler, yazı ekranda görünür (çıkış).\n\n### Sık yapılan hatalar\n- Ekranı giriş birimi sanmak: Dokunmatik değilse ekran yalnız çıkış birimidir.\n- \"Kes\" ile \"kopyala\"yı karıştırmak: Kesilen dosya eski yerinde kalmaz.\n- Yapay zekânın her dediğini doğru sanmak: Cevap başka kaynaktan kontrol edilir.",
+   "testler": [
+    {
+     "no": 1,
+     "sorular": [
+      {
+       "s": "Hangisi bir bilişim teknolojisidir?",
+       "c": [
+        "Çatal",
+        "Tablet",
+        "Masa",
+        "Bisiklet"
+       ],
+       "a": "Tablet",
+       "x": "Tablet bilgiyi işler, saklar ve paylaşır.",
+       "zorluk": "kolay",
+       "id": "bil-1-t1-01",
+       "kod": "BTY.5.1.1"
+      },
+      {
+       "s": "![Fare](gorsel/ik-fare.svg)\nBu donanımın adı nedir?",
+       "c": [
+        "Klavye",
+        "Mikrofon",
+        "Yazıcı",
+        "Fare"
+       ],
+       "a": "Fare",
+       "x": "Fare ile ekrandaki imleci hareket ettiririz.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/ik-fare.svg"
+       ],
+       "id": "bil-1-t1-02",
+       "kod": "BTY.5.1.5"
+      },
+      {
+       "s": "Bilgisayarın elle dokunabildiğimiz parçalarına ne denir?",
+       "c": [
+        "İnternet",
+        "Dosya",
+        "Yazılım",
+        "Donanım"
+       ],
+       "a": "Donanım",
+       "x": "Ekran, klavye, kasa gibi parçalar donanımdır. Programlar ise yazılımdır.",
+       "zorluk": "kolay",
+       "id": "bil-1-t1-03",
+       "kod": "BTY.5.1.5"
+      },
+      {
+       "s": "![Klasör](gorsel/ik-klasor.svg)\nBu simge bilgisayarda neyi gösterir?",
+       "c": [
+        "Yazıcıyı",
+        "Klasörü",
+        "İnterneti",
+        "Ses ayarını"
+       ],
+       "a": "Klasörü",
+       "x": "Klasör, dosyaları düzenli tutmaya yarar.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/ik-klasor.svg"
+       ],
+       "id": "bil-1-t1-04",
+       "kod": "BTY.5.1.6"
+      },
+      {
+       "s": "![Üç telefon: I çevirmeli, II tuşlu, III dokunmatik ekranlı](gorsel/telefonlar.svg)\nTelefonlardan **en yeni** olan hangisidir?",
+       "c": [
+        "II",
+        "I ve II",
+        "I",
+        "III"
+       ],
+       "a": "III",
+       "x": "Dokunmatik ekranlı akıllı telefon, çevirmeli ve tuşlu telefondan sonra çıkmıştır.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/telefonlar.svg"
+       ],
+       "id": "bil-1-t1-05",
+       "kod": "BTY.5.1.1"
+      },
+      {
+       "s": "Bilgisayarda çalışırken hangisi sağlığımızı korur?",
+       "c": [
+        "Sık sık mola vermek",
+        "Öne eğilerek oturmak",
+        "Ekrana çok yaklaşmak",
+        "Karanlıkta çalışmak"
+       ],
+       "a": "Sık sık mola vermek",
+       "x": "Mola, gözleri ve kasları dinlendirir.",
+       "zorluk": "kolay",
+       "id": "bil-1-t1-06",
+       "kod": "BTY.5.1.2"
+      },
+      {
+       "s": "Hastaneden randevu almak için hangi uygulama kullanılır?",
+       "c": [
+        "Çizim programı",
+        "EBA",
+        "MHRS",
+        "Hesap makinesi"
+       ],
+       "a": "MHRS",
+       "x": "MHRS, Merkezi Hekim Randevu Sistemi'nin kısa adıdır.",
+       "zorluk": "kolay",
+       "id": "bil-1-t1-07",
+       "kod": "BTY.5.1.3"
+      },
+      {
+       "s": "İnsan zekâsına ne ad verilir?",
+       "c": [
+        "Doğal zekâ",
+        "Yapay zekâ",
+        "Dijital kimlik",
+        "Yazılım"
+       ],
+       "a": "Doğal zekâ",
+       "x": "İnsanın zekâsı doğaldır. Makinelerin öğrenip karar vermesine yapay zekâ denir.",
+       "zorluk": "kolay",
+       "id": "bil-1-t1-08",
+       "kod": "BTY.5.1.4"
+      },
+      {
+       "s": "![Bilgisayar başında oturan iki öğrenci: I ve II](gorsel/oturus.svg)\nHangi öğrenci **doğru** oturuyor?",
+       "c": [
+        "I",
+        "Hiçbiri",
+        "II",
+        "İkisi de"
+       ],
+       "a": "II",
+       "x": "II. öğrencinin sırtı dik, ayakları yerde ve ekranı göz hizasındadır.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/oturus.svg"
+       ],
+       "id": "bil-1-t1-09",
+       "kod": "BTY.5.1.2"
+      },
+      {
+       "s": "Dosya adı \"tatil.mp3\" olan dosyanın türü nedir?",
+       "c": [
+        "Ses",
+        "Resim",
+        "Belge",
+        "Klasör"
+       ],
+       "a": "Ses",
+       "x": ".mp3 uzantısı ses dosyalarında kullanılır.",
+       "zorluk": "kolay",
+       "id": "bil-1-t1-10",
+       "kod": "BTY.5.1.6"
+      },
+      {
+       "s": "![Dört donanım: I fare, II yazıcı, III hoparlör, IV klavye](gorsel/birimler.svg)\nHangileri **giriş** birimidir?",
+       "c": [
+        "II ve III",
+        "I ve IV",
+        "I ve II",
+        "III ve IV"
+       ],
+       "a": "I ve IV",
+       "x": "Fare (I) ve klavye (IV) bilgisayara bilgi girer. Yazıcı ve hoparlör çıkış birimidir.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/birimler.svg"
+       ],
+       "id": "bil-1-t1-11",
+       "kod": "BTY.5.1.5"
+      },
+      {
+       "s": "İnternette bıraktığımız yorum, arama, fotoğraf gibi izlerin tümüne ne denir?",
+       "c": [
+        "Dijital saat",
+        "İşletim sistemi",
+        "Dijital ayak izi",
+        "Ekran süresi"
+       ],
+       "a": "Dijital ayak izi",
+       "x": "İnternette yaptıklarımız iz bırakır. Bu izlere dijital ayak izi denir.",
+       "zorluk": "orta",
+       "id": "bil-1-t1-12",
+       "kod": "BTY.5.1.3"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "sorular": [
+      {
+       "s": "![Yazıcı](gorsel/ik-yazici.svg)\nBu donanım hangi gruptadır?",
+       "c": [
+        "Giriş birimi",
+        "Çıkış birimi",
+        "Yazılım",
+        "İşletim sistemi"
+       ],
+       "a": "Çıkış birimi",
+       "x": "Yazıcı, bilgisayardaki bilgiyi kâğıda çıkarır.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/ik-yazici.svg"
+       ],
+       "id": "bil-1-t2-01",
+       "kod": "BTY.5.1.5"
+      },
+      {
+       "s": "![Teknoloji kullanan dört kişi ve alan: I öğrenci, II doktor, III çiftçi, IV banka](gorsel/alanlar.svg)\nTeknolojinin **sağlık** alanında kullanıldığını gösteren kart hangisidir?",
+       "c": [
+        "II",
+        "I",
+        "III",
+        "IV"
+       ],
+       "a": "II",
+       "x": "II. kartta doktorun kullandığı dinleme aleti var.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/alanlar.svg"
+       ],
+       "id": "bil-1-t2-02",
+       "kod": "BTY.5.1.1"
+      },
+      {
+       "s": "Ela, \"Resimler\" klasöründeki bir fotoğrafın aynısını \"Yedek\" klasöründe de bulundurmak istiyor. Hangi işlemi yapmalıdır?",
+       "c": [
+        "Kes ve yapıştır",
+        "Yeniden adlandır",
+        "Kopyala ve yapıştır",
+        "Sil"
+       ],
+       "a": "Kopyala ve yapıştır",
+       "x": "Kopyalanan dosya iki yerde de bulunur. Kesilen dosya eski yerinden gider.",
+       "zorluk": "orta",
+       "id": "bil-1-t2-03",
+       "kod": "BTY.5.1.6"
+      },
+      {
+       "s": "![Dijital vatandaşlık uygulamaları çizelgesi](gorsel/e-uygulama.svg)\nDedesinin tahlil sonuçlarına bakmak isteyen Kerem, dedesine hangi uygulamayı **önermelidir**?",
+       "c": [
+        "e-Okul",
+        "MHRS",
+        "EBA",
+        "e-Nabız"
+       ],
+       "a": "e-Nabız",
+       "x": "Çizelgeye göre sağlık kayıtları e-Nabız'da görülür. MHRS ise randevu içindir.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/e-uygulama.svg"
+       ],
+       "id": "bil-1-t2-04",
+       "kod": "BTY.5.1.3"
+      },
+      {
+       "s": "Hangisi yapay zekâ kullanan bir uygulamaya örnektir?",
+       "c": [
+        "Sesli komutları anlayan asistan",
+        "Duvara asılı takvim",
+        "Kâğıt sözlük",
+        "Pilli el feneri"
+       ],
+       "a": "Sesli komutları anlayan asistan",
+       "x": "Sesli asistan konuşmayı tanır ve uygun cevabı verir.",
+       "zorluk": "orta",
+       "id": "bil-1-t2-05",
+       "kod": "BTY.5.1.4"
+      },
+      {
+       "s": "![Ece’nin bir haftalık ekran süresi sütun grafiği](gorsel/ekran-suresi.svg)\nEce hangi gün ekran başında **en çok** zaman geçirmiştir?",
+       "c": [
+        "Cumartesi",
+        "Cuma",
+        "Salı",
+        "Pazar"
+       ],
+       "a": "Cumartesi",
+       "x": "En uzun sütun cumartesi gününe aittir (150 dakika).",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/ekran-suresi.svg"
+       ],
+       "id": "bil-1-t2-06",
+       "kod": "BTY.5.1.2"
+      },
+      {
+       "s": "Bilgisayarı açtığımızda çalışan ve diğer programları yöneten ana yazılım hangisidir?",
+       "c": [
+        "Kelime işlemci",
+        "Oyun",
+        "Çizim programı",
+        "İşletim sistemi"
+       ],
+       "a": "İşletim sistemi",
+       "x": "İşletim sistemi donanımı ve bütün programları yönetir.",
+       "zorluk": "orta",
+       "id": "bil-1-t2-07",
+       "kod": "BTY.5.1.5"
+      },
+      {
+       "s": "Daktilo ile bilgisayarın **ortak** özelliği hangisidir?",
+       "c": [
+        "İkisi de video oynatır",
+        "İkisiyle de yazı yazılır",
+        "İkisi de internete bağlanır",
+        "İkisi de bilgiyi saklar"
+       ],
+       "a": "İkisiyle de yazı yazılır",
+       "x": "Daktilo yalnız kâğıda yazar. Bilgisayar yazıyı saklar, düzenler ve paylaşır.",
+       "zorluk": "orta",
+       "id": "bil-1-t2-08",
+       "kod": "BTY.5.1.1"
+      },
+      {
+       "s": "![Belgelerim klasörünün içi](gorsel/p-belgelerim.svg)\nPencerede kaç tane **dosya** vardır?",
+       "c": [
+        "2",
+        "3",
+        "4",
+        "1"
+       ],
+       "a": "3",
+       "x": "gezi.jpg, marsimiz.mp3 ve rapor.docx dosyadır. Ödevler ise klasördür.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/p-belgelerim.svg"
+       ],
+       "id": "bil-1-t2-09",
+       "kod": "BTY.5.1.6"
+      },
+      {
+       "s": "![İçinde yorum, arama, fotoğraf ve konum yazan ayak izi](gorsel/ayak-izi.svg)\nGörseldeki bilgiler için hangisi doğrudur?",
+       "c": [
+        "Telefon kapanınca silinir",
+        "Hiç kimse göremez",
+        "Yalnız yetişkinlerde olur",
+        "Başkaları tarafından görülebilir"
+       ],
+       "a": "Başkaları tarafından görülebilir",
+       "x": "İnternette bırakılan izler başkalarınca görülebilir ve uzun süre kalabilir.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/ayak-izi.svg"
+       ],
+       "id": "bil-1-t2-10",
+       "kod": "BTY.5.1.3"
+      },
+      {
+       "s": "Uyumadan hemen önce uzun süre telefona bakan bir kişide **en çok** hangisi beklenir?",
+       "c": [
+        "Boyun ağrısının geçmesi",
+        "Daha iyi görme",
+        "Uykuya zor dalma",
+        "Daha kolay odaklanma"
+       ],
+       "a": "Uykuya zor dalma",
+       "x": "Yatmadan önceki ekran kullanımı uykuya dalmayı zorlaştırır.",
+       "zorluk": "zor",
+       "id": "bil-1-t2-11",
+       "kod": "BTY.5.1.2"
+      },
+      {
+       "s": "Yapay zekâ ile ilgili hangi soru, onun **çalışma biçimini** öğrenmeye yöneliktir?",
+       "c": [
+        "Telefonun fiyatı ne kadar?",
+        "Bilgisayar hangi renktir?",
+        "Yapay zekâ örneklerden nasıl öğrenir?",
+        "Tablet kaç gram gelir?"
+       ],
+       "a": "Yapay zekâ örneklerden nasıl öğrenir?",
+       "x": "Öğrenme biçimini soran soru, yapay zekânın nasıl çalıştığını araştırır.",
+       "zorluk": "zor",
+       "id": "bil-1-t2-12",
+       "kod": "BTY.5.1.4"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "sorular": [
+      {
+       "s": "![Klasör yapısı](gorsel/klasor-agac.svg)\n\"kesirler.docx\" dosyasına ulaşmak için hangi yol izlenir?",
+       "c": [
+        "Matematik → Fen",
+        "Okul → Fen",
+        "Okul → Matematik",
+        "Okul → Müzik"
+       ],
+       "a": "Okul → Matematik",
+       "x": "kesirler.docx, Okul klasörünün içindeki Matematik klasöründedir.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/klasor-agac.svg"
+       ],
+       "id": "bil-1-t3-01",
+       "kod": "BTY.5.1.6"
+      },
+      {
+       "s": "Mikrofona konuşan Sude'nin sesi bilgisayara kaydedildi, sonra hoparlörden çalındı. Kullanılan donanımların sırası hangisidir?",
+       "c": [
+        "Giriş – çıkış – depolama",
+        "Depolama – giriş – çıkış",
+        "Çıkış – giriş – depolama",
+        "Giriş – depolama – çıkış"
+       ],
+       "a": "Giriş – depolama – çıkış",
+       "x": "Mikrofon giriş, kaydın tutulduğu disk depolama, hoparlör çıkış birimidir.",
+       "zorluk": "orta",
+       "id": "bil-1-t3-02",
+       "kod": "BTY.5.1.5"
+      },
+      {
+       "s": "![Dört öğrencinin teknoloji alışkanlıkları çizelgesi](gorsel/aliskanlik.svg)\nTeknolojiyi **en sağlıklı** kullanan öğrenci hangisidir?",
+       "c": [
+        "Berk",
+        "Arda",
+        "Defne",
+        "Cemre"
+       ],
+       "a": "Arda",
+       "x": "Arda ara verir, dik oturur ve gece ekran kullanmaz.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/aliskanlik.svg"
+       ],
+       "id": "bil-1-t3-03",
+       "kod": "BTY.5.1.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Hangisinde eski araç ile onun **yerini alan** yeni araç doğru eşleştirilmiştir?",
+       "c": [
+        "Daktilo – hoparlör",
+        "Pusula – yazıcı",
+        "Radyo – klavye",
+        "Mektup – e-posta"
+       ],
+       "a": "Mektup – e-posta",
+       "x": "İkisi de uzaktaki birine yazılı haber göndermeye yarar.",
+       "zorluk": "zor",
+       "id": "bil-1-t3-04",
+       "kod": "BTY.5.1.1"
+      },
+      {
+       "s": "![Yapay zekâ tarihinden dört olay](gorsel/yz-tarih.svg)\nAfişe göre hangisi **söylenemez**?",
+       "c": [
+        "Turing 1997'de bir bilgisayarı yenmiştir",
+        "Yapay zekâ konusu yeni bir konu değildir",
+        "Bir bilgisayar satranç şampiyonunu yenmiştir",
+        "Yapay zekâ adı 1956'da kullanılmıştır"
+       ],
+       "a": "Turing 1997'de bir bilgisayarı yenmiştir",
+       "x": "Turing 1950'de bir soru sormuştur. 1997'de dünya şampiyonunu yenen ise bir bilgisayardır.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/yz-tarih.svg"
+       ],
+       "id": "bil-1-t3-05",
+       "kod": "BTY.5.1.4",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Oyun hesabı, sosyal medya profili ve kullanıcı adı **birlikte** neyi oluşturur?",
+       "c": [
+        "İşletim sistemini",
+        "Dijital kimliği",
+        "Çıkış birimini",
+        "Dijital sağlığı"
+       ],
+       "a": "Dijital kimliği",
+       "x": "İnternette bizi tanıtan bilgilerin tümü dijital kimliğimizdir.",
+       "zorluk": "zor",
+       "id": "bil-1-t3-06",
+       "kod": "BTY.5.1.3"
+      },
+      {
+       "s": "![Ödevler klasörünün içi](gorsel/p-odev.svg)\nBu klasörü daha düzenli yapmak isteyen biri **önce** hangisini yapmalıdır?",
+       "c": [
+        "Bütün dosyaları silmek",
+        "Bütün uzantıları .zip olarak yazmak",
+        "Dosyaları masaüstüne dağıtmak",
+        "\"yeni belge (7)\" dosyasına anlamlı bir ad vermek"
+       ],
+       "a": "\"yeni belge (7)\" dosyasına anlamlı bir ad vermek",
+       "x": "\"yeni belge (7)\" adı, dosyanın içinde ne olduğunu anlatmıyor.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/p-odev.svg"
+       ],
+       "id": "bil-1-t3-07",
+       "kod": "BTY.5.1.6",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Hangisi hem giriş hem çıkış birimi olarak **kullanılabilir**?",
+       "c": [
+        "Dokunmatik ekran",
+        "Fare",
+        "Yazıcı",
+        "Klavye"
+       ],
+       "a": "Dokunmatik ekran",
+       "x": "Dokunmatik ekran görüntüyü gösterir (çıkış), dokunuşumuzu da alır (giriş).",
+       "zorluk": "zor",
+       "id": "bil-1-t3-08",
+       "kod": "BTY.5.1.5"
+      },
+      {
+       "s": "![İki arkadaşın mesajlaşması](gorsel/konusma-bildirim.svg)\nKonuşmadan hangi sonuç çıkarılır?",
+       "c": [
+        "Bilgisayar oyunları derste oynanmalıdır",
+        "Göz yanması oyunla geçer",
+        "Aşırı ekran süresi günlük yaşamı etkiler",
+        "Gece oyun oynamak dersi kolaylaştırır"
+       ],
+       "a": "Aşırı ekran süresi günlük yaşamı etkiler",
+       "x": "Geç saate kadar oynayan Mert derste uyumuş ve gözleri yorulmuştur.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/konusma-bildirim.svg"
+       ],
+       "id": "bil-1-t3-09",
+       "kod": "BTY.5.1.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "\"Çiftçi Hasan, tarlasını telefonundan izliyor ve sulamayı uzaktan başlatıyor.\" Bu cümlede bilişim teknolojisi hangi alanda kullanılmıştır?",
+       "c": [
+        "Tarım",
+        "Bankacılık",
+        "Sanat",
+        "Eğitim"
+       ],
+       "a": "Tarım",
+       "x": "Tarla izleme ve sulama tarım işidir.",
+       "zorluk": "zor",
+       "id": "bil-1-t3-10",
+       "kod": "BTY.5.1.1"
+      },
+      {
+       "s": "Yapay zekâ bir soruya cevap verdi. Cevabın doğruluğundan **emin olmak** için ne yapılmalıdır?",
+       "c": [
+        "Cevap hemen paylaşılmalı",
+        "Güvenilir başka kaynağa bakılmalı",
+        "Cevabın uzunluğuna bakılmalı",
+        "Soru daha büyük harfle yazılmalı"
+       ],
+       "a": "Güvenilir başka kaynağa bakılmalı",
+       "x": "Yapay zekâ yanılabilir. Bilgi başka kaynaklarla karşılaştırılır.",
+       "zorluk": "çok zor",
+       "id": "bil-1-t3-11",
+       "kod": "BTY.5.1.4"
+      },
+      {
+       "s": "Boyutu 40 MB olan bir klasör sıkıştırılınca 25 MB oldu. Kaç MB yer kazanılmıştır?",
+       "c": [
+        "25",
+        "65",
+        "15",
+        "40"
+       ],
+       "a": "15",
+       "x": "40 − 25 = 15 MB yer kazanılmıştır.",
+       "zorluk": "çok zor",
+       "id": "bil-1-t3-12",
+       "kod": "BTY.5.1.6"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "sorular": [
+      {
+       "s": "![Dört dosyanın sıkıştırmadan önceki ve sonraki boyutları](gorsel/sikistirma.svg)\nGrafikten hangi sonuç çıkarılır?",
+       "c": [
+        "Tablo en küçük boyuta inmiştir",
+        "Bütün dosyalar aynı oranda küçülmüştür",
+        "Sıkıştırınca resim büyümüştür",
+        "Sıkıştırma en az resimde işe yaramıştır"
+       ],
+       "a": "Sıkıştırma en az resimde işe yaramıştır",
+       "x": "Resim 10 MB'tan yalnız 9 MB'a inmiştir. Metin 3, tablo 4 MB olmuştur.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/sikistirma.svg"
+       ],
+       "id": "bil-1-t4-01",
+       "kod": "BTY.5.1.6",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![Üç kutu ve oklar: giriş, işlem, çıkış](gorsel/giris-cikis.svg)\nSoru işaretli yere hangileri yazılabilir?",
+       "c": [
+        "Ekran, yazıcı",
+        "Mikrofon, hoparlör",
+        "Klavye, kamera",
+        "Fare, mikrofon"
+       ],
+       "a": "Ekran, yazıcı",
+       "x": "Çıkış birimleri sonucu bize gösterir ya da duyurur. Mikrofon giriş birimidir.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/giris-cikis.svg"
+       ],
+       "id": "bil-1-t4-02",
+       "kod": "BTY.5.1.5",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![Ece’nin bir haftalık ekran süresi sütun grafiği](gorsel/ekran-suresi.svg)\nEce'nin hafta sonu toplam ekran süresi, hafta içi günlerinin toplamıyla karşılaştırılıyor. Hangisi doğrudur?",
+       "c": [
+        "Hafta içi daha fazladır",
+        "Hafta sonu daha fazladır",
+        "İkisi eşittir",
+        "Hafta sonu yarısı kadardır"
+       ],
+       "a": "İkisi eşittir",
+       "x": "Hafta sonu: 150 + 120 = 270. Hafta içi: 40 + 60 + 50 + 40 + 80 = 270 dakika.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/ekran-suresi.svg"
+       ],
+       "id": "bil-1-t4-03",
+       "kod": "BTY.5.1.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![Bir oyun sitesindeki profil kartı](gorsel/dijital-kimlik.svg)\nGüvenliği için bu profilden **hangi ikisi** çıkarılmalıdır?",
+       "c": [
+        "Takma ad ve sevdiği oyun",
+        "Okul ve telefon",
+        "Seviye ve sevdiği oyun",
+        "Takma ad ve seviye"
+       ],
+       "a": "Okul ve telefon",
+       "x": "Okul adı ve telefon, kişiye ulaşmayı sağlayan özel bilgilerdir.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/dijital-kimlik.svg"
+       ],
+       "id": "bil-1-t4-04",
+       "kod": "BTY.5.1.3",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Yusuf, \"ödev.docx\" dosyasını masaüstünden **kesip** flaş belleğe yapıştırdı. Sonra flaş belleği kaybetti. Hangisi doğrudur?",
+       "c": [
+        "Dosya masaüstünde de yoktur",
+        "Dosya masaüstünde durmaktadır",
+        "Dosyanın uzantısı değişmiştir",
+        "Dosya klasöre dönüşmüştür"
+       ],
+       "a": "Dosya masaüstünde de yoktur",
+       "x": "Kesilen dosya taşınır, eski yerinde kalmaz. Kopyalasaydı masaüstünde de olurdu.",
+       "zorluk": "çok zor",
+       "id": "bil-1-t4-05",
+       "kod": "BTY.5.1.6"
+      },
+      {
+       "s": "![Eski ve yeni araçlar: I kaset, II radyo, III mektup; A akıllı telefonda müzik, B e-posta, C internet radyosu](gorsel/eski-yeni.svg)\nBu araçların yerini bugün alabilecek hizmetler sırasıyla hangisidir?",
+       "c": [
+        "İnternet radyosu – e-posta – çevrim içi video",
+        "E-posta – çevrim içi video – internet radyosu",
+        "Çevrim içi video – internet radyosu – e-posta",
+        "E-posta – internet radyosu – çevrim içi video"
+       ],
+       "a": "Çevrim içi video – internet radyosu – e-posta",
+       "x": "Video kasetin yerini çevrim içi video, radyonun yerini internet radyosu, mektubun yerini e-posta almıştır.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/eski-yeni.svg"
+       ],
+       "id": "bil-1-t4-06",
+       "kod": "BTY.5.1.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Bir müzik uygulaması, dinlediğin şarkılara bakarak yeni şarkılar öneriyor. Hiç dinlemediğin türleri ise **önermiyor**. Bunun nedeni hangisidir?",
+       "c": [
+        "Şarkıların sesi çok kısıktır",
+        "Uygulamanın başka şarkısı yoktur",
+        "Telefonun ekranı küçüktür",
+        "Öğrendiği örnekler senin dinlediklerindir"
+       ],
+       "a": "Öğrendiği örnekler senin dinlediklerindir",
+       "x": "Yapay zekâ, elindeki verilerden öğrenir. Verisi az olan konuda öneri yapamaz.",
+       "zorluk": "çok zor",
+       "id": "bil-1-t4-07",
+       "kod": "BTY.5.1.4",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![Masaüstü bilgisayar: I ekran, II kasa, III klavye, IV fare](gorsel/bilgisayar.svg)\nNumaralanan parçalardan hangisi bozulursa yazı **yazılamaz** ama ekrandaki film izlenmeye devam eder?",
+       "c": [
+        "I",
+        "Hepsi",
+        "II",
+        "III"
+       ],
+       "a": "III",
+       "x": "III klavyedir. Film için ekran (I) ve kasa (II) gerekir.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/bilgisayar.svg"
+       ],
+       "id": "bil-1-t4-08",
+       "kod": "BTY.5.1.5"
+      },
+      {
+       "s": "![Göz sağlığı afişi](gorsel/goz-afis.svg)\nHangi öğrenci afişteki öğütlerin **tümüne** uymuştur?",
+       "c": [
+        "Karanlık odada uzaktan film izleyen Can",
+        "Ekranı yüzüne yaklaştırıp 20 dakikada bir mola veren Ege",
+        "Işığı açıp uzaktan bakan ve molada pencereden uzağa bakan Ada",
+        "Molasında telefonuna bakan Su"
+       ],
+       "a": "Işığı açıp uzaktan bakan ve molada pencereden uzağa bakan Ada",
+       "x": "Ada yaklaşmamış, ışığı açmış, mola vermiş ve uzağa bakmıştır.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/goz-afis.svg"
+       ],
+       "id": "bil-1-t4-09",
+       "kod": "BTY.5.1.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Barış sekizinci sınıfta, yıllar önce bir arkadaşıyla alay ettiği yorumun hâlâ internette durduğunu gördü. Bu olay neyi gösterir?",
+       "c": [
+        "İnternetin herkesi unuttuğunu",
+        "Dijital ayak izinin kalıcı olabileceğini",
+        "Yorumların bir günde silindiğini",
+        "Dijital kimliğin değiştirilemeyeceğini"
+       ],
+       "a": "Dijital ayak izinin kalıcı olabileceğini",
+       "x": "Paylaştıklarımız uzun süre kalabilir. Bu yüzden yazmadan önce düşünmek gerekir.",
+       "zorluk": "çok zor",
+       "id": "bil-1-t4-10",
+       "kod": "BTY.5.1.3"
+      },
+      {
+       "s": "![Ödevler klasörünün içi](gorsel/p-odev.svg)\nÖdevlerini 10 MB sınırı olan e-postayla gönderecek biri hangi dosyayı bu klasörden **gönderemez**?",
+       "c": [
+        "deney.mp4",
+        "fen-deney.docx",
+        "turkce-ozet.docx",
+        "harita.png"
+       ],
+       "a": "deney.mp4",
+       "x": "deney.mp4 90 MB'tır ve sınırı aşar. Videolar çok yer kaplar.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/p-odev.svg"
+       ],
+       "id": "bil-1-t4-11",
+       "kod": "BTY.5.1.6",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Bir bilgisayarda iki sorun vardır:\n| Durum | Sorun |\n|---|---|\n| I | Oyun programı açılmıyor, öbür programlar çalışıyor |\n| II | Farenin kablosu kopmuş |\nBu sorunlar için hangisi doğrudur?",
+       "c": [
+        "İkisi de donanım sorunudur",
+        "I yazılım, II donanım sorunudur",
+        "I donanım, II yazılım sorunudur",
+        "İkisi de yazılım sorunudur"
+       ],
+       "a": "I yazılım, II donanım sorunudur",
+       "x": "Program yazılımdır. Fare ve kablosu elle dokunulan donanımdır.",
+       "zorluk": "çok zor",
+       "id": "bil-1-t4-12",
+       "kod": "BTY.5.1.5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bil-2",
+   "ad": "Dijital Ürün Tasarımı ve Geliştirme",
+   "unite": 2,
+   "uniteAd": "Dijital Ürün Tasarımı ve Geliştirme",
+   "kodlar": [
+    "BTY.5.2.1",
+    "BTY.5.2.2",
+    "BTY.5.2.3",
+    "BTY.5.2.4",
+    "BTY.5.2.5",
+    "BTY.5.2.6",
+    "BTY.5.2.7"
+   ],
+   "haftalar": null,
+   "not": "### 1. Görselin temel özellikleri\n- **Piksel:** Dijital görüntüyü oluşturan en küçük kare.\n- **Çözünürlük:** Görüntüdeki piksel miktarı. Çok piksel, daha net görüntü demektir.\n\n| Bitmap (piksel) görsel | Vektörel görsel |\n|---|---|\n| Karelerden oluşur (fotoğraf gibi) | Çizgi ve şekillerden oluşur (logo gibi) |\n| Büyütülünce bozulur | Büyütülünce bozulmaz |\n\n### 2. Görsel düzenleme\n- **Kırpma:** İstenmeyen kenarları kesmek. **Boyutlandırma:** Büyütmek, küçültmek. **Döndürme:** Yönünü değiştirmek.\n- **Parlaklık:** Aydınlığı ayarlamak. **Katman:** Üst üste duran saydam sayfalar gibidir.\n- **Arayüz:** Programın menü, düğme ve araçlarının bulunduğu görünüm.\n\n| Uzantı | Özelliği |\n|---|---|\n| .jpeg | Az yer kaplar, fotoğraf için uygundur |\n| .png | Arka planı saydam olabilir |\n| .bmp | Sıkıştırılmaz, çok yer kaplar |\n\n### 3. Görselden önce kurgu\n**Problem → hikâye/senaryo → görsel → değerlendirme.** İyi bir afişte kısa ve büyük başlık, konuya uygun tek güçlü görsel, okunaklı renkler ve gereken bilgiler (ne, ne zaman, nerede) bulunur. Başkasının resmi için **izin alınır, kaynak yazılır.**\n\n### 4. Kelime işlemci\nYazı yazma ve düzenleme programıdır: ödev, mektup, dilekçe, rapor.\n- **K** kalın, **T** italik, **A** altı çizili yazar. Yazı sola, ortaya, sağa ya da iki yana hizalanır.\n- Madde işareti, tablo ve resim eklenir. Yazım denetimi hataları gösterir.\n\n### 5. Sunum programı\nBilgiyi **slaytlarla** anlatmaya yarar. Sıra: kapak → konular → anlatım → kaynakça ve teşekkür.\n- Bir slaytta az yazı, büyük harf, uygun görsel olur. Geçiş ve animasyon az kullanılır.\n\n> **Örnek:** Okul gezisi için yazı ağırlıklı rapor kelime işlemcide, sınıfa anlatım sunum programında, duyuru afişi görsel düzenleme programında hazırlanır.\n\n### Sık yapılan hatalar\n- Küçük fotoğrafı büyütünce netleşir sanmak: Piksel sayısı artmaz, kareler görünür.\n- Slayta bütün metni yazmak: Dinleyen okuyamaz, sunan da okumaya başlar.\n- İnternetteki her resmi serbest sanmak: Resimlerin de sahibi vardır.",
+   "testler": [
+    {
+     "no": 1,
+     "sorular": [
+      {
+       "s": "![Küçük karelerden oluşan kalp resmi](gorsel/piksel.svg)\nBu resmi oluşturan küçük karelerin her birine ne ad verilir?",
+       "c": [
+        "Piksel",
+        "Paragraf",
+        "Klasör",
+        "Slayt"
+       ],
+       "a": "Piksel",
+       "x": "Dijital resimler piksel denen küçük karelerden oluşur.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/piksel.svg"
+       ],
+       "id": "bil-2-t1-01",
+       "kod": "BTY.5.2.1"
+      },
+      {
+       "s": "Kelime işlemci programı **en çok** hangi iş için kullanılır?",
+       "c": [
+        "Şarkı dinlemek",
+        "Ödev metni yazmak",
+        "Fotoğraf çekmek",
+        "Oyun oynamak"
+       ],
+       "a": "Ödev metni yazmak",
+       "x": "Kelime işlemci, yazı yazıp düzenlemeye yarar.",
+       "zorluk": "kolay",
+       "id": "bil-2-t1-02",
+       "kod": "BTY.5.2.4"
+      },
+      {
+       "s": "Sunum programında hazırlanan her bir sayfaya ne denir?",
+       "c": [
+        "Katman",
+        "Hücre",
+        "Slayt",
+        "Piksel"
+       ],
+       "a": "Slayt",
+       "x": "Sunumlar slaytlardan oluşur.",
+       "zorluk": "kolay",
+       "id": "bil-2-t1-03",
+       "kod": "BTY.5.2.6"
+      },
+      {
+       "s": "![Bir fotoğrafın önceki ve sonraki hâli: yalnız evin olduğu bölüm kalmış](gorsel/kirpma.svg)\nFotoğrafa hangi işlem uygulanmıştır?",
+       "c": [
+        "Yazı ekleme",
+        "Renk değiştirme",
+        "Döndürme",
+        "Kırpma"
+       ],
+       "a": "Kırpma",
+       "x": "Kenarlar kesilmiş, yalnız evin olduğu bölüm kalmıştır.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/kirpma.svg"
+       ],
+       "id": "bil-2-t1-04",
+       "kod": "BTY.5.2.1"
+      },
+      {
+       "s": "![K, T ve altı çizili A düğmeleri](gorsel/bicim.svg)\nYazıyı **kalın** yapan düğme hangisidir?",
+       "c": [
+        "II ve III",
+        "I",
+        "II",
+        "III"
+       ],
+       "a": "I",
+       "x": "K düğmesi kalın, T düğmesi italik, altı çizili A düğmesi altı çizili yazar.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/bicim.svg"
+       ],
+       "id": "bil-2-t1-05",
+       "kod": "BTY.5.2.4"
+      },
+      {
+       "s": "![Çizim programındaki dört araç: I fırça, II silgi, III boya kovası, IV A harfi](gorsel/araclar.svg)\nÇizimde yanlış yapılan yeri silmek için hangi araç kullanılır?",
+       "c": [
+        "I",
+        "III",
+        "IV",
+        "II"
+       ],
+       "a": "II",
+       "x": "II. araç silgidir.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/araclar.svg"
+       ],
+       "id": "bil-2-t1-06",
+       "kod": "BTY.5.2.1"
+      },
+      {
+       "s": "Çevre kirliliğini anlatan bir afiş tasarlanacak. Afişte hangi görsel **en uygundur**?",
+       "c": [
+        "Uzay gemisi",
+        "Çöpe atılan bir şişe",
+        "Yarış arabası",
+        "Doğum günü pastası"
+       ],
+       "a": "Çöpe atılan bir şişe",
+       "x": "Görsel, anlatılmak istenen konuyla ilgili olmalıdır.",
+       "zorluk": "kolay",
+       "id": "bil-2-t1-07",
+       "kod": "BTY.5.2.2"
+      },
+      {
+       "s": "Bir sunumun **ilk** slaytında genellikle hangisi bulunur?",
+       "c": [
+        "Kaynakça",
+        "Sonuç",
+        "Teşekkür yazısı",
+        "Konunun adı"
+       ],
+       "a": "Konunun adı",
+       "x": "İlk slayt kapaktır. Konu ve hazırlayanın adı yazılır.",
+       "zorluk": "kolay",
+       "id": "bil-2-t1-08",
+       "kod": "BTY.5.2.7"
+      },
+      {
+       "s": "![Bir fotoğrafın önceki ve sonraki hâli: fotoğraf çeyrek tur dönmüş](gorsel/dondurme.svg)\nFotoğrafa hangi işlem uygulanmıştır?",
+       "c": [
+        "Silme",
+        "Parlaklık artırma",
+        "Döndürme",
+        "Kırpma"
+       ],
+       "a": "Döndürme",
+       "x": "Fotoğraf yana çevrilmiştir, içindekiler değişmemiştir.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/dondurme.svg"
+       ],
+       "id": "bil-2-t1-09",
+       "kod": "BTY.5.2.1"
+      },
+      {
+       "s": "Bir belgeyi daha sonra yeniden açabilmek için hangi işlem yapılmalıdır?",
+       "c": [
+        "Kaydetmek",
+        "Ekranı kapatmak",
+        "Yazdırmak",
+        "Küçültmek"
+       ],
+       "a": "Kaydetmek",
+       "x": "Kaydedilen belge dosya olarak saklanır.",
+       "zorluk": "kolay",
+       "id": "bil-2-t1-10",
+       "kod": "BTY.5.2.5"
+      },
+      {
+       "s": "![Aynı etkinlik için hazırlanmış iki afiş: I ve II](gorsel/afisler.svg)\nHangi afiş daha **okunaklıdır**?",
+       "c": [
+        "I",
+        "Hiçbiri",
+        "II",
+        "İkisi de aynı"
+       ],
+       "a": "II",
+       "x": "II. afişte kısa yazı, büyük başlık ve tek bir resim vardır.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/afisler.svg"
+       ],
+       "id": "bil-2-t1-11",
+       "kod": "BTY.5.2.3"
+      },
+      {
+       "s": "![Aynı konuda iki slayt: I ve II](gorsel/slaytlar.svg)\nSınıfta gösterilecek bir sunum için hangi slayt daha uygundur?",
+       "c": [
+        "II",
+        "I",
+        "Hiçbiri",
+        "İkisi de aynı"
+       ],
+       "a": "II",
+       "x": "II. slaytta az ve büyük yazı ile konuya uygun bir resim var.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/slaytlar.svg"
+       ],
+       "id": "bil-2-t1-12",
+       "kod": "BTY.5.2.6"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "sorular": [
+      {
+       "s": "![Dört paragraf örneği: I, II, III ve IV](gorsel/hizalama.svg)\nParagraflardan hangisi **ortalanmıştır**?",
+       "c": [
+        "I",
+        "IV",
+        "II",
+        "III"
+       ],
+       "a": "II",
+       "x": "II. örnekte satırlar ortada toplanmış, iki yanda boşluk kalmıştır.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/hizalama.svg"
+       ],
+       "id": "bil-2-t2-01",
+       "kod": "BTY.5.2.4"
+      },
+      {
+       "s": "![Büyütülmüş iki daire: I. resmin kenarı pürüzsüz, II. resmin kenarı kareli](gorsel/vektor-bitmap.svg)\nResimlerin ikisi de büyütülmüştür. Hangisi doğrudur?",
+       "c": [
+        "I bitmap, II vektörel görseldir",
+        "I vektörel, II bitmap görseldir",
+        "İkisi de bitmap görseldir",
+        "İkisi de vektörel görseldir"
+       ],
+       "a": "I vektörel, II bitmap görseldir",
+       "x": "Vektörel görsel büyütülünce bozulmaz. Bitmap görselde kareler ortaya çıkar.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/vektor-bitmap.svg"
+       ],
+       "id": "bil-2-t2-02",
+       "kod": "BTY.5.2.1"
+      },
+      {
+       "s": "![Bir fotoğrafın önceki ve sonraki hâli: koyu fotoğraf aydınlanmış](gorsel/parlaklik.svg)\nKaranlık çıkan fotoğraf hangi ayarla düzeltilmiştir?",
+       "c": [
+        "Kırpma",
+        "Boyutlandırma",
+        "Döndürme",
+        "Parlaklık"
+       ],
+       "a": "Parlaklık",
+       "x": "Parlaklık artınca fotoğraf aydınlanır.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/parlaklik.svg"
+       ],
+       "id": "bil-2-t2-03",
+       "kod": "BTY.5.2.1"
+      },
+      {
+       "s": "Bir afiş hazırlarken hangi iş **en önce** yapılmalıdır?",
+       "c": [
+        "Renkleri değiştirmek",
+        "Dosyayı kaydetmek",
+        "Afişi yazdırmak",
+        "Anlatılacak problemi belirlemek"
+       ],
+       "a": "Anlatılacak problemi belirlemek",
+       "x": "Önce ne anlatılacağı bilinmelidir. Kurgu ve tasarım bundan sonra gelir.",
+       "zorluk": "orta",
+       "id": "bil-2-t2-04",
+       "kod": "BTY.5.2.2"
+      },
+      {
+       "s": "![Dört slayt: I Dinlediğiniz için teşekkürler, II Güneş Sistemi adlı kapak, III Konular, IV Gezegenler](gorsel/slayt-sira.svg)\nSlaytların **doğru** sırası hangisidir?",
+       "c": [
+        "II – III – IV – I",
+        "III – II – IV – I",
+        "I – II – III – IV",
+        "II – IV – I – III"
+       ],
+       "a": "II – III – IV – I",
+       "x": "Kapak, konular, anlatım ve teşekkür sırası izlenir.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/slayt-sira.svg"
+       ],
+       "id": "bil-2-t2-05",
+       "kod": "BTY.5.2.7"
+      },
+      {
+       "s": "![Kelime işlemcide yazılmış kısa bir belge](gorsel/belge.svg)\nBelgede hangisi **kullanılmamıştır**?",
+       "c": [
+        "Kalın yazı",
+        "Tablo",
+        "Başlık",
+        "Madde işareti"
+       ],
+       "a": "Tablo",
+       "x": "Belgede ortalanmış başlık, kalın yazılmış iki sözcük ve üç madde var. Tablo yok.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/belge.svg"
+       ],
+       "id": "bil-2-t2-06",
+       "kod": "BTY.5.2.5"
+      },
+      {
+       "s": "![Resim dosyası uzantıları çizelgesi](gorsel/uzanti.svg)\nArka planı **saydam** olması gereken bir logo hangi uzantıyla kaydedilmelidir?",
+       "c": [
+        ".mp3",
+        ".png",
+        ".bmp",
+        ".jpeg"
+       ],
+       "a": ".png",
+       "x": "Çizelgede saydam arka planı destekleyen yalnız .png'dir.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/uzanti.svg"
+       ],
+       "id": "bil-2-t2-07",
+       "kod": "BTY.5.2.1"
+      },
+      {
+       "s": "![Üç program türünün yapabildikleri](gorsel/program.svg)\nSınıfa karşı konu anlatırken hangi program kullanılmalıdır?",
+       "c": [
+        "A ve C programı",
+        "C programı",
+        "A programı",
+        "B programı"
+       ],
+       "a": "B programı",
+       "x": "Slayt gösterebilen program B'dir.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/program.svg"
+       ],
+       "id": "bil-2-t2-08",
+       "kod": "BTY.5.2.6"
+      },
+      {
+       "s": "![Su tasarrufu afişi](gorsel/afis-su.svg)\nAfişin **amacı** nedir?",
+       "c": [
+        "Musluk satmak",
+        "Yüzme yarışını duyurmak",
+        "Su tasarrufunu özendirmek",
+        "Diş fırçasını tanıtmak"
+       ],
+       "a": "Su tasarrufunu özendirmek",
+       "x": "Başlık ve üç öğüt, suyun boşa harcanmamasını anlatır.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/afis-su.svg"
+       ],
+       "id": "bil-2-t2-09",
+       "kod": "BTY.5.2.3"
+      },
+      {
+       "s": "Yazım denetimi bir sözcüğün altını çizdi. Bu ne anlama gelir?",
+       "c": [
+        "Sözcük yanlış yazılmış olabilir",
+        "Belge kaydedilmiştir",
+        "Sözcük çok önemlidir",
+        "Sözcük başlıktır"
+       ],
+       "a": "Sözcük yanlış yazılmış olabilir",
+       "x": "Program, sözlüğünde bulamadığı sözcükleri işaretler. Son kararı yazan kişi verir.",
+       "zorluk": "orta",
+       "id": "bil-2-t2-10",
+       "kod": "BTY.5.2.4"
+      },
+      {
+       "s": "Bir görselin hikâyesini yazarken hangisi **gerekli değildir**?",
+       "c": [
+        "Bilgisayarın fiyatı",
+        "Olayın geçtiği yer",
+        "Kişiler",
+        "Verilmek istenen mesaj"
+       ],
+       "a": "Bilgisayarın fiyatı",
+       "x": "Yer, kişiler ve mesaj hikâyenin ögeleridir.",
+       "zorluk": "zor",
+       "id": "bil-2-t2-11",
+       "kod": "BTY.5.2.2"
+      },
+      {
+       "s": "Bir slaytın arkasındaki renk koyu mavi. Yazının kolay okunması için yazı rengi ne olmalıdır?",
+       "c": [
+        "Lacivert",
+        "Siyah",
+        "Beyaz",
+        "Mor"
+       ],
+       "a": "Beyaz",
+       "x": "Koyu zeminde açık renkli yazı kolay okunur.",
+       "zorluk": "zor",
+       "id": "bil-2-t2-12",
+       "kod": "BTY.5.2.7"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "sorular": [
+      {
+       "s": "![Üst üste üç katman: altta gökyüzü, ortada ağaç, üstte kuş](gorsel/katman.svg)\nYalnız kuşu silmek isteyen bir tasarımcı hangisini yapmalıdır?",
+       "c": [
+        "Bütün katmanları birleştirmeli",
+        "1. katmanı silmeli",
+        "2. katmanı gizlemeli",
+        "3. katmanda çalışmalı"
+       ],
+       "a": "3. katmanda çalışmalı",
+       "x": "Kuş 3. katmandadır. Diğer katmanlara dokunulmazsa gökyüzü ve ağaç bozulmaz.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/katman.svg"
+       ],
+       "id": "bil-2-t3-01",
+       "kod": "BTY.5.2.1"
+      },
+      {
+       "s": "Deniz, kelime işlemcide şunları yaptı: Başlığı ortaladı, önemli sözcükleri kalın yazdı, ödevi sınıf listesini gösteren bir çizelgeyle bitirdi. Deniz hangisini **yapmamıştır**?",
+       "c": [
+        "Yazıyı biçimlendirme",
+        "Resim ekleme",
+        "Tablo ekleme",
+        "Hizalama"
+       ],
+       "a": "Resim ekleme",
+       "x": "Çizelge tablodur, ortalama hizalamadır, kalın yazı biçimlendirmedir. Resimden söz edilmemiştir.",
+       "zorluk": "orta",
+       "id": "bil-2-t3-02",
+       "kod": "BTY.5.2.5",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Küçük bir fotoğraf çok büyütülünce bulanıklaştı. Bunun nedeni hangisidir?",
+       "c": [
+        "Fotoğrafın kaydedilmesi",
+        "Piksel sayısının yetersiz kalması",
+        "Ekranın temiz olması",
+        "Dosya adının kısa olması"
+       ],
+       "a": "Piksel sayısının yetersiz kalması",
+       "x": "Büyütmek yeni piksel bilgisi eklemez. Var olan kareler büyür.",
+       "zorluk": "orta",
+       "id": "bil-2-t3-03",
+       "kod": "BTY.5.2.1"
+      },
+      {
+       "s": "![Dört grubun sunum puanları](gorsel/puan-sunum.svg)\nÖğretmen \"Kaynak göstermeyen sunum birinci olamaz.\" diyor. Toplam puanı **en yüksek** olan grup hangisidir?",
+       "c": [
+        "3. grup",
+        "4. grup",
+        "1. grup",
+        "2. grup"
+       ],
+       "a": "2. grup",
+       "x": "Toplamlar: 1. grup 16, 2. grup 19, 3. grup 13, 4. grup 15.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/puan-sunum.svg"
+       ],
+       "id": "bil-2-t3-04",
+       "kod": "BTY.5.2.7",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Hangi iş kelime işlemci yerine **görsel düzenleme** programıyla yapılmalıdır?",
+       "c": [
+        "Mektup yazmak",
+        "Kitap özeti hazırlamak",
+        "Dilekçe yazmak",
+        "Fotoğrafın rengini değiştirmek"
+       ],
+       "a": "Fotoğrafın rengini değiştirmek",
+       "x": "Diğer üç işte yazı yazılır. Fotoğraf rengi ise görsel düzenlemedir.",
+       "zorluk": "zor",
+       "id": "bil-2-t3-05",
+       "kod": "BTY.5.2.4"
+      },
+      {
+       "s": "Bir öğrenci, siber zorbalık için hazırladığı afişin hikâyesini şöyle yazdı: \"Üzgün bir çocuk telefonuna bakıyor. Yanındaki arkadaşı elini omzuna koyuyor.\" Bu hikâyeye **en uygun** başlık hangisidir?",
+       "c": [
+        "Yalnız Değilsin!",
+        "Daha Çok Oyna!",
+        "Telefonunu Yenile!",
+        "Hızlı İnternet!"
+       ],
+       "a": "Yalnız Değilsin!",
+       "x": "Görselde üzülen bir çocuğa destek olunuyor. Başlık da bu mesajı vermelidir.",
+       "zorluk": "zor",
+       "id": "bil-2-t3-06",
+       "kod": "BTY.5.2.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Sunumda her satıra ayrı bir ses ve hareketli animasyon eklenirse ne olur?",
+       "c": [
+        "Konu daha kısa anlatılır",
+        "Yazılar büyür",
+        "Dinleyicinin dikkati dağılır",
+        "Kaynakça gereksiz olur"
+       ],
+       "a": "Dinleyicinin dikkati dağılır",
+       "x": "Aşırı hareket ve ses, konunun önüne geçer.",
+       "zorluk": "zor",
+       "id": "bil-2-t3-07",
+       "kod": "BTY.5.2.6"
+      },
+      {
+       "s": "Selin afişinde internetten bulduğu bir çizimi kullanacak. Hangisi **doğru** davranıştır?",
+       "c": [
+        "Kendi çizimi gibi göstermek",
+        "Rengini değiştirip adını yazmak",
+        "İzin alıp kaynağını yazmak",
+        "Çizerin adını silmek"
+       ],
+       "a": "İzin alıp kaynağını yazmak",
+       "x": "Çizimin telif hakkı çizerindir. İzin ve kaynak gerekir.",
+       "zorluk": "zor",
+       "id": "bil-2-t3-08",
+       "kod": "BTY.5.2.3"
+      },
+      {
+       "s": "![Resim dosyası uzantıları çizelgesi](gorsel/uzanti.svg)\nDeposu az kalan Mert, yüzlerce gezi fotoğrafını **en az yer** kaplayacak biçimde saklamak istiyor. Hangi uzantıyı seçmelidir?",
+       "c": [
+        ".jpeg",
+        ".docx",
+        ".png",
+        ".bmp"
+       ],
+       "a": ".jpeg",
+       "x": "Çizelgede dosya boyutu küçük olan .jpeg'dir. Fotoğrafta saydamlık da gerekmez.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/uzanti.svg"
+       ],
+       "id": "bil-2-t3-09",
+       "kod": "BTY.5.2.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "\"Okul_Gezisi_Raporu.docx\" adlı dosya için hangisi söylenebilir?",
+       "c": [
+        "Bir şarkı kaydıdır",
+        "Kelime işlemciyle hazırlanmıştır",
+        "Sıkıştırılmış klasördür",
+        "Bir video dosyasıdır"
+       ],
+       "a": "Kelime işlemciyle hazırlanmıştır",
+       "x": ".docx uzantısı kelime işlemci belgesini gösterir.",
+       "zorluk": "zor",
+       "id": "bil-2-t3-10",
+       "kod": "BTY.5.2.5"
+      },
+      {
+       "s": "8 slaytlık bir sunumda her slayt 2 dakika anlatılacak. Sonunda 4 dakika soru alınacak. Sunum toplam kaç dakika sürer?",
+       "c": [
+        "14",
+        "16",
+        "20",
+        "12"
+       ],
+       "a": "20",
+       "x": "8 × 2 = 16, 16 + 4 = 20 dakika.",
+       "zorluk": "çok zor",
+       "id": "bil-2-t3-11",
+       "kod": "BTY.5.2.7"
+      },
+      {
+       "s": "Hangisi bir afişin **kullanışlı** olup olmadığını değerlendiren bir sorudur?",
+       "c": [
+        "Uzaktan okunabiliyor mu?",
+        "Kim daha iyi çizer?",
+        "Kaç lira tuttu?",
+        "Hangi gün yapıldı?"
+       ],
+       "a": "Uzaktan okunabiliyor mu?",
+       "x": "Afiş uzaktan okunabilirse işini yapar.",
+       "zorluk": "çok zor",
+       "id": "bil-2-t3-12",
+       "kod": "BTY.5.2.2"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "sorular": [
+      {
+       "s": "![Aynı etkinlik için hazırlanmış iki afiş: I ve II](gorsel/afisler.svg)\nI. afişi hazırlayan öğrenciye verilecek **en yararlı** öneri hangisidir?",
+       "c": [
+        "Daha çok resim ekle, yazıyı küçült",
+        "Yazıyı sil, yalnız resimleri bırak",
+        "Yazıyı kısalt, tek resim seç, tarihi belirt",
+        "Zemini daha parlak sarı yap"
+       ],
+       "a": "Yazıyı kısalt, tek resim seç, tarihi belirt",
+       "x": "I. afişte yazı küçük ve uzun, resimler konuyla ilgisiz, tarih belirsizdir.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/afisler.svg"
+       ],
+       "id": "bil-2-t4-01",
+       "kod": "BTY.5.2.3",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Bir tasarımcı aynı logoyu hem kalemin üstüne hem de okul binasına bastıracak. Logoyu hangi türde hazırlamalıdır? Neden?",
+       "c": [
+        "Vektörel, çünkü büyüyünce bozulmaz",
+        "Bitmap, çünkü hiç yer kaplamaz",
+        "Bitmap, çünkü büyüyünce netleşir",
+        "Vektörel, çünkü karelerden oluşur"
+       ],
+       "a": "Vektörel, çünkü büyüyünce bozulmaz",
+       "x": "Vektörel görsel çizgi ve şekillerden oluşur, her boyutta net kalır.",
+       "zorluk": "zor",
+       "id": "bil-2-t4-02",
+       "kod": "BTY.5.2.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![Aynı konuda iki slayt: I ve II](gorsel/slaytlar.svg)\nI. slaytı düzelten bir öğrenci hangisini **yapmamalıdır**?",
+       "c": [
+        "Metni kısa maddelere bölmek",
+        "Kısa bir başlık eklemek",
+        "Konuyla ilgili bir resim koymak",
+        "Yazıyı küçültüp resim için yer açmak"
+       ],
+       "a": "Yazıyı küçültüp resim için yer açmak",
+       "x": "Yazı zaten okunmayacak kadar küçüktür. Küçültmek sorunu büyütür.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/slaytlar.svg"
+       ],
+       "id": "bil-2-t4-03",
+       "kod": "BTY.5.2.6",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Öğretmenin istedikleri ve Kaya'nın yaptıkları şöyledir:\n| İstenen | Yapılan |\n|---|---|\n| Başlık ortada ve kalın | Başlık solda ve kalın |\n| 3 maddelik liste | 3 maddelik liste |\n| Sayfa sonunda kaynak | Kaynak yok |\nÖdevin eksikleri hangileridir?",
+       "c": [
+        "Liste ve kaynak",
+        "Kalın yazı ve liste",
+        "Hizalama ve liste",
+        "Hizalama ve kaynak"
+       ],
+       "a": "Hizalama ve kaynak",
+       "x": "Başlık ortalanmamış, kaynak yazılmamıştır. Kalın yazı ve liste doğrudur.",
+       "zorluk": "çok zor",
+       "id": "bil-2-t4-04",
+       "kod": "BTY.5.2.5",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Bir sınıf \"Yemekhanede çok ekmek israf ediliyor.\" problemini belirledi. Afişin senaryosu için hangisi problemi **en iyi** anlatır?",
+       "c": [
+        "Fırından yeni çıkmış sıcak ekmekler",
+        "Çöpe düşen ekmeklerin karşısında aç bekleyen serçeler",
+        "Sofrada gülen bir aile",
+        "Yemekhanenin yeni boyanmış duvarları"
+       ],
+       "a": "Çöpe düşen ekmeklerin karşısında aç bekleyen serçeler",
+       "x": "Senaryo, israfı ve sonucunu birlikte gösterir.",
+       "zorluk": "çok zor",
+       "id": "bil-2-t4-05",
+       "kod": "BTY.5.2.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![Dört slayt: I Dinlediğiniz için teşekkürler, II Güneş Sistemi adlı kapak, III Konular, IV Gezegenler](gorsel/slayt-sira.svg)\nEla, \"Güneş\" adlı yeni bir anlatım slaytı hazırladı. Konular slaytındaki sıraya göre bu slayt nereye konmalıdır?",
+       "c": [
+        "III ile IV arasına",
+        "II'den önceye",
+        "I'den sonraya",
+        "II ile III arasına"
+       ],
+       "a": "III ile IV arasına",
+       "x": "Konularda önce Güneş, sonra gezegenler var. Güneş slaytı, konulardan sonra ve gezegenlerden öncedir.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/slayt-sira.svg"
+       ],
+       "id": "bil-2-t4-06",
+       "kod": "BTY.5.2.7"
+      },
+      {
+       "s": "![Üç program türünün yapabildikleri](gorsel/program.svg)\nZehra önce bir fotoğrafı kırpacak, sonra fotoğrafı iki sayfalık yazısına ekleyecek. Programları hangi sırayla kullanmalıdır?",
+       "c": [
+        "B, sonra A",
+        "C, sonra A",
+        "A, sonra B",
+        "B, sonra C"
+       ],
+       "a": "C, sonra A",
+       "x": "Fotoğraf kırpma C'de, uzun metin yazma A'da yapılır.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/program.svg"
+       ],
+       "id": "bil-2-t4-07",
+       "kod": "BTY.5.2.4",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Bir resim 6 kare genişliğinde ve 5 kare yüksekliğindedir. Aynı alana **iki katı genişlikte ve iki katı yükseklikte** kare sığdırılırsa resimde kaç piksel olur?",
+       "c": [
+        "22",
+        "120",
+        "30",
+        "60"
+       ],
+       "a": "120",
+       "x": "Yeni genişlik 12, yeni yükseklik 10 karedir: 12 × 10 = 120 piksel. Resim daha net görünür.",
+       "zorluk": "çok zor",
+       "id": "bil-2-t4-08",
+       "kod": "BTY.5.2.1"
+      },
+      {
+       "s": "Yapay zekâ ile bir afiş görseli üreten Kuzey'in davranışlarından hangisi **doğru değildir**?",
+       "c": [
+        "Görseli kendi elle çizdiğini söylemek",
+        "Görselin konuya uygunluğuna bakmak",
+        "Görseldeki hataları düzeltmek",
+        "Görseli yapay zekâyla yaptığını yazmak"
+       ],
+       "a": "Görseli kendi elle çizdiğini söylemek",
+       "x": "Yapay zekâdan yararlanıldığı açıkça belirtilmelidir.",
+       "zorluk": "çok zor",
+       "id": "bil-2-t4-09",
+       "kod": "BTY.5.2.3"
+      },
+      {
+       "s": "Bir sunum salonun en arkasından okunamıyor. Yazılar açık sarı, zemin beyazdır. Hangi **iki** değişiklik sorunu çözer?",
+       "c": [
+        "Slayt sayısını azaltmak ve zemini silmek",
+        "Yazıya animasyon ve ses eklemek",
+        "Yazıyı koyulaştırmak ve büyütmek",
+        "Zemini sarı yapmak ve yazıyı küçültmek"
+       ],
+       "a": "Yazıyı koyulaştırmak ve büyütmek",
+       "x": "Açık zeminde koyu renkli, büyük yazı okunur.",
+       "zorluk": "çok zor",
+       "id": "bil-2-t4-10",
+       "kod": "BTY.5.2.6",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![Kelime işlemcide yazılmış kısa bir belge](gorsel/belge.svg)\nBu belgeye \"Ağaçların boyları: çam 4 m, meşe 6 m, söğüt 5 m\" bilgisi **en düzenli** hangi yolla eklenir?",
+       "c": [
+        "Yeni bir belge açarak",
+        "Başlığı uzatarak",
+        "İki sütunlu bir tabloyla",
+        "Yazıyı altı çizili yaparak"
+       ],
+       "a": "İki sütunlu bir tabloyla",
+       "x": "Ad ve boy gibi eşleşen bilgiler tabloda kolay okunur.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/belge.svg"
+       ],
+       "id": "bil-2-t4-11",
+       "kod": "BTY.5.2.5",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Dört öğrenci sunumunu anlatıyor. Hangisi slaytlarını **doğru** kullanmaktadır?",
+       "c": [
+        "Arkasını dönüp slaytı baştan sona okuyan Bora",
+        "Bütün slaytları on saniyede geçen Ceyda",
+        "Slaytlarda başka bir konuyu gösteren Doruk",
+        "Slayttaki kısa maddeleri kendi cümleleriyle açıklayan Ada"
+       ],
+       "a": "Slayttaki kısa maddeleri kendi cümleleriyle açıklayan Ada",
+       "x": "Slayt, anlatana yardımcıdır. Konuyu konuşan kişi anlatır.",
+       "zorluk": "çok zor",
+       "id": "bil-2-t4-12",
+       "kod": "BTY.5.2.7"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bil-3",
+   "ad": "Bilgisayar Ağları ve İletişim",
+   "unite": 3,
+   "uniteAd": "Bilgisayar Ağları ve İletişim",
+   "kodlar": [
+    "BTY.5.3.1",
+    "BTY.5.3.2",
+    "BTY.5.3.3"
+   ],
+   "haftalar": null,
+   "not": "### 1. Bilgisayar ağı nedir?\n**Bilgisayar ağı:** Bilgi paylaşmak için birbirine bağlanan cihazlar. En büyük ağ **internet**tir.\n\n| Bileşen | Görevi |\n|---|---|\n| Modem | Evi veya okulu internete bağlar |\n| Yönlendirici | Veriyi doğru cihaza, doğru yoldan gönderir |\n| Anahtar (switch) | Aynı yerdeki çok sayıda cihazı kabloyla bağlar |\n| Ethernet kartı | Bilgisayarın kablolu ağa bağlanmasını sağlar |\n| Erişim noktası | Kablosuz bağlantı (Wi-Fi) yayar |\n\n- **Sunucu:** Bilgiyi saklayan ve isteyene gönderen güçlü bilgisayar. **İstemci:** Bilgiyi isteyen cihaz (telefonun, bilgisayarın).\n\n### 2. Ağ türleri\n- **LAN (yerel alan ağı):** Ev, sınıf, okul.\n- **MAN (metropol alan ağı):** Bir şehir.\n- **WAN (geniş alan ağı):** Şehirler, ülkeler. İnternet en büyük örnektir.\n\n### 3. Bağlanma yöntemleri\n| Kablolu | Kablosuz |\n|---|---|\n| Ethernet kablosu, fiber | Wi-Fi, Bluetooth, mobil veri (3G, 4G, 5G) |\n| Daha kararlıdır | Serbestçe dolaşılır |\n| Kablo gerekir | Duvar ve uzaklık zayıflatır |\n\nBluetooth yakındaki cihazları (kulaklık, hoparlör) bağlar. Mobil veri, Wi-Fi olmayan yerde telefonu internete bağlar.\n\n### 4. İnternette doğru bilgi\n- **Web tarayıcı:** Siteleri açan program. **Arama motoru:** Bilgi aramaya yarayan site.\n- Aramada kısa ve açık sözcükler yaz. Tam bir cümleyi aramak için **tırnak** içine al: \"göç eden kuşlar\".\n- Güvenilir kaynakta yazar ve tarih bellidir, kaynak gösterilir. Resmî kurum adresleri çoğunlukla **gov.tr**, okullarınki **k12.tr**, üniversitelerinki **edu.tr** ile biter.\n- Bilgiyi **en az iki kaynaktan** doğrula.\n\n> **Örnek:** Sen adres yazınca bilgisayarın (istemci) sayfayı ister, sunucu sayfayı gönderir.\n\n### Sık yapılan hatalar\n- Wi-Fi ile interneti aynı sanmak: Wi-Fi cihazı modeme bağlar. Modemin interneti kesikse sayfa açılmaz.\n- Tarayıcı ile arama motorunu karıştırmak: Tarayıcı program, arama motoru sitedir.\n- İlk çıkan sonucu doğru sanmak: İlk sıradaki sonuç reklam olabilir.",
+   "testler": [
+    {
+     "no": 1,
+     "sorular": [
+      {
+       "s": "Bilgi paylaşmak için birbirine bağlanan bilgisayarlar neyi oluşturur?",
+       "c": [
+        "Slaytı",
+        "Klasörü",
+        "Bilgisayar ağını",
+        "Yazıcıyı"
+       ],
+       "a": "Bilgisayar ağını",
+       "x": "Birbirine bağlı cihazlar bilgisayar ağı oluşturur.",
+       "zorluk": "kolay",
+       "id": "bil-3-t1-01",
+       "kod": "BTY.5.3.1"
+      },
+      {
+       "s": "![Yay biçiminde üç çizgi ve bir nokta](gorsel/wifi.svg)\nBu simge neyi gösterir?",
+       "c": [
+        "Kablosuz bağlantıyı",
+        "Yazıcıyı",
+        "Ses ayarını",
+        "Pil durumunu"
+       ],
+       "a": "Kablosuz bağlantıyı",
+       "x": "Simge Wi-Fi bağlantısını, yani kablosuz ağı gösterir.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/wifi.svg"
+       ],
+       "id": "bil-3-t1-02",
+       "kod": "BTY.5.3.2"
+      },
+      {
+       "s": "![Ucu şeffaf kare biçimli ağ kablosu](gorsel/ethernet.svg)\nBu kablo ne işe yarar?",
+       "c": [
+        "Telefonu şarj eder",
+        "Kulaklığı takar",
+        "Bilgisayarı soğutur",
+        "Bilgisayarı ağa bağlar"
+       ],
+       "a": "Bilgisayarı ağa bağlar",
+       "x": "Ethernet kablosu, kablolu ağ bağlantısı sağlar.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/ethernet.svg"
+       ],
+       "id": "bil-3-t1-03",
+       "kod": "BTY.5.3.2"
+      },
+      {
+       "s": "Dünyadaki en büyük bilgisayar ağı hangisidir?",
+       "c": [
+        "Okul ağı",
+        "Sınıf ağı",
+        "Ev ağı",
+        "İnternet"
+       ],
+       "a": "İnternet",
+       "x": "İnternet, dünyadaki ağları birbirine bağlar.",
+       "zorluk": "kolay",
+       "id": "bil-3-t1-04",
+       "kod": "BTY.5.3.1"
+      },
+      {
+       "s": "İnternet sitelerini açmaya yarayan programa ne denir?",
+       "c": [
+        "Çizim programı",
+        "Hesap makinesi",
+        "Web tarayıcı",
+        "Klasör"
+       ],
+       "a": "Web tarayıcı",
+       "x": "Siteler web tarayıcı ile görüntülenir.",
+       "zorluk": "kolay",
+       "id": "bil-3-t1-05",
+       "kod": "BTY.5.3.3"
+      },
+      {
+       "s": "![Ev ağı: modeme masaüstü bilgisayar kabloyla, tablet ve telefon dalga işaretiyle bağlı](gorsel/ev-agi.svg)\nEvi internete bağlayan cihaz hangisidir?",
+       "c": [
+        "Tablet",
+        "Telefon",
+        "Modem",
+        "Bilgisayar"
+       ],
+       "a": "Modem",
+       "x": "Şemada internete doğrudan bağlı olan cihaz modemdir.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/ev-agi.svg"
+       ],
+       "id": "bil-3-t1-06",
+       "kod": "BTY.5.3.1"
+      },
+      {
+       "s": "![Ev ağı: modeme masaüstü bilgisayar kabloyla, tablet ve telefon dalga işaretiyle bağlı](gorsel/ev-agi.svg)\nHangi cihaz modeme **kabloyla** bağlıdır?",
+       "c": [
+        "Bilgisayar",
+        "Tablet",
+        "Hiçbiri",
+        "Telefon"
+       ],
+       "a": "Bilgisayar",
+       "x": "Bilgisayardan modeme çizgi (kablo) gidiyor. Diğerlerinde dalga işareti var.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/ev-agi.svg"
+       ],
+       "id": "bil-3-t1-07",
+       "kod": "BTY.5.3.2"
+      },
+      {
+       "s": "İnternette bilgi aramak için hangisi kullanılır?",
+       "c": [
+        "Yazıcı",
+        "Mikrofon",
+        "Flaş bellek",
+        "Arama motoru"
+       ],
+       "a": "Arama motoru",
+       "x": "Arama motoruna sözcük yazılır, ilgili siteler listelenir.",
+       "zorluk": "kolay",
+       "id": "bil-3-t1-08",
+       "kod": "BTY.5.3.3"
+      },
+      {
+       "s": "![Dört haberleşme yolu: I akıllı telefon, II duman, III telgraf, IV mektup](gorsel/haberlesme.svg)\nBu haberleşme yollarından **en yeni** olan hangisidir?",
+       "c": [
+        "IV",
+        "I",
+        "II",
+        "III"
+       ],
+       "a": "I",
+       "x": "Akıllı telefon, duman, telgraf ve mektuptan sonra ortaya çıkmıştır.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/haberlesme.svg"
+       ],
+       "id": "bil-3-t1-09",
+       "kod": "BTY.5.3.1"
+      },
+      {
+       "s": "Hangisi **kablosuz** bağlantı yöntemidir?",
+       "c": [
+        "Ethernet kablosu",
+        "Wi-Fi",
+        "Telefon kablosu",
+        "Fiber kablo"
+       ],
+       "a": "Wi-Fi",
+       "x": "Wi-Fi veriyi kablo olmadan, dalgalarla iletir.",
+       "zorluk": "kolay",
+       "id": "bil-3-t1-10",
+       "kod": "BTY.5.3.2"
+      },
+      {
+       "s": "Resmî bir devlet kurumunun internet adresi çoğunlukla nasıl biter?",
+       "c": [
+        "gov.tr",
+        "docx",
+        "mp3",
+        "com"
+       ],
+       "a": "gov.tr",
+       "x": "Türkiye'de devlet kurumları gov.tr uzantısını kullanır.",
+       "zorluk": "orta",
+       "id": "bil-3-t1-11",
+       "kod": "BTY.5.3.3"
+      },
+      {
+       "s": "Bir sınıftaki bilgisayarların birbirine bağlanmasıyla hangi tür ağ kurulur?",
+       "c": [
+        "MAN",
+        "LAN",
+        "İnternet",
+        "WAN"
+       ],
+       "a": "LAN",
+       "x": "Sınıf, ev, okul gibi küçük alanlardaki ağ yerel alan ağıdır (LAN).",
+       "zorluk": "orta",
+       "id": "bil-3-t1-12",
+       "kod": "BTY.5.3.1"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "sorular": [
+      {
+       "s": "![İç içe üç halka: en içte I bina, ortada II şehir, en dışta III ülkeler](gorsel/ag-turleri.svg)\nBir **şehri** kapsayan ağ hangi numarayla gösterilmiştir?",
+       "c": [
+        "I ve III",
+        "I",
+        "II",
+        "III"
+       ],
+       "a": "II",
+       "x": "Şekilde II. halkanın içinde \"şehir içi\" yazıyor. Bu ağa MAN denir.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/ag-turleri.svg"
+       ],
+       "id": "bil-3-t2-01",
+       "kod": "BTY.5.3.2"
+      },
+      {
+       "s": "![İstemci bilgisayar ile sunucu arasında iki ok: 1 istek, 2 yanıt](gorsel/istemci.svg)\nŞekildeki II numaralı cihazın adı nedir?",
+       "c": [
+        "Sunucu",
+        "Modem",
+        "İstemci",
+        "Yazıcı"
+       ],
+       "a": "Sunucu",
+       "x": "Sunucu, istenen sayfayı gönderen bilgisayardır. Sayfayı isteyen I, istemcidir.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/istemci.svg"
+       ],
+       "id": "bil-3-t2-02",
+       "kod": "BTY.5.3.1"
+      },
+      {
+       "s": "Arabada yolculuk yapan Efe, telefonundan haritaya bakıyor. Arabada Wi-Fi yok. Efe internete nasıl bağlanmıştır?",
+       "c": [
+        "Mobil veriyle",
+        "Yazıcıyla",
+        "Ethernet kablosuyla",
+        "Flaş bellekle"
+       ],
+       "a": "Mobil veriyle",
+       "x": "4G, 5G gibi mobil veri, Wi-Fi olmayan yerde internet sağlar.",
+       "zorluk": "orta",
+       "id": "bil-3-t2-03",
+       "kod": "BTY.5.3.2"
+      },
+      {
+       "s": "![Arama sonuçları sayfası: kaplumbağa kaç yıl yaşar](gorsel/arama.svg)\nSorunun cevabı için **en güvenilir** sonuç hangisidir?",
+       "c": [
+        "III",
+        "II",
+        "I",
+        "IV"
+       ],
+       "a": "I",
+       "x": "I. sonucu bir üniversite yayımlamış ve tarihi güncel.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/arama.svg"
+       ],
+       "id": "bil-3-t2-04",
+       "kod": "BTY.5.3.3"
+      },
+      {
+       "s": "![Kablolu ve kablosuz bağlantı çizelgesi](gorsel/kablolu.svg)\nÇizelgede II numaralı sütun hangisini gösterir?",
+       "c": [
+        "Sunucuyu",
+        "Kablosuz bağlantıyı",
+        "Yazıcıyı",
+        "Kablolu bağlantıyı"
+       ],
+       "a": "Kablosuz bağlantıyı",
+       "x": "Serbest dolaşılıyor, kablo gerekmiyor: kablosuz bağlantı.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/kablolu.svg"
+       ],
+       "id": "bil-3-t2-05",
+       "kod": "BTY.5.3.2"
+      },
+      {
+       "s": "![Tarayıcı penceresi: I adres çubuğu, II sekme, III yenile düğmesi, IV sayfa içeriği](gorsel/tarayici.svg)\nGitmek istediğimiz sitenin adresini nereye yazarız?",
+       "c": [
+        "IV",
+        "I",
+        "II",
+        "III"
+       ],
+       "a": "I",
+       "x": "I numaralı bölüm adres çubuğudur.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/tarayici.svg"
+       ],
+       "id": "bil-3-t2-06",
+       "kod": "BTY.5.3.3"
+      },
+      {
+       "s": "Ağdaki veriyi doğru cihaza, doğru yoldan gönderen bileşen hangisidir?",
+       "c": [
+        "Tarayıcı",
+        "Klavye",
+        "Yönlendirici",
+        "Hoparlör"
+       ],
+       "a": "Yönlendirici",
+       "x": "Yönlendirici, verinin gideceği yolu belirler.",
+       "zorluk": "orta",
+       "id": "bil-3-t2-07",
+       "kod": "BTY.5.3.1"
+      },
+      {
+       "s": "![Dört bağlantının aynı filmi indirme süresi](gorsel/hiz.svg)\nFilmi **en uzun sürede** indiren bağlantı hangisidir?",
+       "c": [
+        "5G",
+        "Fiber",
+        "4G",
+        "3G"
+       ],
+       "a": "3G",
+       "x": "3G ile indirme 40 dakika sürmüştür.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/hiz.svg"
+       ],
+       "id": "bil-3-t2-08",
+       "kod": "BTY.5.3.2"
+      },
+      {
+       "s": "Kablosuz kulaklığını telefonuna bağlayan Nil, hangi teknolojiyi kullanmıştır?",
+       "c": [
+        "Bluetooth",
+        "Ethernet",
+        "Modem",
+        "Fiber"
+       ],
+       "a": "Bluetooth",
+       "x": "Bluetooth, yakındaki cihazları kablosuz bağlar.",
+       "zorluk": "orta",
+       "id": "bil-3-t2-09",
+       "kod": "BTY.5.3.2"
+      },
+      {
+       "s": "\"Van kedisinin özellikleri\" konusunu araştıran Alp, arama motoruna hangisini yazarsa **en uygun** sonuçları bulur?",
+       "c": [
+        "Van'da ne yapılır",
+        "Van kedisi özellikleri",
+        "kedi",
+        "hayvan"
+       ],
+       "a": "Van kedisi özellikleri",
+       "x": "Konuyu tam anlatan kısa sözcükler, aranan bilgiye götürür.",
+       "zorluk": "orta",
+       "id": "bil-3-t2-10",
+       "kod": "BTY.5.3.3"
+      },
+      {
+       "s": "![Sınıf ağı: dört bilgisayar ortadaki anahtara, anahtar yönlendiriciye, o da internete bağlı](gorsel/sinif-agi.svg)\nDört bilgisayarı kabloyla birbirine bağlayan bileşen hangisidir?",
+       "c": [
+        "Tarayıcı",
+        "Klavye",
+        "İnternet",
+        "Anahtar"
+       ],
+       "a": "Anahtar",
+       "x": "Dört bilgisayarın kablosu da anahtarda birleşiyor.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/sinif-agi.svg"
+       ],
+       "id": "bil-3-t2-11",
+       "kod": "BTY.5.3.1"
+      },
+      {
+       "s": "![Bir sınıfın interneti kullanma amaçları daire grafiği](gorsel/internet-amac.svg)\nSınıf interneti **en çok** ne için kullanıyor?",
+       "c": [
+        "Oyun",
+        "Mesajlaşma",
+        "Video izleme",
+        "Ders ve araştırma"
+       ],
+       "a": "Ders ve araştırma",
+       "x": "En büyük dilim %40 ile ders ve araştırmadır.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/internet-amac.svg"
+       ],
+       "id": "bil-3-t2-12",
+       "kod": "BTY.5.3.3"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "sorular": [
+      {
+       "s": "![Bir okulun ağ kayıtları](gorsel/ag-kayit.svg)\nÇizelgeye göre okuldaki sorun nerede olabilir?",
+       "c": [
+        "Yazıcıda",
+        "Kablosuz bağlantıda",
+        "Bütün bağlantılarda",
+        "Kablolu bağlantıda"
+       ],
+       "a": "Kablosuz bağlantıda",
+       "x": "Ethernet ile bağlanan iki cihaz çalışıyor. Wi-Fi ile bağlanan iki cihaz ise bağlı değil.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/ag-kayit.svg"
+       ],
+       "id": "bil-3-t3-01",
+       "kod": "BTY.5.3.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![Sınıf ağı: dört bilgisayar ortadaki anahtara, anahtar yönlendiriciye, o da internete bağlı](gorsel/sinif-agi.svg)\n2 numaralı bilgisayarın kablosu koparsa ne olur?",
+       "c": [
+        "Yalnız 2 numara ağdan ayrılır",
+        "Dört bilgisayar da ağdan ayrılır",
+        "Yalnız 1 ve 3 numara ayrılır",
+        "Yönlendirici kapanır"
+       ],
+       "a": "Yalnız 2 numara ağdan ayrılır",
+       "x": "Her bilgisayarın anahtara giden ayrı kablosu var. Birinin kopması ötekileri etkilemez.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/sinif-agi.svg"
+       ],
+       "id": "bil-3-t3-02",
+       "kod": "BTY.5.3.1"
+      },
+      {
+       "s": "![Üç internet kaynağının özellikleri](gorsel/kaynaklar.svg)\nÖdev için **en uygun** site hangisidir?",
+       "c": [
+        "Hepsi eşittir",
+        "A sitesi",
+        "C sitesi",
+        "B sitesi"
+       ],
+       "a": "C sitesi",
+       "x": "C sitesi dört ölçütün hepsini karşılıyor. A'nın tarihi eski, B'nin yazarı ve kaynağı yok.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/kaynaklar.svg"
+       ],
+       "id": "bil-3-t3-03",
+       "kod": "BTY.5.3.3",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Duvarları kalın bir evde, modeme uzak odada Wi-Fi zayıf çekiyor. Odadaki masaüstü bilgisayar için **en iyi** çözüm hangisidir?",
+       "c": [
+        "Klavyeyi yenilemek",
+        "Ekranı değiştirmek",
+        "Daha uzağa taşımak",
+        "Ethernet kablosuyla bağlamak"
+       ],
+       "a": "Ethernet kablosuyla bağlamak",
+       "x": "Kablolu bağlantı duvarlardan etkilenmez ve daha kararlıdır.",
+       "zorluk": "zor",
+       "id": "bil-3-t3-04",
+       "kod": "BTY.5.3.2"
+      },
+      {
+       "s": "Bir sitede \"Ay'da ağaç bulundu!\" yazısını gören Poyraz **önce** ne yapmalıdır?",
+       "c": [
+        "Yazıyı ödevine eklemeli",
+        "Başka güvenilir kaynaklara bakmalı",
+        "Haberi herkese göndermeli",
+        "Sitenin rengini incelemeli"
+       ],
+       "a": "Başka güvenilir kaynaklara bakmalı",
+       "x": "Şaşırtıcı bilgiler paylaşılmadan önce doğrulanmalıdır.",
+       "zorluk": "zor",
+       "id": "bil-3-t3-05",
+       "kod": "BTY.5.3.3"
+      },
+      {
+       "s": "Tiyatro etkinliğinde Ali \"Müzik sayfasını istiyorum.\" dedi. Banu dolaptan sayfayı bulup Ali'ye verdi. Cem de sayfayı Banu'dan Ali'ye taşıdı. Bu oyunda **sunucu** kimdir?",
+       "c": [
+        "Cem",
+        "Ali",
+        "Banu",
+        "Ali ve Cem"
+       ],
+       "a": "Banu",
+       "x": "Sunucu, istenen bilgiyi saklar ve gönderir. Ali istemci, Cem taşıyıcı ağdır.",
+       "zorluk": "zor",
+       "id": "bil-3-t3-06",
+       "kod": "BTY.5.3.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Hangi eşleştirme **yanlıştır**?",
+       "c": [
+        "Ethernet – kablolu bağlantı",
+        "Bluetooth – ülkeler arası ağ",
+        "Wi-Fi – kablosuz bağlantı",
+        "5G – mobil veri"
+       ],
+       "a": "Bluetooth – ülkeler arası ağ",
+       "x": "Bluetooth yalnız yakındaki cihazları bağlar.",
+       "zorluk": "zor",
+       "id": "bil-3-t3-07",
+       "kod": "BTY.5.3.2"
+      },
+      {
+       "s": "![Arama sonuçları sayfası: kaplumbağa kaç yıl yaşar](gorsel/arama.svg)\nII numaralı sonuç için hangisi doğrudur?",
+       "c": [
+        "Sorunun cevabını içerir",
+        "En güncel bilgiyi verir",
+        "Bilimsel bir araştırmadır",
+        "Satış yapmak için yayımlanmıştır"
+       ],
+       "a": "Satış yapmak için yayımlanmıştır",
+       "x": "Altında \"Reklam · alışveriş sitesi\" yazıyor.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/arama.svg"
+       ],
+       "id": "bil-3-t3-08",
+       "kod": "BTY.5.3.3"
+      },
+      {
+       "s": "Bir evde telefon \"Wi-Fi bağlı\" diyor ama hiçbir site açılmıyor. Komşunun telefonunda da aynı modemle site açılmıyor. Sorun **büyük olasılıkla** nerededir?",
+       "c": [
+        "Telefonun şarjında",
+        "Sitelerin renginde",
+        "Modemin internet bağlantısında",
+        "Telefonun ekranında"
+       ],
+       "a": "Modemin internet bağlantısında",
+       "x": "İki telefon da modeme bağlanabiliyor. Demek ki modem internete ulaşamıyor.",
+       "zorluk": "zor",
+       "id": "bil-3-t3-09",
+       "kod": "BTY.5.3.1"
+      },
+      {
+       "s": "![Dört bağlantının aynı filmi indirme süresi](gorsel/hiz.svg)\n4G ile film izleyen bir aile fiber bağlantıya geçti. Aynı filmi kaç dakika **daha kısa** sürede indirirler?",
+       "c": [
+        "10",
+        "8",
+        "2",
+        "6"
+       ],
+       "a": "6",
+       "x": "4G: 8 dakika, fiber: 2 dakika. 8 − 2 = 6 dakika.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/hiz.svg"
+       ],
+       "id": "bil-3-t3-10",
+       "kod": "BTY.5.3.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Arama motorunda sözcükleri **tırnak içinde** yazmak ne sağlar?",
+       "c": [
+        "O söz öbeğini aynen arar",
+        "Aramayı yavaşlatır",
+        "Yalnız resimleri bulur",
+        "Sonuçları siler"
+       ],
+       "a": "O söz öbeğini aynen arar",
+       "x": "\"göç eden kuşlar\" yazınca bu üç sözcüğün yan yana geçtiği sayfalar aranır.",
+       "zorluk": "çok zor",
+       "id": "bil-3-t3-11",
+       "kod": "BTY.5.3.3"
+      },
+      {
+       "s": "Ankara, İzmir ve Trabzon'daki şubelerini birbirine bağlayan bir banka hangi ağ türünü kullanır?",
+       "c": [
+        "WAN",
+        "MAN",
+        "Bluetooth",
+        "LAN"
+       ],
+       "a": "WAN",
+       "x": "Birbirinden uzak şehirler geniş alan ağıyla (WAN) bağlanır.",
+       "zorluk": "çok zor",
+       "id": "bil-3-t3-12",
+       "kod": "BTY.5.3.2"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "sorular": [
+      {
+       "s": "![İstemci bilgisayar ile sunucu arasında iki ok: 1 istek, 2 yanıt](gorsel/istemci.svg)\nSunucu kapalıyken bilgisayardan aynı sayfa istenirse ne olur?",
+       "c": [
+        "Sayfa daha hızlı gelir",
+        "1 numaralı adıma gerek kalmaz",
+        "Bilgisayar sunucu olur",
+        "2 numaralı adım gerçekleşmez"
+       ],
+       "a": "2 numaralı adım gerçekleşmez",
+       "x": "İstek gönderilir ama sunucu kapalı olduğu için yanıt gelmez.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/istemci.svg"
+       ],
+       "id": "bil-3-t4-01",
+       "kod": "BTY.5.3.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![Ev ağı: modeme masaüstü bilgisayar kabloyla, tablet ve telefon dalga işaretiyle bağlı](gorsel/ev-agi.svg)\nEvde elektrik var, internet çalışıyor. Bilgisayar sayfaları açıyor, telefon ve tablet açamıyor. Neden ne olabilir?",
+       "c": [
+        "Modemin Wi-Fi özelliği kapalıdır",
+        "Bilgisayarın kablosu kopuktur",
+        "Modem bozulmuş, çalışmıyordur",
+        "İnternet bütün şehirde kesiktir"
+       ],
+       "a": "Modemin Wi-Fi özelliği kapalıdır",
+       "x": "Kablolu bilgisayar çalıştığına göre modem ve internet çalışıyor. Yalnız kablosuz cihazlar bağlanamıyor.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/ev-agi.svg"
+       ],
+       "id": "bil-3-t4-02",
+       "kod": "BTY.5.3.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "İrem, \"Türkiye'nin nüfusu\" için üç kaynak buldu:\n| Kaynak | Tarih | Yayımlayan |\n|---|---|---|\n| I | 2009 | Resmî kurum |\n| II | Geçen yıl | Resmî kurum |\n| III | Bu ay | Adı yazmayan kişi |\nGüncel nüfus için hangisini kullanmalıdır?",
+       "c": [
+        "III",
+        "I",
+        "I ve III",
+        "II"
+       ],
+       "a": "II",
+       "x": "I eski, III'ün yazarı belirsiz. II hem yeni hem de resmîdir.",
+       "zorluk": "zor",
+       "id": "bil-3-t4-03",
+       "kod": "BTY.5.3.3",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Aşağıdaki durumların hangisinde kablolu bağlantı **daha uygundur**?",
+       "c": [
+        "Otobüste bakılan telefonda",
+        "Koşarken takılan saatte",
+        "Yeri değişmeyen okul sunucusunda",
+        "Bahçede kullanılan tablette"
+       ],
+       "a": "Yeri değişmeyen okul sunucusunda",
+       "x": "Sunucunun yeri sabittir ve kararlı bağlantıya gerek duyar. Diğerleri hareket hâlinde kullanılır.",
+       "zorluk": "çok zor",
+       "id": "bil-3-t4-04",
+       "kod": "BTY.5.3.2"
+      },
+      {
+       "s": "![Sınıf ağı: dört bilgisayar ortadaki anahtara, anahtar yönlendiriciye, o da internete bağlı](gorsel/sinif-agi.svg)\nYönlendirici bozulursa hangisi **söylenebilir**?",
+       "c": [
+        "Yalnız 4 numara çalışmaz",
+        "İnternet bütün dünyada kesilir",
+        "Bilgisayarlar internete çıkamaz",
+        "Bilgisayarların ekranı açılmaz"
+       ],
+       "a": "Bilgisayarlar internete çıkamaz",
+       "x": "İnternete giden yol yönlendiriciden geçiyor. Anahtar çalıştığı için bilgisayarlar birbirine bağlı kalabilir.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/sinif-agi.svg"
+       ],
+       "id": "bil-3-t4-05",
+       "kod": "BTY.5.3.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![Bir sınıfın interneti kullanma amaçları daire grafiği](gorsel/internet-amac.svg)\nSınıfta 30 öğrenci var ve her öğrenci bir amaç seçti. Oyun seçen kaç öğrenci vardır?",
+       "c": [
+        "30",
+        "9",
+        "12",
+        "3"
+       ],
+       "a": "9",
+       "x": "30'un %10'u 3'tür. %30'u 3 × 3 = 9 öğrencidir.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/internet-amac.svg"
+       ],
+       "id": "bil-3-t4-06",
+       "kod": "BTY.5.3.3",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Asya bir bilgiyi iki sitede buldu. İkinci site yazının altına \"Bu yazı birinci siteden alınmıştır.\" yazmış. Bu durumda Asya için hangisi doğrudur?",
+       "c": [
+        "Bilgi kesinlikle yanlıştır",
+        "Bilgiyi hâlâ tek kaynaktan bulmuştur",
+        "Birinci site ikinciden alıntı yapmıştır",
+        "Bilgiyi iki ayrı kaynaktan doğrulamıştır"
+       ],
+       "a": "Bilgiyi hâlâ tek kaynaktan bulmuştur",
+       "x": "İkinci site birincinin kopyasıdır. Farklı bir kaynağa daha bakmak gerekir.",
+       "zorluk": "çok zor",
+       "id": "bil-3-t4-07",
+       "kod": "BTY.5.3.3"
+      },
+      {
+       "s": "Bir okulun istekleri şunlar: \"Laboratuvardaki 20 bilgisayar **kesintisiz** bağlansın. Öğretmenler tabletle **her sınıfta** internete girebilsin.\" Okul hangisini kurmalıdır?",
+       "c": [
+        "Her yere yalnız Bluetooth",
+        "Laboratuvara kablosuz, tabletlere kablolu ağ",
+        "Yalnız laboratuvara kablosuz ağ",
+        "Laboratuvara kablolu, sınıflara kablosuz ağ"
+       ],
+       "a": "Laboratuvara kablolu, sınıflara kablosuz ağ",
+       "x": "Sabit bilgisayarlara kararlı kablolu bağlantı, gezdirilen tabletlere Wi-Fi uygundur.",
+       "zorluk": "çok zor",
+       "id": "bil-3-t4-08",
+       "kod": "BTY.5.3.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![Tarayıcı penceresi: I adres çubuğu, II sekme, III yenile düğmesi, IV sayfa içeriği](gorsel/tarayici.svg)\nBaşka bir siteye bakarken okulun sayfasını **kapatmak istemeyen** biri ne yapmalıdır?",
+       "c": [
+        "Yeni bir sekme açmalı",
+        "Pencereyi kapatmalı",
+        "Adresi silip yenisini yazmalı",
+        "Yenile düğmesine basmalı"
+       ],
+       "a": "Yeni bir sekme açmalı",
+       "x": "Her sekmede ayrı bir site açık durabilir.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/tarayici.svg"
+       ],
+       "id": "bil-3-t4-09",
+       "kod": "BTY.5.3.3"
+      },
+      {
+       "s": "Bir mesaj ağda küçük paketlere bölünerek gönderilir. Dört paketten üçü ulaştı, biri kayboldu. Mesajın tamamlanması için ne yapılmalıdır?",
+       "c": [
+        "Mesaj mektuba dönüştürülmeli",
+        "Kaybolan paket yeniden gönderilmeli",
+        "Alıcının ekranı değiştirilmeli",
+        "Gelen üç paket silinmeli"
+       ],
+       "a": "Kaybolan paket yeniden gönderilmeli",
+       "x": "Eksik paket yeniden gelince mesaj tamamlanır.",
+       "zorluk": "çok zor",
+       "id": "bil-3-t4-10",
+       "kod": "BTY.5.3.1"
+      },
+      {
+       "s": "Aynı soruyu arayan dört öğrencinin yazdıkları:\nI. su\nII. suyun donma sıcaklığı kaç derece\nIII. bana suyla ilgili her şeyi söyler misin lütfen\nIV. donmak\n\"Su kaç derecede donar?\" sorusuna **en hızlı** ulaşan arama hangisidir?",
+       "c": [
+        "II",
+        "I",
+        "III",
+        "IV"
+       ],
+       "a": "II",
+       "x": "II hem konuyu hem de istenen bilgiyi açıkça yazıyor. Diğerleri çok genel.",
+       "zorluk": "çok zor",
+       "id": "bil-3-t4-11",
+       "kod": "BTY.5.3.3",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![İç içe üç halka: en içte I bina, ortada II şehir, en dışta III ülkeler](gorsel/ag-turleri.svg)\nAynı okuldaki iki sınıf arasında dosya gönderen Mete ile yurt dışındaki teyzesine fotoğraf gönderen Lara sırasıyla hangi ağları kullanır?",
+       "c": [
+        "II ve III",
+        "I ve II",
+        "I ve III",
+        "III ve I"
+       ],
+       "a": "I ve III",
+       "x": "Okul içi yerel ağdır (I). Ülkeler arası bağlantı geniş alan ağıdır (III).",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/ag-turleri.svg"
+       ],
+       "id": "bil-3-t4-12",
+       "kod": "BTY.5.3.2",
+       "cikmisTarzi": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bil-4",
+   "ad": "Bilişim Etiği ve Siber Güvenlik",
+   "unite": 4,
+   "uniteAd": "Bilişim Etiği ve Siber Güvenlik",
+   "kodlar": [
+    "BTY.5.4.1",
+    "BTY.5.4.2"
+   ],
+   "haftalar": null,
+   "not": "### 1. Bilişim etiği\n**Etik:** Doğru ve yanlış davranışla ilgili ilkeler. **Bilişim etiği:** Bilgisayar ve internet kullanırken uymamız gereken ilkeler.\n\n- Teknolojiyi yararlı işler için kullan, kimseye zarar verme.\n- Başkasının bilgisini, fotoğrafını **izinsiz paylaşma.**\n- **Lisanslı** yazılım kullan, kopya program yükleme.\n- Yararlandığın kaynağı yaz. Yapay zekânın yazdığını kendi yazın gibi gösterme.\n\n**Telif hakkı (©):** Bir eserin (resim, şarkı, yazı, program) sahibinin hakkıdır.\n\n### 2. Siber zorbalık\nİnternette bir kişiyi bilerek üzmek, dışlamak, alay etmek veya tehdit etmektir. Başına gelirse:\n1. Cevap verme.\n2. Ekran görüntüsü alıp sakla, silme.\n3. Kişiyi engelle ve şikâyet et.\n4. **Güvendiğin bir yetişkine söyle** (aile, öğretmen, rehber öğretmen). Zararlı içerik BTK'nin Bilgi İhbar Merkezi'ne de bildirilebilir.\n\n### 3. Kişisel veri\nBizi tanıtan ya da bize ulaşmayı sağlayan bilgilerdir: ad soyad, T.C. kimlik numarası, adres, telefon, fotoğraf, parola, konum.\n\n### 4. Dijital güvenlik\n| Tehlike | Önlem |\n|---|---|\n| Sahte mesaj ve site | Bağlantıya tıklama, göndereni kontrol et |\n| Zararlı yazılım (virüs) | Güncel güvenlik programı, güvenilir kaynak |\n| Hesap çalınması | Güçlü parola, iki adımlı doğrulama |\n\n**Güçlü parola:** Uzun olur; büyük ve küçük harf, rakam, işaret içerir. Doğum tarihi ve ad olmaz. Her hesapta farklı olur.\n\n### 5. Bilgi güvenliğinin üç bileşeni\n- **Gizlilik:** Bilgiyi yalnız izni olan görür.\n- **Bütünlük:** Bilgi izinsiz değiştirilmez, bozulmaz.\n- **Erişilebilirlik:** İzni olan kişi gerektiğinde bilgiye ulaşır.\n\n> **Örnek:** Not defterin çalınıp okunursa gizlilik, notların değiştirilirse bütünlük, sistem çöküp notlara bakılamazsa erişilebilirlik bozulur.\n\n### Sık yapılan hatalar\n- \"Şaka yaptım\" demenin zorbalığı bitirdiğini sanmak: Karşıdaki üzülüyorsa bu zorbalıktır.\n- Zorbalık mesajını hemen silmek: Mesaj kanıttır, saklanır.\n- Ücretsiz programı her zaman serbest sanmak: Onun da kullanım koşulları vardır.",
+   "testler": [
+    {
+     "no": 1,
+     "sorular": [
+      {
+       "s": "Bilgisayar ve internet kullanırken uyulması gereken doğru davranış ilkelerine ne denir?",
+       "c": [
+        "Ekran süresi",
+        "Bilişim etiği",
+        "Ağ bağlantısı",
+        "İşletim sistemi"
+       ],
+       "a": "Bilişim etiği",
+       "x": "Etik, doğru ve yanlış davranışla ilgilidir. Bilişimdeki karşılığı bilişim etiğidir.",
+       "zorluk": "kolay",
+       "id": "bil-4-t1-01",
+       "kod": "BTY.5.4.1"
+      },
+      {
+       "s": "Hangisi **kişisel veridir**?",
+       "c": [
+        "Çarpım tablosu",
+        "Bir ülkenin başkenti",
+        "Mevsim adları",
+        "Ev adresi"
+       ],
+       "a": "Ev adresi",
+       "x": "Ev adresi, kişiye ulaşmayı sağlar.",
+       "zorluk": "kolay",
+       "id": "bil-4-t1-02",
+       "kod": "BTY.5.4.2"
+      },
+      {
+       "s": "![Kilit](gorsel/ik-kilit.svg)\nİnternet adresinin ya da uygulamanın yanındaki bu simge genellikle ne anlatır?",
+       "c": [
+        "Korumayı",
+        "Rengi",
+        "Hızı",
+        "Sesi"
+       ],
+       "a": "Korumayı",
+       "x": "Kilit simgesi koruma ve gizlilik için kullanılır.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/ik-kilit.svg"
+       ],
+       "id": "bil-4-t1-03",
+       "kod": "BTY.5.4.2"
+      },
+      {
+       "s": "![Daire içinde C harfi](gorsel/telif.svg)\nBu işaret neyi gösterir?",
+       "c": [
+        "Kablosuz ağı",
+        "Geri dönüşümü",
+        "Telif hakkını",
+        "Ses dosyasını"
+       ],
+       "a": "Telif hakkını",
+       "x": "© işareti, eserin bir sahibi olduğunu bildirir.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/telif.svg"
+       ],
+       "id": "bil-4-t1-04",
+       "kod": "BTY.5.4.1"
+      },
+      {
+       "s": "Parolamızı kiminle **paylaşmamalıyız**?",
+       "c": [
+        "Babamızla",
+        "Annemizle",
+        "Oyun arkadaşımızla",
+        "Bize bakan büyüğümüzle"
+       ],
+       "a": "Oyun arkadaşımızla",
+       "x": "Parola arkadaşlarla paylaşılmaz. Küçük yaşta aile büyükleri bilebilir.",
+       "zorluk": "kolay",
+       "id": "bil-4-t1-05",
+       "kod": "BTY.5.4.2"
+      },
+      {
+       "s": "İnternette bir arkadaşıyla sürekli alay eden kişi ne yapmış olur?",
+       "c": [
+        "Siber zorbalık",
+        "Dosya sıkıştırma",
+        "Kaynak gösterme",
+        "Yedekleme"
+       ],
+       "a": "Siber zorbalık",
+       "x": "İnternette bilerek üzmek siber zorbalıktır.",
+       "zorluk": "kolay",
+       "id": "bil-4-t1-06",
+       "kod": "BTY.5.4.1"
+      },
+      {
+       "s": "![Dört parola çizelgesi](gorsel/parolalar.svg)\n**En güçlü** parola kime aittir?",
+       "c": [
+        "Derin",
+        "Banu",
+        "Ali",
+        "Can"
+       ],
+       "a": "Can",
+       "x": "Can'ın parolası uzundur; büyük ve küçük harf, rakam ve işaret içerir.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/parolalar.svg"
+       ],
+       "id": "bil-4-t1-07",
+       "kod": "BTY.5.4.2"
+      },
+      {
+       "s": "![Bilinmeyen numaradan gelen ödül mesajı](gorsel/mesaj-odul.svg)\nBu mesajı alan çocuk ne yapmalıdır?",
+       "c": [
+        "Adresini hemen yazmalı",
+        "Mesajı arkadaşlarına yollamalı",
+        "Tıklamadan bir yetişkine göstermeli",
+        "Kart numarasını göndermeli"
+       ],
+       "a": "Tıklamadan bir yetişkine göstermeli",
+       "x": "Bilinmeyen numara, acele ettirme ve bilgi isteme sahte mesajın işaretidir.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/mesaj-odul.svg"
+       ],
+       "id": "bil-4-t1-08",
+       "kod": "BTY.5.4.2"
+      },
+      {
+       "s": "Ödevinde bir kitaptan yararlanan öğrenci ne yapmalıdır?",
+       "c": [
+        "Kitaptan hiç söz etmemeli",
+        "Yazıyı kendisinin yazdığını söylemeli",
+        "Yazarın adını değiştirmeli",
+        "Kitabın adını ve yazarını yazmalı"
+       ],
+       "a": "Kitabın adını ve yazarını yazmalı",
+       "x": "Yararlanılan kaynağı belirtmek dürüst bir davranıştır.",
+       "zorluk": "kolay",
+       "id": "bil-4-t1-09",
+       "kod": "BTY.5.4.1"
+      },
+      {
+       "s": "Bilgisayara zarar veren, bilgileri bozan ya da çalan programlara ne denir?",
+       "c": [
+        "İşletim sistemi",
+        "Zararlı yazılım",
+        "Sunum programı",
+        "Web tarayıcı"
+       ],
+       "a": "Zararlı yazılım",
+       "x": "Virüsler zararlı yazılımlara örnektir.",
+       "zorluk": "kolay",
+       "id": "bil-4-t1-10",
+       "kod": "BTY.5.4.2"
+      },
+      {
+       "s": "![Sınıf grubundaki mesajlar](gorsel/mesaj-zorba.svg)\nYeşil mesajı yazan çocuğun davranışı için hangisi doğrudur?",
+       "c": [
+        "Fotoğrafı yaymıştır",
+        "Zorbalığa karşı çıkmıştır",
+        "Zorbalığa katılmıştır",
+        "Emir'le alay etmiştir"
+       ],
+       "a": "Zorbalığa karşı çıkmıştır",
+       "x": "\"Bu hiç hoş değil. Silelim.\" diyerek durmalarını istemiştir.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/mesaj-zorba.svg"
+       ],
+       "id": "bil-4-t1-11",
+       "kod": "BTY.5.4.1"
+      },
+      {
+       "s": "![Güvenli internet afişi](gorsel/guvenli-afis.svg)\nAfişe göre bizi üzen bir mesaj gelince ne yapmalıyız?",
+       "c": [
+        "Silmeden birine göstermeliyiz",
+        "Hemen silmeliyiz",
+        "Kötü bir cevap yazmalıyız",
+        "Herkese göndermeliyiz"
+       ],
+       "a": "Silmeden birine göstermeliyiz",
+       "x": "Afişte \"Seni üzen mesajı silme, göster.\" yazıyor.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/guvenli-afis.svg"
+       ],
+       "id": "bil-4-t1-12",
+       "kod": "BTY.5.4.2"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "sorular": [
+      {
+       "s": "![Profil ayarları: hesap açık, konum açık, mesajlar herkesten, fotoğraflar yalnız arkadaşlar](gorsel/gizlilik-ayar.svg)\nHangi ayar **güvenli** biçimde seçilmiştir?",
+       "c": [
+        "Konumum",
+        "Mesaj atabilenler",
+        "Profilimi görenler",
+        "Fotoğraflarım"
+       ],
+       "a": "Fotoğraflarım",
+       "x": "Fotoğrafları yalnız arkadaşları görebiliyor. Diğerleri herkese açık.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/gizlilik-ayar.svg"
+       ],
+       "id": "bil-4-t2-01",
+       "kod": "BTY.5.4.2"
+      },
+      {
+       "s": "Arkadaşının doğum günü fotoğrafını paylaşmak isteyen Ece **önce** ne yapmalıdır?",
+       "c": [
+        "Fotoğrafa müzik eklemeli",
+        "Fotoğrafı büyütmeli",
+        "Arkadaşından izin almalı",
+        "Fotoğrafı süslemeli"
+       ],
+       "a": "Arkadaşından izin almalı",
+       "x": "Fotoğraf kişisel veridir. Başkasınınki izinsiz paylaşılmaz.",
+       "zorluk": "kolay",
+       "id": "bil-4-t2-02",
+       "kod": "BTY.5.4.1"
+      },
+      {
+       "s": "![Bilgi güvenliğinin üç bileşeni: gizlilik, bütünlük, erişilebilirlik](gorsel/uc-bilesen.svg)\n\"Karnemi izinsiz kimse göremez.\" cümlesi hangi bileşeni anlatır?",
+       "c": [
+        "Hepsini",
+        "Gizlilik",
+        "Bütünlük",
+        "Erişilebilirlik"
+       ],
+       "a": "Gizlilik",
+       "x": "Bilgiyi yalnız izni olanların görmesi gizliliktir.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/uc-bilesen.svg"
+       ],
+       "id": "bil-4-t2-03",
+       "kod": "BTY.5.4.2"
+      },
+      {
+       "s": "![Üç yazılım türünün açıklaması](gorsel/lisans.svg)\nBir programı 30 gün parasız kullanan, sonra satın alması istenen kişi hangi tür yazılımı yüklemiştir?",
+       "c": [
+        "Ücretli",
+        "Ücretsiz",
+        "Zararlı",
+        "Deneme"
+       ],
+       "a": "Deneme",
+       "x": "Kısa süre ücretsiz kullanılan yazılım deneme sürümüdür.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/lisans.svg"
+       ],
+       "id": "bil-4-t2-04",
+       "kod": "BTY.5.4.1"
+      },
+      {
+       "s": "![Dört çocuğun paylaşımları](gorsel/paylasim.svg)\nHangi çocuğun paylaşımı güvenlik açısından **sakıncalıdır**?",
+       "c": [
+        "Nil",
+        "Kaan",
+        "Okan",
+        "Elif"
+       ],
+       "a": "Kaan",
+       "x": "Evin boş olduğunu duyurmak hırsızlığa davet olabilir.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/paylasim.svg"
+       ],
+       "id": "bil-4-t2-05",
+       "kod": "BTY.5.4.2"
+      },
+      {
+       "s": "![Bir arkadaştan gelen mesaj](gorsel/mesaj-sifre.svg)\nMesaja verilecek **en doğru** cevap hangisidir?",
+       "c": [
+        "Önce altınları yükle",
+        "Şifremi kimseyle paylaşmam",
+        "Şifrem 1234, acele et",
+        "Sana abimin şifresini vereyim"
+       ],
+       "a": "Şifremi kimseyle paylaşmam",
+       "x": "Şifre isteyen biri hesabı çalabilir. Altın sözü bir tuzaktır.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/mesaj-sifre.svg"
+       ],
+       "id": "bil-4-t2-06",
+       "kod": "BTY.5.4.2"
+      },
+      {
+       "s": "Siber zorbalığa uğrayan bir çocuk **ilk olarak** kime başvurabilir?",
+       "c": [
+        "Zorbalık yapan kişiye",
+        "Tanımadığı birine",
+        "Ailesine veya öğretmenine",
+        "Oyun sitesine üye olanlara"
+       ],
+       "a": "Ailesine veya öğretmenine",
+       "x": "Güvenilen bir yetişkin doğru adımları bilir ve destek olur.",
+       "zorluk": "orta",
+       "id": "bil-4-t2-07",
+       "kod": "BTY.5.4.1"
+      },
+      {
+       "s": "![Bir okulda bildirilen dijital sorunlar daire grafiği](gorsel/tehdit.svg)\nOkulda **en çok** bildirilen sorun hangisidir?",
+       "c": [
+        "Sahte mesaj",
+        "Hesap çalınması",
+        "Zararlı yazılım",
+        "Siber zorbalık"
+       ],
+       "a": "Sahte mesaj",
+       "x": "Sahte mesaj %45 ile en büyük dilimdir.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/tehdit.svg"
+       ],
+       "id": "bil-4-t2-08",
+       "kod": "BTY.5.4.2"
+      },
+      {
+       "s": "Hangisi bilişim etiğine **uygun** bir davranıştır?",
+       "c": [
+        "Yalan haber yaymak",
+        "Kopya oyun yüklemek",
+        "Lisanslı program kullanmak",
+        "Başkasının hesabına girmek"
+       ],
+       "a": "Lisanslı program kullanmak",
+       "x": "Lisanslı yazılım, emek verenlerin hakkını korur.",
+       "zorluk": "orta",
+       "id": "bil-4-t2-09",
+       "kod": "BTY.5.4.1"
+      },
+      {
+       "s": "Okuldaki ortak bilgisayarda e-postasına bakan Toprak, işi bitince ne yapmalıdır?",
+       "c": [
+        "Hesabından çıkış yapmalı",
+        "Parolasını kâğıda yazıp bırakmalı",
+        "Parolayı bilgisayara kaydetmeli",
+        "Sayfayı açık bırakmalı"
+       ],
+       "a": "Hesabından çıkış yapmalı",
+       "x": "Çıkış yapılmazsa sonraki kişi hesaba girebilir.",
+       "zorluk": "orta",
+       "id": "bil-4-t2-10",
+       "kod": "BTY.5.4.2"
+      },
+      {
+       "s": "Her hesapta **aynı** parolayı kullanmanın sakıncası nedir?",
+       "c": [
+        "Biri çalınırsa hepsi tehlikeye girer",
+        "Bilgisayar yavaşlar",
+        "İnternet kesilir",
+        "Parola unutulur"
+       ],
+       "a": "Biri çalınırsa hepsi tehlikeye girer",
+       "x": "Tek parolayı ele geçiren kişi bütün hesaplara girebilir.",
+       "zorluk": "zor",
+       "id": "bil-4-t2-11",
+       "kod": "BTY.5.4.2"
+      },
+      {
+       "s": "Yapay zekâya yazdırdığı şiiri \"Ben yazdım.\" diye yarışmaya gönderen öğrenci için hangisi söylenebilir?",
+       "c": [
+        "Kaynak göstermiştir",
+        "Yarışmayı hak etmiştir",
+        "Telif hakkını korumuştur",
+        "Dürüst davranmamıştır"
+       ],
+       "a": "Dürüst davranmamıştır",
+       "x": "Kendi yazmadığı bir eseri kendisinin gibi göstermek etik değildir.",
+       "zorluk": "zor",
+       "id": "bil-4-t2-12",
+       "kod": "BTY.5.4.1"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "sorular": [
+      {
+       "s": "![Bir e-posta: gönderen destek@okuI-odul.example, konu Hesabın kapanacak](gorsel/eposta.svg)\nHangisi bu e-postanın sahte olduğunu gösteren bir ipucu **değildir**?",
+       "c": [
+        "Acele ettirmesi",
+        "Konu satırının bulunması",
+        "Şifre istemesi",
+        "Gönderen adresin okula ait olmaması"
+       ],
+       "a": "Konu satırının bulunması",
+       "x": "Her e-postada konu satırı olabilir. Şifre isteme, korkutup acele ettirme ve yabancı adres ise sahteliğin işaretidir.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/eposta.svg"
+       ],
+       "id": "bil-4-t3-01",
+       "kod": "BTY.5.4.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![El feneri uygulamasının istediği izinler: kamera ışığı, rehber, konum, mikrofon](gorsel/izinler.svg)\nBu uygulamanın çalışması için **gerçekten** gerekli olan izin hangisidir?",
+       "c": [
+        "Mikrofon",
+        "Kameranın ışığı",
+        "Konum",
+        "Rehberdeki kişiler"
+       ],
+       "a": "Kameranın ışığı",
+       "x": "El feneri yalnız ışığı kullanır. Diğer izinler gereksizdir ve kişisel bilgileri açığa çıkarır.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/izinler.svg"
+       ],
+       "id": "bil-4-t3-02",
+       "kod": "BTY.5.4.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Tarık, Umut'un resmini izinsiz değiştirip gülünç hâle getirdi ve sınıf grubuna attı. Tarık hangi **iki** ilkeye uymamıştır?",
+       "c": [
+        "Yedeklemek ve parola koymak",
+        "Kaynak göstermek ve yedeklemek",
+        "Parola koymak ve izin almak",
+        "İzin almak ve zarar vermemek"
+       ],
+       "a": "İzin almak ve zarar vermemek",
+       "x": "Hem izinsiz paylaşmış hem de arkadaşını üzmüştür.",
+       "zorluk": "orta",
+       "id": "bil-4-t3-03",
+       "kod": "BTY.5.4.1"
+      },
+      {
+       "s": "Bir kişi sisteme girip öğrencilerin notlarını **değiştirmiştir**. Bilgi güvenliğinin hangi bileşeni bozulmuştur?",
+       "c": [
+        "Erişilebilirlik",
+        "Ergonomi",
+        "Bütünlük",
+        "Çözünürlük"
+       ],
+       "a": "Bütünlük",
+       "x": "Bilginin izinsiz değişmesi bütünlüğü bozar.",
+       "zorluk": "zor",
+       "id": "bil-4-t3-04",
+       "kod": "BTY.5.4.2"
+      },
+      {
+       "s": "Öğretmen sordu: \"Telifli bir şarkıyı videomda kullanabilir miyim?\"\nAli: Hayır, hiçbir zaman.\nBeril: Evet, internette varsa serbesttir.\nCenk: Sahibinden izin alırsan evet.\nDuru: Adını silersen evet.\n**Doğru** cevabı kim vermiştir?",
+       "c": [
+        "Beril",
+        "Ali",
+        "Duru",
+        "Cenk"
+       ],
+       "a": "Cenk",
+       "x": "Telifli eser, sahibinin izniyle kullanılabilir.",
+       "zorluk": "zor",
+       "id": "bil-4-t3-05",
+       "kod": "BTY.5.4.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Hangisi **iki adımlı doğrulamaya** örnektir?",
+       "c": [
+        "Paroladan sonra telefona gelen kodu girmek",
+        "İki ayrı bilgisayar kullanmak",
+        "Parolayı iki arkadaşa söylemek",
+        "Parolayı iki kez aynı yere yazmak"
+       ],
+       "a": "Paroladan sonra telefona gelen kodu girmek",
+       "x": "Parola çalınsa bile, telefona gelen kod olmadan hesaba girilemez.",
+       "zorluk": "zor",
+       "id": "bil-4-t3-06",
+       "kod": "BTY.5.4.2"
+      },
+      {
+       "s": "Siber zorbalığa uğrayan Defne'nin yapması gerekenlerden hangisi **yanlıştır**?",
+       "c": [
+        "Aynı biçimde karşılık vermek",
+        "Rehber öğretmene anlatmak",
+        "Kişiyi engellemek",
+        "Ekran görüntüsünü saklamak"
+       ],
+       "a": "Aynı biçimde karşılık vermek",
+       "x": "Karşılık vermek sorunu büyütür.",
+       "zorluk": "zor",
+       "id": "bil-4-t3-07",
+       "kod": "BTY.5.4.1"
+      },
+      {
+       "s": "![Profil ayarları: hesap açık, konum açık, mesajlar herkesten, fotoğraflar yalnız arkadaşlar](gorsel/gizlilik-ayar.svg)\nBu hesabı **en güvenli** hâle getirmek için kaç ayar değiştirilmelidir?",
+       "c": [
+        "1",
+        "2",
+        "4",
+        "3"
+       ],
+       "a": "3",
+       "x": "Profil herkese açık, konum açık, mesaj herkesten geliyor. Fotoğraf ayarı zaten güvenli.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/gizlilik-ayar.svg"
+       ],
+       "id": "bil-4-t3-08",
+       "kod": "BTY.5.4.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Parolası \"Elif2015\" olan Elif, hangi parolayla hesabını **daha iyi** korur?",
+       "c": [
+        "elif",
+        "2015Elif",
+        "Kar!tal_92Bulut",
+        "Elif2016"
+       ],
+       "a": "Kar!tal_92Bulut",
+       "x": "Ad ve doğum yılı kolay tahmin edilir. Uzun ve karışık parola daha güvenlidir.",
+       "zorluk": "zor",
+       "id": "bil-4-t3-09",
+       "kod": "BTY.5.4.2"
+      },
+      {
+       "s": "Mahalle grubunda \"Yarın bütün okullar kapalı!\" mesajını gören biri **en doğru** nasıl davranır?",
+       "c": [
+        "Resmî duyuruya bakar",
+        "Okula haber vermeden gitmez",
+        "Hemen herkese yollar",
+        "Mesaja kahkaha ekler"
+       ],
+       "a": "Resmî duyuruya bakar",
+       "x": "Yalan haber yaymak etik değildir. Bilgi resmî kaynaktan doğrulanır.",
+       "zorluk": "zor",
+       "id": "bil-4-t3-10",
+       "kod": "BTY.5.4.1"
+      },
+      {
+       "s": "Hangisi **erişilebilirliği** sağlamak için yapılır?",
+       "c": [
+        "Dosyaları herkese açmak",
+        "Dosyaların yedeğini tutmak",
+        "Parolayı unutmak",
+        "Dosyanın adını silmek"
+       ],
+       "a": "Dosyaların yedeğini tutmak",
+       "x": "Yedek sayesinde asıl dosya bozulsa da bilgiye ulaşılır.",
+       "zorluk": "çok zor",
+       "id": "bil-4-t3-11",
+       "kod": "BTY.5.4.2"
+      },
+      {
+       "s": "Ücretsiz bir oyun indirmek isteyen Ata için **en güvenli** yol hangisidir?",
+       "c": [
+        "Kopya oyun sitesinden indirmek",
+        "Tanımadığı birinin yolladığı bağlantıyı açmak",
+        "Resmî uygulama mağazasından indirmek",
+        "Reklamdaki \"Tıkla\" düğmesine basmak"
+       ],
+       "a": "Resmî uygulama mağazasından indirmek",
+       "x": "Bilinmeyen yerlerden indirilen programlar virüs içerebilir.",
+       "zorluk": "çok zor",
+       "id": "bil-4-t3-12",
+       "kod": "BTY.5.4.2"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "sorular": [
+      {
+       "s": "Bir okul sitesine öğrenciler üç gündür **giremiyor**. Site açılınca notların doğru olduğu ve kimsenin izinsiz bakmadığı görüldü. Hangi bileşen bozulmuştur?",
+       "c": [
+        "Yalnız erişilebilirlik",
+        "Yalnız bütünlük",
+        "Yalnız gizlilik",
+        "Gizlilik ve bütünlük"
+       ],
+       "a": "Yalnız erişilebilirlik",
+       "x": "Notlar değişmemiş (bütünlük var), izinsiz bakılmamış (gizlilik var). Ama gerektiğinde ulaşılamamıştır.",
+       "zorluk": "zor",
+       "id": "bil-4-t4-01",
+       "kod": "BTY.5.4.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![Bir e-posta: gönderen destek@okuI-odul.example, konu Hesabın kapanacak](gorsel/eposta.svg)\nBu e-posta Ayaz'a geldi. Ayaz hangisini yaparsa hem kendini hem okul arkadaşlarını korur?",
+       "c": [
+        "E-postayı öğretmenine bildirirse",
+        "Yalnızca silip unutursa",
+        "Şifresini yazıp sonra değiştirirse",
+        "Gönderene \"Sen kimsin?\" yazarsa"
+       ],
+       "a": "E-postayı öğretmenine bildirirse",
+       "x": "Öğretmen öbür öğrencileri de uyarabilir. Yalnız silmek Ayaz'ı korur, ötekileri korumaz.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/eposta.svg"
+       ],
+       "id": "bil-4-t4-02",
+       "kod": "BTY.5.4.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![Sınıf grubundaki mesajlar](gorsel/mesaj-zorba.svg)\nEmir bu konuşmayı görmüştür. Gruptaki bir arkadaşının yapabileceği **en yararlı** davranış hangisidir?",
+       "c": [
+        "Gruptan sessizce çıkıp konuyu kapatmak",
+        "Fotoğrafı atanla alay etmek",
+        "Fotoğrafı saklayıp sonra paylaşmak",
+        "Emir'in yanında olup öğretmene haber vermek"
+       ],
+       "a": "Emir'in yanında olup öğretmene haber vermek",
+       "x": "Sessiz kalmak zorbalığı bitirmez. Destek olmak ve bir yetişkine söylemek gerekir.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/mesaj-zorba.svg"
+       ],
+       "id": "bil-4-t4-03",
+       "kod": "BTY.5.4.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![Bir okulda bildirilen dijital sorunlar daire grafiği](gorsel/tehdit.svg)\nOkul, en çok görülen sorun için eğitim verecek. Eğitimin konusu hangisi olmalıdır?",
+       "c": [
+        "Nasıl daha hızlı yazılır?",
+        "Güzel fotoğraf nasıl çekilir?",
+        "Sahte mesajlar nasıl anlaşılır?",
+        "Bilgisayar nasıl temizlenir?"
+       ],
+       "a": "Sahte mesajlar nasıl anlaşılır?",
+       "x": "En büyük dilim %45 ile sahte mesajdır.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/tehdit.svg"
+       ],
+       "id": "bil-4-t4-04",
+       "kod": "BTY.5.4.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Bir çizerin kitabını tarayıp internete koyan kişi, \"Para kazanmadım, o hâlde suç değil.\" diyor. Bu düşünce için hangisi doğrudur?",
+       "c": [
+        "Doğrudur, taranan kitap serbesttir",
+        "Doğrudur, para yoksa hak da yoktur",
+        "Yanlıştır, çünkü kitap eskidir",
+        "Yanlıştır, izin alınmamıştır"
+       ],
+       "a": "Yanlıştır, izin alınmamıştır",
+       "x": "Telif hakkı, eserin izinsiz çoğaltılmasını ve yayılmasını da kapsar.",
+       "zorluk": "çok zor",
+       "id": "bil-4-t4-05",
+       "kod": "BTY.5.4.1"
+      },
+      {
+       "s": "![Dört çocuğun paylaşımları](gorsel/paylasim.svg)\nKaan aynı haberi güvenle paylaşmak istiyor. Hangisini yazması **daha doğrudur**?",
+       "c": [
+        "\"Anahtarı paspasın altına koyduk.\"",
+        "Tatilden dönünce: \"Geçen hafta tatildeydik.\"",
+        "\"Evimiz boş ama yarın da gelmeyeceğiz.\"",
+        "\"Tatildeyiz, adresimiz Gül Sokak 5.\""
+       ],
+       "a": "Tatilden dönünce: \"Geçen hafta tatildeydik.\"",
+       "x": "Dönünce paylaşmak, evin boş olduğunu duyurmaz.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/paylasim.svg"
+       ],
+       "id": "bil-4-t4-06",
+       "kod": "BTY.5.4.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Bir oyunda parola kuralları: \"En az 8 karakter, en az bir büyük harf, en az bir rakam, en az bir işaret.\"\nHangi parola bu kuralların **hepsine** uyar?",
+       "c": [
+        "deniz*41a",
+        "De*41a",
+        "Deniz*41a",
+        "Deniz41ab"
+       ],
+       "a": "Deniz*41a",
+       "x": "İkincide büyük harf yok, üçüncüde işaret yok, sonuncusu 6 karakter.",
+       "zorluk": "çok zor",
+       "id": "bil-4-t4-07",
+       "kod": "BTY.5.4.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "İki davranış verilmiştir:\nI. Bir oyuncuya \"Sen bizimle oynama, beceriksiz!\" yazmak\nII. Bir oyuncunun hesabını şifresini çalarak ele geçirmek\nHangisi doğrudur?",
+       "c": [
+        "I hesaba, II duygulara zarar verir",
+        "İkisi de zararsızdır",
+        "Yalnız II etik dışıdır",
+        "I duygulara, II hesaba zarar verir"
+       ],
+       "a": "I duygulara, II hesaba zarar verir",
+       "x": "İkisi de etik dışıdır. I. davranış siber zorbalık, II. davranış hesap hırsızlığıdır.",
+       "zorluk": "çok zor",
+       "id": "bil-4-t4-08",
+       "kod": "BTY.5.4.1"
+      },
+      {
+       "s": "![El feneri uygulamasının istediği izinler: kamera ışığı, rehber, konum, mikrofon](gorsel/izinler.svg)\nBu uygulamayı yüklemek isteyen Arya için **en güvenli** karar hangisidir?",
+       "c": [
+        "Bütün izinleri verip yüklemek",
+        "Gereksiz izin istemeyen başka bir fener seçmek",
+        "Rehberi silip izin vermek",
+        "Önce konumu, sonra mikrofonu açmak"
+       ],
+       "a": "Gereksiz izin istemeyen başka bir fener seçmek",
+       "x": "Fenerin rehbere, konuma ve mikrofona gereksinimi yoktur. Bu kadar izin istemesi kuşku uyandırır.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/izinler.svg"
+       ],
+       "id": "bil-4-t4-09",
+       "kod": "BTY.5.4.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Bir öğrenci ödevini şöyle hazırladı: Konuyu yapay zekâya sordu, cevabı iki kitapla karşılaştırdı, yanlış bir tarihi düzeltti, ödevi kendi cümleleriyle yazdı ve sonuna \"Yapay zekâdan ve iki kitaptan yararlandım.\" ekledi. Bu öğrenci için hangisi **söylenemez**?",
+       "c": [
+        "Yapay zekânın hatasını fark etmiştir",
+        "Hazır cevabı kendi yazısı gibi göstermiştir",
+        "Bilgiyi başka kaynaklarla doğrulamıştır",
+        "Yararlandığı kaynakları belirtmiştir"
+       ],
+       "a": "Hazır cevabı kendi yazısı gibi göstermiştir",
+       "x": "Öğrenci kendi cümleleriyle yazmış ve yararlandığı araçları açıklamıştır.",
+       "zorluk": "çok zor",
+       "id": "bil-4-t4-10",
+       "kod": "BTY.5.4.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Bir yazılım güncellemesinin notunda \"Güvenlik açığı kapatıldı.\" yazıyor. Güncellemeyi sürekli erteleyen biri için hangisi doğrudur?",
+       "c": [
+        "Cihazı saldırılara daha açıktır",
+        "Parolası kendiliğinden değişir",
+        "Dosyaları daha az yer kaplar",
+        "Cihazı daha güvenlidir"
+       ],
+       "a": "Cihazı saldırılara daha açıktır",
+       "x": "Güncelleme açığı kapatır. Yapılmazsa kötü niyetli kişiler bu açıktan yararlanabilir.",
+       "zorluk": "çok zor",
+       "id": "bil-4-t4-11",
+       "kod": "BTY.5.4.2"
+      },
+      {
+       "s": "Kerem \"Ben takma ad kullanıyorum, kimse beni tanıyamaz.\" diyor. Profilinde okulunun adı, takımının formasıyla fotoğrafı ve konumu var. Kerem'in düşüncesi neden **yanlıştır**?",
+       "c": [
+        "Okul adı herkeste aynıdır",
+        "Takma ad kullanmak yasaktır",
+        "Öbür bilgiler onu ele verir",
+        "Fotoğraflar hiç görünmez"
+       ],
+       "a": "Öbür bilgiler onu ele verir",
+       "x": "Okul, fotoğraf ve konum bir araya gelince kişi kolayca bulunabilir.",
+       "zorluk": "çok zor",
+       "id": "bil-4-t4-12",
+       "kod": "BTY.5.4.2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bil-5",
+   "ad": "Yapay Zekâ",
+   "unite": 5,
+   "uniteAd": "Yapay Zekâ",
+   "kodlar": [
+    "BTY.5.5.1",
+    "BTY.5.5.2"
+   ],
+   "haftalar": null,
+   "not": "### 1. Yapay zekâ nerelerde kullanılır?\n| Alan | Örnek |\n|---|---|\n| Sağlık | Röntgen görüntüsünü incelemede doktora yardım |\n| Tarım | Hava tahminine göre ekim zamanı planlama |\n| Ulaşım | En kısa yolu bulan harita |\n| Eğitim | Öğrenciye göre soru seçme |\n| Turizm | Gezilecek yer önerme |\n| Günlük yaşam | Film ve müzik önerisi, sesli asistan, çeviri |\n\n### 2. Yapay zekâ nasıl öğrenir?\n1. **Veri toplanır:** Meyve fotoğrafları.\n2. **Etiketlenir:** Her fotoğrafa \"elma\", \"muz\" gibi ad verilir.\n3. **Öğrenir:** Renk, şekil gibi özelliklerden bir **model** oluşur.\n4. **Tahmin eder:** Yeni fotoğrafa bakıp ne olduğunu söyler.\n\nSonra **test edilir.** Veri az, yanlış ya da tek yönlü olursa tahminler de yanlış olur.\n\n### 3. Yapay zekânın alt dalları\n- **Makine öğrenmesi:** Örneklerden öğrenir.\n- **Görüntü işleme:** Resim ve videodakileri tanır.\n- **Doğal dil işleme:** Yazı ve konuşmayı anlar (çeviri, sohbet).\n- **Robotik:** Makineleri hareket ettirir.\n\n### 4. Etik ve güvenlik\n- **KVKK:** Kişisel Verilerin Korunması Kanunu. Bilgilerimizin izinsiz kullanılmasını önler.\n- Yapay zekâya ad, adres, okul, parola, fotoğraf gibi **kişisel veri yazılmaz.**\n- Cevap **doğrulanır**, yararlanıldığı **açıkça söylenir.**\n- Gerçek kişilerin sahte görüntüsünü yapıp yaymak başkasına zarar verir.\n- Önemli kararlarda son sözü **insan** söyler.\n\n> **Örnek:** Yalnız kırmızı elma fotoğrafıyla öğrenen model, yeşil elmayı tanımayabilir. Çözüm: Yeşil elma fotoğrafları da eklemek.\n\n### Sık yapılan hatalar\n- Yapay zekânın düşünüp hissettiğini sanmak: O, verilerdeki örüntülere göre tahmin yapar.\n- Her elektronik aracı yapay zekâlı sanmak: Düğmeyle yanan lamba öğrenmez, karar vermez.\n- Güzel yazılmış cevabı doğru sanmak: Yanlış bilgi de düzgün cümlelerle yazılabilir.",
+   "testler": [
+    {
+     "no": 1,
+     "sorular": [
+      {
+       "s": "![Dört araç: I robot süpürge benzeri robot, II ampul, III yüz tanıyan telefon, IV makas](gorsel/yz-kart.svg)\nHangi araçta yapay zekâ kullanılmaktadır?",
+       "c": [
+        "II",
+        "IV",
+        "I",
+        "III"
+       ],
+       "a": "III",
+       "x": "III. kartta yüzü tanıyan bir telefon var.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/yz-kart.svg"
+       ],
+       "id": "bil-5-t1-01",
+       "kod": "BTY.5.5.1"
+      },
+      {
+       "s": "Yabancı dildeki yazıyı Türkçeye çeviren uygulama hangi iş için kullanılır?",
+       "c": [
+        "Çeviri",
+        "Dosya silme",
+        "Ses kısma",
+        "Fotoğraf kırpma"
+       ],
+       "a": "Çeviri",
+       "x": "Çeviri uygulamaları yapay zekâdan yararlanır.",
+       "zorluk": "kolay",
+       "id": "bil-5-t1-02",
+       "kod": "BTY.5.5.1"
+      },
+      {
+       "s": "Yapay zekâ uygulamasına hangisini **yazmamalıyız**?",
+       "c": [
+        "Bir hayvanın adını",
+        "Bir matematik sorusunu",
+        "Bir kitap türünü",
+        "Ev adresimizi"
+       ],
+       "a": "Ev adresimizi",
+       "x": "Ev adresi kişisel veridir.",
+       "zorluk": "kolay",
+       "id": "bil-5-t1-03",
+       "kod": "BTY.5.5.2"
+      },
+      {
+       "s": "![Telefon ekranında çerçeve içinde bir yüz ve Kilit açıldı yazısı](gorsel/yuz-tanima.svg)\nTelefon, sahibini nasıl tanımıştır?",
+       "c": [
+        "Adımlarından",
+        "Yüzünden",
+        "Yazısından",
+        "Sesinden"
+       ],
+       "a": "Yüzünden",
+       "x": "Ekranda yüzün çevresinde çerçeve ve \"Kilit açıldı\" yazısı var.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/yuz-tanima.svg"
+       ],
+       "id": "bil-5-t1-04",
+       "kod": "BTY.5.5.1"
+      },
+      {
+       "s": "![Etiketlenmiş dört meyve fotoğrafı](gorsel/etiket.svg)\nFotoğrafların altına \"muz\", \"elma\" gibi adların yazılmasına ne denir?",
+       "c": [
+        "Etiketleme",
+        "Kırpma",
+        "Sıkıştırma",
+        "Yazdırma"
+       ],
+       "a": "Etiketleme",
+       "x": "Etiket, yapay zekâya fotoğrafta ne olduğunu öğretir.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/etiket.svg"
+       ],
+       "id": "bil-5-t1-05",
+       "kod": "BTY.5.5.1"
+      },
+      {
+       "s": "Yapay zekânın verdiği cevap için hangisi doğrudur?",
+       "c": [
+        "Kontrol edilmez",
+        "Yanlış olabilir",
+        "Her zaman doğrudur",
+        "Hiçbir zaman işe yaramaz"
+       ],
+       "a": "Yanlış olabilir",
+       "x": "Yapay zekâ hata yapabilir. Cevabı doğrulamak gerekir.",
+       "zorluk": "kolay",
+       "id": "bil-5-t1-06",
+       "kod": "BTY.5.5.2"
+      },
+      {
+       "s": "![Robot](gorsel/ik-robot.svg)\nMakineleri hareket ettiren, robot yapımıyla ilgili yapay zekâ dalı hangisidir?",
+       "c": [
+        "Ses kaydı",
+        "Robotik",
+        "Doğal dil işleme",
+        "Fotoğrafçılık"
+       ],
+       "a": "Robotik",
+       "x": "Robotik, robotların yapılması ve hareket etmesiyle ilgilenir.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/ik-robot.svg"
+       ],
+       "id": "bil-5-t1-07",
+       "kod": "BTY.5.5.1"
+      },
+      {
+       "s": "![Yapay zekâ kullanma kuralları](gorsel/yz-ilke.svg)\nAfişe göre yapay zekâdan yararlanan bir öğrenci ne yapmalıdır?",
+       "c": [
+        "Cevabı hiç kontrol etmemeli",
+        "Ödevini ona yaptırmalı",
+        "Yararlandığını söylemeli",
+        "Adını ve adresini yazmalı"
+       ],
+       "a": "Yararlandığını söylemeli",
+       "x": "Afişte \"Yararlandığını açıkça söyle.\" yazıyor.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/yz-ilke.svg"
+       ],
+       "id": "bil-5-t1-08",
+       "kod": "BTY.5.5.2"
+      },
+      {
+       "s": "Film izleme sitesinin \"Bunu da beğenebilirsin\" demesi neye örnektir?",
+       "c": [
+        "Yazıcıya",
+        "Dosya silmeye",
+        "Öneri sistemine",
+        "Klavyeye"
+       ],
+       "a": "Öneri sistemine",
+       "x": "Site, izlediklerimize bakarak film önerir.",
+       "zorluk": "kolay",
+       "id": "bil-5-t1-09",
+       "kod": "BTY.5.5.1"
+      },
+      {
+       "s": "Kişisel bilgilerimizin izinsiz kullanılmasını önleyen kanunun kısa adı nedir?",
+       "c": [
+        "LAN",
+        "MHRS",
+        "EBA",
+        "KVKK"
+       ],
+       "a": "KVKK",
+       "x": "KVKK, Kişisel Verilerin Korunması Kanunu'dur.",
+       "zorluk": "kolay",
+       "id": "bil-5-t1-10",
+       "kod": "BTY.5.5.2"
+      },
+      {
+       "s": "![Yapay zekânın kullanıldığı alanlar](gorsel/yz-alan.svg)\n**Sağlık** alanını gösteren satır hangisidir?",
+       "c": [
+        "I",
+        "III",
+        "IV",
+        "II"
+       ],
+       "a": "I",
+       "x": "Röntgen görüntüsü hastanede kullanılır.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/yz-alan.svg"
+       ],
+       "id": "bil-5-t1-11",
+       "kod": "BTY.5.5.1"
+      },
+      {
+       "s": "![Yapay zekânın çalışma adımları: veri toplama, etiketleme, öğrenme, tahmin](gorsel/yz-adim.svg)\nYapay zekânın öğrenmesi için **ilk** adım hangisidir?",
+       "c": [
+        "Tahmin etmek",
+        "Etiketlemek",
+        "Veri toplamak",
+        "Öğrenmek"
+       ],
+       "a": "Veri toplamak",
+       "x": "Öğrenecek örnek yoksa öteki adımlar yapılamaz.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/yz-adim.svg"
+       ],
+       "id": "bil-5-t1-12",
+       "kod": "BTY.5.5.1"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "sorular": [
+      {
+       "s": "![Video sitesi ekranı: izlediklerin üç uzay videosu, sana önerilen boş](gorsel/oneri.svg)\nSoru işaretli yerde **büyük olasılıkla** hangi video önerilir?",
+       "c": [
+        "Gezegenler nasıl oluştu?",
+        "Evde kek yapımı",
+        "Araba yıkama",
+        "Saç örme yolları"
+       ],
+       "a": "Gezegenler nasıl oluştu?",
+       "x": "İzlenen üç video da uzayla ilgilidir. Öneri buna göre yapılır.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/oneri.svg"
+       ],
+       "id": "bil-5-t2-01",
+       "kod": "BTY.5.5.1"
+      },
+      {
+       "s": "![Yapay zekânın alt dalları çizelgesi](gorsel/yz-dallar.svg)\nKonuşmamızı yazıya çeviren uygulama **en çok** hangi dalla ilgilidir?",
+       "c": [
+        "Hepsiyle eşit",
+        "Doğal dil işleme",
+        "Robotik",
+        "Görüntü işleme"
+       ],
+       "a": "Doğal dil işleme",
+       "x": "Yazı ve konuşmayı anlama, doğal dil işlemenin işidir.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/yz-dallar.svg"
+       ],
+       "id": "bil-5-t2-02",
+       "kod": "BTY.5.5.1"
+      },
+      {
+       "s": "![Etiketlenmiş dört meyve fotoğrafı](gorsel/etiket-hata.svg)\nHangi meyve **yanlış** etiketlenmiştir?",
+       "c": [
+        "Şeftali",
+        "Muz",
+        "Elma",
+        "Armut"
+       ],
+       "a": "Armut",
+       "x": "Üçüncü resim armuttur ama altında \"elma\" yazıyor.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/etiket-hata.svg"
+       ],
+       "id": "bil-5-t2-03",
+       "kod": "BTY.5.5.1"
+      },
+      {
+       "s": "Yapay zekâyla gerçek bir kişinin sahte videosunu yapıp paylaşmak için hangisi doğrudur?",
+       "c": [
+        "Video kısaysa sorun olmaz",
+        "Komikse serbesttir",
+        "Yalnız geceleri yapılabilir",
+        "Kişiye zarar verir, yapılmamalıdır"
+       ],
+       "a": "Kişiye zarar verir, yapılmamalıdır",
+       "x": "Sahte görüntü insanları kandırır ve kişinin haklarını çiğner.",
+       "zorluk": "orta",
+       "id": "bil-5-t2-04",
+       "kod": "BTY.5.5.2"
+      },
+      {
+       "s": "![Meyve tanıyan karar ağacı: sarı mı, uzun mu](gorsel/meyve-agac.svg)\nSarı ve uzun olmayan bir meyve bu şemaya göre nedir?",
+       "c": [
+        "Limon",
+        "Armut",
+        "Muz",
+        "Elma"
+       ],
+       "a": "Limon",
+       "x": "Sarı mı? Evet. Uzun mu? Hayır. Sonuç: Limon.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/meyve-agac.svg"
+       ],
+       "id": "bil-5-t2-05",
+       "kod": "BTY.5.5.1"
+      },
+      {
+       "s": "Bahçıvan robotu, yabani otları kamerasıyla **tanıyıp** kesiyor. Otları tanırken hangi dal kullanılır?",
+       "c": [
+        "Doğal dil işleme",
+        "Çeviri",
+        "Görüntü işleme",
+        "Ses tanıma"
+       ],
+       "a": "Görüntü işleme",
+       "x": "Kamera görüntüsündeki bitkiyi tanımak görüntü işlemedir.",
+       "zorluk": "orta",
+       "id": "bil-5-t2-06",
+       "kod": "BTY.5.5.1"
+      },
+      {
+       "s": "![Bir öğrencinin yapay zekâ ile sohbeti](gorsel/yz-sohbet.svg)\nHangi cevaba **güvenilmemelidir**?",
+       "c": [
+        "İki cevaba da",
+        "Cevapların yazılış biçimine",
+        "Başkentin Ankara olmasına",
+        "Okuldaki ağaç sayısına"
+       ],
+       "a": "Okuldaki ağaç sayısına",
+       "x": "Yapay zekâ okulun bahçesini göremez. Bu sayıyı uydurmuş olabilir.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/yz-sohbet.svg"
+       ],
+       "id": "bil-5-t2-07",
+       "kod": "BTY.5.5.2"
+      },
+      {
+       "s": "![Eğitimde kullanılan fotoğraf sayısına göre doğru tahmin sayısı](gorsel/yz-dogruluk.svg)\nFotoğraf sayısı arttıkça doğru tahmin nasıl değişmiştir?",
+       "c": [
+        "Azalmıştır",
+        "Aynı kalmıştır",
+        "Artmıştır",
+        "Önce artıp sonra azalmıştır"
+       ],
+       "a": "Artmıştır",
+       "x": "Doğru tahmin sırasıyla 40, 70 ve 95 olmuştur.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/yz-dogruluk.svg"
+       ],
+       "id": "bil-5-t2-08",
+       "kod": "BTY.5.5.1"
+      },
+      {
+       "s": "Bir oyun, yapay zekâ ile çizim yapmak için yüz fotoğrafımızı istiyor. **Önce** ne yapmalıyız?",
+       "c": [
+        "Birkaç fotoğraf birden yollamalıyız",
+        "Ailemize danışmalıyız",
+        "Fotoğrafı hemen yüklemeliyiz",
+        "Arkadaşımızın fotoğrafını yüklemeliyiz"
+       ],
+       "a": "Ailemize danışmalıyız",
+       "x": "Yüz fotoğrafı kişisel veridir. Nerede kullanılacağı bilinmeden verilmez.",
+       "zorluk": "orta",
+       "id": "bil-5-t2-09",
+       "kod": "BTY.5.5.2"
+      },
+      {
+       "s": "Hangisi yapay zekâya örnek **değildir**?",
+       "c": [
+        "Konuşmayı anlayan asistan",
+        "Düğmesine basınca yanan lamba",
+        "Yolu trafiğe göre değiştiren harita",
+        "Yüzü tanıyan kapı"
+       ],
+       "a": "Düğmesine basınca yanan lamba",
+       "x": "Lamba yalnız düğmeye basınca yanar. Öğrenmez, tanımaz, karar vermez.",
+       "zorluk": "orta",
+       "id": "bil-5-t2-10",
+       "kod": "BTY.5.5.1"
+      },
+      {
+       "s": "![Bir yapay zekâ modelinin deneme sonuçları](gorsel/yz-test.svg)\nModel kaç fotoğrafı **doğru** tahmin etmiştir?",
+       "c": [
+        "5",
+        "4",
+        "3",
+        "2"
+       ],
+       "a": "3",
+       "x": "1, 2 ve 4 numaralı fotoğraflar doğru. 3 ve 5 numaralı kedilere köpek demiştir.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/yz-test.svg"
+       ],
+       "id": "bil-5-t2-11",
+       "kod": "BTY.5.5.1"
+      },
+      {
+       "s": "Doktor, yapay zekânın \"hasta olabilir\" dediği röntgeni kendisi de inceliyor. Bunun nedeni nedir?",
+       "c": [
+        "Yapay zekâ yanılabilir",
+        "Doktor bilgisayar kullanamaz",
+        "Hasta böyle istemez",
+        "Röntgen yazdırılamaz"
+       ],
+       "a": "Yapay zekâ yanılabilir",
+       "x": "Önemli kararlarda son sözü uzman insan söyler.",
+       "zorluk": "zor",
+       "id": "bil-5-t2-12",
+       "kod": "BTY.5.5.2"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "sorular": [
+      {
+       "s": "![Bir yapay zekâ modelinin deneme sonuçları](gorsel/yz-test.svg)\nModelin yanlışlarına bakılarak hangisi yapılmalıdır?",
+       "c": [
+        "Daha çok köpek fotoğrafıyla eğitmek",
+        "Kedi fotoğraflarını silmek",
+        "Fotoğrafları siyah beyaz yapmak",
+        "Daha çok kedi fotoğrafıyla eğitmek"
+       ],
+       "a": "Daha çok kedi fotoğrafıyla eğitmek",
+       "x": "Model köpekleri biliyor ama üç kediden ikisine köpek demiş. Kediyi daha iyi öğrenmelidir.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/yz-test.svg"
+       ],
+       "id": "bil-5-t3-01",
+       "kod": "BTY.5.5.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![Bir modelin öğrenmesinde kullanılan fotoğraf sayıları](gorsel/yz-veri.svg)\nModel hangi kuşu tanımakta **en çok** zorlanır?",
+       "c": [
+        "Güvercin",
+        "Serçe",
+        "Baykuş",
+        "Leylek"
+       ],
+       "a": "Baykuş",
+       "x": "Baykuş için yalnız 12 fotoğraf gösterilmiştir. Az örnekle öğrenme zayıf olur.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/yz-veri.svg"
+       ],
+       "id": "bil-5-t3-02",
+       "kod": "BTY.5.5.1"
+      },
+      {
+       "s": "Melis, yapay zekâya şunu yazdı: \"Adım Melis Ak, Lale Ortaokulu 5-C'deyim. Bana kesirleri anlatır mısın?\" Melis'in hangi bölümü **yazmaması** gerekirdi?",
+       "c": [
+        "Adını ve okulunu",
+        "Kesir konusunu",
+        "Soru cümlesini",
+        "Anlatma isteğini"
+       ],
+       "a": "Adını ve okulunu",
+       "x": "Kesirleri öğrenmek için ad, okul ve sınıf bilgisine gerek yoktur.",
+       "zorluk": "orta",
+       "id": "bil-5-t3-03",
+       "kod": "BTY.5.5.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Aşağıdaki işler hangi **sırayla** yapılır?\nI. Modelin yeni fotoğrafta denenmesi\nII. Çiçek fotoğraflarının toplanması\nIII. Fotoğraflara çiçek adlarının yazılması",
+       "c": [
+        "I – II – III",
+        "II – III – I",
+        "III – II – I",
+        "II – I – III"
+       ],
+       "a": "II – III – I",
+       "x": "Veri toplanır, etiketlenir, öğrenen model denenir.",
+       "zorluk": "zor",
+       "id": "bil-5-t3-04",
+       "kod": "BTY.5.5.1"
+      },
+      {
+       "s": "Yalnız gündüz çekilmiş fotoğraflarla eğitilen bir araç, gece yayaları tanıyamadı. Bunun nedeni hangisidir?",
+       "c": [
+        "Yayaların etiketlenmiş olması",
+        "Kameranın gündüz de çalışması",
+        "Verilerde gece örneğinin olmaması",
+        "Aracın çok yavaş gitmesi"
+       ],
+       "a": "Verilerde gece örneğinin olmaması",
+       "x": "Model hiç görmediği durumda yanılır.",
+       "zorluk": "zor",
+       "id": "bil-5-t3-05",
+       "kod": "BTY.5.5.1"
+      },
+      {
+       "s": "![Yapay zekâ kullanma kuralları](gorsel/yz-ilke.svg)\nHangi öğrenci afişteki kuralların **birine uymamıştır**?",
+       "c": [
+        "Sorusunu adını yazmadan soran İpek",
+        "Cevabı okumadan ödevine yapıştıran Efe",
+        "\"Yapay zekâdan yararlandım\" yazan Ali",
+        "Cevabı ders kitabıyla karşılaştıran Nur"
+       ],
+       "a": "Cevabı okumadan ödevine yapıştıran Efe",
+       "x": "Efe ödevini kendisi yapmamış ve cevabı doğrulamamıştır.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/yz-ilke.svg"
+       ],
+       "id": "bil-5-t3-06",
+       "kod": "BTY.5.5.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "\"Robot süpürge, odanın haritasını çıkarıp eşyalara çarpmadan ilerliyor.\" Bu cümlede hangi **iki** iş anlatılmıştır?",
+       "c": [
+        "Resim çizme ve yazdırma",
+        "Çevreyi algılama ve hareket etme",
+        "Şarkı önerme ve konuşma",
+        "Çeviri yapma ve yazı yazma"
+       ],
+       "a": "Çevreyi algılama ve hareket etme",
+       "x": "Robot çevresini algılıyor ve buna göre hareket ediyor.",
+       "zorluk": "zor",
+       "id": "bil-5-t3-07",
+       "kod": "BTY.5.5.1"
+      },
+      {
+       "s": "Bir şirket, müşterilerin ses kayıtlarını **izin almadan** yapay zekâsını eğitmek için kullanmıştır. Bu durum neyi ihlal eder?",
+       "c": [
+        "Ergonomi kurallarını",
+        "Dosya adlandırma kuralını",
+        "Kaynak gösterme kuralını",
+        "Kişisel verilerin korunmasını"
+       ],
+       "a": "Kişisel verilerin korunmasını",
+       "x": "Ses kaydı da kişisel veridir. İzinsiz kullanılamaz.",
+       "zorluk": "zor",
+       "id": "bil-5-t3-08",
+       "kod": "BTY.5.5.2"
+      },
+      {
+       "s": "![Meyve tanıyan karar ağacı: sarı mı, uzun mu](gorsel/meyve-agac.svg)\nBu şema **yeşil** bir armut için ne sonuç verir? Bu neyi gösterir?",
+       "c": [
+        "Elma der; şema eksiktir",
+        "Muz der; armut uzundur",
+        "Limon der; armut sarıdır",
+        "Armut der; şema doğrudur"
+       ],
+       "a": "Elma der; şema eksiktir",
+       "x": "Sarı mı? Hayır. Sonuç: Elma. Şemada armutla ilgili bir soru bulunmadığı için sonuç yanlıştır.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/meyve-agac.svg"
+       ],
+       "id": "bil-5-t3-09",
+       "kod": "BTY.5.5.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Hangi eşleştirme **yanlıştır**?",
+       "c": [
+        "Türkçeyi İngilizceye çevirme – doğal dil işleme",
+        "Kutuları taşıyan makine – robotik",
+        "Fotoğraftaki yüzü bulma – doğal dil işleme",
+        "Örneklerden öğrenme – makine öğrenmesi"
+       ],
+       "a": "Fotoğraftaki yüzü bulma – doğal dil işleme",
+       "x": "Fotoğraftaki yüzü bulmak görüntü işlemedir.",
+       "zorluk": "zor",
+       "id": "bil-5-t3-10",
+       "kod": "BTY.5.5.1"
+      },
+      {
+       "s": "Bir işe alma programı, geçmişte hep aynı şehirden seçilen kişilerle eğitildi. Program şimdi başka şehirden gelenleri eliyor. Buradaki **etik** sorun hangisidir?",
+       "c": [
+        "Haksız ayrım yapılması",
+        "Programın hızlı çalışması",
+        "Kişilerin çok olması",
+        "Programın pahalı olması"
+       ],
+       "a": "Haksız ayrım yapılması",
+       "x": "Tek yönlü veri, yapay zekânın adaletsiz karar vermesine yol açar.",
+       "zorluk": "çok zor",
+       "id": "bil-5-t3-11",
+       "kod": "BTY.5.5.2"
+      },
+      {
+       "s": "Yapay zekâyı bir arkadaşına anlatan Rüzgâr'ın hangi cümlesi **doğrudur**?",
+       "c": [
+        "\"Her şeyi doğuştan bilir.\"",
+        "\"İnternetsiz bir insan beynidir.\"",
+        "\"Üzülünce cevap vermez.\"",
+        "\"Verilerdeki benzerliklerden yararlanıp tahmin eder.\""
+       ],
+       "a": "\"Verilerdeki benzerliklerden yararlanıp tahmin eder.\"",
+       "x": "Yapay zekâ duyguları olan bir canlı değildir. Verilerden örüntü çıkarır.",
+       "zorluk": "çok zor",
+       "id": "bil-5-t3-12",
+       "kod": "BTY.5.5.1"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "sorular": [
+      {
+       "s": "![Eğitimde kullanılan fotoğraf sayısına göre doğru tahmin sayısı](gorsel/yz-dogruluk.svg)\n10 fotoğraftan 1000 fotoğrafa çıkınca 100 denemedeki yanlış tahmin sayısı kaçtan kaça inmiştir?",
+       "c": [
+        "60'tan 5'e",
+        "40'tan 95'e",
+        "60'tan 30'a",
+        "95'ten 40'a"
+       ],
+       "a": "60'tan 5'e",
+       "x": "10 fotoğrafta 100 − 40 = 60 yanlış, 1000 fotoğrafta 100 − 95 = 5 yanlış vardır.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/yz-dogruluk.svg"
+       ],
+       "id": "bil-5-t4-01",
+       "kod": "BTY.5.5.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![Etiketlenmiş dört meyve fotoğrafı](gorsel/etiket-hata.svg)\nBu etiketlerle eğitilen modele yeni bir **armut** fotoğrafı gösteriliyor. Model ne der?",
+       "c": [
+        "\"Bu bir sebzedir\"",
+        "Büyük olasılıkla \"muz\"",
+        "Kesinlikle \"armut\"",
+        "Büyük olasılıkla \"elma\""
+       ],
+       "a": "Büyük olasılıkla \"elma\"",
+       "x": "Modele armut, \"elma\" diye öğretilmiştir. \"Armut\" etiketini hiç görmemiştir.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/etiket-hata.svg"
+       ],
+       "id": "bil-5-t4-02",
+       "kod": "BTY.5.5.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![Bir öğrencinin yapay zekâ ile sohbeti](gorsel/yz-sohbet.svg)\nBu konuşmadan çıkarılabilecek **en doğru** sonuç hangisidir?",
+       "c": [
+        "Yapay zekâ bilmediği konuda da kesin konuşabilir",
+        "Yapay zekâ bütün okulları tek tek sayar",
+        "Kısa cevaplar her zaman doğrudur",
+        "Yapay zekânın hiçbir cevabı doğru değildir"
+       ],
+       "a": "Yapay zekâ bilmediği konuda da kesin konuşabilir",
+       "x": "Başkent cevabı doğrudur. Okulun ağaç sayısını ise bilemeyeceği hâlde kesin bir sayı söylemiştir.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/yz-sohbet.svg"
+       ],
+       "id": "bil-5-t4-03",
+       "kod": "BTY.5.5.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![Bir modelin öğrenmesinde kullanılan fotoğraf sayıları](gorsel/yz-veri.svg)\nModel 12 baykuş fotoğrafıyla eğitildi. Leyleklerle **aynı sayıda** olması için kaç baykuş fotoğrafı daha gerekir?",
+       "c": [
+        "812",
+        "888",
+        "800",
+        "788"
+       ],
+       "a": "788",
+       "x": "800 − 12 = 788 fotoğraf gerekir.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/yz-veri.svg"
+       ],
+       "id": "bil-5-t4-04",
+       "kod": "BTY.5.5.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Bir okul, kapıya yüz tanıma sistemi koymak istiyor. Aşağıdaki sorulardan hangisi **gizlilikle** ilgilidir?",
+       "c": [
+        "Sistem kaç saniyede açılacak?",
+        "Yüz kayıtlarını kimler görebilecek?",
+        "Kapı hangi yöne açılacak?",
+        "Kapı hangi renk olacak?"
+       ],
+       "a": "Yüz kayıtlarını kimler görebilecek?",
+       "x": "Yüz kaydı kişisel veridir. Kimin göreceği ve ne kadar saklanacağı bilinmelidir.",
+       "zorluk": "çok zor",
+       "id": "bil-5-t4-05",
+       "kod": "BTY.5.5.2"
+      },
+      {
+       "s": "![Meyve tanıyan karar ağacı: sarı mı, uzun mu](gorsel/meyve-agac.svg)\nŞemaya \"Üzeri pürüzlü mü?\" sorusu eklenip portakalın da tanınması isteniyor. Portakal sarı **olmadığına** göre soru nereye eklenmelidir?",
+       "c": [
+        "\"Uzun mu?\" sorusunun Hayır yoluna",
+        "Muzdan sonraya",
+        "\"Sarı mı?\" sorusunun Hayır yoluna",
+        "\"Uzun mu?\" sorusunun Evet yoluna"
+       ],
+       "a": "\"Sarı mı?\" sorusunun Hayır yoluna",
+       "x": "Sarı olmayan meyveler Hayır yolundan gider. Elma ile portakal burada ayrılmalıdır.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/meyve-agac.svg"
+       ],
+       "id": "bil-5-t4-06",
+       "kod": "BTY.5.5.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Haber: \"Bir futbolcunun hiç söylemediği sözleri söylüyormuş gibi gösteren yapay zekâ videosu on binlerce kez paylaşıldı.\"\nBu videoyu gören kişinin **en doğru** davranışı hangisidir?",
+       "c": [
+        "Doğrulamadan paylaşmamak",
+        "Videoyu indirip saklamak",
+        "Komik olduğu için yaymak",
+        "Futbolcuya kızgın yorum yazmak"
+       ],
+       "a": "Doğrulamadan paylaşmamak",
+       "x": "Gördüğümüz her video gerçek olmayabilir. Güvenilir kaynaktan doğrulanmalıdır.",
+       "zorluk": "çok zor",
+       "id": "bil-5-t4-07",
+       "kod": "BTY.5.5.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![Yapay zekânın kullanıldığı alanlar](gorsel/yz-alan.svg)\nAşağıdaki cümlelerden hangisi çizelgedeki **IV. alana** örnektir?",
+       "c": [
+        "Uygulama, aileye görülecek üç müze listeledi",
+        "Uygulama, yağmurdan önce ekim yapılmasını önerdi",
+        "Uygulama, Ayşe'nin yanlış yaptığı konudan yeni sorular verdi",
+        "Uygulama, akciğer filmindeki lekeyi gösterdi"
+       ],
+       "a": "Uygulama, Ayşe'nin yanlış yaptığı konudan yeni sorular verdi",
+       "x": "IV. alan eğitimdir: öğrenciye göre soru seçer.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/yz-alan.svg"
+       ],
+       "id": "bil-5-t4-08",
+       "kod": "BTY.5.5.1"
+      },
+      {
+       "s": "Dört öğrenci \"Yapay zekâ ödevimi yapabilir mi?\" sorusunu tartışıyor.\nAda: Yazdırırım, öğretmen anlamaz.\nBora: Anlamadığım yeri açıklamasını isterim, ödevi ben yazarım.\nCem: Hiç kullanmam, zararlıdır.\nDerya: Kopyalarım ama altına adımı yazarım.\nYapay zekâyı hem **yararlı** hem **dürüst** kullanan kimdir?",
+       "c": [
+        "Cem",
+        "Bora",
+        "Ada",
+        "Derya"
+       ],
+       "a": "Bora",
+       "x": "Bora öğrenmek için yararlanıyor, ödevi kendisi yazıyor. Cem ise hiç kullanmıyor.",
+       "zorluk": "çok zor",
+       "id": "bil-5-t4-09",
+       "kod": "BTY.5.5.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Bir model iki tür fotoğrafla eğitildi: karda duran kurtlar ve çimende duran köpekler. Model, **karda duran bir köpeğe** \"kurt\" dedi. Model neyi öğrenmiş olabilir?",
+       "c": [
+        "Kurtların sesini",
+        "Köpeklerin bütün türlerini",
+        "Çimenin nasıl büyüdüğünü",
+        "Hayvana değil, kara bakmayı"
+       ],
+       "a": "Hayvana değil, kara bakmayı",
+       "x": "Bütün kurt fotoğraflarında kar vardı. Model, karı kurtun işareti sanmıştır.",
+       "zorluk": "çok zor",
+       "id": "bil-5-t4-10",
+       "kod": "BTY.5.5.1"
+      },
+      {
+       "s": "Bir yapay zekâ uygulamasının kuralları şöyledir: \"Yazdıklarınız saklanır. Üçüncü kişilerle paylaşılabilir.\" Bu uygulamayı kullanacak biri için hangisi **söylenemez**?",
+       "c": [
+        "Yazdıklarını başkaları görebilir",
+        "Sırlarını güvenle yazabilir",
+        "Başka bir uygulama arayabilir",
+        "Kişisel bilgi yazmaktan kaçınmalıdır"
+       ],
+       "a": "Sırlarını güvenle yazabilir",
+       "x": "Yazılanlar saklanıp paylaşılabildiği için sır ve kişisel bilgi yazılmaz.",
+       "zorluk": "çok zor",
+       "id": "bil-5-t4-11",
+       "kod": "BTY.5.5.2"
+      },
+      {
+       "s": "![Yapay zekânın alt dalları çizelgesi](gorsel/yz-dallar.svg)\n\"Robot garson, müşterinin **konuşmasını anlıyor**, yüzünden onu **tanıyor** ve tepsiyi masaya **götürüyor**.\" Koyu yazılan üç iş sırasıyla hangi dallarla ilgilidir?",
+       "c": [
+        "Görüntü işleme – doğal dil işleme – robotik",
+        "Robotik – görüntü işleme – doğal dil işleme",
+        "Doğal dil işleme – görüntü işleme – robotik",
+        "Doğal dil işleme – robotik – görüntü işleme"
+       ],
+       "a": "Doğal dil işleme – görüntü işleme – robotik",
+       "x": "Konuşmayı anlama doğal dil işleme, yüzü tanıma görüntü işleme, tepsiyi taşıma robotiktir.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/yz-dallar.svg"
+       ],
+       "id": "bil-5-t4-12",
+       "kod": "BTY.5.5.1",
+       "cikmisTarzi": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bil-6",
+   "ad": "Yazılım Tasarımı ve Programlama",
+   "unite": 6,
+   "uniteAd": "Yazılım Tasarımı ve Programlama",
+   "kodlar": [
+    "BTY.5.6.1",
+    "BTY.5.6.2",
+    "BTY.5.6.3",
+    "BTY.5.6.4"
+   ],
+   "haftalar": null,
+   "not": "### 1. Algoritma\n**Algoritma:** Bir problemi çözmek için izlenen **sıralı ve açık** adımlar. Yemek tarifi de bir algoritmadır.\n\nÖnce problem belirlenir. **Girdi:** Elimizde olan bilgi. **Çıktı:** Ulaşmak istediğimiz sonuç.\n\n### 2. Akış şeması\n| Şekil | Anlamı |\n|---|---|\n| Oval | Başla, bitir |\n| Paralelkenar | Bilgi alma, sonucu yazma |\n| Dikdörtgen | İşlem |\n| Eşkenar dörtgen | Karar (evet / hayır sorusu) |\n\n### 3. Üç temel yapı\n- **Doğrusal (sıralı):** Adımlar art arda yapılır.\n- **Karar:** \"**Eğer** yağmur varsa şemsiye al, **değilse** alma.\"\n- **Döngü:** Aynı adımlar tekrarlanır. Kodu kısaltır.\n\n### 4. Kodun parçaları\n- **Değişken:** Değeri değişebilen bilgi kutusu (puan, can). **Sabit:** Değeri değişmeyen bilgi.\n- **Matematiksel operatör:** + − × ÷ · **Karşılaştırma:** > < = · **Mantıksal:** **ve** (ikisi de doğru olmalı), **veya** (biri yeter), **değil**.\n\n### 5. Test etme ve hata ayıklama\nProgram denenir. Beklenen sonuç çıkmazsa hatalı adım bulunup düzeltilir. Buna **hata ayıklama** (debug) denir.\n\n### 6. Blok tabanlı kodlama\nHazır bloklar yapboz gibi birleştirilir. Blok türleri: **olay** (bayrak tıklanınca), **hareket** (git, dön), **görünüm** (de), **kontrol** (tekrarla, eğer, bekle).\n\nYazılım geliştirme sırası: **Planla → tasarla → kodla → test et → düzelt.**\n\n> **Örnek:** puan = 0, sonra 3 kez \"puanı 2 artır\". Sonuç: 2 + 2 + 2 = 6.\n\n### Sık yapılan hatalar\n- Adımların sırasını önemsememek: Önce ayakkabı, sonra çorap giyilmez.\n- Döngünün içi ile dışını karıştırmak: Yalnız içindeki bloklar tekrarlanır.\n- Robotun dönünce ilerlediğini sanmak: \"Dön\" yalnız yönü değiştirir.",
+   "testler": [
+    {
+     "no": 1,
+     "sorular": [
+      {
+       "s": "Bir problemi çözmek için izlenen sıralı adımlara ne denir?",
+       "c": [
+        "Modem",
+        "Klasör",
+        "Piksel",
+        "Algoritma"
+       ],
+       "a": "Algoritma",
+       "x": "Algoritma, çözüm adımlarının sıralı listesidir.",
+       "zorluk": "kolay",
+       "id": "bil-6-t1-01",
+       "kod": "BTY.5.6.1"
+      },
+      {
+       "s": "![Akış şeması şekilleri: I oval, II paralelkenar, III dikdörtgen, IV eşkenar dörtgen](gorsel/semboller.svg)\nAlgoritmanın **başladığını ve bittiğini** gösteren şekil hangisidir?",
+       "c": [
+        "I",
+        "III",
+        "II",
+        "IV"
+       ],
+       "a": "I",
+       "x": "Oval şekil \"Başla\" ve \"Bitir\" için kullanılır.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/semboller.svg"
+       ],
+       "id": "bil-6-t1-02",
+       "kod": "BTY.5.6.1"
+      },
+      {
+       "s": "Çay demlemek için **ilk** yapılması gereken hangisidir?",
+       "c": [
+        "Bardağı yıkamak",
+        "Çaydanlığa su koymak",
+        "Çayı içmek",
+        "Çayı bardağa dökmek"
+       ],
+       "a": "Çaydanlığa su koymak",
+       "x": "Su olmadan öteki adımlar yapılamaz.",
+       "zorluk": "kolay",
+       "id": "bil-6-t1-03",
+       "kod": "BTY.5.6.1"
+      },
+      {
+       "s": "![Blok kodu](gorsel/blok-selam.svg)\nProgram çalışınca **ilk** ne söylenir?",
+       "c": [
+        "Merhaba!",
+        "Bayrak",
+        "Nasılsın?",
+        "2 saniye"
+       ],
+       "a": "Merhaba!",
+       "x": "Bloklar yukarıdan aşağıya sırayla çalışır.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/blok-selam.svg"
+       ],
+       "id": "bil-6-t1-04",
+       "kod": "BTY.5.6.4"
+      },
+      {
+       "s": "![Blok kodu](gorsel/blok-kare.svg)\n\"90 derece dön\" bloğu kaç kez çalışır?",
+       "c": [
+        "1",
+        "4",
+        "90",
+        "2"
+       ],
+       "a": "4",
+       "x": "Blok, \"4 kez tekrarla\" döngüsünün içindedir.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/blok-kare.svg"
+       ],
+       "id": "bil-6-t1-05",
+       "kod": "BTY.5.6.3"
+      },
+      {
+       "s": "Programdaki hataları bulup düzeltme işine ne denir?",
+       "c": [
+        "Yazdırma",
+        "Hata ayıklama",
+        "Sıkıştırma",
+        "Kırpma"
+       ],
+       "a": "Hata ayıklama",
+       "x": "Hata ayıklama, hatalı adımı bulup düzeltmektir.",
+       "zorluk": "kolay",
+       "id": "bil-6-t1-06",
+       "kod": "BTY.5.6.2"
+      },
+      {
+       "s": "![Robot ızgarası: robot sola yakın karede sağa bakıyor, yıldız aynı satırda](gorsel/robot-1.svg)\nRobot yıldıza ulaşmak için kaç kare ilerlemelidir?",
+       "c": [
+        "2",
+        "4",
+        "3",
+        "5"
+       ],
+       "a": "3",
+       "x": "Robot sağa bakıyor. Yıldız üç kare ilerisinde.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/robot-1.svg"
+       ],
+       "id": "bil-6-t1-07",
+       "kod": "BTY.5.6.1"
+      },
+      {
+       "s": "Oyundaki \"puan\" gibi, değeri oyun boyunca değişebilen bilgiye ne denir?",
+       "c": [
+        "Değişken",
+        "Sabit",
+        "Klasör",
+        "Slayt"
+       ],
+       "a": "Değişken",
+       "x": "Değişken, değeri değişebilen bir bilgi kutusudur.",
+       "zorluk": "kolay",
+       "id": "bil-6-t1-08",
+       "kod": "BTY.5.6.3"
+      },
+      {
+       "s": "![Dört blok: I hareket, II görünüm, III kontrol, IV olay](gorsel/kod-turleri.svg)\nKarakteri **hareket ettiren** blok hangisidir?",
+       "c": [
+        "III",
+        "IV",
+        "II",
+        "I"
+       ],
+       "a": "I",
+       "x": "\"10 adım git\" bloğu hareket bloğudur.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/kod-turleri.svg"
+       ],
+       "id": "bil-6-t1-09",
+       "kod": "BTY.5.6.4"
+      },
+      {
+       "s": "![Fide dikme akış şeması](gorsel/akis-fide.svg)\nSoru işaretli yere hangisi gelmelidir?",
+       "c": [
+        "Fideyi kopar",
+        "Çukur kaz",
+        "Fideyi sula",
+        "Toprağı kaldır"
+       ],
+       "a": "Fideyi sula",
+       "x": "Dikilen fide son olarak sulanır.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/akis-fide.svg"
+       ],
+       "id": "bil-6-t1-10",
+       "kod": "BTY.5.6.1"
+      },
+      {
+       "s": "Aynı işi birçok kez yaptırmak için hangi yapı kullanılır?",
+       "c": [
+        "Karar",
+        "Sabit",
+        "Döngü",
+        "Başlık"
+       ],
+       "a": "Döngü",
+       "x": "Döngü, içindeki adımları tekrarlar.",
+       "zorluk": "orta",
+       "id": "bil-6-t1-11",
+       "kod": "BTY.5.6.3"
+      },
+      {
+       "s": "![Yazılım geliştirme adımları: planla, tasarla, kodla, test et](gorsel/yazilim-adim.svg)\nSoru işaretli yere hangisi gelmelidir?",
+       "c": [
+        "Yazdır",
+        "Uyu",
+        "Sil",
+        "Test et"
+       ],
+       "a": "Test et",
+       "x": "Kodlanan program denenir, hatalar bulunur.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/yazilim-adim.svg"
+       ],
+       "id": "bil-6-t1-12",
+       "kod": "BTY.5.6.4"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "sorular": [
+      {
+       "s": "![Şemsiye alma akış şeması](gorsel/akis-semsiye.svg)\nYağmur **yoksa** ne yapılır?",
+       "c": [
+        "Şapka takılır",
+        "Şemsiye alınır",
+        "Evde kalınır",
+        "Pencere kapatılır"
+       ],
+       "a": "Şapka takılır",
+       "x": "\"Hayır\" yolu \"Şapka tak\" adımına gider.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/akis-semsiye.svg"
+       ],
+       "id": "bil-6-t2-01",
+       "kod": "BTY.5.6.1"
+      },
+      {
+       "s": "![Blok kodu](gorsel/blok-puan.svg)\nProgram sonunda hangi sayı söylenir?",
+       "c": [
+        "5",
+        "10",
+        "7",
+        "2"
+       ],
+       "a": "10",
+       "x": "Puan 0'dan başlar, 5 kez 2 artar: 5 × 2 = 10.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/blok-puan.svg"
+       ],
+       "id": "bil-6-t2-02",
+       "kod": "BTY.5.6.3"
+      },
+      {
+       "s": "![İki sayı ile işlem yapan akış şeması](gorsel/akis-toplam.svg)\nA = 7 ve B = 5 girilirse ekrana ne yazılır?",
+       "c": [
+        "12",
+        "2",
+        "75",
+        "35"
+       ],
+       "a": "12",
+       "x": "T = 7 + 5 = 12.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/akis-toplam.svg"
+       ],
+       "id": "bil-6-t2-03",
+       "kod": "BTY.5.6.1"
+      },
+      {
+       "s": "![Robot ızgarası: robot sol altta yukarı bakıyor, yıldız sağ üstte](gorsel/robot-2.svg)\nRobotu yıldıza götüren komutlar hangisidir?",
+       "c": [
+        "Sağa dön, 2 ilerle, 2 ilerle",
+        "2 ilerle, sola dön, 2 ilerle",
+        "2 ilerle, sağa dön, 2 ilerle",
+        "3 ilerle, sağa dön, 1 ilerle"
+       ],
+       "a": "2 ilerle, sağa dön, 2 ilerle",
+       "x": "Robot yukarı bakıyor. 2 kare çıkar, sağa döner, 2 kare gider.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/robot-2.svg"
+       ],
+       "id": "bil-6-t2-04",
+       "kod": "BTY.5.6.4"
+      },
+      {
+       "s": "![Blok kodu](gorsel/blok-eger.svg)\nSıcaklık 25 iken program ne söyler?",
+       "c": [
+        "Hiçbir şey",
+        "Hava serin",
+        "25",
+        "Hava sıcak"
+       ],
+       "a": "Hava serin",
+       "x": "25, 30'dan büyük değildir. \"Değilse\" bölümü çalışır.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/blok-eger.svg"
+       ],
+       "id": "bil-6-t2-05",
+       "kod": "BTY.5.6.3"
+      },
+      {
+       "s": "Bir alışveriş programı, ürünlerin fiyatlarını alıp **toplamı** gösteriyor. Programın **girdisi** nedir?",
+       "c": [
+        "Ekranın rengi",
+        "Toplama işlemi",
+        "Toplam tutar",
+        "Ürün fiyatları"
+       ],
+       "a": "Ürün fiyatları",
+       "x": "Girdi programa verilen bilgidir. Toplam ise çıktıdır.",
+       "zorluk": "orta",
+       "id": "bil-6-t2-06",
+       "kod": "BTY.5.6.1"
+      },
+      {
+       "s": "Diş fırçalama algoritması: \"1. Macunu sür. 2. Dişlerini fırçala. 3. Fırçayı eline al. 4. Ağzını çalkala.\"\nHata nasıl düzeltilir?",
+       "c": [
+        "2. adım sona alınır",
+        "3. adım başa alınır",
+        "4. adım silinir",
+        "1. adım silinir"
+       ],
+       "a": "3. adım başa alınır",
+       "x": "Fırça ele alınmadan macun sürülemez.",
+       "zorluk": "orta",
+       "id": "bil-6-t2-07",
+       "kod": "BTY.5.6.2"
+      },
+      {
+       "s": "![Blok kodu](gorsel/blok-duz.svg)\nBu kodu **kısaltmak** için hangisi kullanılır?",
+       "c": [
+        "1 kez tekrarla: 10 adım git",
+        "10 kez tekrarla: 5 adım git",
+        "5 kez tekrarla: 50 adım git",
+        "5 kez tekrarla: 10 adım git"
+       ],
+       "a": "5 kez tekrarla: 10 adım git",
+       "x": "\"10 adım git\" bloğu 5 kez yazılmıştır. Döngü aynı işi iki blokla yapar.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/blok-duz.svg"
+       ],
+       "id": "bil-6-t2-08",
+       "kod": "BTY.5.6.4"
+      },
+      {
+       "s": "Hangisi oyunda **sabit** olarak tutulabilir?",
+       "c": [
+        "Bir haftadaki gün sayısı",
+        "Oyuncunun puanı",
+        "Kalan can",
+        "Kalan süre"
+       ],
+       "a": "Bir haftadaki gün sayısı",
+       "x": "Bir hafta her zaman 7 gündür. Diğerleri oyun boyunca değişir.",
+       "zorluk": "orta",
+       "id": "bil-6-t2-09",
+       "kod": "BTY.5.6.3"
+      },
+      {
+       "s": "![Akış şeması şekilleri: I oval, II paralelkenar, III dikdörtgen, IV eşkenar dörtgen](gorsel/semboller.svg)\n\"Hava soğuk mu?\" sorusu akış şemasında hangi şeklin içine yazılır?",
+       "c": [
+        "III",
+        "I",
+        "IV",
+        "II"
+       ],
+       "a": "IV",
+       "x": "Evet / hayır soruları eşkenar dörtgen (karar) şekline yazılır.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/semboller.svg"
+       ],
+       "id": "bil-6-t2-10",
+       "kod": "BTY.5.6.1"
+      },
+      {
+       "s": "![Bir programın deneme tablosu](gorsel/test-tablo.svg)\nProgram hangi sayıda **hata** vermiştir?",
+       "c": [
+        "0",
+        "3",
+        "12",
+        "5"
+       ],
+       "a": "12",
+       "x": "12 girilince 24 beklenir, program 14 yazmıştır.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/test-tablo.svg"
+       ],
+       "id": "bil-6-t2-11",
+       "kod": "BTY.5.6.2"
+      },
+      {
+       "s": "![Blok kodu](gorsel/blok-kare.svg)\nKarakter yürürken çizgi çizerse hangi şekil oluşur?",
+       "c": [
+        "Daire",
+        "Altıgen",
+        "Üçgen",
+        "Kare"
+       ],
+       "a": "Kare",
+       "x": "Dört eşit kenar ve dört dik dönüş kare oluşturur.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/blok-kare.svg"
+       ],
+       "id": "bil-6-t2-12",
+       "kod": "BTY.5.6.4"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "sorular": [
+      {
+       "s": "![Bir sayı ile iki işlem yapan akış şeması](gorsel/akis-iki.svg)\nPrograma 5 girilirse ekrana ne yazılır?",
+       "c": [
+        "27",
+        "12",
+        "15",
+        "19"
+       ],
+       "a": "19",
+       "x": "5 × 3 = 15, 15 + 4 = 19.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/akis-iki.svg"
+       ],
+       "id": "bil-6-t3-01",
+       "kod": "BTY.5.6.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![Blok kodu](gorsel/blok-puan2.svg)\nProgram sonunda hangi sayı söylenir?",
+       "c": [
+        "11",
+        "25",
+        "29",
+        "21"
+       ],
+       "a": "21",
+       "x": "10 + 3 × 5 = 25, 25 − 4 = 21. \"4 azalt\" bloğu döngünün dışındadır.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/blok-puan2.svg"
+       ],
+       "id": "bil-6-t3-02",
+       "kod": "BTY.5.6.3"
+      },
+      {
+       "s": "![Robot ızgarası: robot sağa bakıyor; A, B, C, D kareleri işaretli](gorsel/robot-5.svg)\nRobota şu kod verilirse hangi karede durur?\n![Robotun kodu](gorsel/blok-robot.svg)",
+       "c": [
+        "C",
+        "A",
+        "B",
+        "D"
+       ],
+       "a": "A",
+       "x": "Robot 2 kare sağa gider, sola (yukarı) döner, 1 kare çıkar.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/robot-5.svg",
+        "gorsel/blok-robot.svg"
+       ],
+       "id": "bil-6-t3-03",
+       "kod": "BTY.5.6.4"
+      },
+      {
+       "s": "![Blok kodu](gorsel/blok-bug.svg)\nOyuncu 4 puan toplamalıyken program 0 söylüyor. Hata nasıl düzeltilir?",
+       "c": [
+        "Döngü 8 kez çalıştırılır",
+        "\"puanı 1 artır\" silinir",
+        "\"puanı söyle\" silinir",
+        "\"puan = 0\" döngünün üstüne alınır"
+       ],
+       "a": "\"puan = 0\" döngünün üstüne alınır",
+       "x": "Puan her turda yeniden sıfırlanıyor. Sıfırlama, döngüden önce bir kez yapılmalıdır.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/blok-bug.svg"
+       ],
+       "id": "bil-6-t3-04",
+       "kod": "BTY.5.6.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![Blok kodu](gorsel/blok-ve.svg)\nCan 2, anahtar 0 iken program ne söyler?",
+       "c": [
+        "Açılmadı",
+        "Kapı açıldı",
+        "2",
+        "Hiçbir şey"
+       ],
+       "a": "Açılmadı",
+       "x": "\"Ve\" için iki koşul da doğru olmalıdır. Anahtar 1 değildir.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/blok-ve.svg"
+       ],
+       "id": "bil-6-t3-05",
+       "kod": "BTY.5.6.3"
+      },
+      {
+       "s": "![Puana göre karar veren akış şeması](gorsel/akis-not.svg)\nPuanı **tam 50** olan öğrenci için ne yazılır?",
+       "c": [
+        "50",
+        "Tekrar et",
+        "İkisi birden",
+        "Başardın"
+       ],
+       "a": "Tekrar et",
+       "x": "50, 50'den büyük değildir. Cevap \"Hayır\" olur.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/akis-not.svg"
+       ],
+       "id": "bil-6-t3-06",
+       "kod": "BTY.5.6.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Karşıya geçme algoritması: \"1. Kaldırımda dur. 2. Işığa bak. 3. Yeşilse geç, kırmızıysa bekle. 4. Karşıya ulaş.\"\n**Karar** hangi adımda verilir?",
+       "c": [
+        "1",
+        "2",
+        "3",
+        "4"
+       ],
+       "a": "3",
+       "x": "3. adımda ışığın rengine göre iki ayrı yol vardır.",
+       "zorluk": "zor",
+       "id": "bil-6-t3-07",
+       "kod": "BTY.5.6.1"
+      },
+      {
+       "s": "![Engelli robot ızgarası](gorsel/robot-3.svg)\nRobot duvarlardan geçemez. Yıldıza ulaşan komutlar hangisidir?",
+       "c": [
+        "4 ilerle",
+        "Sağa dön, 1 ilerle, sola dön, 4 ilerle, sola dön, 1 ilerle",
+        "Sola dön, 1 ilerle, sağa dön, 4 ilerle, sağa dön, 1 ilerle",
+        "Sola dön, 1 ilerle, sağa dön, 3 ilerle, sağa dön, 1 ilerle"
+       ],
+       "a": "Sola dön, 1 ilerle, sağa dön, 4 ilerle, sağa dön, 1 ilerle",
+       "x": "Robot bir kare yukarı çıkıp duvarın üstünden geçer, 4 kare sağa gider, 1 kare iner.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/robot-3.svg"
+       ],
+       "id": "bil-6-t3-08",
+       "kod": "BTY.5.6.4"
+      },
+      {
+       "s": "![Üç öğrencinin oyun bilgileri](gorsel/degisken-tablo.svg)\nKural: \"**Eğer** puan 50'den büyük **ve** can 0'dan büyük ise sonraki bölüme geç.\" Kim geçer?",
+       "c": [
+        "Ece ve Lale",
+        "Yalnız Lale",
+        "Umut ve Lale",
+        "Yalnız Umut"
+       ],
+       "a": "Yalnız Lale",
+       "x": "Ece'nin puanı, Umut'un canı yetersiz. İki koşulu da sağlayan Lale'dir.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/degisken-tablo.svg"
+       ],
+       "id": "bil-6-t3-09",
+       "kod": "BTY.5.6.3",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Bir oyunda kahraman sağ oka basınca **sola** gidiyor. Önce hangi bloğa bakılmalıdır?",
+       "c": [
+        "Sağ oka basılınca çalışan hareket bloğuna",
+        "Oyunun adını yazan bloğa",
+        "Puanı artıran bloğa",
+        "Müziği çalan bloğa"
+       ],
+       "a": "Sağ oka basılınca çalışan hareket bloğuna",
+       "x": "Hata, sağ ok ile başlayan hareket bloğunda aranır.",
+       "zorluk": "zor",
+       "id": "bil-6-t3-10",
+       "kod": "BTY.5.6.2"
+      },
+      {
+       "s": "![Blok kodu](gorsel/blok-ic.svg)\n\"Zıpla\" kaç kez söylenir?",
+       "c": [
+        "5",
+        "3",
+        "6",
+        "2"
+       ],
+       "a": "6",
+       "x": "İçteki döngü 2 kez, dıştaki 3 kez çalışır: 3 × 2 = 6.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/blok-ic.svg"
+       ],
+       "id": "bil-6-t3-11",
+       "kod": "BTY.5.6.4"
+      },
+      {
+       "s": "![Sayaçlı döngü akış şeması](gorsel/akis-dongu.svg)\nŞemaya göre kaç kez zıplanır?",
+       "c": [
+        "5",
+        "4",
+        "1",
+        "6"
+       ],
+       "a": "5",
+       "x": "Sayaç 0'dan başlar, her zıplamada 1 artar ve 5 olunca durur.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/akis-dongu.svg"
+       ],
+       "id": "bil-6-t3-12",
+       "kod": "BTY.5.6.1"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "sorular": [
+      {
+       "s": "![Bir sayı ile iki işlem yapan akış şeması](gorsel/akis-iki.svg)\nEkrana **22** yazıldığına göre programa hangi sayı girilmiştir?",
+       "c": [
+        "5",
+        "18",
+        "7",
+        "6"
+       ],
+       "a": "6",
+       "x": "Tersten gidilir: 22 − 4 = 18, 18 ÷ 3 = 6.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/akis-iki.svg"
+       ],
+       "id": "bil-6-t4-01",
+       "kod": "BTY.5.6.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![Blok kodu](gorsel/blok-kare-eksik.svg)\nAynı kod bu kez karakteri **200 adım** yürütüp durdurmalıdır. Soru işareti yerine ne yazılır?",
+       "c": [
+        "2",
+        "4",
+        "20",
+        "100"
+       ],
+       "a": "2",
+       "x": "Her turda 100 adım gidilir. 200 adım için 2 tur gerekir.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/blok-kare-eksik.svg"
+       ],
+       "id": "bil-6-t4-02",
+       "kod": "BTY.5.6.4",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![Blok kodu](gorsel/blok-ic.svg)\nProgram baştan sona çalışınca \"Alkış\" ve \"Zıpla\" **toplam** kaç kez söylenir?",
+       "c": [
+        "9",
+        "12",
+        "6",
+        "5"
+       ],
+       "a": "9",
+       "x": "Her turda 1 alkış ve 2 zıplama vardır: 3 × 3 = 9.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/blok-ic.svg"
+       ],
+       "id": "bil-6-t4-03",
+       "kod": "BTY.5.6.3",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![Bir programın deneme tablosu](gorsel/test-tablo.svg)\nProgramı yazan öğrenci yalnız 0 ile deneyip \"Programım doğru.\" deseydi ne olurdu?",
+       "c": [
+        "Program hiç çalışmazdı",
+        "Hata kendiliğinden düzelirdi",
+        "12 için doğru sonuç çıkardı",
+        "Hatayı fark edemezdi"
+       ],
+       "a": "Hatayı fark edemezdi",
+       "x": "0 için sonuç doğrudur. Hata ancak farklı sayılarla denenince görülür.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/test-tablo.svg"
+       ],
+       "id": "bil-6-t4-04",
+       "kod": "BTY.5.6.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![Şifre kontrol eden akış şeması](gorsel/akis-tahmin.svg)\nDoğru şifre 7'dir. Bir kişi sırayla 3, 9 ve 7 girerse \"Şifreyi al\" adımı kaç kez çalışır?",
+       "c": [
+        "2",
+        "1",
+        "7",
+        "3"
+       ],
+       "a": "3",
+       "x": "3 ve 9 yanlıştır, şema başa döner. Üçüncü girişte (7) kapı açılır.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/akis-tahmin.svg"
+       ],
+       "id": "bil-6-t4-05",
+       "kod": "BTY.5.6.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![Robot ızgarası: robot sol üstte sağa bakıyor, yıldız sağ altta](gorsel/robot-4.svg)\n\"2 kez tekrarla\" döngüsünün içine hangi komutlar yazılırsa robot yıldıza ulaşır?",
+       "c": [
+        "3 ilerle, sola dön",
+        "3 ilerle, sağa dön",
+        "Sağa dön, 2 ilerle",
+        "2 ilerle, sağa dön"
+       ],
+       "a": "3 ilerle, sağa dön",
+       "x": "Birinci tur: 3 kare sağa, aşağı dön. İkinci tur: 3 kare aşağı. Robot yıldızın karesindedir.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/robot-4.svg"
+       ],
+       "id": "bil-6-t4-06",
+       "kod": "BTY.5.6.4"
+      },
+      {
+       "s": "![Blok kodu](gorsel/blok-eger.svg)\nBu programın \"Hava sıcak\" demesi için sıcaklık **en az** kaç olmalıdır? (Sıcaklık tam sayıdır.)",
+       "c": [
+        "30",
+        "31",
+        "25",
+        "29"
+       ],
+       "a": "31",
+       "x": "Koşul \"30'dan büyük\"tür. 30 bu koşulu sağlamaz.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/blok-eger.svg"
+       ],
+       "id": "bil-6-t4-07",
+       "kod": "BTY.5.6.3",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "İki öğrenci \"Üç sayının en büyüğünü bul.\" problemini çözdü. Kaan'ın algoritması 4, 9, 2 için 9 verdi; 8, 3, 5 için 5 verdi. Kaan'ın algoritması için hangisi söylenebilir?",
+       "c": [
+        "Hatalıdır, 8 bulunmalıydı",
+        "Hatalıdır, 2 bulunmalıydı",
+        "Doğrudur, iki sonuç da tek sayıdır",
+        "Doğrudur, birinci deneme yeterlidir"
+       ],
+       "a": "Hatalıdır, 8 bulunmalıydı",
+       "x": "İkinci denemede en büyük sayı 8'dir. Tek doğru sonuç, algoritmanın doğru olduğunu göstermez.",
+       "zorluk": "çok zor",
+       "id": "bil-6-t4-08",
+       "kod": "BTY.5.6.2"
+      },
+      {
+       "s": "Bir asansör şöyle çalışıyor: \"**Eğer** kapı kapalı **ve** ağırlık 320 kg'dan az ise hareket et.\" Asansör hangi durumda hareket eder?",
+       "c": [
+        "Kapı kapalı, ağırlık 400 kg",
+        "Kapı açık, ağırlık 100 kg",
+        "Kapı kapalı, ağırlık 250 kg",
+        "Kapı açık, ağırlık 350 kg"
+       ],
+       "a": "Kapı kapalı, ağırlık 250 kg",
+       "x": "\"Ve\" kullanıldığı için iki koşul da sağlanmalıdır.",
+       "zorluk": "çok zor",
+       "id": "bil-6-t4-09",
+       "kod": "BTY.5.6.1"
+      },
+      {
+       "s": "Bir yarışma programında puan 20 ile başlıyor. Her doğru cevap puanı 10 artırıyor, her yanlış cevap 5 azaltıyor. 4 doğru ve 2 yanlış yapan oyuncunun puanı kaç olur?",
+       "c": [
+        "60",
+        "50",
+        "30",
+        "40"
+       ],
+       "a": "50",
+       "x": "20 + 4 × 10 − 2 × 5 = 20 + 40 − 10 = 50.",
+       "zorluk": "çok zor",
+       "id": "bil-6-t4-10",
+       "kod": "BTY.5.6.3",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![Blok kodu](gorsel/blok-sonsuz.svg)\nBu program için hangisi **söylenemez**?",
+       "c": [
+        "Bayrağa tıklanınca başlar",
+        "Karakter kenara değince geri döner",
+        "10 adım gidince kendiliğinden biter",
+        "Adımlar durdurulana kadar tekrarlanır"
+       ],
+       "a": "10 adım gidince kendiliğinden biter",
+       "x": "\"Sürekli tekrarla\" döngüsü, program durdurulana kadar sürer.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/blok-sonsuz.svg"
+       ],
+       "id": "bil-6-t4-11",
+       "kod": "BTY.5.6.4"
+      },
+      {
+       "s": "Bir grup \"Çöp Toplama\" oyunu yapıyor. Ela oyunun amacını yazdı, Can ekranları çizdi, Su blokları birleştirdi. Oyunu deneyen arkadaşları \"Çöpe dokununca puan artmıyor.\" dedi. Grup şimdi ne yapmalıdır?",
+       "c": [
+        "Oyunun amacını silip baştan yazmalı",
+        "Ekran çizimlerini daha renkli yapmalı",
+        "Puan bloğunu düzeltip oyunu yeniden denemeli",
+        "Oyunu olduğu gibi yayımlamalı"
+       ],
+       "a": "Puan bloğunu düzeltip oyunu yeniden denemeli",
+       "x": "Testte bulunan hata ayıklanır, sonra program yeniden test edilir.",
+       "zorluk": "çok zor",
+       "id": "bil-6-t4-12",
+       "kod": "BTY.5.6.4",
+       "cikmisTarzi": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

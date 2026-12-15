@@ -1,4 +1,13 @@
-import type { SpeciesInfo, SpeciesId, FenTrait, WardrobeItem, DailyWord, DailyIdiom } from '../types';
+import type {
+  SpeciesInfo,
+  SpeciesId,
+  FenTrait,
+  WardrobeItem,
+  DailyWord,
+  DailyIdiom,
+  HomeCatalogItem,
+  YardCatalogItem,
+} from '../types';
 
 export const SPECIES_LIST: SpeciesInfo[] = [
   {
@@ -299,6 +308,135 @@ export const WARDROBE_ITEMS: WardrobeItem[] = [
     description: 'Altın yaprakların süzüldüğü dingin orman deresi.',
     tokenCost: 45,
     previewColor: '#F4ECDD',
+  },
+];
+
+export const AXO_HOMES: HomeCatalogItem[] = [
+  {
+    id: 'shell',
+    name: 'Deniz Kabuğu Evi',
+    description: 'İnci pembe spiral kabuk, çiçekli pencere ve baloncuk bacalı ilk yuva.',
+    tokenCost: 0,
+  },
+  {
+    id: 'lotus',
+    name: 'Nilüfer Evi',
+    description: 'Tepesinde kocaman pembe nilüfer açan ferah gölet kulübesi.',
+    tokenCost: 35,
+  },
+  {
+    id: 'mushroom',
+    name: 'Mercan Mantarı Köşkü',
+    description: 'İnci benekli mercan şapkalı, posta kutulu masalsı köşk.',
+    tokenCost: 40,
+  },
+  {
+    id: 'dome',
+    name: 'Cam Fanus Yuvası',
+    description: 'İçinde çalışma masası ve kitaplığı görünen şeffaf denizaltı kubbesi.',
+    tokenCost: 45,
+  },
+  {
+    id: 'teapot',
+    name: 'Çaydanlık Yuvası',
+    description: 'Emziğinden baloncuklar çıkan, denizyıldızlı turkuaz çaydanlık evi.',
+    tokenCost: 50,
+  },
+];
+
+export const YARD_ITEMS: YardCatalogItem[] = [
+  {
+    id: 'lantern',
+    name: 'İnci Feneri',
+    description: 'İstiridye kabuğunun içinde sıcak ışık saçan bahçe feneri.',
+    tokenCost: 0,
+  },
+  {
+    id: 'flowers',
+    name: 'Deniz Çiçekleri',
+    description: 'Parıltılı pastel deniz şakayıkları ve çakıl taşları.',
+    tokenCost: 15,
+  },
+  {
+    id: 'mailbox',
+    name: 'Mercan Posta Kutusu',
+    description: 'Denizyıldızı bayraklı, kabuk süslü şirin posta kutusu.',
+    tokenCost: 20,
+  },
+  {
+    id: 'bench',
+    name: 'Minderli Yosun Bankı',
+    description: 'Mercan minderli, rahat ahşap dinlenme bankı.',
+    tokenCost: 25,
+  },
+  {
+    id: 'signpost',
+    name: 'Denizyıldızlı Tabela',
+    description: 'Gülümseyen denizyıldızlı yön tabelası ve mini kabuk çit.',
+    tokenCost: 20,
+  },
+  {
+    id: 'fountain',
+    name: 'Baloncuk Çeşmesi',
+    description: 'Sürekli neşeli baloncuklar çıkaran iki katlı kabuk çeşmesi.',
+    tokenCost: 30,
+  },
+  {
+    id: 'telescope',
+    name: 'Kâşif Teleskopu',
+    description: 'Gökyüzü ve derin suları izlemek için pirinç teleskop.',
+    tokenCost: 30,
+  },
+  {
+    id: 'chest',
+    name: 'Minik Hazine Sandığı',
+    description: 'İçinden altın tokenlar ve inciler taşan su altı sandığı.',
+    tokenCost: 35,
+  },
+  {
+    id: 'math',
+    name: 'Geometri Tahtası & Pergel',
+    description: 'Üçgen, çember ve cetvel-pergelli su altı matematik şövalesi.',
+    tokenCost: 25,
+    subjectId: 'matematik',
+    subjectLabel: 'Matematik',
+    subjectAccent: '#2B8396',
+  },
+  {
+    id: 'science',
+    name: 'Mini Deney Tezgâhı',
+    description: 'Köpüren renkli deney şişeleri ve büyüteçli küçük fen masası.',
+    tokenCost: 25,
+    subjectId: 'fen',
+    subjectLabel: 'Fen Bilimleri',
+    subjectAccent: '#288C6F',
+  },
+  {
+    id: 'turkish',
+    name: 'Hikâye Kitapları & Tüy Kalem',
+    description: 'Renkli ciltli hikâye kitapları ve zarif tüy kalem köşesi.',
+    tokenCost: 25,
+    subjectId: 'turkce',
+    subjectLabel: 'Türkçe',
+    subjectAccent: '#C46854',
+  },
+  {
+    id: 'social',
+    name: 'Dünya Küresi & Harita',
+    description: 'Antik turkuaz dünya küresi ve kurdeleli harita parşömeni.',
+    tokenCost: 25,
+    subjectId: 'sosyal',
+    subjectLabel: 'Sosyal Bilgiler',
+    subjectAccent: '#B57B3A',
+  },
+  {
+    id: 'english',
+    name: 'Mini İngilizce Kitap Kulübesi',
+    description: 'İçi renkli kitaplarla dolu mercan kırmızısı su altı dil kulübesi.',
+    tokenCost: 25,
+    subjectId: 'ingilizce',
+    subjectLabel: 'İngilizce',
+    subjectAccent: '#4A76B5',
   },
 ];
 
