@@ -473,8 +473,9 @@ export const WaterwayPath: React.FC<WaterwayPathProps> = ({
       </div>
 
       {/* Interactive SVG Waterway Canvas */}
-      <div style={{ position: 'relative', width: '100%' }}>
+      <div className="waterway-scroll" style={{ position: 'relative', width: '100%' }}>
         <svg
+          className="waterway-svg"
           viewBox={`0 0 ${layout.width} ${layout.height}`}
           style={{ display: 'block', width: '100%', height: 'auto' }}
         >
@@ -550,9 +551,17 @@ export const WaterwayPath: React.FC<WaterwayPathProps> = ({
             return (
               <g
                 key={unit.id}
+                className="island-node"
                 onClick={() => handleNodeClick(unit, idx)}
+                onKeyDown={(e) => {
+                  if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    handleNodeClick(unit, idx);
+                  }
+                }}
                 style={{ cursor: phase === 'idle' ? 'pointer' : 'default' }}
                 role="button"
+                tabIndex={0}
                 aria-label={`${unit.title} konusuna git`}
               >
                 {/* Gentle water ring around island */}
@@ -647,7 +656,7 @@ export const WaterwayPath: React.FC<WaterwayPathProps> = ({
                     x="0"
                     y="4"
                     textAnchor="middle"
-                    fontSize="11.5"
+                    className="path-label"
                     fontWeight="700"
                     fill="#243138"
                   >

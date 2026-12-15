@@ -41,6 +41,11 @@ export function localDay(date: Date): string {
   return `${date.getFullYear()}-${pad(date.getMonth() + 1)}-${pad(date.getDate())}`;
 }
 
+/** Yerel takvim gününün sıra numarası; her gün 1 artar (günün kelimesi/deyimi için). */
+export function dayNumber(date: Date = new Date()): number {
+  return Math.floor(Date.UTC(date.getFullYear(), date.getMonth(), date.getDate()) / 86400000);
+}
+
 export function formatDay(day: string): string {
   return new Date(`${day}T00:00`).toLocaleDateString('tr-TR', { day: 'numeric', month: 'long' });
 }

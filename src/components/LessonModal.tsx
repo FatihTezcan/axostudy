@@ -1,8 +1,22 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { Award, CheckCircle2, FlaskConical, Lightbulb, X, ArrowRight } from 'lucide-react';
 import type { CurriculumUnit, GrowthStage, SpeciesId } from '../types';
 import { AxolotlAvatar } from './AxolotlAvatar';
 import { soundEngine } from '../utils/sound';
+
+/** Şıkları karıştırır, doğru cevabın yeni yerini correctIndex'e yazar. */
+function shuffleQuestion(q: CurriculumUnit['questions'][number]) {
+  const order = q.options.map((_, i) => i);
+  for (let i = order.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [order[i], order[j]] = [order[j], order[i]];
+  }
+  return {
+    ...q,
+    options: order.map((i) => q.options[i]),
+    correctIndex: order.indexOf(q.correctIndex),
+  };
+}
 
 interface LessonModalProps {
   unit: CurriculumUnit;
@@ -32,8 +46,19 @@ export const LessonModal: React.FC<LessonModalProps> = ({
   const [selectedIdx, setSelectedIdx] = useState<number | null>(null);
   const [showHint, setShowHint] = useState(false);
   const [correctCount, setCorrectCount] = useState(0);
+  const [earnedReward, setEarnedReward] = useState(0);
+  const [questions] = useState(() => unit.questions.map(shuffleQuestion));
 
-  const currentQ = unit.questions[qIndex];
+  // Esc ile kapat
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') onClose();
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [onClose]);
+
+  const currentQ = questions[qIndex];
 
   const handleSelectOption = (idx: number) => {
     if (selectedIdx === currentQ.correctIndex) return;
@@ -51,13 +76,14 @@ export const LessonModal: React.FC<LessonModalProps> = ({
   };
 
   const handleNextQuestion = () => {
-    if (qIndex < unit.questions.length - 1) {
+    if (qIndex < questions.length - 1) {
       setQIndex((i) => i + 1);
       setSelectedIdx(null);
       setShowHint(false);
     } else {
       const reward = alreadyCompleted ? 10 : correctCount * 10 + 15;
       soundEngine.playHatchCelebration();
+      setEarnedReward(reward);
       setStep('done');
       onCompleteUnit(unit, reward);
     }
@@ -80,6 +106,9 @@ export const LessonModal: React.FC<LessonModalProps> = ({
     >
       <div
         className="surface-card animate-pop-in"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="lesson-modal-title"
         style={{
           maxWidth: 600,
           width: '100%',
@@ -115,9 +144,9 @@ export const LessonModal: React.FC<LessonModalProps> = ({
         {/* Header */}
         <div style={{ paddingRight: 36, marginBottom: 16 }}>
           <div style={{ fontSize: 12, fontWeight: 800, color: 'var(--brand-teal)', marginBottom: 4 }}>
-            Ünite {unit.order} · {step === 'summary' ? 'Kısa Konu Özeti' : step === 'quiz' ? `Mini Test (${qIndex + 1}/${unit.questions.length})` : 'Ünite Tamamlandı!'}
+            Ünite {unit.order} · {step === 'summary' ? 'Kısa Konu Özeti' : step === 'quiz' ? `Mini Test (${qIndex + 1}/${questions.length})` : 'Ünite Tamamlandı!'}
           </div>
-          <h2 style={{ margin: 0, fontSize: 22, color: 'var(--ink-primary)' }}>{unit.title}</h2>
+          <h2 id="lesson-modal-title" style={{ margin: 0, fontSize: 22, color: 'var(--ink-primary)' }}>{unit.title}</h2>
         </div>
 
         {/* STEP 1: Summary */}
@@ -182,7 +211,7 @@ export const LessonModal: React.FC<LessonModalProps> = ({
                 Şimdilik Kapat
               </button>
               <button type="button" className="btn-primary" onClick={() => setStep('quiz')}>
-                Mini Teste Geç ({unit.questions.length} Soru)
+                Mini Teste Geç ({questions.length} Soru)
                 <ArrowRight size={15} />
               </button>
             </div>
@@ -194,7 +223,7 @@ export const LessonModal: React.FC<LessonModalProps> = ({
           <div>
             {/* Progress pills */}
             <div style={{ display: 'flex', gap: 6, marginBottom: 16 }}>
-              {unit.questions.map((q, idx) => (
+              {questions.map((q, idx) => (
                 <div
                   key={q.id}
                   style={{
@@ -288,10 +317,12 @@ export const LessonModal: React.FC<LessonModalProps> = ({
             {selectedIdx === currentQ.correctIndex && (
               <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 10 }}>
                 <span style={{ fontSize: 13.5, fontWeight: 800, color: 'var(--accent-sage)' }}>
-                  Harika! +10 Token kazandın.
+                  {alreadyCompleted
+                    ? 'Harika! Doğru cevap.'
+                    : 'Harika! Bu cevap için testi bitirince +10 Token alacaksın.'}
                 </span>
                 <button type="button" className="btn-primary" onClick={handleNextQuestion}>
-                  {qIndex < unit.questions.length - 1 ? 'Sonraki Soru' : 'Testi Bitir'}
+                  {qIndex < questions.length - 1 ? 'Sonraki Soru' : 'Testi Bitir'}
                   <ArrowRight size={15} />
                 </button>
               </div>
@@ -333,7 +364,7 @@ export const LessonModal: React.FC<LessonModalProps> = ({
 
             <h3 style={{ margin: '0 0 6px', fontSize: 21 }}>Tebrikler, çok iyi iş çıkardın!</h3>
             <p style={{ margin: '0 auto 16px', maxWidth: 400, fontSize: 14, color: 'var(--ink-secondary)' }}>
-              <strong>+{alreadyCompleted ? 10 : correctCount * 10 + 15} Token</strong> hesabına eklendi.
+              <strong>+{earnedReward} Token</strong> hesabına eklendi.
               {unit.fenIngredient && (
                 <>
                   {' '}
