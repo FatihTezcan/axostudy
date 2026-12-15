@@ -115,14 +115,24 @@ export const DailySpotlight: React.FC<DailySpotlightProps> = ({
             <span className="font-display" style={{ fontSize: 22, fontWeight: 700, color: 'var(--ink-primary)' }}>
               {currentWord.word}
             </span>
-            <span style={{ fontSize: 14.5, fontWeight: 700, color: 'var(--brand-teal)' }}>
-              — {currentWord.meaning}
-            </span>
+            {wordSolved ? (
+              <span key="meaning" className="animate-pop-in" style={{ fontSize: 14.5, fontWeight: 700, color: 'var(--brand-teal)' }}>
+                — {currentWord.meaning}
+              </span>
+            ) : (
+              <span style={{ fontSize: 13.5, fontWeight: 600, fontStyle: 'italic', color: 'var(--ink-muted)' }}>
+                — anlamını bul
+              </span>
+            )}
           </div>
 
           <p style={{ margin: '5px 0 0', fontSize: 13.5, color: 'var(--ink-secondary)' }}>
-            “{currentWord.example}”{' '}
-            <span style={{ color: 'var(--ink-muted)' }}>({currentWord.exampleTr})</span>
+            “{currentWord.example}”
+            {wordSolved && (
+              <span className="animate-pop-in" style={{ color: 'var(--ink-muted)', display: 'inline-block', marginLeft: 6 }}>
+                ({currentWord.exampleTr})
+              </span>
+            )}
           </p>
         </div>
 
@@ -152,7 +162,7 @@ export const DailySpotlight: React.FC<DailySpotlightProps> = ({
             </div>
             {wordFeedback === 'retry' && (
               <div style={{ fontSize: 12, color: '#B46A28', marginTop: 6 }}>
-                Bir daha dene, yukarıdaki ipucuna göz atabilirsin!
+                Bir daha dene, örnek cümle sana yardım edebilir!
               </div>
             )}
           </div>
@@ -255,8 +265,18 @@ export const DailySpotlight: React.FC<DailySpotlightProps> = ({
           </div>
 
           <p style={{ margin: '4px 0 0', fontSize: 13.5, color: 'var(--ink-secondary)' }}>
-            <strong style={{ color: 'var(--ink-primary)' }}>{currentIdiom.meaning}.</strong>{' '}
-            <span style={{ color: 'var(--ink-muted)' }}>Örn: “{currentIdiom.example}”</span>
+            {idiomSolved ? (
+              <strong className="animate-pop-in" style={{ color: 'var(--ink-primary)', display: 'inline-block' }}>
+                {currentIdiom.meaning}.
+              </strong>
+            ) : (
+              <em style={{ color: 'var(--ink-muted)' }}>Anlamı ne? Mini soruyu çöz, burada görünsün.</em>
+            )}
+            {idiomSolved && (
+              <span className="animate-pop-in" style={{ color: 'var(--ink-muted)', display: 'inline-block', marginLeft: 6 }}>
+                Örn: “{currentIdiom.example}”
+              </span>
+            )}
           </p>
         </div>
 
@@ -286,7 +306,7 @@ export const DailySpotlight: React.FC<DailySpotlightProps> = ({
             </div>
             {idiomFeedback === 'retry' && (
               <div style={{ fontSize: 12, color: '#B46A28', marginTop: 6 }}>
-                Çok yaklaştın! Anlamını okuyup tekrar seçebilirsin.
+                Çok yaklaştın! Deyimin kelimelerine bir daha bak ve tekrar seç.
               </div>
             )}
           </div>
