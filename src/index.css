@@ -2195,3 +2195,64 @@ body::before {
     margin-bottom: 22px;
   }
 }
+
+/* Ana sayfada yumurta çatlatma */
+.egg-name {
+  width: 100%;
+  max-width: 320px;
+  margin-bottom: 18px;
+  padding: 11px 18px;
+  border: 1.5px solid rgba(234, 252, 248, 0.4);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--ink-primary);
+  font: inherit;
+  font-size: 15px;
+}
+
+.egg-name::placeholder {
+  color: var(--ink-secondary);
+}
+
+.egg-name:focus-visible {
+  outline: 3px solid var(--glow);
+  outline-offset: 2px;
+}
+
+.egg-dots {
+  display: flex;
+  gap: 8px;
+}
+
+.egg-dots span {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: rgba(234, 252, 248, 0.25);
+  transition: background-color 0.2s ease;
+}
+
+.egg-dots span.is-on {
+  background: var(--glow);
+}
+
+.egg-tap {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+}
+
+.egg-tap:focus-visible {
+  outline: 3px solid var(--glow);
+  outline-offset: -6px;
+}
+
+.egg-preview {
+  opacity: 0.78;
+}

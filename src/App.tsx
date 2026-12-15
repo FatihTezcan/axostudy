@@ -30,6 +30,7 @@ import type {
   WardrobeItem,
 } from './types';
 import { EggHatchScreen } from './components/EggHatchScreen';
+import { EggHome } from './components/EggHome';
 import { LandingPage } from './components/LandingPage';
 import { WelcomeScreen } from './components/WelcomeScreen';
 import { HomeView } from './components/HomeView';
@@ -57,6 +58,7 @@ const TEACHER_HASH = '#ogretmen';
 const INTRO_HASH = '#tanitim';
 const INTRO_SEEN_KEY = 'axostudy_intro_seen';
 const ROLE_KEY = 'axostudy_role';
+const WIDE_QUERY = '(min-width: 861px)';
 
 function todayStr() {
   // UTC değil yerel gün: TR saatiyle 00:00-03:00 arası dün sayılmasın
@@ -134,6 +136,14 @@ export function App() {
   // Tanıtım sayfası: ilk ziyarette bir kez, sonra #tanitim adresinden her zaman
   const [introHash, setIntroHash] = useState(() => window.location.hash === INTRO_HASH);
   const [introSeen, setIntroSeen] = useState(() => localStorage.getItem(INTRO_SEEN_KEY) === '1');
+  // Geniş ekranda yumurta ana sayfada çatlar, telefonda ayrı kart olarak
+  const [isWide, setIsWide] = useState(() => window.matchMedia(WIDE_QUERY).matches);
+  useEffect(() => {
+    const mq = window.matchMedia(WIDE_QUERY);
+    const onChange = () => setIsWide(mq.matches);
+    mq.addEventListener('change', onChange);
+    return () => mq.removeEventListener('change', onChange);
+  }, []);
   const [roleChosen, setRoleChosen] = useState(() => localStorage.getItem(ROLE_KEY) === 'ogrenci');
 
   useEffect(() => {
@@ -220,8 +230,9 @@ export function App() {
 
   // First-time egg hatching experience
   if (!state.hatched) {
+    const Hatch = isWide ? EggHome : EggHatchScreen;
     return (
-      <EggHatchScreen
+      <Hatch
         initialName={state.studentName}
         onComplete={(species: SpeciesId, studentName: string) => {
           setNavTab('anasayfa');
