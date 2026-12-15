@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { Suspense, lazy, useMemo, useState } from 'react';
 import {
   ArrowLeft,
   ArrowRight,
@@ -24,6 +24,9 @@ import { Inline, RichText } from './RichText';
 import { soundEngine } from '../utils/sound';
 
 type HubTab = 'notlar' | 'testler' | 'seviye';
+
+// pdf.js ağır: yalnız PDF açılınca yüklensin
+const PdfViewer = lazy(() => import('./PdfViewer'));
 
 // Soru bankası kapakları: kaynaklar/*/pdf içindeki PDF'lerin ilk sayfası
 const COVER_FILES = import.meta.glob('../assets/kapaklar/*.jpg', {
@@ -479,6 +482,7 @@ export const UnitHub: React.FC<UnitHubProps> = ({ subject, unit, completed, answ
   const pdfUrl = subjectPdfUrl(unit.subject);
   // null: içerik kartları; biri seçilince yalnız o açılır
   const [tab, setTab] = useState<HubTab | null>(null);
+  const [pdfOpen, setPdfOpen] = useState(false);
 
   const cards: {
     id: HubTab;
@@ -663,7 +667,14 @@ export const UnitHub: React.FC<UnitHubProps> = ({ subject, unit, completed, answ
               {pdfUrl && (
                 <div className="pdf-block">
                   {COVERS[subject.id] && (
-                    <a href={pdfUrl} target="_blank" rel="noreferrer" className="pdf-cover-link">
+                    <a
+                      href={pdfUrl}
+                      className="pdf-cover-link"
+                      onClick={(e) => {
+                        e.preventDefault();
+                        setPdfOpen(true);
+                      }}
+                    >
                       <img
                         src={COVERS[subject.id]}
                         alt={`${subject.name} 5. Sınıf Soru Bankası kapağı`}
@@ -681,9 +692,9 @@ export const UnitHub: React.FC<UnitHubProps> = ({ subject, unit, completed, answ
                       <a className="btn-primary" href={pdfUrl} download={`${subject.id}-5-soru-bankasi.pdf`}>
                         <Download size={15} /> PDF'i indir
                       </a>
-                      <a className="btn-soft" href={pdfUrl} target="_blank" rel="noreferrer">
+                      <button type="button" className="btn-soft" onClick={() => setPdfOpen(true)}>
                         <FileText size={15} /> Aç
-                      </a>
+                      </button>
                     </div>
                   </div>
                 </div>
@@ -705,6 +716,18 @@ export const UnitHub: React.FC<UnitHubProps> = ({ subject, unit, completed, answ
         </div>
         )}
       </div>
+
+      {pdfOpen && pdfUrl && (
+        <Suspense fallback={null}>
+          <PdfViewer
+            url={pdfUrl}
+            title={`${subject.name} 5. Sınıf Soru Bankası`}
+            downloadName={`${subject.id}-5-soru-bankasi.pdf`}
+            unitOrder={unit.order > 0 ? unit.order : undefined}
+            onClose={() => setPdfOpen(false)}
+          />
+        </Suspense>
+      )}
     </div>
   );
 };
