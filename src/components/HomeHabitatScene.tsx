@@ -25,6 +25,8 @@ interface HomeHabitatSceneProps {
   previewBadge?: string | null;
   /** Optional integrated feeding & growth bar right inside the habitat */
   showFeedBar?: boolean;
+  /** Verilirse yuvaya tıklamak bunu çağırır (ör. Hazine'deki yuva sekmesini açmak için). */
+  onHouseClick?: () => void;
   tokens?: number;
   growthXp?: number;
   onFeed?: () => void;
@@ -124,6 +126,7 @@ export const HomeHabitatScene: React.FC<HomeHabitatSceneProps> = ({
   compact = false,
   previewBadge = null,
   showFeedBar = false,
+  onHouseClick,
   tokens = 0,
   growthXp = 0,
   onFeed,
@@ -692,6 +695,20 @@ export const HomeHabitatScene: React.FC<HomeHabitatSceneProps> = ({
           alt="Aksolotl yuvası"
           draggable={false}
           className={phase === 'evo-inside' ? 'house-evo-active' : ''}
+          onClick={onHouseClick}
+          onKeyDown={
+            onHouseClick
+              ? (e) => {
+                  if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    onHouseClick();
+                  }
+                }
+              : undefined
+          }
+          role={onHouseClick ? 'button' : undefined}
+          tabIndex={onHouseClick ? 0 : undefined}
+          title={onHouseClick ? 'Yuvayı süsle' : undefined}
           style={{
             position: 'absolute',
             left: '50%',
@@ -705,7 +722,8 @@ export const HomeHabitatScene: React.FC<HomeHabitatSceneProps> = ({
               phase === 'evo-inside'
                 ? 'drop-shadow(0 0 18px rgba(255, 224, 120, 0.7))'
                 : 'drop-shadow(0 8px 12px rgba(28, 52, 62, 0.18))',
-            pointerEvents: 'none',
+            pointerEvents: onHouseClick ? 'auto' : 'none',
+            cursor: onHouseClick ? 'pointer' : undefined,
           }}
         />
 
