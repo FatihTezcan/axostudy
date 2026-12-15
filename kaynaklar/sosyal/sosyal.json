@@ -1,0 +1,5072 @@
+{
+ "ders": "sosyal",
+ "ad": "Sosyal Bilgiler",
+ "sinif": 5,
+ "kaynak": "MEB Türkiye Yüzyılı Maarif Modeli, Sosyal Bilgiler Dersi 5. sınıf öğrenme alanı sayfaları (tymm.meb.gov.tr)",
+ "seviyeBelirleme": {
+  "aciklama": "Öğrenci uygulamaya ilk girdiğinde bir kez çözer. 6 temanın her birinden 3 soru (kolay, orta, zor), toplam 18 soru. Sorular okuldaki sırayla gelir, cevaplar sınav bitene kadar gösterilmez. Öğrenciye \"Bilmiyorsan boş bırak.\" denir; boş ve yanlış aynı sayılır.\n\n**Konu sonucu (her tema için 3 sorudan doğru sayısı):**\n- **0 veya 1 doğru → Eksik:** Önce çalışma notu, sonra Test 1'den başlanır. Ana ekranda \"Önce bunlara bakalım\" listesinde en üstte gösterilir.\n- **2 doğru → Tekrar:** Çalışma notu önerilir, Test 2'den başlanabilir.\n- **3 doğru → Tamam:** Konu sona bırakılır, doğrudan Test 4 önerilir.\n\n**Önerilen konu sırası**\n1. Okulda işlenmiş temalardan **Eksik** olanlar. Doğru sayısı az olan önce gelir. Eşitse kolay soruyu yanlış yapılan tema, yine eşitse okuldaki sıra önce gelir.\n2. Okulda işlenmiş temalardan **Tekrar** olanlar\n3. Okulda henüz işlenmemiş temalar, okuldaki sırayla (\"Yakında okulda\" etiketiyle)\n\nOkulda henüz işlenmemiş bir temada 0 doğru beklenen bir durumdur. O tema \"eksik\" diye gösterilmez, \"henüz işlenmedi\" diye gösterilir.\n\nTestlerde 12 sorudan 9 veya daha fazlasını doğru yapan öğrencinin o temadaki durumu bir üst seviyeye çıkar (Eksik → Tekrar → Tamam). Tema başına 3 soru yalnızca ilk tahmindir.",
+  "puanlama": {
+   "konuBasinaSoru": 3,
+   "durumlar": {
+    "0": "eksik",
+    "1": "eksik",
+    "2": "tekrar",
+    "3": "tamam"
+   },
+   "baslangicTesti": {
+    "eksik": 1,
+    "tekrar": 2,
+    "tamam": 4
+   },
+   "oneriSirasi": [
+    "islenmis-eksik",
+    "islenmis-tekrar",
+    "islenmemis"
+   ],
+   "seviyeAtlamaTestEsigi": 9
+  },
+  "sorular": [
+   {
+    "s": "Okulda öğrenci, evde abla olan Selin için hangisi doğrudur?",
+    "c": [
+     "Yalnız bir gruba üyedir",
+     "Okulda ve evde rolü aynıdır",
+     "Farklı gruplarda farklı rolleri vardır",
+     "Evde hiçbir rolü yoktur"
+    ],
+    "a": "Farklı gruplarda farklı rolleri vardır",
+    "x": "Okul ve aile iki ayrı gruptur. Selin'in her birinde ayrı rolü vardır.",
+    "zorluk": "kolay",
+    "id": "seviye-01",
+    "konu": "sos-1",
+    "kod": "SB.5.1.1"
+   },
+   {
+    "s": "![İki arkadaşın konuşması](gorsel/konusma-kutlama.svg)\nÇocukların davranışı hangisine örnektir?",
+    "c": [
+     "Kavgaya",
+     "Kültürel farklılıklara saygıya",
+     "Ön yargıya",
+     "Dışlamaya"
+    ],
+    "a": "Kültürel farklılıklara saygıya",
+    "x": "Çocuklar birbirinin kültürünü merak ediyor ve paylaşıyor.",
+    "zorluk": "orta",
+    "gorsel": [
+     "gorsel/konusma-kutlama.svg"
+    ],
+    "id": "seviye-02",
+    "konu": "sos-1",
+    "kod": "SB.5.1.2"
+   },
+   {
+    "s": "Deprem bölgesine gönderilmek üzere bir mahallede herkes evinden battaniye getirmiş, gençler bunları birlikte paketlemiştir. Bu olay **en çok** neyi güçlendirir?",
+    "c": [
+     "Alışverişi",
+     "Kişisel kazancı",
+     "Rekabeti",
+     "Toplumsal birliği"
+    ],
+    "a": "Toplumsal birliği",
+    "x": "Yardımlaşma ve dayanışma birlik ve beraberliği güçlendirir.",
+    "zorluk": "zor",
+    "id": "seviye-03",
+    "konu": "sos-1",
+    "kod": "SB.5.1.3"
+   },
+   {
+    "s": "![Türkiye ve komşularının adlarının yazılı olduğu harita](gorsel/harita-komsu-ad.svg)\nHaritaya göre hangisi ülkemizin **batı** komşusudur?",
+    "c": [
+     "Yunanistan",
+     "Irak",
+     "İran",
+     "Gürcistan"
+    ],
+    "a": "Yunanistan",
+    "x": "Haritada batı sol taraftadır. Orada Yunanistan vardır.",
+    "zorluk": "kolay",
+    "gorsel": [
+     "gorsel/harita-komsu-ad.svg"
+    ],
+    "id": "seviye-04",
+    "konu": "sos-2",
+    "kod": "SB.5.2.4"
+   },
+   {
+    "s": "Hangisi bir ilde beşerî çevrenin değiştiğini gösterir?",
+    "c": [
+     "Dağa kar yağması",
+     "Yeni bir köprü yapılması",
+     "Ağaçların çiçek açması",
+     "Gölün yağmurla dolması"
+    ],
+    "a": "Yeni bir köprü yapılması",
+    "x": "Köprüyü insanlar yapar. Diğerleri doğa olaylarıdır.",
+    "zorluk": "orta",
+    "id": "seviye-05",
+    "konu": "sos-2",
+    "kod": "SB.5.2.2"
+   },
+   {
+    "s": "![Dere yatağının içine yapılmış evler ve yamaçtaki ev, 1 ve 2 ile işaretli](gorsel/dere-yatagi.svg)\n2 numaralı evin 1 numaralı evlere göre sele karşı daha **güvenli** olmasının nedeni nedir?",
+    "c": [
+     "Yanında başka ev olmaması",
+     "Dere yatağından uzak ve yüksekte olması",
+     "Çatısının kırmızı olması",
+     "Daha yeni yapılmış olması"
+    ],
+    "a": "Dere yatağından uzak ve yüksekte olması",
+    "x": "Taşan dere önce yatağındaki evleri basar. 2 numaralı ev yüksektedir.",
+    "zorluk": "zor",
+    "gorsel": [
+     "gorsel/dere-yatagi.svg"
+    ],
+    "id": "seviye-06",
+    "konu": "sos-2",
+    "kod": "SB.5.2.3"
+   },
+   {
+    "s": "Aşağıdaki görsellerden hangisi **somut olmayan** kültürel mirasla ilgilidir?",
+    "c": [
+     "![Perdede iki gölge oyunu figürü](gorsel/miras-karagoz.svg)",
+     "![Büyük kubbeli ve dört minareli cami](gorsel/miras-cami.svg)",
+     "![Yarım daire biçiminde basamaklı antik tiyatro](gorsel/miras-tiyatro.svg)",
+     "![Peri bacaları](gorsel/miras-peribacasi.svg)"
+    ],
+    "a": "![Perdede iki gölge oyunu figürü](gorsel/miras-karagoz.svg)",
+    "x": "Gölge oyunu yaşatılan bir gösteri geleneğidir. Diğerleri yerinde duran yapı ve oluşumlardır.",
+    "zorluk": "kolay",
+    "gorsel": [
+     "gorsel/miras-karagoz.svg",
+     "gorsel/miras-cami.svg",
+     "gorsel/miras-tiyatro.svg",
+     "gorsel/miras-peribacasi.svg"
+    ],
+    "id": "seviye-07",
+    "konu": "sos-3",
+    "kod": "SB.5.3.1"
+   },
+   {
+    "s": "Hangisinde medeniyet ile buluşu **doğru** eşleştirilmiştir?",
+    "c": [
+     "Hitit – yazı",
+     "Babil – madenî para",
+     "İyon – çivi yazısı",
+     "Lidya – para"
+    ],
+    "a": "Lidya – para",
+    "x": "İlk madenî parayı Lidyalılar, yazıyı Sümerler bulmuştur.",
+    "zorluk": "orta",
+    "id": "seviye-08",
+    "konu": "sos-3",
+    "kod": "SB.5.3.3"
+   },
+   {
+    "s": "Olaylar: Çatalhöyük'ün kurulması (MÖ 7000), yazının bulunması (MÖ 3200), İstanbul'un fethi (MS 1453). Bu olaylar **en eskiden en yeniye** nasıl sıralanır?",
+    "c": [
+     "Çatalhöyük – yazı – fetih",
+     "Fetih – yazı – Çatalhöyük",
+     "Yazı – Çatalhöyük – fetih",
+     "Çatalhöyük – fetih – yazı"
+    ],
+    "a": "Çatalhöyük – yazı – fetih",
+    "x": "MÖ'de büyük sayı daha eskidir. MÖ 7000, sonra MÖ 3200, en son MS 1453 gelir.",
+    "zorluk": "zor",
+    "id": "seviye-09",
+    "konu": "sos-3",
+    "kod": "SB.5.3.2"
+   },
+   {
+    "s": "![Oy sandığına zarf atan ve sırada bekleyen öğrenciler](gorsel/sandik.svg)\nSınıf başkanının bu yolla belirlenmesi hangi yönetim anlayışına uygundur?",
+    "c": [
+     "Demokrasi",
+     "Krallık",
+     "Padişahlık",
+     "İmparatorluk"
+    ],
+    "a": "Demokrasi",
+    "x": "Öğrenciler oy vererek yöneticilerini kendileri seçiyor.",
+    "zorluk": "kolay",
+    "gorsel": [
+     "gorsel/sandik.svg"
+    ],
+    "id": "seviye-10",
+    "konu": "sos-4",
+    "kod": "SB.5.4.1"
+   },
+   {
+    "s": "Mahalle parkındaki bank kırılmıştır. Nereye başvurulmalıdır?",
+    "c": [
+     "112'ye",
+     "Müzeye",
+     "Belediyeye",
+     "Hastaneye"
+    ],
+    "a": "Belediyeye",
+    "x": "Parkların bakımından belediye sorumludur. 112 acil durumlar içindir.",
+    "zorluk": "orta",
+    "id": "seviye-11",
+    "konu": "sos-4",
+    "kod": "SB.5.4.4"
+   },
+   {
+    "s": "\"Teneffüste bahçede top oynamak hakkım.\" diyen Alp, topu küçük öğrencilerin arasına sertçe atıyor. Alp neyi **unutmuştur**?",
+    "c": [
+     "Haklarını başkalarına zarar vermeden kullanması gerektiğini",
+     "Topun okula ait olduğunu",
+     "Oyun oynamanın yararlı olduğunu",
+     "Teneffüste oynama hakkı olduğunu"
+    ],
+    "a": "Haklarını başkalarına zarar vermeden kullanması gerektiğini",
+    "x": "Haklarımızı kullanırken başkalarının güvenliğini ve haklarını gözetiriz.",
+    "zorluk": "zor",
+    "id": "seviye-12",
+    "konu": "sos-4",
+    "kod": "SB.5.4.3"
+   },
+   {
+    "s": "Hangisi su tasarrufudur?",
+    "c": [
+     "Damlayan musluğu bırakmak",
+     "Diş fırçalarken musluğu kapatmak",
+     "Uzun süre duş almak",
+     "Arabayı hortumla yıkamak"
+    ],
+    "a": "Diş fırçalarken musluğu kapatmak",
+    "x": "Kapalı musluktan su akmaz, boşa gitmez.",
+    "zorluk": "kolay",
+    "id": "seviye-13",
+    "konu": "sos-5",
+    "kod": "SB.5.5.1"
+   },
+   {
+    "s": "![Zeynep'in haftalık harcama listesi: harçlık 200, simit 60, ulaşım 80, oyuncak 90](gorsel/harcama-fis.svg)\nZeynep'in bu haftaki bütçesi için hangisi **doğrudur**?",
+    "c": [
+     "Hiç harcama yapmamıştır",
+     "Geliri giderinden fazladır",
+     "Geliri ve gideri eşittir",
+     "Gideri gelirinden fazladır"
+    ],
+    "a": "Gideri gelirinden fazladır",
+    "x": "Gider 60 + 80 + 90 = 230 ₺, gelir 200 ₺'dir.",
+    "zorluk": "orta",
+    "gorsel": [
+     "gorsel/harcama-fis.svg"
+    ],
+    "id": "seviye-14",
+    "konu": "sos-5",
+    "kod": "SB.5.5.2"
+   },
+   {
+    "s": "Bir ilde pamuk tarlaları, iplik fabrikaları ve kumaş mağazaları vardır. Bu ilde hangi üç faaliyet **birlikte** görülür?",
+    "c": [
+     "Tarım, turizm, balıkçılık",
+     "Madencilik, sanayi, turizm",
+     "Tarım, sanayi, ticaret",
+     "Hayvancılık, ticaret, madencilik"
+    ],
+    "a": "Tarım, sanayi, ticaret",
+    "x": "Pamuk yetiştirmek tarım, iplik üretmek sanayi, kumaş satmak ticarettir.",
+    "zorluk": "zor",
+    "id": "seviye-15",
+    "konu": "sos-5",
+    "kod": "SB.5.5.3"
+   },
+   {
+    "s": "Eskiden haftalar süren haberleşme bugün saniyeler içinde yapılıyor. Bunu sağlayan nedir?",
+    "c": [
+     "Mektupların kısalması",
+     "İnsanların azalması",
+     "Teknolojinin gelişmesi",
+     "Yolların uzaması"
+    ],
+    "a": "Teknolojinin gelişmesi",
+    "x": "Telefon ve internet haberleşmeyi hızlandırmıştır.",
+    "zorluk": "kolay",
+    "id": "seviye-16",
+    "konu": "sos-6",
+    "kod": "SB.5.6.1"
+   },
+   {
+    "s": "![Cep telefonuna bilinmeyen numaradan gelen ödül mesajı](gorsel/mesaj-sahte.svg)\nMesajda istenen bilgilerin paylaşılması hangi sonuca yol **açabilir**?",
+    "c": [
+     "Faturanın azalmasına",
+     "Kişinin parasının çalınmasına",
+     "Telefonun hızlanmasına",
+     "Yeni telefon gelmesine"
+    ],
+    "a": "Kişinin parasının çalınmasına",
+    "x": "Kart şifresi ve kimlik numarası dolandırıcılar tarafından kullanılabilir.",
+    "zorluk": "orta",
+    "gorsel": [
+     "gorsel/mesaj-sahte.svg"
+    ],
+    "id": "seviye-17",
+    "konu": "sos-6",
+    "kod": "SB.5.6.2"
+   },
+   {
+    "s": "Ömer, ödevi için internette \"Göbeklitepe\" hakkında iki farklı bilgi buldu. Biri imzasız bir blogda, diğeri müzenin resmî sitesindedir. Ömer'in **en doğru** davranışı hangisidir?",
+    "c": [
+     "İki bilgiyi birleştirip yazmak",
+     "En kısa olanı seçmek",
+     "Blogdaki bilgiyi aynen kopyalamak",
+     "Müzenin bilgisini başka bir kaynakla doğrulamak"
+    ],
+    "a": "Müzenin bilgisini başka bir kaynakla doğrulamak",
+    "x": "Resmî ve uzman kaynaklar daha güvenilirdir. Yine de ikinci bir kaynakla doğrulamak gerekir.",
+    "zorluk": "zor",
+    "id": "seviye-18",
+    "konu": "sos-6",
+    "kod": "SB.5.6.2"
+   }
+  ]
+ },
+ "konular": [
+  {
+   "id": "sos-1",
+   "ad": "Birlikte Yaşamak",
+   "unite": 1,
+   "uniteAd": "Birlikte Yaşamak",
+   "kodlar": [
+    "SB.5.1.1",
+    "SB.5.1.2",
+    "SB.5.1.3"
+   ],
+   "haftalar": null,
+   "not": "### 1. Gruplar ve roller\n- **Grup:** Ortak bir amaç ya da özellik etrafında bir araya gelen, birbiriyle ilişkisi olan insanlar. Aile, sınıf, takım ve kulüp birer gruptur.\n- **Rol:** Bir grupta bizden beklenen görev ve davranışlar. Aynı kişi farklı gruplarda farklı roller üstlenir.\n- Bazı grupların içine doğarız (aile), bazılarına kendi isteğimizle katılırız (spor takımı, kulüp).\n\n| Grup | Rol | Hak | Sorumluluk |\n|---|---|---|---|\n| Aile | çocuk, kardeş | sevgi ve bakım görmek | ev işlerine yardım etmek |\n| Okul | öğrenci, başkan | eğitim almak | derslere hazırlanmak |\n| Takım | oyuncu, kaptan | oyunda yer almak | antrenmana katılmak |\n\nHak ve sorumluluk **birlikte** bulunur. Grup veya rol değişince haklarımız ve sorumluluklarımız da değişir.\n\n> **Örnek:** Elif evde abla, okulda sınıf başkanı, halk oyunları ekibinde oyuncudur. Üç grupta üç ayrı rolü vardır.\n\n### 2. Kültürel özelliklere saygı\n**Kültür:** Bir toplumun dili, yemekleri, giyimi, müziği, kutlamaları, gelenek ve görenekleridir. Kültürler arasında benzerlikler de farklılıklar da bulunur.\n\n- Farklılık bir eksiklik değil, **zenginliktir**.\n- Saygı; tanımaya çalışmak, dinlemek ve alay etmemekle gösterilir.\n- Saygı olan yerde insanlar huzur içinde birlikte yaşar. Ön yargı ve dışlama ise birliği bozar.\n- **Kuzey Kıbrıs Türk Cumhuriyeti (KKTC)** ile dilimiz, bayramlarımız ve pek çok geleneğimiz ortaktır. Başkenti Lefkoşa'dır.\n\n### 3. Yardımlaşma ve dayanışma\n- **Yardımlaşma:** İnsanların ihtiyacı olana destek olmasıdır.\n- **Dayanışma:** Bir grubun ortak bir amaç için güçlerini birleştirmesidir.\n- **İmece:** Köyde ve mahallede işlerin el birliğiyle yapılmasıdır.\n- **STK (sivil toplum kuruluşu):** İnsanların gönüllü olarak bir araya gelip toplum yararına çalıştığı, kâr amacı gütmeyen kuruluştur. Türk Kızılay, TEMA ve Yeşilay gibi.\n\n**Bir yardım projesinin adımları:** ihtiyacı belirle → görev paylaş → kaynak bul → duyur → uygula → değerlendir\n\n### Sık yapılan hatalar\n- Grup ile kalabalığı karıştırmak: Durakta bekleyen yabancılar bir grup sayılmaz, aralarında ortak amaç ve ilişki yoktur.\n- Rolün yalnız görev getirdiğini sanmak: Her rolün hakları da vardır.\n- AFAD'ı STK sanmak: AFAD bir devlet kurumudur.",
+   "testler": [
+    {
+     "no": 1,
+     "sorular": [
+      {
+       "s": "Aşağıdakilerden hangisi bir **gruptur**?",
+       "c": [
+        "Durakta bekleyen yabancılar",
+        "Okul satranç kulübü",
+        "Caddeden geçen insanlar",
+        "Markette sıra bekleyenler"
+       ],
+       "a": "Okul satranç kulübü",
+       "x": "Satranç kulübündeki öğrencilerin ortak bir amacı ve ilişkisi vardır. Diğerleri yalnızca kalabalıktır.",
+       "zorluk": "kolay",
+       "id": "sos-1-t1-01",
+       "kod": "SB.5.1.1"
+      },
+      {
+       "s": "![Okul koridorunda nöbetçi kolluğu takan bir öğrenci](gorsel/nobetci.svg)\nGörseldeki öğrencinin okuldaki rolü nedir?",
+       "c": [
+        "Nöbetçi öğrenci",
+        "Takım kaptanı",
+        "Kulüp üyesi",
+        "Sınıf başkanı"
+       ],
+       "a": "Nöbetçi öğrenci",
+       "x": "Koridorda görev yapan öğrencinin kolunda \"Nöbetçi\" yazılı kolluk vardır.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/nobetci.svg"
+       ],
+       "id": "sos-1-t1-02",
+       "kod": "SB.5.1.1"
+      },
+      {
+       "s": "Bir toplumun dili, yemekleri, kıyafetleri ve geleneklerinin tümüne ne denir?",
+       "c": [
+        "Dayanışma",
+        "Rol",
+        "Kültür",
+        "Grup"
+       ],
+       "a": "Kültür",
+       "x": "Dil, yemek, giyim ve gelenekler kültürün ögeleridir.",
+       "zorluk": "kolay",
+       "id": "sos-1-t1-03",
+       "kod": "SB.5.1.2"
+      },
+      {
+       "s": "İnsanların ihtiyacı olan birine destek olmasına ne ad verilir?",
+       "c": [
+        "Yarışma",
+        "Yardımlaşma",
+        "Tartışma",
+        "Alışveriş"
+       ],
+       "a": "Yardımlaşma",
+       "x": "İhtiyacı olana destek olmak yardımlaşmadır.",
+       "zorluk": "kolay",
+       "id": "sos-1-t1-04",
+       "kod": "SB.5.1.3"
+      },
+      {
+       "s": "![Elif'in dâhil olduğu dört grup ve her gruptaki rolü](gorsel/grup-elif.svg)\nŞemaya göre Elif'in okuldaki rolü hangisidir?",
+       "c": [
+        "Abla",
+        "Gönüllü",
+        "Oyuncu",
+        "Sınıf başkanı"
+       ],
+       "a": "Sınıf başkanı",
+       "x": "Şemada \"Okul\" kutusunun altında \"sınıf başkanı\" yazar.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/grup-elif.svg"
+       ],
+       "id": "sos-1-t1-05",
+       "kod": "SB.5.1.1"
+      },
+      {
+       "s": "Sınıfa başka bir ülkeden yeni bir öğrenci geldi. Ona karşı **en uygun** davranış hangisidir?",
+       "c": [
+        "Onu görmezden gelmek",
+        "Konuşmasıyla alay etmek",
+        "Onu tanımaya çalışmak",
+        "Ayrı oturmasını istemek"
+       ],
+       "a": "Onu tanımaya çalışmak",
+       "x": "Farklı kültürden birini tanımaya çalışmak saygının ilk adımıdır.",
+       "zorluk": "kolay",
+       "id": "sos-1-t1-06",
+       "kod": "SB.5.1.2"
+      },
+      {
+       "s": "![Kan bağışı afişi](gorsel/afis-kan.svg)\nAfişte insanlardan istenen yardım hangisidir?",
+       "c": [
+        "Kitap vermek",
+        "Para toplamak",
+        "Fidan dikmek",
+        "Kan bağışlamak"
+       ],
+       "a": "Kan bağışlamak",
+       "x": "Afişte \"Kan ver, hayat kurtar.\" yazar.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/afis-kan.svg"
+       ],
+       "id": "sos-1-t1-07",
+       "kod": "SB.5.1.3"
+      },
+      {
+       "s": "Köyde hasadın bütün komşularla el birliği içinde toplanmasına ne denir?",
+       "c": [
+        "Nöbet",
+        "İmece",
+        "Kira",
+        "Ticaret"
+       ],
+       "a": "İmece",
+       "x": "İşlerin el birliğiyle, karşılıksız yapılmasına imece denir.",
+       "zorluk": "kolay",
+       "id": "sos-1-t1-08",
+       "kod": "SB.5.1.3"
+      },
+      {
+       "s": "Hangisi bir kültür ögesi **değildir**?",
+       "c": [
+        "Dağların yüksekliği",
+        "Yöresel yemekler",
+        "Halk oyunları",
+        "Düğün gelenekleri"
+       ],
+       "a": "Dağların yüksekliği",
+       "x": "Dağlar doğaya aittir. Halk oyunları, düğünler ve yemekler insanların oluşturduğu kültür ögeleridir.",
+       "zorluk": "kolay",
+       "id": "sos-1-t1-09",
+       "kod": "SB.5.1.2"
+      },
+      {
+       "s": "![Yaşlı bir komşunun poşetlerini taşıyan çocuk](gorsel/market-yardim.svg)\nGörseldeki çocuğun davranışı hangisine örnektir?",
+       "c": [
+        "Ön yargı",
+        "Tasarruf",
+        "Yardımlaşma",
+        "Oy kullanma"
+       ],
+       "a": "Yardımlaşma",
+       "x": "Çocuk, yaşlı komşusunun poşetlerini taşıyarak ona yardım ediyor.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/market-yardim.svg"
+       ],
+       "id": "sos-1-t1-10",
+       "kod": "SB.5.1.3"
+      },
+      {
+       "s": "Aile içinde bir çocuğun sorumluluğu hangisidir?",
+       "c": [
+        "Sağlıklı beslenmek",
+        "Oyun oynamak",
+        "Sevgi görmek",
+        "Odasını toplamak"
+       ],
+       "a": "Odasını toplamak",
+       "x": "Odayı toplamak yerine getirilmesi gereken bir görevdir. Diğerleri çocuğun haklarıdır.",
+       "zorluk": "orta",
+       "id": "sos-1-t1-11",
+       "kod": "SB.5.1.1"
+      },
+      {
+       "s": "![Sınıfların topladığı kitap sayısı: 5-A 40, 5-B 60, 5-C 30, 5-D 50](gorsel/bagis-sinif.svg)\nGrafiğe göre en çok kitabı hangi sınıf toplamıştır?",
+       "c": [
+        "5-B",
+        "5-A",
+        "5-C",
+        "5-D"
+       ],
+       "a": "5-B",
+       "x": "5-B sınıfı 60 kitap toplamıştır. Bu, en uzun sütundur.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/bagis-sinif.svg"
+       ],
+       "id": "sos-1-t1-12",
+       "kod": "SB.5.1.3"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "sorular": [
+      {
+       "s": "Can evde kardeş, okulda öğrenci, takımda kalecidir. Bu durum neyi gösterir?",
+       "c": [
+        "Bir kişinin birden çok rolü olabilir",
+        "Herkesin yalnızca bir rolü vardır",
+        "Roller hiçbir zaman değişmez",
+        "Bütün gruplarda roller aynıdır"
+       ],
+       "a": "Bir kişinin birden çok rolü olabilir",
+       "x": "Can üç farklı grupta üç farklı rol üstlenmiştir.",
+       "zorluk": "kolay",
+       "id": "sos-1-t2-01",
+       "kod": "SB.5.1.1"
+      },
+      {
+       "s": "![Kerem'in grupları ve rolleri; bir rolün yerinde soru işareti var](gorsel/grup-kerem.svg)\nŞemada \"?\" yerine hangisi yazılabilir?",
+       "c": [
+        "Apartman yöneticisi",
+        "Kütüphane görevlisi öğrenci",
+        "Ağabey",
+        "Yeğen"
+       ],
+       "a": "Kütüphane görevlisi öğrenci",
+       "x": "\"?\" okul grubundaki rolü gösterir. Ağabey ve yeğen aileyle, apartman yöneticisi ise oturulan binayla ilgilidir.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/grup-kerem.svg"
+       ],
+       "id": "sos-1-t2-02",
+       "kod": "SB.5.1.1"
+      },
+      {
+       "s": "![Türkiye ve KKTC kümeleri; ortak bölümde soru işareti](gorsel/venn-kktc.svg)\nŞemada \"?\" ile gösterilen yere hangisi yazılmalıdır?",
+       "c": [
+        "Başkenti bir liman kenti",
+        "Ege'ye kıyısı var",
+        "Ada ülkesi",
+        "Dilimiz Türkçe"
+       ],
+       "a": "Dilimiz Türkçe",
+       "x": "Ortadaki bölüm iki ülkenin ortak özelliğini gösterir. Türkçe, Türkiye'de ve KKTC'de konuşulur.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/venn-kktc.svg"
+       ],
+       "id": "sos-1-t2-03",
+       "kod": "SB.5.1.2"
+      },
+      {
+       "s": "Aşağıdakilerden hangisi bir sivil toplum kuruluşudur?",
+       "c": [
+        "Valilik",
+        "TEMA",
+        "Belediye",
+        "AFAD"
+       ],
+       "a": "TEMA",
+       "x": "TEMA gönüllülerin kurduğu bir vakıftır. Valilik ve AFAD devlet kurumudur, belediye ise yerel yönetimdir.",
+       "zorluk": "orta",
+       "id": "sos-1-t2-04",
+       "kod": "SB.5.1.3"
+      },
+      {
+       "s": "Aşağıdaki görsellerden hangisi kültürümüzün **müzikle** ilgili bir ögesidir?",
+       "c": [
+        "![Çay bardağı](gorsel/kultur-cay.svg)",
+        "![Köpüklü Türk kahvesi fincanı](gorsel/kultur-kahve.svg)",
+        "![Bağlama](gorsel/kultur-baglama.svg)",
+        "![Geometrik motifli kilim](gorsel/kultur-kilim.svg)"
+       ],
+       "a": "![Bağlama](gorsel/kultur-baglama.svg)",
+       "x": "Bağlama, halk müziğimizde kullanılan telli bir çalgıdır.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/kultur-baglama.svg",
+        "gorsel/kultur-cay.svg",
+        "gorsel/kultur-kilim.svg",
+        "gorsel/kultur-kahve.svg"
+       ],
+       "id": "sos-1-t2-05",
+       "kod": "SB.5.1.2"
+      },
+      {
+       "s": "Okul takımına yeni katılan Derya'nın sorumluluğu hangisidir?",
+       "c": [
+        "Maçlarda oynama fırsatı bulmak",
+        "Antrenmanlara zamanında gelmek",
+        "Takım forması giyebilmek",
+        "Antrenörden destek görmek"
+       ],
+       "a": "Antrenmanlara zamanında gelmek",
+       "x": "Antrenmana zamanında gelmek Derya'nın yerine getirmesi gereken görevdir. Diğerleri takım üyesi olmanın sağladığı haklardır.",
+       "zorluk": "orta",
+       "id": "sos-1-t2-06",
+       "kod": "SB.5.1.1"
+      },
+      {
+       "s": "![Köylülerin birlikte bir evin çatısını onardığı çizim](gorsel/imece.svg)\nGörselde anlatılan çalışmanın **en önemli** yararı hangisidir?",
+       "c": [
+        "Evin daha pahalı olması",
+        "Herkesin kendi evine çekilmesi",
+        "İşin birlikte, kolayca bitmesi",
+        "Komşuların para kazanması"
+       ],
+       "a": "İşin birlikte, kolayca bitmesi",
+       "x": "Köylüler el birliğiyle çalışıyor. Böylece iş kolaylaşır, dayanışma artar.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/imece.svg"
+       ],
+       "id": "sos-1-t2-07",
+       "kod": "SB.5.1.3"
+      },
+      {
+       "s": "\"Komşumuz bizden farklı bir bayram kutluyor. Gidip bayramını kutladık.\" Bu davranış hangisini güçlendirir?",
+       "c": [
+        "Birlikte yaşama kültürünü",
+        "Farklılıklardan korkmayı",
+        "Ön yargıları",
+        "İnsanlar arasındaki rekabeti"
+       ],
+       "a": "Birlikte yaşama kültürünü",
+       "x": "Başkasının özel gününe saygı göstermek birlik ve beraberliği güçlendirir.",
+       "zorluk": "orta",
+       "id": "sos-1-t2-08",
+       "kod": "SB.5.1.2"
+      },
+      {
+       "s": "![Kitap bağışı kampanyası afişi](gorsel/afis-kitap.svg)\nBu kampanyayla **en çok** kime yardım edilmesi amaçlanmıştır?",
+       "c": [
+        "Okulun kendi kütüphanesine",
+        "Yayınevlerine",
+        "Kitap satan mağazalara",
+        "Depremden etkilenen okullara"
+       ],
+       "a": "Depremden etkilenen okullara",
+       "x": "Afişte toplanan kitapların depremden etkilenen okullara gönderileceği yazar. Okul kütüphanesi yalnızca toplama yeridir.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/afis-kitap.svg"
+       ],
+       "id": "sos-1-t2-09",
+       "kod": "SB.5.1.3"
+      },
+      {
+       "s": "Hangisinde rol ile grup **yanlış** eşleştirilmiştir?",
+       "c": [
+        "Torun – aile",
+        "Kaptan – spor takımı",
+        "Öğrenci – okul",
+        "Kaleci – aile"
+       ],
+       "a": "Kaleci – aile",
+       "x": "Kaleci, ailedeki değil takımdaki bir roldür.",
+       "zorluk": "orta",
+       "id": "sos-1-t2-10",
+       "kod": "SB.5.1.1"
+      },
+      {
+       "s": "![Öğrencilerin katıldığı gönüllülük çalışmaları: kitap toplama %40, fidan dikme %30, hayvanlara mama %20, huzurevi ziyareti %10](gorsel/gonullu-pasta.svg)\nGrafiğe göre öğrencilerin en az tercih ettiği çalışma hangisidir?",
+       "c": [
+        "Hayvanlara mama",
+        "Kitap toplama",
+        "Huzurevi ziyareti",
+        "Fidan dikme"
+       ],
+       "a": "Huzurevi ziyareti",
+       "x": "Huzurevi ziyareti %10 ile en küçük dilimdir.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/gonullu-pasta.svg"
+       ],
+       "id": "sos-1-t2-11",
+       "kod": "SB.5.1.3"
+      },
+      {
+       "s": "Farklı yörelerden gelen insanların yaşadığı bir mahallede huzuru **bozan** davranış hangisidir?",
+       "c": [
+        "Farklı şivelerle alay etmek",
+        "Yöresel yemekleri paylaşmak",
+        "Bayramlarda ziyarete gitmek",
+        "Düğünlere birlikte katılmak"
+       ],
+       "a": "Farklı şivelerle alay etmek",
+       "x": "Alay etmek insanları kırar ve birlikte yaşamayı zorlaştırır.",
+       "zorluk": "zor",
+       "id": "sos-1-t2-12",
+       "kod": "SB.5.1.2"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "sorular": [
+      {
+       "s": "![Bir kefesinde hak, diğer kefesinde sorumluluk yazan dengede duran terazi](gorsel/terazi-hak.svg)\nTerazinin dengede olması neyi anlatır?",
+       "c": [
+        "Haklar sorumluluklardan daha önemlidir",
+        "Yalnız yetişkinlerin hakkı vardır",
+        "Hakların yanında sorumluluklar da vardır",
+        "Sorumluluğu olanın hakkı olmaz"
+       ],
+       "a": "Hakların yanında sorumluluklar da vardır",
+       "x": "İki kefenin dengede olması hak ve sorumluluğun birlikte bulunduğunu gösterir.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/terazi-hak.svg"
+       ],
+       "id": "sos-1-t3-01",
+       "kod": "SB.5.1.1"
+      },
+      {
+       "s": "İlkokulu bitirip ortaokula başlayan Nil, tiyatro kulübüne girdi. Nil için hangisi söylenebilir?",
+       "c": [
+        "Yeni bir gruba katılıp yeni bir rol edinmiştir",
+        "Ailedeki rolünü kaybetmiştir",
+        "Artık sorumluluğu kalmamıştır",
+        "Yalnızca tek bir gruba üyedir"
+       ],
+       "a": "Yeni bir gruba katılıp yeni bir rol edinmiştir",
+       "x": "Nil kulüp üyesi olarak yeni bir rol edinmiştir. Aile içindeki rolü ise sürer.",
+       "zorluk": "orta",
+       "id": "sos-1-t3-02",
+       "kod": "SB.5.1.1"
+      },
+      {
+       "s": "![İki öğrencinin yeni gelen öğrenci hakkında konuşması](gorsel/konusma-alay.svg)\nKonuşmaya göre Ozan'ın davranışı için hangisi söylenebilir?",
+       "c": [
+        "Ayla'yla aynı görüşte",
+        "Farklılığa saygı gösteriyor",
+        "Yeni öğrenciyi dışlıyor",
+        "Ön yargılı davranıyor"
+       ],
+       "a": "Farklılığa saygı gösteriyor",
+       "x": "Ozan şive farkını doğal karşılıyor ve yeni öğrenciyi oyuna çağırıyor. Dışlamak isteyen Ayla'dır.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/konusma-alay.svg"
+       ],
+       "id": "sos-1-t3-03",
+       "kod": "SB.5.1.2"
+      },
+      {
+       "s": "![5-A sınıfının proje görevleri panosu: Ayşe yönetici, Can kampanya sorumlusu, Ece kaynak belirleyici, Mert boş](gorsel/gorev-pano.svg)\nProjede Mert'in görevi \"hangi okulun nelere ihtiyacı olduğunu öğrenmek\"tir. \"?\" yerine ne yazılmalıdır?",
+       "c": [
+        "Bağışçı",
+        "Yönetici",
+        "Duyuru sorumlusu",
+        "İhtiyaç belirleyici"
+       ],
+       "a": "İhtiyaç belirleyici",
+       "x": "Okulların neye ihtiyacı olduğunu öğrenmek ihtiyaç belirleme görevidir.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/gorev-pano.svg"
+       ],
+       "id": "sos-1-t3-04",
+       "kod": "SB.5.1.3"
+      },
+      {
+       "s": "Bir sınıf, köy okulu için yardım projesi yapacaktır.\n\nI. Toplanan kitapları köye göndermek\nII. Köy okulunun ihtiyacını öğrenmek\nIII. Kampanyayı afişle duyurmak\n\nBu adımlar hangi sırayla yapılmalıdır?",
+       "c": [
+        "II – III – I",
+        "I – II – III",
+        "III – I – II",
+        "II – I – III"
+       ],
+       "a": "II – III – I",
+       "x": "Önce ihtiyaç öğrenilir, sonra duyuru yapılır, toplananlar en son gönderilir.",
+       "zorluk": "zor",
+       "id": "sos-1-t3-05",
+       "kod": "SB.5.1.3",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Hangisi kültürel özelliklere saygının sonuçlarından biri **olamaz**?",
+       "c": [
+        "Toplumda huzurun artması",
+        "Dostlukların kurulması",
+        "Yeni bilgiler öğrenilmesi",
+        "İnsanların birbirinden uzaklaşması"
+       ],
+       "a": "İnsanların birbirinden uzaklaşması",
+       "x": "Saygı insanları uzaklaştırmaz, yakınlaştırır.",
+       "zorluk": "zor",
+       "id": "sos-1-t3-06",
+       "kod": "SB.5.1.2"
+      },
+      {
+       "s": "![Sınıfların topladığı kitap sayısı: 5-A 40, 5-B 60, 5-C 30, 5-D 50](gorsel/bagis-sinif.svg)\nGrafiğe göre hangisi **yanlıştır**?",
+       "c": [
+        "5-A, 5-D'den az kitap toplamıştır",
+        "5-B, 5-C'nin iki katı kitap toplamıştır",
+        "Toplam 180 kitap toplanmıştır",
+        "5-C ile 5-D eşit sayıda kitap toplamıştır"
+       ],
+       "a": "5-C ile 5-D eşit sayıda kitap toplamıştır",
+       "x": "5-C 30, 5-D 50 kitap toplamıştır, eşit değildir. Toplam 40 + 60 + 30 + 50 = 180'dir.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/bagis-sinif.svg"
+       ],
+       "id": "sos-1-t3-07",
+       "kod": "SB.5.1.3"
+      },
+      {
+       "s": "Aşağıdaki tabloda Arda'nın rolleri verilmiştir.\n\n| Grup | Rol | Sorumluluk |\n|---|---|---|\n| Aile | ağabey | kardeşine örnek olmak |\n| Okul | öğrenci | ödevini yapmak |\n| İzci kulübü | ? | kampta ateşin sönmesini denetlemek |\n\n\"?\" yerine hangisi **en uygundur**?",
+       "c": [
+        "kamp görevlisi",
+        "seyirci",
+        "kardeş",
+        "sınıf öğretmeni"
+       ],
+       "a": "kamp görevlisi",
+       "x": "Sorumluluk izci kulübündeki kampla ilgilidir. Bu yüzden rol kamp görevlisidir.",
+       "zorluk": "zor",
+       "id": "sos-1-t3-08",
+       "kod": "SB.5.1.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Kıbrıs gezisinden dönen Asya şunları yazdı: \"Orada da Türkçe konuşuluyor, 23 Nisan coşkuyla kutlanıyor. Hellim peyniri çok ünlü.\"\n\nAsya'nın yazdıklarından hangisi çıkarılabilir?",
+       "c": [
+        "KKTC'de millî bayram kutlanmaz",
+        "KKTC ile ortak kültürel yönlerimiz vardır",
+        "Hellim yalnızca Türkiye'de yapılır",
+        "KKTC'de bizden farklı bir dil konuşulur"
+       ],
+       "a": "KKTC ile ortak kültürel yönlerimiz vardır",
+       "x": "Ortak dil ve 23 Nisan kutlaması kültürel bağlarımızı gösterir.",
+       "zorluk": "zor",
+       "id": "sos-1-t3-09",
+       "kod": "SB.5.1.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Aşağıdakilerden hangisi dayanışmaya örnek **değildir**?",
+       "c": [
+        "Sınıfın hasta arkadaşına not hazırlaması",
+        "Köylülerin ortak çeşme yapması",
+        "Bir kişinin kendi bahçesini sulaması",
+        "Mahallelinin parkı birlikte temizlemesi"
+       ],
+       "a": "Bir kişinin kendi bahçesini sulaması",
+       "x": "Dayanışmada birlikte ve ortak bir amaç için çalışılır. Kendi bahçesini sulayan kişi tek başına, kendisi için çalışır.",
+       "zorluk": "zor",
+       "id": "sos-1-t3-10",
+       "kod": "SB.5.1.3"
+      },
+      {
+       "s": "Sınıf başkanı Selim'in hem hakkı hem sorumluluğu hangi seçenekte **sırasıyla** verilmiştir?",
+       "c": [
+        "Ödev yapmak – derse geç kalmamak",
+        "Adil davranmak – görüşünü söylemek",
+        "Görüşünü söylemek – sınıfa adil davranmak",
+        "Sınıfı temiz tutmak – teneffüse çıkmak"
+       ],
+       "a": "Görüşünü söylemek – sınıfa adil davranmak",
+       "x": "Görüşünü söylemek bir haktır, adil davranmak ise başkanın sorumluluğudur.",
+       "zorluk": "çok zor",
+       "id": "sos-1-t3-11",
+       "kod": "SB.5.1.1"
+      },
+      {
+       "s": "![Öğrencilerin katıldığı gönüllülük çalışmaları: kitap toplama %40, fidan dikme %30, hayvanlara mama %20, huzurevi ziyareti %10](gorsel/gonullu-pasta.svg)\nHer öğrenci bir çalışma seçmiştir. Okul, öğrencilerin **en az %60'ının** seçtiği iki çalışmayı yapmak istiyor. Hangi ikisini seçmelidir?",
+       "c": [
+        "Fidan dikme ve hayvanlara mama",
+        "Kitap toplama ve hayvanlara mama",
+        "Fidan dikme ve huzurevi ziyareti",
+        "Kitap toplama ve huzurevi ziyareti"
+       ],
+       "a": "Kitap toplama ve hayvanlara mama",
+       "x": "Kitap toplama %40, hayvanlara mama %20'dir. Toplam %60 eder. Diğer seçeneklerin toplamı %40 ve %50'dir.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/gonullu-pasta.svg"
+       ],
+       "id": "sos-1-t3-12",
+       "kod": "SB.5.1.3",
+       "cikmisTarzi": true
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "sorular": [
+      {
+       "s": "Bir grupta üyeler sorumluluklarını yerine getirmezse **ilk olarak** ne beklenir?",
+       "c": [
+        "Grubun işleri aksar",
+        "Grubun amacı gerçekleşir",
+        "Herkesin hakkı çoğalır",
+        "Grubun üye sayısı artar"
+       ],
+       "a": "Grubun işleri aksar",
+       "x": "Görevler yapılmadığında ortak işler yürümez.",
+       "zorluk": "zor",
+       "id": "sos-1-t4-01",
+       "kod": "SB.5.1.1"
+      },
+      {
+       "s": "\"Başka kültürleri tanıdıkça kendi kültürümün değerini daha iyi anladım. Farklılıklar bahçedeki çiçekler gibidir; her biri ayrı renk katar.\"\n\nBu sözleri söyleyen kişi hangi düşünceyi **savunmaktadır**?",
+       "c": [
+        "Farklı kültürler bir araya gelemez",
+        "Kültürel farklılıklar zenginliktir",
+        "Bütün kültürler aynı olmalıdır",
+        "Kendi kültürümüzü unutmalıyız"
+       ],
+       "a": "Kültürel farklılıklar zenginliktir",
+       "x": "\"Her biri ayrı renk katar\" sözü farklılıkların zenginlik olduğunu anlatır.",
+       "zorluk": "zor",
+       "id": "sos-1-t4-02",
+       "kod": "SB.5.1.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Aşağıda bir mahallede yaşananlar verilmiştir.\n\n(I) Selde evleri zarar gören aileler okula yerleştirildi. (II) Mahalleli evinden battaniye ve yiyecek getirdi. (III) O gün hava kapalıydı. (IV) Gençler çamurla dolan evleri birlikte temizledi.\n\nNumaralanmış cümlelerden hangileri yardımlaşma ve dayanışma örneğidir?",
+       "c": [
+        "III ve IV",
+        "Yalnız III",
+        "I ve III",
+        "II ve IV"
+       ],
+       "a": "II ve IV",
+       "x": "Mahallelinin eşya getirmesi yardımlaşma, gençlerin birlikte temizlik yapması dayanışmadır.",
+       "zorluk": "zor",
+       "id": "sos-1-t4-03",
+       "kod": "SB.5.1.3",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![İki arkadaşın konuşması](gorsel/konusma-kutlama.svg)\nBu konuşmadan hangisine **ulaşılamaz**?",
+       "c": [
+        "Çocuklar birbirinin kültürünü merak ediyor",
+        "İki çocuk aynı ülkede doğmuştur",
+        "Yeni yıl her ülkede aynı zamanda kutlanmayabilir",
+        "Yiyecekler kutlamaların parçası olabilir"
+       ],
+       "a": "İki çocuk aynı ülkede doğmuştur",
+       "x": "Erkek çocuk \"Bizim ülkemizde\" diye başlar. Çocukların aynı ülkede doğduğunu gösteren bir bilgi yoktur.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/konusma-kutlama.svg"
+       ],
+       "id": "sos-1-t4-04",
+       "kod": "SB.5.1.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Defne'nin annesi bir hastanede hemşire, evde anne, bir dernekte gönüllüdür. Hafta sonu dernekle huzurevini ziyaret etti.\n\nBuna göre hafta sonu hangi rolünü yerine getirmiştir?",
+       "c": [
+        "Gönüllü",
+        "Hemşire",
+        "Anne",
+        "Hasta"
+       ],
+       "a": "Gönüllü",
+       "x": "Ziyareti dernekle yaptığı için gönüllü rolündedir.",
+       "zorluk": "çok zor",
+       "id": "sos-1-t4-05",
+       "kod": "SB.5.1.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![5-A sınıfının proje görevleri panosu: Ayşe yönetici, Can kampanya sorumlusu, Ece kaynak belirleyici, Mert boş](gorsel/gorev-pano.svg)\nPanodaki ekipte afiş asılmamış, bu yüzden çok az kitap toplanmıştır. Hangi üye görevini **aksatmıştır**?",
+       "c": [
+        "Mert",
+        "Ece",
+        "Can",
+        "Ayşe"
+       ],
+       "a": "Can",
+       "x": "Duyurudan Can sorumludur. Afişler duyuru işidir.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/gorev-pano.svg"
+       ],
+       "id": "sos-1-t4-06",
+       "kod": "SB.5.1.3",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![İki öğrencinin yeni gelen öğrenci hakkında konuşması](gorsel/konusma-alay.svg)\nAyla'nın sözü hangi sonuca yol **açabilir**?",
+       "c": [
+        "Şive farklarının ortadan kalkmasına",
+        "Sınıfta birlik duygusunun güçlenmesine",
+        "Yeni öğrencinin kısa sürede uyum sağlamasına",
+        "Yeni öğrencinin kendini dışlanmış hissetmesine"
+       ],
+       "a": "Yeni öğrencinin kendini dışlanmış hissetmesine",
+       "x": "Oyuna alınmayan bir çocuk kendini yalnız ve dışlanmış hisseder.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/konusma-alay.svg"
+       ],
+       "id": "sos-1-t4-07",
+       "kod": "SB.5.1.2"
+      },
+      {
+       "s": "![Sınıfların topladığı kitap sayısı: 5-A 40, 5-B 60, 5-C 30, 5-D 50](gorsel/bagis-sinif.svg)\nOkulun hedefi 200 kitaptır. Hangi sınıf kaç kitap daha toplarsa hem hedefe ulaşılır hem de bütün sınıflar en az 50 kitap toplamış olur?",
+       "c": [
+        "5-C 20 kitap",
+        "5-A 20 kitap",
+        "5-A 10, 5-C 20 kitap",
+        "5-D 10, 5-C 10 kitap"
+       ],
+       "a": "5-A 10, 5-C 20 kitap",
+       "x": "5-A 40'tan 50'ye, 5-C 30'dan 50'ye çıkmalıdır. Toplam 180 + 30 = 210 olur ve hedef de aşılır.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/bagis-sinif.svg"
+       ],
+       "id": "sos-1-t4-08",
+       "kod": "SB.5.1.3",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Bir öğrenci, \"Sınıf kitaplığından istediğim kitabı alırım ama geri getirmem.\" diyor. Öğrencinin **göz ardı ettiği** nedir?",
+       "c": [
+        "Her öğrenci kitap seçebilir",
+        "Kitaplık herkesin kullanımına açıktır",
+        "Kitap okumak bir haktır",
+        "Haklarla birlikte sorumluluklar da gelir"
+       ],
+       "a": "Haklarla birlikte sorumluluklar da gelir",
+       "x": "Kitap almak haktır, zamanında geri getirmek ise bu hakkın getirdiği sorumluluktur.",
+       "zorluk": "çok zor",
+       "id": "sos-1-t4-09",
+       "kod": "SB.5.1.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Aşağıdaki tabloda bazı kuruluşlar verilmiştir.\n\n| Kuruluş | Kim yönetir? | Amacı |\n|---|---|---|\n| I | Gönüllü üyeler | Ağaçlandırma yapmak |\n| II | Devlet | Afetlere müdahale etmek |\n| III | Şirket ortakları | Kâr elde etmek |\n\nHangisi ya da hangileri sivil toplum kuruluşudur?",
+       "c": [
+        "Yalnız I",
+        "I ve III",
+        "II ve III",
+        "Yalnız II"
+       ],
+       "a": "Yalnız I",
+       "x": "STK'ler gönüllülerden oluşur ve kâr amacı gütmez. Bu özellikler yalnız I'de vardır.",
+       "zorluk": "çok zor",
+       "id": "sos-1-t4-10",
+       "kod": "SB.5.1.3"
+      },
+      {
+       "s": "Bir okulda \"Dünya Sofrası\" etkinliği yapılmış, her öğrenci ailesinin kültüründen bir yemek getirmiştir. Etkinlikten sonra öğrenciler birbirlerine tarif sormuş, yeni arkadaşlıklar kurmuştur.\n\nBu metinde **asıl anlatılmak istenen** nedir?",
+       "c": [
+        "Yemek yapmak zor bir iştir",
+        "Her ülkenin yemeği birbirine benzer",
+        "Kültürleri tanımak insanları yakınlaştırır",
+        "Okulda en çok yemek etkinliği yapılır"
+       ],
+       "a": "Kültürleri tanımak insanları yakınlaştırır",
+       "x": "Etkinlik sayesinde öğrenciler birbirinin kültürünü tanımış ve arkadaş olmuştur.",
+       "zorluk": "çok zor",
+       "id": "sos-1-t4-11",
+       "kod": "SB.5.1.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![Köylülerin birlikte bir evin çatısını onardığı çizim](gorsel/imece.svg)\nBu görsele \"Bir elin nesi var, iki elin sesi var.\" atasözünü yazan öğrenci neyi vurgulamak istemiştir?",
+       "c": [
+        "Sessiz çalışmanın yararını",
+        "Birlikte çalışmanın gücünü",
+        "Ustalığın önemini",
+        "Tek başına çalışmanın kolaylığını"
+       ],
+       "a": "Birlikte çalışmanın gücünü",
+       "x": "Atasözü, insanların birlikte olunca daha çok iş başardığını anlatır.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/imece.svg"
+       ],
+       "id": "sos-1-t4-12",
+       "kod": "SB.5.1.3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sos-2",
+   "ad": "Evimiz Dünya",
+   "unite": 2,
+   "uniteAd": "Evimiz Dünya",
+   "kodlar": [
+    "SB.5.2.1",
+    "SB.5.2.2",
+    "SB.5.2.3",
+    "SB.5.2.4"
+   ],
+   "haftalar": null,
+   "not": "### 1. Göreceli konum\nBir yerin çevresindeki denizlere, dağlara, yollara, komşu illere ve ülkelere göre yeridir. \"İzmir, Ege Denizi kıyısındadır.\" cümlesi göreceli konum bildirir.\n\n- Haritada yönler: üst **kuzey**, alt **güney**, sağ **doğu**, sol **batı**.\n- Bir ili tanıtırken komşu illeri, yeryüzü şekilleri, suları ve tarihî yerleri söylenir.\n\n### 2. Çevredeki değişim\n- **Doğal çevre:** Dağ, göl, akarsu, orman. İnsan yapmamıştır.\n- **Beşerî çevre:** Yol, köprü, baraj, bina, tarla. İnsan yapmıştır.\n\n| Neden | Sonuç |\n|---|---|\n| Göç ve nüfus artışı | Tarlaların yerine binaların yapılması |\n| Aşırı su kullanımı ve kuraklık | Göllerin küçülmesi |\n| Ağaçlandırma | Toprağın korunması, yeşil alanın artması |\n| Yeni yollar | Ulaşımın kolaylaşması |\n\n**Yeşil vatan:** Ormanlarımız ve doğal varlıklarımızın vatanın parçası olduğunu anlatan sözdür.\n\n### 3. Afetler\n**Afet:** Can ve mal kaybına yol açan, yaşamı durduran olay. Doğa olayı, önlem alınmayan yerde afete dönüşür.\n\n| Afet | Alınacak önlem |\n|---|---|\n| Deprem | Sağlam bina, sabitlenmiş eşya, afet çantası |\n| Sel | Dere yatağına ev yapmamak |\n| Heyelan | Eğimli yamaçları ağaçlandırmak |\n| Çığ | Uyarı levhalarına uymak |\n| Orman yangını | Ormanda ateş yakmamak |\n\n- Deprem anında: **Çök – Kapan – Tutun.** Sarsıntı bitince toplanma alanına gidilir.\n- Acil durumda **112** aranır. Afetlerle ilgili güvenilir bilgi **AFAD**'dan alınır.\n\n### 4. Kara sınırı komşularımız\n\n| Komşu | Başkent | Yönü |\n|---|---|---|\n| Yunanistan | Atina | batı |\n| Bulgaristan | Sofya | kuzeybatı |\n| Gürcistan | Tiflis | kuzeydoğu |\n| Ermenistan | Erivan | doğu |\n| Azerbaycan (Nahçıvan) | Bakü | doğu |\n| İran | Tahran | doğu |\n| Irak | Bağdat | güneydoğu |\n| Suriye | Şam | güney |\n\nYunanistan, Bulgaristan, Gürcistan ve Suriye ile **denizden** de komşuyuz. Bayrak, millî marş ve başkent bir devletin bağımsızlık sembollerindendir.\n\n### Sık yapılan hatalar\n- Barajı doğal çevre sanmak: Barajı insanlar yapar, beşerîdir.\n- Deprem sırasında koşmak, asansöre binmek: Sarsıntı bitene kadar korunarak beklenir.\n- Azerbaycan'ın komşumuz olmadığını sanmak: Nahçıvan üzerinden sınırımız vardır.",
+   "testler": [
+    {
+     "no": 1,
+     "sorular": [
+      {
+       "s": "Bir yerin çevresindeki denizlere, dağlara ve komşu illere göre yerine ne denir?",
+       "c": [
+        "Toplanma alanı",
+        "Göreceli konum",
+        "Beşerî çevre",
+        "Nüfus"
+       ],
+       "a": "Göreceli konum",
+       "x": "Bir yerin çevresindeki ögelere göre yeri göreceli konumdur.",
+       "zorluk": "kolay",
+       "id": "sos-2-t1-01",
+       "kod": "SB.5.2.1"
+      },
+      {
+       "s": "![Ortada Çınar ili; kuzeyinde deniz, doğusunda Kaya ili, güneyinde Göl ili, batısında Ova ili](gorsel/il-komsu.svg)\nHaritaya göre Çınar ilinin doğusunda hangi il vardır?",
+       "c": [
+        "Deniz ili",
+        "Göl ili",
+        "Kaya ili",
+        "Ova ili"
+       ],
+       "a": "Kaya ili",
+       "x": "Haritada kuzey yukarıdadır. Doğu sağ taraftır ve orada Kaya ili bulunur.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/il-komsu.svg"
+       ],
+       "id": "sos-2-t1-02",
+       "kod": "SB.5.2.1"
+      },
+      {
+       "s": "Hangisi doğal çevrenin bir parçasıdır?",
+       "c": [
+        "Göl",
+        "Köprü",
+        "Okul",
+        "Karayolu"
+       ],
+       "a": "Göl",
+       "x": "Göl kendiliğinden oluşmuştur. Diğerlerini insanlar yapmıştır.",
+       "zorluk": "kolay",
+       "id": "sos-2-t1-03",
+       "kod": "SB.5.2.2"
+      },
+      {
+       "s": "![Ekranında 112 yazan cep telefonu](gorsel/telefon-112.svg)\nBu numara hangi durumda aranmalıdır?",
+       "c": [
+        "Yangın çıktığında",
+        "Ödev sorulacağında",
+        "Hava durumu için",
+        "Yol sorulacağında"
+       ],
+       "a": "Yangın çıktığında",
+       "x": "112 Acil Çağrı Merkezi yalnızca yangın, kaza, sağlık gibi acil durumlarda aranır.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/telefon-112.svg"
+       ],
+       "id": "sos-2-t1-04",
+       "kod": "SB.5.2.3"
+      },
+      {
+       "s": "Hangisi Türkiye'nin kara sınırı komşusudur?",
+       "c": [
+        "Mısır",
+        "Bulgaristan",
+        "Romanya",
+        "İtalya"
+       ],
+       "a": "Bulgaristan",
+       "x": "Bulgaristan kuzeybatıda kara sınırımız olan komşumuzdur.",
+       "zorluk": "kolay",
+       "id": "sos-2-t1-05",
+       "kod": "SB.5.2.4"
+      },
+      {
+       "s": "Aşağıdaki görsellerden hangisi **sel** afetini gösterir?",
+       "c": [
+        "![Karlı dağ yamacından aşağı kayan kar kütlesi](gorsel/afet-cig.svg)",
+        "![Alevler içindeki orman](gorsel/afet-yangin.svg)",
+        "![Duvarları çatlamış, yana yatmış bina ve yarılmış yer](gorsel/afet-deprem.svg)",
+        "![Suların içinde kalmış ev](gorsel/afet-sel.svg)"
+       ],
+       "a": "![Suların içinde kalmış ev](gorsel/afet-sel.svg)",
+       "x": "Selde yağışla taşan sular evleri ve yolları basar.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/afet-sel.svg",
+        "gorsel/afet-deprem.svg",
+        "gorsel/afet-cig.svg",
+        "gorsel/afet-yangin.svg"
+       ],
+       "id": "sos-2-t1-06",
+       "kod": "SB.5.2.3"
+      },
+      {
+       "s": "![Türkiye haritasında 1, 2, 3 ve 4 ile gösterilmiş dört il](gorsel/harita-sehir-no.svg)\nHaritada Ege Denizi kıyısındaki il hangi numarayla gösterilmiştir?",
+       "c": [
+        "3",
+        "2",
+        "4",
+        "1"
+       ],
+       "a": "1",
+       "x": "Ege Denizi batıdadır. Batı kıyısındaki nokta 1 numaradır.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/harita-sehir-no.svg"
+       ],
+       "id": "sos-2-t1-07",
+       "kod": "SB.5.2.1"
+      },
+      {
+       "s": "Hangisini insanlar yapmıştır?",
+       "c": [
+        "Baraj",
+        "Dağ",
+        "Akarsu",
+        "Ova"
+       ],
+       "a": "Baraj",
+       "x": "Baraj, akarsuyun önüne insanların yaptığı bir yapıdır.",
+       "zorluk": "kolay",
+       "id": "sos-2-t1-08",
+       "kod": "SB.5.2.2"
+      },
+      {
+       "s": "Yunanistan'ın başkenti hangisidir?",
+       "c": [
+        "Tiflis",
+        "Bağdat",
+        "Atina",
+        "Sofya"
+       ],
+       "a": "Atina",
+       "x": "Yunanistan'ın başkenti Atina'dır. Sofya Bulgaristan'ın, Tiflis Gürcistan'ın, Bağdat Irak'ın başkentidir.",
+       "zorluk": "kolay",
+       "id": "sos-2-t1-09",
+       "kod": "SB.5.2.4"
+      },
+      {
+       "s": "![Yeşil zemin üzerinde, dört yönden ortadaki insan grubunu gösteren oklar bulunan levha](gorsel/toplanma.svg)\nBu levha nerede bulunur?",
+       "c": [
+        "Yaya geçidinde",
+        "Afet sonrası toplanma alanında",
+        "Otobüs durağında",
+        "Hastane girişinde"
+       ],
+       "a": "Afet sonrası toplanma alanında",
+       "x": "Dört yönden insanları gösteren oklar acil toplanma alanı işaretidir.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/toplanma.svg"
+       ],
+       "id": "sos-2-t1-10",
+       "kod": "SB.5.2.3"
+      },
+      {
+       "s": "Türk bayrağı hangi seçenekte verilmiştir?",
+       "c": [
+        "![Mavi beyaz çizgili, sol üst köşesinde beyaz haç bulunan bayrak](gorsel/bayrak-gr.svg)",
+        "![Beyaz zeminde bir büyük ve dört küçük kırmızı haç bulunan bayrak](gorsel/bayrak-ge.svg)",
+        "![Kırmızı zeminde beyaz ay ve yıldız bulunan bayrak](gorsel/bayrak-tr.svg)",
+        "![Üstten alta beyaz, yeşil, kırmızı yatay şeritli bayrak](gorsel/bayrak-bg.svg)"
+       ],
+       "a": "![Kırmızı zeminde beyaz ay ve yıldız bulunan bayrak](gorsel/bayrak-tr.svg)",
+       "x": "Türk bayrağı al zemin üzerinde beyaz ay ve yıldızdan oluşur.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/bayrak-tr.svg",
+        "gorsel/bayrak-bg.svg",
+        "gorsel/bayrak-ge.svg",
+        "gorsel/bayrak-gr.svg"
+       ],
+       "id": "sos-2-t1-11",
+       "kod": "SB.5.2.4"
+      },
+      {
+       "s": "![Aynı yerin 1985 ve 2025 çizimi: önce tarla ve iki ev, sonra apartmanlar ve yol](gorsel/degisim-kent.svg)\nGörsellere göre 1985'te tarla olan yere 2025'te ne yapılmıştır?",
+       "c": [
+        "Göl",
+        "Liman",
+        "Orman",
+        "Apartmanlar"
+       ],
+       "a": "Apartmanlar",
+       "x": "İkinci çizimde tarlaların yerinde apartmanlar ve yol vardır.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/degisim-kent.svg"
+       ],
+       "id": "sos-2-t1-12",
+       "kod": "SB.5.2.2"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "sorular": [
+      {
+       "s": "![Mahalle krokisi: ortada okul, kuzeyde park, doğuda hastane, güneyde market, batıda kütüphane](gorsel/kroki.svg)\nOkuldan çıkan Eren **kuzeye** doğru yürürse nereye ulaşır?",
+       "c": [
+        "Parka",
+        "Hastaneye",
+        "Kütüphaneye",
+        "Markete"
+       ],
+       "a": "Parka",
+       "x": "Krokide kuzey yukarıyı gösterir. Okulun yukarısında park vardır.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/kroki.svg"
+       ],
+       "id": "sos-2-t2-01",
+       "kod": "SB.5.2.1"
+      },
+      {
+       "s": "![Bir ilin nüfusu (bin kişi): 1980 200, 2000 450, 2010 700, 2025 900](gorsel/nufus-il.svg)\nGrafiğe göre Yeşilova'nın nüfusu yıllar içinde nasıl değişmiştir?",
+       "c": [
+        "Hiç değişmemiştir",
+        "Önce artmış, sonra azalmıştır",
+        "Sürekli azalmıştır",
+        "Sürekli artmıştır"
+       ],
+       "a": "Sürekli artmıştır",
+       "x": "Sütunlar 200 binden 900 bine kadar her yıl uzamıştır.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/nufus-il.svg"
+       ],
+       "id": "sos-2-t2-02",
+       "kod": "SB.5.2.2"
+      },
+      {
+       "s": "![Deprem anında yapılacak hareketin üç adımı](gorsel/cok-kapan.svg)\nGörselde \"?\" yerine hangisi yazılmalıdır?",
+       "c": [
+        "ATLA",
+        "KOŞ",
+        "BAĞIR",
+        "ÇÖK"
+       ],
+       "a": "ÇÖK",
+       "x": "Deprem anındaki doğru hareket \"Çök – Kapan – Tutun\" sırasıyla yapılır.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/cok-kapan.svg"
+       ],
+       "id": "sos-2-t2-03",
+       "kod": "SB.5.2.3"
+      },
+      {
+       "s": "![Türkiye ve komşu ülkelerin 1-8 arası numaralandığı harita](gorsel/harita-komsu-no.svg)\nHaritada 8 numarayla gösterilen komşumuz hangisidir?",
+       "c": [
+        "Suriye",
+        "İran",
+        "Gürcistan",
+        "Irak"
+       ],
+       "a": "Suriye",
+       "x": "8 numara güneyimizdedir. Güney komşumuz Suriye'dir. Irak 7, İran 6 ile gösterilmiştir.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/harita-komsu-no.svg"
+       ],
+       "id": "sos-2-t2-04",
+       "kod": "SB.5.2.4"
+      },
+      {
+       "s": "\"Trabzon, Karadeniz kıyısındadır; doğusunda Rize vardır.\" Bu cümlede Trabzon'un hangi özelliği anlatılmıştır?",
+       "c": [
+        "Nüfus özelliği",
+        "Bağımsızlık sembolü",
+        "Göreceli konumu",
+        "Yöresel yemekleri"
+       ],
+       "a": "Göreceli konumu",
+       "x": "Cümlede Trabzon'un denize ve komşu ile göre yeri söylenmiştir.",
+       "zorluk": "orta",
+       "id": "sos-2-t2-05",
+       "kod": "SB.5.2.1"
+      },
+      {
+       "s": "Bir ilde çok sayıda fabrika kurulması hangi sonuca yol **açabilir**?",
+       "c": [
+        "İlin yerinin değişmesine",
+        "Nüfusun artmasına",
+        "Komşu illerin azalmasına",
+        "Dağların yükselmesine"
+       ],
+       "a": "Nüfusun artmasına",
+       "x": "Fabrikalar iş olanağı sağlar. İnsanlar çalışmak için göç eder ve nüfus artar.",
+       "zorluk": "orta",
+       "id": "sos-2-t2-06",
+       "kod": "SB.5.2.2"
+      },
+      {
+       "s": "![Afet çantası ve yanında su, fener, düdük, ilk yardım malzemesi, battaniye ve oyun konsolu](gorsel/deprem-cantasi.svg)\nAfet çantasına konması **gerekmeyen** hangisidir?",
+       "c": [
+        "Fener",
+        "Su",
+        "Oyun konsolu",
+        "Düdük"
+       ],
+       "a": "Oyun konsolu",
+       "x": "Afet çantasında hayatta kalmaya yarayan malzemeler bulunur. Oyun konsolu bunlardan değildir.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/deprem-cantasi.svg"
+       ],
+       "id": "sos-2-t2-07",
+       "kod": "SB.5.2.3"
+      },
+      {
+       "s": "Hangisinde komşu ülke ile başkenti **yanlış** eşleştirilmiştir?",
+       "c": [
+        "Gürcistan – Erivan",
+        "Irak – Bağdat",
+        "Suriye – Şam",
+        "İran – Tahran"
+       ],
+       "a": "Gürcistan – Erivan",
+       "x": "Gürcistan'ın başkenti Tiflis'tir. Erivan, Ermenistan'ın başkentidir.",
+       "zorluk": "orta",
+       "id": "sos-2-t2-08",
+       "kod": "SB.5.2.4"
+      },
+      {
+       "s": "![Aynı yamacın 2005 ve 2025 çizimi: önce çıplak yamaç, sonra ağaçlandırılmış yamaç](gorsel/degisim-orman.svg)\nİki görsel arasındaki değişimin nedeni hangisi olabilir?",
+       "c": [
+        "Orman yangını",
+        "Kuraklık",
+        "Ağaçlandırma çalışması",
+        "Yeni evlerin yapılması"
+       ],
+       "a": "Ağaçlandırma çalışması",
+       "x": "Çıplak yamaç 2025'te ağaçlarla kaplanmıştır. Bu, ağaçlandırmanın sonucudur.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/degisim-orman.svg"
+       ],
+       "id": "sos-2-t2-09",
+       "kod": "SB.5.2.2"
+      },
+      {
+       "s": "Deprem sırasında hangisi **yapılmamalıdır**?",
+       "c": [
+        "Pencereden uzak durmak",
+        "Asansöre binmek",
+        "Başını korumak",
+        "Sağlam masa altına girmek"
+       ],
+       "a": "Asansöre binmek",
+       "x": "Asansörde mahsur kalınabilir. Sarsıntı bitene kadar güvenli bir yerde korunulur.",
+       "zorluk": "orta",
+       "id": "sos-2-t2-10",
+       "kod": "SB.5.2.3"
+      },
+      {
+       "s": "Hangi komşumuzla hem karadan hem denizden sınırımız vardır?",
+       "c": [
+        "Ermenistan",
+        "İran",
+        "Irak",
+        "Bulgaristan"
+       ],
+       "a": "Bulgaristan",
+       "x": "Yunanistan, Bulgaristan, Gürcistan ve Suriye ile denizden de komşuyuz.",
+       "zorluk": "zor",
+       "id": "sos-2-t2-11",
+       "kod": "SB.5.2.4"
+      },
+      {
+       "s": "![Haritada Edirne, Ankara, Kayseri ve Hatay arasında oklarla gösterilen gezi yolu](gorsel/harita-gezi.svg)\nGezi yolunda Ankara'dan sonra hangi ile gidilmiştir?",
+       "c": [
+        "Hatay",
+        "Kayseri",
+        "Edirne",
+        "İstanbul"
+       ],
+       "a": "Kayseri",
+       "x": "Oklar Edirne → Ankara → Kayseri → Hatay sırasını gösterir.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/harita-gezi.svg"
+       ],
+       "id": "sos-2-t2-12",
+       "kod": "SB.5.2.1"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "sorular": [
+      {
+       "s": "![Türkiye haritasında İstanbul, Ankara, İzmir, Antalya, Sivas, Trabzon ve Van](gorsel/harita-sehir-ad.svg)\nHaritaya göre hangisi **doğrudur**?",
+       "c": [
+        "Antalya, Ankara'nın güneyindedir",
+        "İzmir, Ankara'nın doğusundadır",
+        "Van, Sivas'ın batısındadır",
+        "Trabzon, Akdeniz kıyısındadır"
+       ],
+       "a": "Antalya, Ankara'nın güneyindedir",
+       "x": "Antalya haritada Ankara'nın aşağısında, yani güneyindedir. Van doğuda, Trabzon Karadeniz kıyısında, İzmir batıdadır.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/harita-sehir-ad.svg"
+       ],
+       "id": "sos-2-t3-01",
+       "kod": "SB.5.2.1"
+      },
+      {
+       "s": "Mert ilini şöyle tanıttı: \"Kuzeyimizde deniz, güneyimizde yüksek dağlar var. Batımızda Ova ili bulunuyor.\" Mert'in ilinin **doğusu** için hangisi söylenebilir?",
+       "c": [
+        "Ova ili vardır",
+        "Yüksek dağlar vardır",
+        "Verilen bilgilerle bilinemez",
+        "Deniz vardır"
+       ],
+       "a": "Verilen bilgilerle bilinemez",
+       "x": "Mert kuzeyi, güneyi ve batıyı anlatmış, doğudan söz etmemiştir.",
+       "zorluk": "orta",
+       "id": "sos-2-t3-02",
+       "kod": "SB.5.2.1"
+      },
+      {
+       "s": "![Bir ilde tarım alanı: 1990 80, 2000 65, 2010 50, 2020 30 bin hektar](gorsel/tarim-alani.svg)\nGrafikteki değişimin nedeni hangisi **olamaz**?",
+       "c": [
+        "Yeni yolların tarlalardan geçmesi",
+        "Köyden kente göç",
+        "Boş arazilerin tarlaya çevrilmesi",
+        "Tarlalara bina yapılması"
+       ],
+       "a": "Boş arazilerin tarlaya çevrilmesi",
+       "x": "Grafikte tarım alanı azalıyor. Boş arazilerin tarlaya çevrilmesi ise tarım alanını artırır.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/tarim-alani.svg"
+       ],
+       "id": "sos-2-t3-03",
+       "kod": "SB.5.2.2"
+      },
+      {
+       "s": "![Dere yatağının içine yapılmış evler ve yamaçtaki ev, 1 ve 2 ile işaretli](gorsel/dere-yatagi.svg)\nŞiddetli yağışta hangi evler sel tehlikesiyle karşılaşır, neden?",
+       "c": [
+        "1, çünkü iki ev yan yana",
+        "1, çünkü dere yatağına yapılmış",
+        "2, çünkü tek başına",
+        "2, çünkü yüksekte yapılmış"
+       ],
+       "a": "1, çünkü dere yatağına yapılmış",
+       "x": "1 numaralı evler dere yatağının içindedir. Yağışla yükselen su önce bu evlere ulaşır.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/dere-yatagi.svg"
+       ],
+       "id": "sos-2-t3-04",
+       "kod": "SB.5.2.3",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![Kara sınırı uzunlukları (km, yaklaşık): Suriye 911, İran 560, Irak 384, Bulgaristan 269, Yunanistan 203](gorsel/sinir-uzunluk.svg)\nGrafiğe göre hangisi **yanlıştır**?",
+       "c": [
+        "En uzun sınırımız Suriye iledir",
+        "Irak sınırı İran sınırından uzundur",
+        "Bulgaristan sınırı Yunanistan'dan uzundur",
+        "Yunanistan sınırı 400 km'den kısadır"
+       ],
+       "a": "Irak sınırı İran sınırından uzundur",
+       "x": "Irak sınırı (384 km) İran sınırından (560 km) kısadır.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/sinir-uzunluk.svg"
+       ],
+       "id": "sos-2-t3-05",
+       "kod": "SB.5.2.4"
+      },
+      {
+       "s": "![Aynı gölün 1985 ve 2025 çizimi: önce dolu göl ve kuşlar, sonra çok küçülmüş göl ve çatlak toprak](gorsel/degisim-golkurak.svg)\nBu değişimden hangisi **etkilenmez**?",
+       "c": [
+        "İlin hangi ülkede olduğu",
+        "Göçmen kuşlar",
+        "Gölden su alan tarlalar",
+        "Gölde yaşayan balıklar"
+       ],
+       "a": "İlin hangi ülkede olduğu",
+       "x": "Gölün kuruması canlıları ve tarımı etkiler. İlin bulunduğu ülke ise değişmez.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/degisim-golkurak.svg"
+       ],
+       "id": "sos-2-t3-06",
+       "kod": "SB.5.2.2"
+      },
+      {
+       "s": "![Yamaçtan kayan toprak ve önündeki ev](gorsel/afet-heyelan.svg)\nGörseldeki afetin etkisini azaltmak için hangisi yapılmalıdır?",
+       "c": [
+        "Yamacın altını kazmak",
+        "Yamaçtaki ağaçları kesmek",
+        "Yamaca ağır binalar yapmak",
+        "Eğimli yamaçlara ağaç dikmek"
+       ],
+       "a": "Eğimli yamaçlara ağaç dikmek",
+       "x": "Görselde heyelan vardır. Ağaç kökleri toprağı tutar. Diğerleri toprağın kaymasını kolaylaştırır.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/afet-heyelan.svg"
+       ],
+       "id": "sos-2-t3-07",
+       "kod": "SB.5.2.3"
+      },
+      {
+       "s": "![Türkiye ve komşu ülkelerin 1-8 arası numaralandığı harita](gorsel/harita-komsu-no.svg)\nAyça, başkenti Tiflis olan komşumuzu haritada işaretleyecektir. Hangi numarayı seçmelidir?",
+       "c": [
+        "4",
+        "6",
+        "2",
+        "3"
+       ],
+       "a": "3",
+       "x": "Başkenti Tiflis olan ülke Gürcistan'dır. Gürcistan kuzeydoğumuzda, 3 numaradadır.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/harita-komsu-no.svg"
+       ],
+       "id": "sos-2-t3-08",
+       "kod": "SB.5.2.4",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "| Değişim | Tür |\n|---|---|\n| Otoyol yapılması | beşerî |\n| Deltanın zamanla büyümesi | doğal |\n| Yeni hastane açılması | ? |\n| Heyelanla yamacın kayması | ? |\n\nTabloda \"?\" yerlerine **sırasıyla** hangileri yazılmalıdır?",
+       "c": [
+        "doğal – doğal",
+        "beşerî – doğal",
+        "beşerî – beşerî",
+        "doğal – beşerî"
+       ],
+       "a": "beşerî – doğal",
+       "x": "Hastaneyi insanlar yapar, beşerîdir. Heyelan ise bir doğa olayıdır.",
+       "zorluk": "zor",
+       "id": "sos-2-t3-09",
+       "kod": "SB.5.2.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Deprem olduktan sonra sosyal medyada \"Yarın daha büyük deprem olacak!\" yazan bir mesaj gördünüz. **En doğru** davranış hangisidir?",
+       "c": [
+        "AFAD'ın açıklamalarına bakmak",
+        "Mesajı herkese göndermek",
+        "Mesaja hemen inanmak",
+        "Mesajı yazana teşekkür etmek"
+       ],
+       "a": "AFAD'ın açıklamalarına bakmak",
+       "x": "Afetlerde bilgi kirliliğini önlemek için resmî kaynaklara bakılır.",
+       "zorluk": "zor",
+       "id": "sos-2-t3-10",
+       "kod": "SB.5.2.3"
+      },
+      {
+       "s": "Aşağıda bir ailenin deprem hazırlıkları verilmiştir.\n\nI. Dolapları duvara sabitlemek\nII. Kapının önüne ağır bir dolap koymak\nIII. Toplanma yerini önceden belirlemek\n\nBunlardan hangileri doğrudur?",
+       "c": [
+        "I ve II",
+        "II ve III",
+        "Yalnız II",
+        "I ve III"
+       ],
+       "a": "I ve III",
+       "x": "Dolapları sabitlemek ve buluşma yerini belirlemek doğrudur. Kapı önündeki dolap ise çıkışı kapatır.",
+       "zorluk": "çok zor",
+       "id": "sos-2-t3-11",
+       "kod": "SB.5.2.3",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Aşağıdaki bayraklardan hangisi başkenti **Sofya** olan komşumuza aittir?",
+       "c": [
+        "![Mavi beyaz çizgili, sol üst köşesinde beyaz haç bulunan bayrak](gorsel/bayrak-gr.svg)",
+        "![Kırmızı zeminde beyaz ay ve yıldız bulunan bayrak](gorsel/bayrak-tr.svg)",
+        "![Üstten alta beyaz, yeşil, kırmızı yatay şeritli bayrak](gorsel/bayrak-bg.svg)",
+        "![Beyaz zeminde bir büyük ve dört küçük kırmızı haç bulunan bayrak](gorsel/bayrak-ge.svg)"
+       ],
+       "a": "![Üstten alta beyaz, yeşil, kırmızı yatay şeritli bayrak](gorsel/bayrak-bg.svg)",
+       "x": "Sofya, Bulgaristan'ın başkentidir. Bulgaristan bayrağı beyaz, yeşil ve kırmızı yatay şeritlidir.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/bayrak-bg.svg",
+        "gorsel/bayrak-gr.svg",
+        "gorsel/bayrak-ge.svg",
+        "gorsel/bayrak-tr.svg"
+       ],
+       "id": "sos-2-t3-12",
+       "kod": "SB.5.2.4"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "sorular": [
+      {
+       "s": "![Haritada Edirne, Ankara, Kayseri ve Hatay arasında oklarla gösterilen gezi yolu](gorsel/harita-gezi.svg)\nEdirne'den yola çıkıp Hatay'a ulaşan gezginler **genel olarak** hangi yöne gitmiştir?",
+       "c": [
+        "Kuzeydoğu",
+        "Kuzeybatı",
+        "Güneybatı",
+        "Güneydoğu"
+       ],
+       "a": "Güneydoğu",
+       "x": "Edirne kuzeybatıda, Hatay güneydedir ve Edirne'ye göre doğuda kalır. Gidiş yönü güneydoğudur.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/harita-gezi.svg"
+       ],
+       "id": "sos-2-t4-01",
+       "kod": "SB.5.2.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![Ortada Çınar ili; kuzeyinde deniz, doğusunda Kaya ili, güneyinde Göl ili, batısında Ova ili](gorsel/il-komsu.svg)\nHaritaya göre hangisi **yanlıştır**?",
+       "c": [
+        "Göl ilinin denize kıyısı vardır",
+        "Çınar ili Kaya ilinin batısındadır",
+        "Çınar ili Göl iliyle komşudur",
+        "Ova ilinin kuzeyinde deniz vardır"
+       ],
+       "a": "Göl ilinin denize kıyısı vardır",
+       "x": "Göl ili en güneydedir. Denizle arasında Ova, Çınar ve Kaya illeri vardır.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/il-komsu.svg"
+       ],
+       "id": "sos-2-t4-02",
+       "kod": "SB.5.2.1"
+      },
+      {
+       "s": "![Balık kılçığı diyagramı: nedenler fabrikaların kurulması, göç, yeni yollar; sonuç kısmında soru işareti](gorsel/balik-kilcigi.svg)\nDiyagramda \"?\" yerine hangisi yazılabilir?",
+       "c": [
+        "Kentin büyümesi",
+        "Yeni iş yerlerinin kapanması",
+        "Kentin nüfusunun azalması",
+        "Ulaşımın zorlaşması"
+       ],
+       "a": "Kentin büyümesi",
+       "x": "Göç, yeni yollar ve fabrikalar kentin büyümesine yol açar.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/balik-kilcigi.svg"
+       ],
+       "id": "sos-2-t4-03",
+       "kod": "SB.5.2.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![Bir ilin nüfusu (bin kişi): 1980 200, 2000 450, 2010 700, 2025 900](gorsel/nufus-il.svg)\n![Bir ilde tarım alanı: 1990 80, 2000 65, 2010 50, 2020 30 bin hektar](gorsel/tarim-alani.svg)\nYeşilova ili hakkında iki grafik birlikte incelenirse hangi sonuca ulaşılır?",
+       "c": [
+        "Nüfus azaldığı için tarlalar boş kalmıştır",
+        "Nüfus artarken tarım alanı azalmıştır",
+        "Tarım alanı değişmemiştir",
+        "Nüfus ve tarım alanı birlikte artmıştır"
+       ],
+       "a": "Nüfus artarken tarım alanı azalmıştır",
+       "x": "Nüfus 200 binden 900 bine çıkmış, tarım alanı 80'den 30 bin hektara düşmüştür.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/nufus-il.svg",
+        "gorsel/tarim-alani.svg"
+       ],
+       "id": "sos-2-t4-04",
+       "kod": "SB.5.2.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![Bir ilde 20 yılda yaşanan afetlerin dağılımı: sel %45, heyelan %30, deprem %15, çığ %10](gorsel/afet-pasta.svg)\nDereköy Belediyesi, bütçesini **en sık yaşanan iki** afet için kullanacaktır. Hangi iki çalışmayı yapmalıdır?",
+       "c": [
+        "Binaları güçlendirmek ve çığ levhası koymak",
+        "Dereleri temizlemek ve kar perdesi yapmak",
+        "Dereleri temizlemek ve yamaçları ağaçlandırmak",
+        "Kar perdesi yapmak ve binaları güçlendirmek"
+       ],
+       "a": "Dereleri temizlemek ve yamaçları ağaçlandırmak",
+       "x": "En sık yaşananlar sel (%45) ve heyelandır (%30). Derelerin temizliği sele, ağaçlandırma heyelana karşı önlemdir.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/afet-pasta.svg"
+       ],
+       "id": "sos-2-t4-05",
+       "kod": "SB.5.2.3",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "\"Aynı büyüklükte iki deprem oldu. Binaları sağlam olan A kentinde kimse yaralanmadı. Binaları dayanıksız olan B kentinde ise büyük yıkım yaşandı.\"\n\nBu metinden hangisi çıkarılır?",
+       "c": [
+        "Depremi insanlar oluşturur",
+        "Depremler önceden bilinebilir",
+        "Önlem alınırsa afetin zararı azalır",
+        "Her deprem aynı zararı verir"
+       ],
+       "a": "Önlem alınırsa afetin zararı azalır",
+       "x": "Depremler aynı büyüklüktedir. Zararı belirleyen, binaların sağlam yapılıp yapılmadığıdır.",
+       "zorluk": "çok zor",
+       "id": "sos-2-t4-06",
+       "kod": "SB.5.2.3",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Bir komşumuzla ilgili ipuçları şunlardır:\n\n• Ülkemizin doğusundadır.\n• Denizden sınırımız yoktur.\n• Onunla sınırımız yalnızca Nahçıvan bölgesindedir.\n\nBu komşumuz hangisidir?",
+       "c": [
+        "Ermenistan",
+        "Gürcistan",
+        "İran",
+        "Azerbaycan"
+       ],
+       "a": "Azerbaycan",
+       "x": "Nahçıvan, Azerbaycan'a bağlıdır ve ülkemizle kısa bir sınırı vardır.",
+       "zorluk": "çok zor",
+       "id": "sos-2-t4-07",
+       "kod": "SB.5.2.4",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Kaan, İran'ı tanıtan bir afiş hazırlayacaktır. Başkentle ilgili iki farklı bilgi bulmuştur. **En doğrusu** ne yapmaktır?",
+       "c": [
+        "İlk bulduğu bilgiyi yazmak",
+        "İki bilgiyi de afişe koymak",
+        "Arkadaşının tahminini yazmak",
+        "Bilgiyi güvenilir başka kaynaklarla karşılaştırmak"
+       ],
+       "a": "Bilgiyi güvenilir başka kaynaklarla karşılaştırmak",
+       "x": "Çelişen bilgiler ansiklopedi veya resmî siteler gibi güvenilir kaynaklarla doğrulanır.",
+       "zorluk": "çok zor",
+       "id": "sos-2-t4-08",
+       "kod": "SB.5.2.4",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![Aynı yerin 1985 ve 2025 çizimi: önce tarla ve iki ev, sonra apartmanlar ve yol](gorsel/degisim-kent.svg)\nBu değişimin **olumsuz** bir sonucu hangisidir?",
+       "c": [
+        "Yeni iş yerlerinin açılması",
+        "Yeşil alanların azalması",
+        "Ulaşımın kolaylaşması",
+        "Barınma olanağının artması"
+       ],
+       "a": "Yeşil alanların azalması",
+       "x": "Ağaçların ve tarlaların yerini binalar almıştır. Yeşil alanın azalması olumsuzdur.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/degisim-kent.svg"
+       ],
+       "id": "sos-2-t4-09",
+       "kod": "SB.5.2.2"
+      },
+      {
+       "s": "(I) Deprem bitince Ela'nın ailesi merdivenden aşağı indi. (II) Gaz ve elektriği kapattılar. (III) Hasarlı binaya eşya almak için geri girdiler. (IV) Toplanma alanında beklediler.\n\nNumaralanmış cümlelerin hangisinde **yanlış** bir davranış anlatılmıştır?",
+       "c": [
+        "IV",
+        "I",
+        "III",
+        "II"
+       ],
+       "a": "III",
+       "x": "Hasarlı bina artçı depremlerle yıkılabilir. Yetkililer izin vermeden içine girilmez.",
+       "zorluk": "çok zor",
+       "id": "sos-2-t4-10",
+       "kod": "SB.5.2.3",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![Kara sınırı uzunlukları (km, yaklaşık): Suriye 911, İran 560, Irak 384, Bulgaristan 269, Yunanistan 203](gorsel/sinir-uzunluk.svg)\nYunanistan ve Bulgaristan sınırlarının **toplamı** yaklaşık kaç kilometredir?",
+       "c": [
+        "472",
+        "829",
+        "653",
+        "203"
+       ],
+       "a": "472",
+       "x": "203 + 269 = 472 kilometredir.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/sinir-uzunluk.svg"
+       ],
+       "id": "sos-2-t4-11",
+       "kod": "SB.5.2.4"
+      },
+      {
+       "s": "Aşağıdaki tabloda dört ilin özellikleri verilmiştir.\n\n| İl | Deniz kıyısı | Yeryüzü şekli | Komşu ülke |\n|---|---|---|---|\n| I | yok | yüksek dağlar | İran |\n| II | Akdeniz | kıyı ovası | yok |\n| III | yok | geniş ova | yok |\n| IV | Karadeniz | dik yamaçlar | Gürcistan |\n\n\"İlimiz ülkemizin kuzeydoğu ucunda, denize kıyısı olan bir sınır ilidir.\" diyen öğrenci hangi ilde yaşamaktadır?",
+       "c": [
+        "III",
+        "IV",
+        "I",
+        "II"
+       ],
+       "a": "IV",
+       "x": "Karadeniz kıyısında ve Gürcistan sınırındaki il kuzeydoğu ucundadır.",
+       "zorluk": "çok zor",
+       "id": "sos-2-t4-12",
+       "kod": "SB.5.2.1"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sos-3",
+   "ad": "Ortak Mirasımız",
+   "unite": 3,
+   "uniteAd": "Ortak Mirasımız",
+   "kodlar": [
+    "SB.5.3.1",
+    "SB.5.3.2",
+    "SB.5.3.3"
+   ],
+   "haftalar": null,
+   "not": "### 1. Ortak miras\n**Ortak miras:** Geçmişten bugüne ulaşan, bütün insanlığın değer verdiği eserler ve gelenekler.\n\n| Somut (elle tutulur) | Somut olmayan (yaşatılır) |\n|---|---|\n| Selimiye Camii, Efes, Göbeklitepe | Karagöz, Türk kahvesi geleneği |\n| kale, köprü, heykel, kilim | ebru sanatı, âşıklık, Nevruz |\n\n**UNESCO**, dünyadaki ortak mirası listeler ve korunmasına destek olur. Mirası korumak için eserlere zarar vermemek, gelenekleri yaşatmak ve gelecek nesillere aktarmak gerekir.\n\n### 2. Zamanı anlatan kavramlar\n- **Milat:** Tarihte başlangıç kabul edilen yıl. Öncesi **MÖ**, sonrası **MS**.\n- MÖ'de sayı **büyüdükçe** daha eskiye gidilir: MÖ 3000, MÖ 600'den eskidir.\n- **Yüzyıl:** 100 yıllık süre.\n- **Arkeoloji:** Kazılarla geçmişi inceleyen bilim. **Höyük:** Üst üste kurulan yerleşimlerin kalıntılarından oluşan tepe. **En alttaki katman en eskidir.**\n\n### 3. Anadolu'nun ilk yerleşimleri\n\n| Yer | Bugünkü il | Öne çıkan özelliği |\n|---|---|---|\n| Göbeklitepe | Şanlıurfa | T biçimli dikili taşlar, bilinen en eski inanç merkezlerinden |\n| Çayönü | Diyarbakır | İlk köylerden, tarıma ve hayvancılığa geçiş |\n| Çatalhöyük | Konya | Bitişik evler, damdan giriş, duvar resimleri |\n| Hacılar | Burdur | Tarım, boyalı çanak çömlek |\n\n**Avcı-toplayıcı** insanlar yiyecek bulmak için göçerdi. Tarım başlayınca insanlar **yerleşik hayata** geçti, köyler kurdu.\n\n### 4. Medeniyetlerin katkıları\n\n| Medeniyet | Bölge | Katkısı |\n|---|---|---|\n| Sümer | Mezopotamya | çivi yazısı (MÖ 3200 dolayları), ilk yazılı kanunlar |\n| Babil | Mezopotamya | Hammurabi Kanunları |\n| Asur | Mezopotamya | Anadolu ile ticaret, kütüphane |\n| Hitit | Anadolu | yıllıklar (anal), Kadeş Antlaşması |\n| Lidya | Anadolu | ilk madenî para, Kral Yolu |\n| İyon | Anadolu | felsefe, bilim, özgür düşünce |\n\n**Mezopotamya**, Fırat ve Dicle nehirleri arasındaki bölgedir.\n\n> **Örnek:** Yazı Anadolu'ya Asurlu tüccarlarla geldi. Medeniyetler birbirinden etkilenerek gelişti.\n\n### Sık yapılan hatalar\n- MÖ yıllarını ters sıralamak: MÖ 7000, MÖ 2000'den öncedir.\n- Somut olmayan mirası değersiz sanmak: Bir gelenek de en az bir kale kadar değerlidir.\n- Parayı Sümerlere, yazıyı Lidyalılara yazmak: Yazı **Sümer**, para **Lidya**.",
+   "testler": [
+    {
+     "no": 1,
+     "sorular": [
+      {
+       "s": "Hangisi **somut olmayan** kültürel miras ögesidir?",
+       "c": [
+        "Galata Kulesi",
+        "Efes Antik Kenti",
+        "Selimiye Camii",
+        "Türk kahvesi geleneği"
+       ],
+       "a": "Türk kahvesi geleneği",
+       "x": "Kahve geleneği yaşatılan bir alışkanlıktır, elle tutulmaz. Diğerleri yapıdır.",
+       "zorluk": "kolay",
+       "id": "sos-3-t1-01",
+       "kod": "SB.5.3.1"
+      },
+      {
+       "s": "![Üzerinde çivi biçimli işaretler bulunan kil tablet](gorsel/tablet.svg)\nGörseldeki yazı çeşidini hangi medeniyet bulmuştur?",
+       "c": [
+        "Lidyalılar",
+        "Sümerler",
+        "Hititler",
+        "İyonlar"
+       ],
+       "a": "Sümerler",
+       "x": "Kil tabletlere yazılan çivi yazısını Sümerler bulmuştur.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/tablet.svg"
+       ],
+       "id": "sos-3-t1-02",
+       "kod": "SB.5.3.3"
+      },
+      {
+       "s": "Kazı yaparak geçmişte yaşamış insanların kalıntılarını inceleyen bilim dalı hangisidir?",
+       "c": [
+        "Ekonomi",
+        "Arkeoloji",
+        "Coğrafya",
+        "Astronomi"
+       ],
+       "a": "Arkeoloji",
+       "x": "Kazılarla geçmişi inceleyen bilim arkeolojidir.",
+       "zorluk": "kolay",
+       "id": "sos-3-t1-03",
+       "kod": "SB.5.3.2"
+      },
+      {
+       "s": "![Üzerinde bir baş kabartması olan eski metal para](gorsel/sikke.svg)\nTarihte ilk madenî parayı hangi medeniyet kullanmıştır?",
+       "c": [
+        "Babiller",
+        "Sümerler",
+        "Lidyalılar",
+        "Asurlular"
+       ],
+       "a": "Lidyalılar",
+       "x": "Madenî para MÖ 7. yüzyılda Lidyalılar tarafından bulunmuştur.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/sikke.svg"
+       ],
+       "id": "sos-3-t1-04",
+       "kod": "SB.5.3.3"
+      },
+      {
+       "s": "Dünyadaki ortak kültürel mirası listeleyen ve korunmasına destek olan kuruluş hangisidir?",
+       "c": [
+        "Yeşilay",
+        "UNESCO",
+        "AFAD",
+        "Belediye"
+       ],
+       "a": "UNESCO",
+       "x": "UNESCO, Birleşmiş Milletlerin eğitim, bilim ve kültür örgütüdür.",
+       "zorluk": "kolay",
+       "id": "sos-3-t1-05",
+       "kod": "SB.5.3.1"
+      },
+      {
+       "s": "![Üzerinde hayvan kabartmaları olan T biçimli dikili taşlar](gorsel/gobeklitepe.svg)\nT biçimli dikili taşların bulunduğu bu yer hangisidir?",
+       "c": [
+        "Göbeklitepe",
+        "Hacılar",
+        "Çatalhöyük",
+        "Çayönü"
+       ],
+       "a": "Göbeklitepe",
+       "x": "Hayvan kabartmalı T biçimli taşlar Şanlıurfa'daki Göbeklitepe'dedir.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/gobeklitepe.svg"
+       ],
+       "id": "sos-3-t1-06",
+       "kod": "SB.5.3.2"
+      },
+      {
+       "s": "İlk insanlar hangi gelişmeden sonra yerleşik hayata geçmiştir?",
+       "c": [
+        "Kanun yapmaları",
+        "Yazıyı bulmaları",
+        "Parayı bulmaları",
+        "Tarım yapmaya başlamaları"
+       ],
+       "a": "Tarım yapmaya başlamaları",
+       "x": "Ekip biçmeye başlayan insanlar tarlalarının yanında köyler kurmuştur.",
+       "zorluk": "kolay",
+       "id": "sos-3-t1-07",
+       "kod": "SB.5.3.2"
+      },
+      {
+       "s": "Mezopotamya hangi iki nehir arasındaki bölgedir?",
+       "c": [
+        "Gediz ve Büyük Menderes",
+        "Kızılırmak ve Yeşilırmak",
+        "Fırat ve Dicle",
+        "Meriç ve Sakarya"
+       ],
+       "a": "Fırat ve Dicle",
+       "x": "Mezopotamya, Fırat ile Dicle arasındaki verimli topraklardır.",
+       "zorluk": "kolay",
+       "id": "sos-3-t1-08",
+       "kod": "SB.5.3.3"
+      },
+      {
+       "s": "Aşağıdaki görsellerden hangisi **somut olmayan** bir kültürel mirasla ilgilidir?",
+       "c": [
+        "![Büyük kubbeli ve dört minareli cami](gorsel/miras-cami.svg)",
+        "![Yarım daire biçiminde basamaklı antik tiyatro](gorsel/miras-tiyatro.svg)",
+        "![Peri bacaları](gorsel/miras-peribacasi.svg)",
+        "![Perdede iki gölge oyunu figürü](gorsel/miras-karagoz.svg)"
+       ],
+       "a": "![Perdede iki gölge oyunu figürü](gorsel/miras-karagoz.svg)",
+       "x": "Karagöz gölge oyunu yaşatılan bir gösteri sanatıdır.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/miras-karagoz.svg",
+        "gorsel/miras-cami.svg",
+        "gorsel/miras-tiyatro.svg",
+        "gorsel/miras-peribacasi.svg"
+       ],
+       "id": "sos-3-t1-09",
+       "kod": "SB.5.3.1"
+      },
+      {
+       "s": "Üst üste kurulan eski yerleşimlerin kalıntılarından oluşan tepeye ne ad verilir?",
+       "c": [
+        "Höyük",
+        "Müze",
+        "Delta",
+        "Ova"
+       ],
+       "a": "Höyük",
+       "x": "Yüzyıllar boyunca aynı yere kurulan yerleşimlerin kalıntıları höyüğü oluşturur.",
+       "zorluk": "kolay",
+       "id": "sos-3-t1-10",
+       "kod": "SB.5.3.2"
+      },
+      {
+       "s": "![Tarih şeridi: I 3200 ve II 700 miladın solunda, III 330 ve IV 1453 miladın sağında](gorsel/serit-no.svg)\nTarih şeridinde miladın **öncesindeki** olaylar hangi numaralarla gösterilmiştir?",
+       "c": [
+        "I ve IV",
+        "III ve IV",
+        "I ve II",
+        "II ve III"
+       ],
+       "a": "I ve II",
+       "x": "Miladın solunda kalan I ve II, milattan önceki (MÖ) olaylardır.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/serit-no.svg"
+       ],
+       "id": "sos-3-t1-11",
+       "kod": "SB.5.3.2"
+      },
+      {
+       "s": "Hammurabi Kanunları hangi medeniyete aittir?",
+       "c": [
+        "Babil",
+        "Lidya",
+        "Hitit",
+        "İyon"
+       ],
+       "a": "Babil",
+       "x": "Hammurabi, Babil kralıdır ve kanunlarını taşa yazdırmıştır.",
+       "zorluk": "orta",
+       "id": "sos-3-t1-12",
+       "kod": "SB.5.3.3"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "sorular": [
+      {
+       "s": "![Birbirine bitişik evler; damlarda insanlar ve merdivenler var](gorsel/catalhoyuk.svg)\nÇatalhöyük'te insanlar evlerine nereden giriyordu?",
+       "c": [
+        "Sokak kapısından",
+        "Damdan",
+        "Bahçeden",
+        "Bodrumdan"
+       ],
+       "a": "Damdan",
+       "x": "Evler bitişikti ve arada sokak yoktu. İnsanlar damdaki açıklıktan merdivenle iniyordu.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/catalhoyuk.svg"
+       ],
+       "id": "sos-3-t2-01",
+       "kod": "SB.5.3.2"
+      },
+      {
+       "s": "Hangisi ortak mirası korumak için yapılması gereken bir davranıştır?",
+       "c": [
+        "Müzede eserlere dokunmamak",
+        "Kale duvarına isim yazmak",
+        "Antik taşları yerinden sökmek",
+        "Bulunan eseri evde saklamak"
+       ],
+       "a": "Müzede eserlere dokunmamak",
+       "x": "Dokunmak eserlere zarar verebilir. Bulunan eserler ise müzeye teslim edilir.",
+       "zorluk": "kolay",
+       "id": "sos-3-t2-02",
+       "kod": "SB.5.3.1"
+      },
+      {
+       "s": "![Fırat ve Dicle nehirleri ile iki nehir arasındaki bölgenin işaretlendiği harita](gorsel/harita-mezopotamya.svg)\nHaritada \"?\" ile gösterilen bölge hangisidir?",
+       "c": [
+        "Trakya",
+        "Ege",
+        "Kapadokya",
+        "Mezopotamya"
+       ],
+       "a": "Mezopotamya",
+       "x": "Fırat ile Dicle arasındaki bölge Mezopotamya'dır.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/harita-mezopotamya.svg"
+       ],
+       "id": "sos-3-t2-03",
+       "kod": "SB.5.3.3"
+      },
+      {
+       "s": "![Höyük kesiti: en üstte 4, en altta 1 numaralı katman](gorsel/hoyuk.svg)\nHöyükte kaç numaralı katmandaki eşyalar **en eskidir**?",
+       "c": [
+        "4",
+        "1",
+        "3",
+        "2"
+       ],
+       "a": "1",
+       "x": "Yeni yerleşimler eskilerin üstüne kurulur. Bu yüzden en alttaki katman en eskidir.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/hoyuk.svg"
+       ],
+       "id": "sos-3-t2-04",
+       "kod": "SB.5.3.2"
+      },
+      {
+       "s": "Hangisinde medeniyet ile katkısı **doğru** eşleştirilmiştir?",
+       "c": [
+        "İyon – felsefe ve bilim",
+        "Babil – Kadeş Antlaşması",
+        "Sümer – madenî para",
+        "Lidya – çivi yazısı"
+       ],
+       "a": "İyon – felsefe ve bilim",
+       "x": "İyon kentlerinde Thales gibi düşünürler yetişmiştir. Para Lidya'nın, çivi yazısı Sümer'in, Kadeş Antlaşması Hitit'in katkısıdır.",
+       "zorluk": "orta",
+       "id": "sos-3-t2-05",
+       "kod": "SB.5.3.3"
+      },
+      {
+       "s": "![İki yaşam biçimi: solda mağara önünde mızraklı avcı, sağda tarlasını süren ve evi olan çiftçi](gorsel/avci-ciftci.svg)\nII numaralı görseldeki insanın yaşam biçimi için hangisi söylenir?",
+       "c": [
+        "Yalnızca avlanır",
+        "Mağarada barınır",
+        "Yiyecek için sürekli göçer",
+        "Yerleşik yaşar ve üretir"
+       ],
+       "a": "Yerleşik yaşar ve üretir",
+       "x": "II. görselde ev ve ekilmiş tarla vardır. Bu, yerleşik ve üretici yaşamı gösterir.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/avci-ciftci.svg"
+       ],
+       "id": "sos-3-t2-06",
+       "kod": "SB.5.3.2"
+      },
+      {
+       "s": "Hangisi en eski tarihtir?",
+       "c": [
+        "MS 1453",
+        "MÖ 7000",
+        "MÖ 3200",
+        "MS 330"
+       ],
+       "a": "MÖ 7000",
+       "x": "Milattan önceki yıllarda sayı büyüdükçe daha eskiye gidilir.",
+       "zorluk": "orta",
+       "id": "sos-3-t2-07",
+       "kod": "SB.5.3.2"
+      },
+      {
+       "s": "Nasreddin Hoca fıkralarını torununa anlatan bir dede hangisini yapmış olur?",
+       "c": [
+        "UNESCO'ya üye olmuş",
+        "Somut mirası onarmış",
+        "Somut olmayan mirası aktarmış",
+        "Arkeolojik kazı yapmış"
+       ],
+       "a": "Somut olmayan mirası aktarmış",
+       "x": "Fıkra anlatma geleneği somut olmayan mirastır ve anlatıldıkça yaşar.",
+       "zorluk": "orta",
+       "id": "sos-3-t2-08",
+       "kod": "SB.5.3.1"
+      },
+      {
+       "s": "![Üst bölümünde iki figür, alt bölümünde yazılar olan yüksek siyah taş](gorsel/kanun-tas.svg)\nÜzerinde kanunlar yazan bu taş, ortak mirasa hangi alanda katkıdır?",
+       "c": [
+        "Ulaşım",
+        "Spor",
+        "Hukuk",
+        "Müzik"
+       ],
+       "a": "Hukuk",
+       "x": "Kanunlar hukuk alanındadır. Babillerin Hammurabi Kanunları taşa yazılmıştır.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/kanun-tas.svg"
+       ],
+       "id": "sos-3-t2-09",
+       "kod": "SB.5.3.3"
+      },
+      {
+       "s": "![Anadolu haritasında Hacılar, Çatalhöyük, Göbeklitepe ve Çayönü](gorsel/harita-yerlesim-ad.svg)\nHaritada gösterilen yerleşim yerlerinden en **batıda** olan hangisidir?",
+       "c": [
+        "Göbeklitepe",
+        "Çayönü",
+        "Çatalhöyük",
+        "Hacılar"
+       ],
+       "a": "Hacılar",
+       "x": "Haritada en solda, yani batıda Hacılar vardır.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/harita-yerlesim-ad.svg"
+       ],
+       "id": "sos-3-t2-10",
+       "kod": "SB.5.3.2"
+      },
+      {
+       "s": "Anadolu'da kurulan medeniyet hangisidir?",
+       "c": [
+        "Hitit",
+        "Sümer",
+        "Babil",
+        "Asur"
+       ],
+       "a": "Hitit",
+       "x": "Hititler Anadolu'da, diğerleri Mezopotamya'da kurulmuştur.",
+       "zorluk": "zor",
+       "id": "sos-3-t2-11",
+       "kod": "SB.5.3.3"
+      },
+      {
+       "s": "![Bir müzenin ziyaretçi sayıları: 2022 30, 2023 45, 2024 70, 2025 90 bin kişi](gorsel/muze-ziyaret.svg)\nGrafiğe göre müze hangi yıl en çok ziyaret edilmiştir?",
+       "c": [
+        "2023",
+        "2024",
+        "2025",
+        "2022"
+       ],
+       "a": "2025",
+       "x": "2025 sütunu 90 bin kişiyle en uzundur.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/muze-ziyaret.svg"
+       ],
+       "id": "sos-3-t2-12",
+       "kod": "SB.5.3.1"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "sorular": [
+      {
+       "s": "![Tarih şeridi: yazının icadı MÖ 3200, para MÖ 600, İstanbul’un fethi MS 1453, Cumhuriyet MS 1923](gorsel/serit-olay.svg)\nTarih şeridine göre hangisi **doğrudur**?",
+       "c": [
+        "Yazı, paradan önce bulunmuştur",
+        "Fetih, Cumhuriyet'ten sonradır",
+        "Yazı milattan sonra bulunmuştur",
+        "Para, yazıdan önce bulunmuştur"
+       ],
+       "a": "Yazı, paradan önce bulunmuştur",
+       "x": "Yazı MÖ 3200, para MÖ 600 dolaylarındadır. MÖ'de büyük sayı daha eskidir.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/serit-olay.svg"
+       ],
+       "id": "sos-3-t3-01",
+       "kod": "SB.5.3.2"
+      },
+      {
+       "s": "Çatalhöyük'te evlerin bitişik yapılması insanlara **en çok** hangi yararı sağlamıştır?",
+       "c": [
+        "Dış tehlikelerden korunma",
+        "Para kazanma",
+        "Denizden yararlanma",
+        "Yazı yazma"
+       ],
+       "a": "Dış tehlikelerden korunma",
+       "x": "Bitişik evlerin dışa açılan kapısı yoktur. Bu, hırsız ve yırtıcı hayvanlara karşı koruma sağlar.",
+       "zorluk": "orta",
+       "id": "sos-3-t3-02",
+       "kod": "SB.5.3.2"
+      },
+      {
+       "s": "Aşağıdaki tabloda bazı miras ögeleri verilmiştir.\n\n| I | II | III | IV |\n|---|---|---|---|\n| Nemrut heykelleri | Ebru sanatı | Sümela Manastırı | Âşıklık geleneği |\n\nHangileri somut olmayan mirastır?",
+       "c": [
+        "III ve IV",
+        "I ve II",
+        "I ve III",
+        "II ve IV"
+       ],
+       "a": "II ve IV",
+       "x": "Ebru sanatı ve âşıklık yaşatılan geleneklerdir. Nemrut ve Sümela ise somut eserlerdir.",
+       "zorluk": "orta",
+       "id": "sos-3-t3-03",
+       "kod": "SB.5.3.1"
+      },
+      {
+       "s": "![Anadolu ve Mezopotamya haritasında 1, 2, 3 ve 4 ile gösterilen bölgeler](gorsel/harita-medeniyet-no.svg)\nHaritada 4 numaralı bölgede yaşayan medeniyet, ortak mirasa **en çok** hangisiyle katkı sağlamıştır?",
+       "c": [
+        "Parayı bularak",
+        "Kadeş Antlaşması'nı imzalayarak",
+        "Yazıyı bularak",
+        "Kral Yolu'nu yaparak"
+       ],
+       "a": "Yazıyı bularak",
+       "x": "4 numara, Fırat ile Dicle'nin güneyindeki Sümer ülkesidir. Sümerler yazıyı bulmuştur.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/harita-medeniyet-no.svg"
+       ],
+       "id": "sos-3-t3-04",
+       "kod": "SB.5.3.3",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Hangisi Çayönü, Çatalhöyük ve Hacılar'da yaşayanların **ortak** özelliğidir?",
+       "c": [
+        "Yazılı kanunlara uymaları",
+        "Çivi yazısı kullanmaları",
+        "Tarım ve hayvancılık yapmaları",
+        "Parayla alışveriş yapmaları"
+       ],
+       "a": "Tarım ve hayvancılık yapmaları",
+       "x": "Üç yerleşimde de insanlar üretim yapmıştır. Yazı, para ve kanunlar çok daha sonra ortaya çıkmıştır.",
+       "zorluk": "zor",
+       "id": "sos-3-t3-05",
+       "kod": "SB.5.3.2"
+      },
+      {
+       "s": "Paranın bulunması ticareti nasıl etkilemiştir?",
+       "c": [
+        "Ticaret sona ermiştir",
+        "Alışveriş kolaylaşmıştır",
+        "Yollar kullanılmaz olmuştur",
+        "Takas zorunlu olmuştur"
+       ],
+       "a": "Alışveriş kolaylaşmıştır",
+       "x": "Paradan önce mal malla değiştiriliyordu. Para, ürünlerin değerini belirlemeyi kolaylaştırmıştır.",
+       "zorluk": "zor",
+       "id": "sos-3-t3-06",
+       "kod": "SB.5.3.3"
+      },
+      {
+       "s": "![Höyük kesiti: en üstte 4, en altta 1 numaralı katman](gorsel/hoyuk.svg)\nArkeolog Bilge Hanım 3. katmanda boyalı çömlek, 1. katmanda taş balta bulmuştur. Buna göre hangisi söylenebilir?",
+       "c": [
+        "Çömlek taş baltadan eskidir",
+        "Taş balta çömlekten eskidir",
+        "İkisi aynı dönemdendir",
+        "İkisi de en üst katmandandır"
+       ],
+       "a": "Taş balta çömlekten eskidir",
+       "x": "1. katman en alttadır ve en eskidir. Bu yüzden taş balta daha eskidir.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/hoyuk.svg"
+       ],
+       "id": "sos-3-t3-07",
+       "kod": "SB.5.3.2"
+      },
+      {
+       "s": "![Bir müzenin ziyaretçi sayıları: 2022 30, 2023 45, 2024 70, 2025 90 bin kişi](gorsel/muze-ziyaret.svg)\nGrafiğe göre hangi yıldan hangi yıla geçerken artış **en fazladır**?",
+       "c": [
+        "2022'den 2023'e",
+        "2024'ten 2025'e",
+        "2023'ten 2024'e",
+        "Bütün yıllarda eşittir"
+       ],
+       "a": "2023'ten 2024'e",
+       "x": "Artışlar sırasıyla 15, 25 ve 20 bindir. En büyüğü 2023-2024 arasındadır.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/muze-ziyaret.svg"
+       ],
+       "id": "sos-3-t3-08",
+       "kod": "SB.5.3.1"
+      },
+      {
+       "s": "Aşağıdakilerden hangisi Mezopotamya ve Anadolu medeniyetlerinin ortak mirasa katkılarından biri **değildir**?",
+       "c": [
+        "Madenî para",
+        "Yıllık tutma geleneği",
+        "Yazılı kanunlar",
+        "Telefon"
+       ],
+       "a": "Telefon",
+       "x": "Telefon 19. yüzyılda bulunmuştur. Kanunlar Mezopotamya'nın, yıllıklar Hititlerin, para Lidyalıların katkısıdır.",
+       "zorluk": "zor",
+       "id": "sos-3-t3-09",
+       "kod": "SB.5.3.3",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![İki yaşam biçimi: solda mağara önünde mızraklı avcı, sağda tarlasını süren ve evi olan çiftçi](gorsel/avci-ciftci.svg)\nI. görseldeki yaşamdan II. görseldeki yaşama geçişin **sonuçlarından** biri hangisidir?",
+       "c": [
+        "Köylerin kurulması",
+        "Yiyecek üretiminin bitmesi",
+        "Mağaraların çoğalması",
+        "Göçlerin artması"
+       ],
+       "a": "Köylerin kurulması",
+       "x": "Üretim yapan insanlar tarlalarının yanında kalıcı evler ve köyler kurmuştur.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/avci-ciftci.svg"
+       ],
+       "id": "sos-3-t3-10",
+       "kod": "SB.5.3.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Hititler, krallarının yaptıklarını yıllıklara yazmıştır. Bu yıllıklar bugün en çok kimin işine yarar?",
+       "c": [
+        "Sporcuların",
+        "Tarihçilerin",
+        "Denizcilerin",
+        "Çiftçilerin"
+       ],
+       "a": "Tarihçilerin",
+       "x": "Yıllıklar geçmişte yaşananları anlatan yazılı kaynaklardır.",
+       "zorluk": "çok zor",
+       "id": "sos-3-t3-11",
+       "kod": "SB.5.3.3"
+      },
+      {
+       "s": "\"Bir ağacın kökü kesilirse dalları kurur. Geçmişinden kalan eserleri korumayan toplum da böyledir.\"\n\nBu sözle **anlatılmak istenen** nedir?",
+       "c": [
+        "Geçmişi öğrenmek gereksizdir",
+        "Eski eserler yenileriyle değiştirilmelidir",
+        "Ağaçları kesmek yasaktır",
+        "Ortak miras geleceğimiz için korunmalıdır"
+       ],
+       "a": "Ortak miras geleceğimiz için korunmalıdır",
+       "x": "Kök geçmişi, dallar geleceği anlatır. Geçmişin eserleri korunmazsa toplum zarar görür.",
+       "zorluk": "çok zor",
+       "id": "sos-3-t3-12",
+       "kod": "SB.5.3.1",
+       "cikmisTarzi": true
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "sorular": [
+      {
+       "s": "![Tarih şeridi: I 3200 ve II 700 miladın solunda, III 330 ve IV 1453 miladın sağında](gorsel/serit-no.svg)\nBir olay MÖ 2000 yılında olmuştur. Tarih şeridinde nereye yazılmalıdır?",
+       "c": [
+        "I'in soluna",
+        "II ile milat arasına",
+        "I ile II'nin arasına",
+        "Milat ile III arasına"
+       ],
+       "a": "I ile II'nin arasına",
+       "x": "MÖ 2000, MÖ 3200'den (I) sonra, MÖ 700'den (II) öncedir.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/serit-no.svg"
+       ],
+       "id": "sos-3-t4-01",
+       "kod": "SB.5.3.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Lidyalıların parayı bulduğu MÖ 600 dolaylarından MS 400 yılına kadar yaklaşık kaç yıl geçmiştir?",
+       "c": [
+        "1000",
+        "200",
+        "600",
+        "400"
+       ],
+       "a": "1000",
+       "x": "Milattan önceki 600 yıl ile sonraki 400 yıl toplanır: 600 + 400 = 1000.",
+       "zorluk": "zor",
+       "id": "sos-3-t4-02",
+       "kod": "SB.5.3.2"
+      },
+      {
+       "s": "| Medeniyet | Bilim ve kültür | Ekonomi | Hukuk |\n|---|---|---|---|\n| Sümer | yazı | – | ilk kanunlar |\n| Lidya | – | para | – |\n| Hitit | yıllıklar | – | Kadeş Antlaşması |\n\nTabloya göre hangisi **doğrudur**?",
+       "c": [
+        "Üç medeniyet de ekonomiye katkı yapmıştır",
+        "Lidya'nın katkısı hukuk alanındadır",
+        "Sümer ve Hitit benzer alanlarda katkı yapmıştır",
+        "Hititler parayı bulmuştur"
+       ],
+       "a": "Sümer ve Hitit benzer alanlarda katkı yapmıştır",
+       "x": "Sümer de Hitit de bilim-kültür ve hukuk sütunlarında yer alır. Lidya yalnız ekonomidedir.",
+       "zorluk": "zor",
+       "id": "sos-3-t4-03",
+       "kod": "SB.5.3.3",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![Anadolu haritasında 1, 2, 3 ve 4 ile gösterilen ilk yerleşim yerleri](gorsel/harita-yerlesim.svg)\nBir öğrenci şu ipuçlarını yazmıştır: \"Evleri bitişikti, damdan girilirdi. Bugünkü Konya ilindedir.\"\n\nBu yerleşim haritada hangi numarayla gösterilmiştir?",
+       "c": [
+        "1",
+        "2",
+        "4",
+        "3"
+       ],
+       "a": "2",
+       "x": "İpuçları Çatalhöyük'ü anlatır. Konya, İç Anadolu'nun güneyindedir ve 2 numaradadır.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/harita-yerlesim.svg"
+       ],
+       "id": "sos-3-t4-04",
+       "kod": "SB.5.3.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "(I) Dedem bağlama çalıp türkü söylerdi. (II) Köyümüzdeki taş köprü 400 yaşında. (III) Ninem bana kilim dokumayı öğretti. (IV) Kalenin surlarını gezdik.\n\nHangi cümlelerde **somut** miras ögesinden söz edilmiştir?",
+       "c": [
+        "I ve III",
+        "I ve II",
+        "III ve IV",
+        "II ve IV"
+       ],
+       "a": "II ve IV",
+       "x": "Taş köprü ve kale surları elle tutulur yapılardır. Türkü söylemek ve kilim dokumayı öğretmek aktarılan geleneklerdir.",
+       "zorluk": "çok zor",
+       "id": "sos-3-t4-05",
+       "kod": "SB.5.3.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Asurlu tüccarlar Anadolu'ya mal satmaya gelirken yanlarında kil tabletler de getirdiler. Alışverişlerini bu tabletlere yazdılar. Böylece Anadolu'da yaşayanlar yazıyla tanıştı.\n\nBu metinden hangisi çıkarılır?",
+       "c": [
+        "Yazı ilk kez Anadolu'da bulunmuştur",
+        "Anadolu'da yaşayanlar yazıyı reddetmiştir",
+        "Asurlular ticaret yapmıyordu",
+        "Ticaret kültürlerin yayılmasını sağlar"
+       ],
+       "a": "Ticaret kültürlerin yayılmasını sağlar",
+       "x": "Yazı, ticaret yapan Asurlularla Anadolu'ya gelmiştir. Medeniyetler birbirinden etkilenir.",
+       "zorluk": "çok zor",
+       "id": "sos-3-t4-06",
+       "kod": "SB.5.3.3",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![Üzerinde hayvan kabartmaları olan T biçimli dikili taşlar](gorsel/gobeklitepe.svg)\nGöbeklitepe'de konut kalıntısından çok, büyük dikili taşlar bulunmuştur. Arkeologlar bu yüzden buranın ne olduğunu düşünmektedir?",
+       "c": [
+        "Ticaret limanı",
+        "İnanç merkezi",
+        "Büyük bir çiftlik",
+        "Savaş alanı"
+       ],
+       "a": "İnanç merkezi",
+       "x": "Kabartmalı anıt taşlar, insanların burada inançları için toplandığını düşündürür.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/gobeklitepe.svg"
+       ],
+       "id": "sos-3-t4-07",
+       "kod": "SB.5.3.2"
+      },
+      {
+       "s": "![Anadolu ve Mezopotamya haritasında 1, 2, 3 ve 4 ile gösterilen bölgeler](gorsel/harita-medeniyet-no.svg)\n1 ve 2 numaralı medeniyetler için hangisi **ortaktır**?",
+       "c": [
+        "Anadolu'nun batısında kurulmaları",
+        "Yazıyı bulmaları",
+        "Fırat Nehri kıyısında olmaları",
+        "Mezopotamya'da yaşamaları"
+       ],
+       "a": "Anadolu'nun batısında kurulmaları",
+       "x": "1 İyon, 2 Lidya'dır. İkisi de Anadolu'nun batısındadır.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/harita-medeniyet-no.svg"
+       ],
+       "id": "sos-3-t4-08",
+       "kod": "SB.5.3.3",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Çatalhöyük'te yapılan kazılarda buğday taneleri, koyun kemikleri, obsidyen bıçaklar ve duvar resimleri bulunmuştur.\n\nBu buluntulardan hangisine **ulaşılamaz**?",
+       "c": [
+        "Tarım yaptıklarına",
+        "Okuma yazma bildiklerine",
+        "Sanatla ilgilendiklerine",
+        "Hayvan beslediklerine"
+       ],
+       "a": "Okuma yazma bildiklerine",
+       "x": "Buğday tarımı, koyun kemikleri hayvancılığı, resimler sanatı gösterir. Yazıyla ilgili bir buluntu yoktur.",
+       "zorluk": "çok zor",
+       "id": "sos-3-t4-09",
+       "kod": "SB.5.3.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "İlimizdeki kervansarayın geleceği için dört öneri yapıldı. **Hem koruyan hem tanıtan** öneri hangisidir?",
+       "c": [
+        "Taşlarını yeni binada kullanmak",
+        "Kapısını kilitleyip unutmak",
+        "Yıkıp yerine otel yapmak",
+        "Onarıp müze yapmak"
+       ],
+       "a": "Onarıp müze yapmak",
+       "x": "Onarım eseri korur, müze ise insanların onu tanımasını sağlar.",
+       "zorluk": "çok zor",
+       "id": "sos-3-t4-10",
+       "kod": "SB.5.3.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![Tahta parçalardan yapılmış eski bir tekerlek](gorsel/tekerlek.svg)\nBu buluş Mezopotamya'da kullanılmaya başlandıktan sonra **en çok** hangi alanda kolaylık sağlamıştır?",
+       "c": [
+        "Aydınlatma",
+        "Okuma ve yazma",
+        "Ulaşım ve taşımacılık",
+        "Haberleşme"
+       ],
+       "a": "Ulaşım ve taşımacılık",
+       "x": "Tekerlek sayesinde arabalar yapılmış, yükler daha kolay taşınmıştır.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/tekerlek.svg"
+       ],
+       "id": "sos-3-t4-11",
+       "kod": "SB.5.3.3"
+      },
+      {
+       "s": "Hammurabi Kanunları'nın herkesin görebileceği bir taşa yazılması neden önemlidir?",
+       "c": [
+        "Herkesin kuralları bilmesini sağladığı için",
+        "Taş süslü göründüğü için",
+        "Yalnız kralın okuması için",
+        "Kanunların gizli kalması için"
+       ],
+       "a": "Herkesin kuralları bilmesini sağladığı için",
+       "x": "Yazılı ve açık kurallar, insanların hak ve sorumluluklarını bilmesini sağlar.",
+       "zorluk": "çok zor",
+       "id": "sos-3-t4-12",
+       "kod": "SB.5.3.3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sos-4",
+   "ad": "Yaşayan Demokrasimiz",
+   "unite": 4,
+   "uniteAd": "Yaşayan Demokrasimiz",
+   "kodlar": [
+    "SB.5.4.1",
+    "SB.5.4.2",
+    "SB.5.4.3",
+    "SB.5.4.4"
+   ],
+   "haftalar": null,
+   "not": "### 1. Demokrasi ve cumhuriyet\n- **Demokrasi:** Halkın yönetime katıldığı, insanların eşit ve özgür olduğu yönetim anlayışı.\n- **Cumhuriyet:** Yöneticilerin belirli bir süre için **seçimle** belirlendiği yönetim biçimi. Yönetim babadan oğula geçmez.\n- **Ortak yönleri:** Seçim vardır, egemenlik milletindir.\n\n| Demokrasinin niteliği | Anlamı |\n|---|---|\n| Millî egemenlik | Yönetme gücü milletindir |\n| Katılım | Herkes kararlara katılabilir |\n| Çoğulculuk | Farklı görüşler bir arada yaşar, azınlıkta kalanlar da dinlenir |\n| Eşitlik | Herkes kanun önünde eşittir |\n| Hukukun üstünlüğü | Kanunlar, yönetenler dâhil herkesi bağlar |\n\n### 2. Etkin vatandaş\nToplumun sorunlarına duyarlı olan, haklarını bilen ve sorumluluklarını yerine getiren kişidir.\n\n- Oy kullanır, vergisini öder, kurallara uyar.\n- Sorun görünce yakınmakla kalmaz, çözüm için başvurur.\n- Başkalarının hakkına saygı gösterir, ortak malları korur.\n\n### 3. Temel haklar ve sorumluluklar\n\n| Hak | Sorumluluk |\n|---|---|\n| Eğitim hakkı | Derslere devam etmek |\n| Sağlık hakkı | Sağlığını korumak |\n| Düşünceyi açıklama hakkı | Başkalarına hakaret etmemek |\n| Oyun ve dinlenme hakkı | Çevreyi rahatsız etmemek |\n\nHer insan haklarıyla doğar. Haklarımızı kullanırken **başkalarının haklarını** gözetiriz.\n\n### 4. Nereye başvurulur?\n\n| İhtiyaç veya sorun | Kurum |\n|---|---|\n| Çöp, park, sokak bakımı | Belediye |\n| Mahalleyle ilgili istekler | Muhtarlık |\n| İlçe yönetimiyle ilgili işler | Kaymakamlık |\n| Yangın, kaza, acil sağlık | 112 Acil Çağrı |\n| İhtiyaç sahibine destek | STK'ler, belediye, kaymakamlık |\n\n**Dilekçe:** Bir kuruma istek ya da şikâyet bildiren yazıdır. Kurum adı, istek, tarih, ad soyad, imza ve adres bulunur.\n\n> **Örnek:** Parktaki salıncak kırıksa belediyeye dilekçe yazılır: \"Salıncağın onarılmasını arz ederim.\"\n\n### Sık yapılan hatalar\n- Özgürlüğü sınırsız sanmak: Başkasının hakkının başladığı yerde biter.\n- Her sorun için 112'yi aramak: 112 yalnız acil durumlar içindir.\n- Demokraside yalnız çoğunluğun dinlendiğini sanmak: Farklı görüşlere de saygı gösterilir.",
+   "testler": [
+    {
+     "no": 1,
+     "sorular": [
+      {
+       "s": "Yöneticilerin halk tarafından belirli süre için **seçildiği** yönetim biçimi hangisidir?",
+       "c": [
+        "Cumhuriyet",
+        "İmparatorluk",
+        "Krallık",
+        "Padişahlık"
+       ],
+       "a": "Cumhuriyet",
+       "x": "Cumhuriyette yöneticiler seçimle gelir. Diğerlerinde yönetim genellikle aile içinde el değiştirir.",
+       "zorluk": "kolay",
+       "id": "sos-4-t1-01",
+       "kod": "SB.5.4.1"
+      },
+      {
+       "s": "![Oy sandığına zarf atan ve sırada bekleyen öğrenciler](gorsel/sandik.svg)\nGörseldeki öğrenciler hangi haklarını kullanıyor?",
+       "c": [
+        "Sağlık hakkı",
+        "Dinlenme hakkı",
+        "Seçme hakkı",
+        "Seyahat hakkı"
+       ],
+       "a": "Seçme hakkı",
+       "x": "Öğrenciler oylarıyla sınıf başkanını belirliyor.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/sandik.svg"
+       ],
+       "id": "sos-4-t1-02",
+       "kod": "SB.5.4.1"
+      },
+      {
+       "s": "Hangi görsel **eğitim hakkıyla** ilgilidir?",
+       "c": [
+        "![Sırada oturup ders dinleyen öğrenciler ve tahta](gorsel/hak-egitim.svg)",
+        "![Doktorun muayene ettiği çocuk](gorsel/hak-saglik.svg)",
+        "![Oy sandığına zarf atan yetişkin](gorsel/hak-oy.svg)",
+        "![Parkta topla oynayan çocuklar](gorsel/hak-oyun.svg)"
+       ],
+       "a": "![Sırada oturup ders dinleyen öğrenciler ve tahta](gorsel/hak-egitim.svg)",
+       "x": "Sınıfta ders dinleyen çocuklar eğitim hakkını kullanıyor.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/hak-egitim.svg",
+        "gorsel/hak-saglik.svg",
+        "gorsel/hak-oyun.svg",
+        "gorsel/hak-oy.svg"
+       ],
+       "id": "sos-4-t1-03",
+       "kod": "SB.5.4.3"
+      },
+      {
+       "s": "Sokaktaki çöplerin toplanmasından hangi kurum sorumludur?",
+       "c": [
+        "Okul",
+        "Postane",
+        "Hastane",
+        "Belediye"
+       ],
+       "a": "Belediye",
+       "x": "Temizlik, park ve sokak bakımı belediyenin görevidir.",
+       "zorluk": "kolay",
+       "id": "sos-4-t1-04",
+       "kod": "SB.5.4.4"
+      },
+      {
+       "s": "Hangisi etkin bir vatandaşın davranışıdır?",
+       "c": [
+        "Sorunları görmezden gelmek",
+        "Parktaki bankları çizmek",
+        "Kurallara uymamak",
+        "Seçimlerde oy kullanmak"
+       ],
+       "a": "Seçimlerde oy kullanmak",
+       "x": "Oy kullanmak hem hak hem vatandaşlık görevidir.",
+       "zorluk": "kolay",
+       "id": "sos-4-t1-05",
+       "kod": "SB.5.4.2"
+      },
+      {
+       "s": "Bir kuruma istek veya şikâyet bildirmek için yazılan yazıya ne denir?",
+       "c": [
+        "Günlük",
+        "Dilekçe",
+        "Davetiye",
+        "Masal"
+       ],
+       "a": "Dilekçe",
+       "x": "Resmî kurumlara istekler dilekçeyle bildirilir.",
+       "zorluk": "kolay",
+       "id": "sos-4-t1-06",
+       "kod": "SB.5.4.4"
+      },
+      {
+       "s": "![Doktorun muayene ettiği çocuk](gorsel/hak-saglik.svg)\nGörselde çocuk hangi hakkından yararlanıyor?",
+       "c": [
+        "Oyun hakkı",
+        "Oy kullanma hakkı",
+        "Eğitim hakkı",
+        "Sağlık hakkı"
+       ],
+       "a": "Sağlık hakkı",
+       "x": "Çocuk doktor tarafından muayene ediliyor.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/hak-saglik.svg"
+       ],
+       "id": "sos-4-t1-07",
+       "kod": "SB.5.4.3"
+      },
+      {
+       "s": "\"Egemenlik kayıtsız şartsız milletindir.\" sözü neyi anlatır?",
+       "c": [
+        "Yöneticilerin hiç değişmediğini",
+        "Yalnız zenginlerin yönettiğini",
+        "Yönetme gücünün halkta olduğunu",
+        "Kararları tek kişinin verdiğini"
+       ],
+       "a": "Yönetme gücünün halkta olduğunu",
+       "x": "Millî egemenlik, yönetme gücünün millete ait olmasıdır.",
+       "zorluk": "kolay",
+       "id": "sos-4-t1-08",
+       "kod": "SB.5.4.1"
+      },
+      {
+       "s": "![Çöplerin yere atıldığı park; çöp kutusu ve \"Parkımız hepimizin\" levhası](gorsel/park-levha.svg)\nParkta çöpleri toplayan çocuklar için hangisi söylenir?",
+       "c": [
+        "Kurallara uymuyorlar",
+        "Sorumluluk sahibidirler",
+        "Sorunu görmezden geliyorlar",
+        "Ortak malı kirletiyorlar"
+       ],
+       "a": "Sorumluluk sahibidirler",
+       "x": "Ortak alanı temizleyen çocuklar çevreye karşı sorumluluklarını yerine getiriyor.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/park-levha.svg"
+       ],
+       "id": "sos-4-t1-09",
+       "kod": "SB.5.4.2"
+      },
+      {
+       "s": "Arkadaşımız konuşurken sözünü kesmemek, onun hangi hakkına saygıdır?",
+       "c": [
+        "Düşüncesini açıklama",
+        "Dinlenme",
+        "Beslenme",
+        "Barınma"
+       ],
+       "a": "Düşüncesini açıklama",
+       "x": "Herkesin düşüncesini özgürce söyleme hakkı vardır.",
+       "zorluk": "kolay",
+       "id": "sos-4-t1-10",
+       "kod": "SB.5.4.3"
+      },
+      {
+       "s": "![Sınıf başkanı seçimi sonuçları: Derya 12, Emir 8, Zehra 7, Boran 3 oy](gorsel/secim-sonuc.svg)\nGrafiğe göre sınıf başkanı kim olmuştur?",
+       "c": [
+        "Emir",
+        "Derya",
+        "Boran",
+        "Zehra"
+       ],
+       "a": "Derya",
+       "x": "Derya 12 oyla en çok oyu almıştır.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/secim-sonuc.svg"
+       ],
+       "id": "sos-4-t1-11",
+       "kod": "SB.5.4.1"
+      },
+      {
+       "s": "Mahallesiyle ilgili bir isteği olan kişi **en yakın** hangi yere gider?",
+       "c": [
+        "Bakanlığa",
+        "Tiyatroya",
+        "Muhtarlığa",
+        "Müzeye"
+       ],
+       "a": "Muhtarlığa",
+       "x": "Mahallenin yöneticisi muhtardır.",
+       "zorluk": "orta",
+       "id": "sos-4-t1-12",
+       "kod": "SB.5.4.4"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "sorular": [
+      {
+       "s": "Hangisi demokratik bir sınıfta **görülmez**?",
+       "c": [
+        "Oylama yapılması",
+        "Farklı fikirlerin dinlenmesi",
+        "Yalnız başkanın karar vermesi",
+        "Herkesin söz alabilmesi"
+       ],
+       "a": "Yalnız başkanın karar vermesi",
+       "x": "Demokraside kararlar birlikte alınır, tek kişi karar vermez.",
+       "zorluk": "kolay",
+       "id": "sos-4-t2-01",
+       "kod": "SB.5.4.1"
+      },
+      {
+       "s": "![Üç kapı tabelası: Muhtarlık, Belediye, Kaymakamlık](gorsel/kurum-tabela.svg)\nParktaki kırık kaydırağın onarılmasını isteyen biri hangi kapıyı çalmalıdır?",
+       "c": [
+        "III",
+        "I",
+        "Hiçbiri",
+        "II"
+       ],
+       "a": "II",
+       "x": "Parkların bakımı belediyenin görevidir. Belediye II numaralı kapıdadır.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/kurum-tabela.svg"
+       ],
+       "id": "sos-4-t2-02",
+       "kod": "SB.5.4.4"
+      },
+      {
+       "s": "Vergi veren vatandaşların parası en çok hangisi için kullanılır?",
+       "c": [
+        "Yol, okul ve hastane yapmak",
+        "Şirketlerin reklamını yapmak",
+        "Kişilere oyuncak almak",
+        "Özel evleri süslemek"
+       ],
+       "a": "Yol, okul ve hastane yapmak",
+       "x": "Vergilerle kamu hizmetleri karşılanır.",
+       "zorluk": "orta",
+       "id": "sos-4-t2-03",
+       "kod": "SB.5.4.2"
+      },
+      {
+       "s": "![Dört çocuğun temel haklar hakkındaki sözleri](gorsel/hak-balon.svg)\nHangi çocuk hakkını **yanlış** anlamıştır?",
+       "c": [
+        "Ece",
+        "Umut",
+        "Naz",
+        "Arda"
+       ],
+       "a": "Umut",
+       "x": "Kimsenin başkasına vurma hakkı yoktur. Bu, başkasının hakkına zarar vermektir.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/hak-balon.svg"
+       ],
+       "id": "sos-4-t2-04",
+       "kod": "SB.5.4.3"
+      },
+      {
+       "s": "![Demokrasi ve cumhuriyet kümeleri; ortak bölümde soru işareti](gorsel/venn-cumhuriyet.svg)\nŞemada \"?\" yerine hangisi yazılabilir?",
+       "c": [
+        "Tek kişi karar verir",
+        "Halkın söz hakkı yoktur",
+        "Yönetim babadan oğula geçer",
+        "Seçim yapılır"
+       ],
+       "a": "Seçim yapılır",
+       "x": "Ortak bölümde iki kavramın ortak özelliği bulunur. İkisinde de seçim vardır.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/venn-cumhuriyet.svg"
+       ],
+       "id": "sos-4-t2-05",
+       "kod": "SB.5.4.1"
+      },
+      {
+       "s": "![Belediyeye yazılmış, bazı bölümleri numaralanmış dilekçe](gorsel/dilekce.svg)\nDilekçede 1 numarayla gösterilen bölüm hangisidir?",
+       "c": [
+        "İmza",
+        "İstek",
+        "Başvurulan kurumun adı",
+        "Tarih"
+       ],
+       "a": "Başvurulan kurumun adı",
+       "x": "En üstte dilekçenin verildiği kurum, yani Çınar Belediye Başkanlığı yazar.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/dilekce.svg"
+       ],
+       "id": "sos-4-t2-06",
+       "kod": "SB.5.4.4"
+      },
+      {
+       "s": "Sokak lambasının yanmadığını gören dört kişiden hangisi etkin vatandaştır?",
+       "c": [
+        "İlgili kuruma haber veren Sevgi",
+        "Evde yakınan Lale",
+        "Lambaya taş atan Tuna",
+        "\"Bana ne!\" diyen Kemal"
+       ],
+       "a": "İlgili kuruma haber veren Sevgi",
+       "x": "Etkin vatandaş sorunun çözümü için ilgili yere başvurur.",
+       "zorluk": "orta",
+       "id": "sos-4-t2-07",
+       "kod": "SB.5.4.2"
+      },
+      {
+       "s": "Hangisinde hak ile sorumluluk **doğru** eşleştirilmiştir?",
+       "c": [
+        "Oyun hakkı – gürültüyle rahatsız etmek",
+        "Düşünce açıklama – hakaret etmek",
+        "Sağlık hakkı – oy kullanmak",
+        "Eğitim hakkı – derse devam etmek"
+       ],
+       "a": "Eğitim hakkı – derse devam etmek",
+       "x": "Eğitim hakkı olan öğrencinin derslere devam etme sorumluluğu vardır.",
+       "zorluk": "orta",
+       "id": "sos-4-t2-08",
+       "kod": "SB.5.4.3"
+      },
+      {
+       "s": "![Okul bahçesi için yapılan oylama: basketbol sahası %45, çiçek bahçesi %30, satranç masaları %25](gorsel/katilim-pasta.svg)\nOkul bahçesine ne yapılacağına oylamayla karar verilmesi demokrasinin hangi niteliğine örnektir?",
+       "c": [
+        "Katılım",
+        "Üretim",
+        "Savunma",
+        "Ticaret"
+       ],
+       "a": "Katılım",
+       "x": "Öğrenciler oy vererek karara katılmıştır.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/katilim-pasta.svg"
+       ],
+       "id": "sos-4-t2-09",
+       "kod": "SB.5.4.1"
+      },
+      {
+       "s": "Evinin yakınında yangın çıktığını gören biri ilk olarak ne yapmalıdır?",
+       "c": [
+        "Yangına yaklaşıp izlemeli",
+        "Sosyal medyada paylaşmalı",
+        "112'yi aramalı",
+        "Muhtara dilekçe yazmalı"
+       ],
+       "a": "112'yi aramalı",
+       "x": "Yangın acil bir durumdur. Önce 112 aranır ve güvenli yerde beklenir.",
+       "zorluk": "orta",
+       "id": "sos-4-t2-10",
+       "kod": "SB.5.4.4"
+      },
+      {
+       "s": "Yağız akşam geç saatte yüksek sesle müzik dinliyor. Komşularının hangi hakkına zarar veriyor?",
+       "c": [
+        "Oy kullanma",
+        "Dinlenme",
+        "Seyahat",
+        "Eğitim"
+       ],
+       "a": "Dinlenme",
+       "x": "Gece gürültü yapmak başkalarının dinlenme hakkını engeller.",
+       "zorluk": "zor",
+       "id": "sos-4-t2-11",
+       "kod": "SB.5.4.3"
+      },
+      {
+       "s": "Toplumda herkes kurallara uyarsa ne olur?",
+       "c": [
+        "Sorunlar çoğalır",
+        "Düzen sağlanır",
+        "Haklar ortadan kalkar",
+        "Karışıklık artar"
+       ],
+       "a": "Düzen sağlanır",
+       "x": "Kurallara uyulması toplum düzenini korur.",
+       "zorluk": "zor",
+       "id": "sos-4-t2-12",
+       "kod": "SB.5.4.2"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "sorular": [
+      {
+       "s": "![Sınıf başkanı seçimi sonuçları: Derya 12, Emir 8, Zehra 7, Boran 3 oy](gorsel/secim-sonuc.svg)\nSeçime 30 öğrenci katılmıştır. Oylarla ilgili hangisi **doğrudur**?",
+       "c": [
+        "Derya oyların yarısından çoğunu almıştır",
+        "Boran ile Zehra toplam 12 oy almıştır",
+        "Emir, Zehra'dan 3 oy fazla almıştır",
+        "Emir ve Zehra'nın oyları toplamı Derya'yı geçer"
+       ],
+       "a": "Emir ve Zehra'nın oyları toplamı Derya'yı geçer",
+       "x": "Emir 8 + Zehra 7 = 15 oy, Derya'nın 12 oyundan fazladır. 30'un yarısı 15'tir, Derya yarıyı geçmemiştir.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/secim-sonuc.svg"
+       ],
+       "id": "sos-4-t3-01",
+       "kod": "SB.5.4.1"
+      },
+      {
+       "s": "![Bir sokakta çukurlu yol, yanmayan sokak lambası, taşmış çöp kutusu](gorsel/sokak-sorun.svg)\nGörseldeki sorunların hepsiyle ilgili etkin vatandaş davranışı hangisidir?",
+       "c": [
+        "Fotoğraf çekip belediyeye bildirmek",
+        "Komşulara kızmak",
+        "O sokaktan bir daha geçmemek",
+        "Çukuru çöple doldurmak"
+       ],
+       "a": "Fotoğraf çekip belediyeye bildirmek",
+       "x": "Yol, çöp ve aydınlatma sorunları ilgili kuruma bildirilerek çözülür.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/sokak-sorun.svg"
+       ],
+       "id": "sos-4-t3-02",
+       "kod": "SB.5.4.2"
+      },
+      {
+       "s": "Nehir, sınıfta düşüncesini söylerken Eymen ona güldü ve \"Sus, saçmalama!\" dedi.\n\nBu durumda Eymen için hangisi söylenir?",
+       "c": [
+        "Nehir'in eğitim hakkını korumuştur",
+        "Nehir'in düşüncesini açıklama hakkına saygı göstermemiştir",
+        "Kendi sorumluluğunu yerine getirmiştir",
+        "Sınıf kurallarına uygun davranmıştır"
+       ],
+       "a": "Nehir'in düşüncesini açıklama hakkına saygı göstermemiştir",
+       "x": "Herkesin düşüncesini söyleme hakkı vardır. Alay ederek susturmak bu hakkı engeller.",
+       "zorluk": "orta",
+       "id": "sos-4-t3-03",
+       "kod": "SB.5.4.3",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![Belediyeye yazılmış, bazı bölümleri numaralanmış dilekçe](gorsel/dilekce.svg)\nDilekçede \"?\" yerine ne yazılmalıdır?",
+       "c": [
+        "Belediyenin telefonu",
+        "Salıncağın fiyatı",
+        "Ali Yurt'un oturduğu yer",
+        "Parkın adı"
+       ],
+       "a": "Ali Yurt'un oturduğu yer",
+       "x": "\"Adres:\" başlığının altına dilekçeyi yazan kişinin adresi yazılır. Kurum cevabı bu adrese gönderir.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/dilekce.svg"
+       ],
+       "id": "sos-4-t3-04",
+       "kod": "SB.5.4.4"
+      },
+      {
+       "s": "Aşağıdakilerden hangisi **çoğulculuğa** örnektir?",
+       "c": [
+        "Yalnız kalabalık grubun dinlenmesi",
+        "Farklı görüşlerin birlikte konuşulabilmesi",
+        "Herkesin aynı fikirde olmaya zorlanması",
+        "Az oy alanların sınıftan çıkarılması"
+       ],
+       "a": "Farklı görüşlerin birlikte konuşulabilmesi",
+       "x": "Çoğulculuk, farklı düşüncelerin saygıyla bir arada bulunmasıdır.",
+       "zorluk": "zor",
+       "id": "sos-4-t3-05",
+       "kod": "SB.5.4.1"
+      },
+      {
+       "s": "| Davranış | Etkin vatandaş mı? |\n|---|---|\n| Sahipsiz hayvanlar için belediyeye başvurmak | Evet |\n| Okul sırasını çizmek | Hayır |\n| Trafik kurallarına uymak | ? |\n| Vergisini ödememek | ? |\n\n\"?\" yerlerine **sırasıyla** ne yazılmalıdır?",
+       "c": [
+        "Hayır – Hayır",
+        "Hayır – Evet",
+        "Evet – Hayır",
+        "Evet – Evet"
+       ],
+       "a": "Evet – Hayır",
+       "x": "Kurallara uymak etkin vatandaş davranışıdır, vergi ödememek değildir.",
+       "zorluk": "zor",
+       "id": "sos-4-t3-06",
+       "kod": "SB.5.4.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Aşağıdakilerden hangisi temel hakların özelliklerinden biri **değildir**?",
+       "c": [
+        "Başkalarının haklarıyla sınırlanır",
+        "Herkes için geçerlidir",
+        "Doğuştan kazanılır",
+        "Yalnızca yetişkinlere tanınır"
+       ],
+       "a": "Yalnızca yetişkinlere tanınır",
+       "x": "Temel haklara çocuklar da yetişkinler de sahiptir.",
+       "zorluk": "zor",
+       "id": "sos-4-t3-07",
+       "kod": "SB.5.4.3"
+      },
+      {
+       "s": "Bir ülkede belediye başkanı da kırmızı ışıkta geçince ceza almıştır. Bu durum hangisine örnektir?",
+       "c": [
+        "Hukukun üstünlüğüne",
+        "Çoğulculuğa",
+        "Oy kullanmaya",
+        "Yardımlaşmaya"
+       ],
+       "a": "Hukukun üstünlüğüne",
+       "x": "Kanunlar yöneticiler dâhil herkese aynı şekilde uygulanır.",
+       "zorluk": "zor",
+       "id": "sos-4-t3-08",
+       "kod": "SB.5.4.1"
+      },
+      {
+       "s": "Bir okulun önündeki yolda arabalar çok hızlı gidiyor. Öğrenciler kasis yapılmasını istiyor.\n\nI. Belediyeye dilekçe vermek\nII. Sorunu fotoğraf ve bilgilerle belgelemek\nIII. Verilen cevabı takip etmek\n\nBu adımlar hangi sırayla izlenmelidir?",
+       "c": [
+        "III – I – II",
+        "III – II – I",
+        "II – I – III",
+        "I – III – II"
+       ],
+       "a": "II – I – III",
+       "x": "Önce sorun belgelenir, sonra başvuru yapılır, en son cevap takip edilir.",
+       "zorluk": "zor",
+       "id": "sos-4-t3-09",
+       "kod": "SB.5.4.4",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![Çöplerin yere atıldığı park; çöp kutusu ve \"Parkımız hepimizin\" levhası](gorsel/park-levha.svg)\nLevhadaki \"Parkımız hepimizin\" sözü hangi düşünceyi anlatır?",
+       "c": [
+        "Temizlik yalnız görevlilerin işidir",
+        "Ortak malları korumak herkesin görevidir",
+        "Herkes parktan istediğini alabilir",
+        "Park yalnız çocuklarındır"
+       ],
+       "a": "Ortak malları korumak herkesin görevidir",
+       "x": "Ortak kullanılan yerlerin sorumluluğu da ortaktır.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/park-levha.svg"
+       ],
+       "id": "sos-4-t3-10",
+       "kod": "SB.5.4.2"
+      },
+      {
+       "s": "Salgın hastalık sırasında bir süre toplu etkinlikler yasaklanmıştır. Bu sınırlamanın **amacı** nedir?",
+       "c": [
+        "Etkinlik yapanları cezalandırmak",
+        "İnsanların arkadaşlığını bitirmek",
+        "Eğlenceyi sonsuza dek kaldırmak",
+        "Toplumun sağlığını korumak"
+       ],
+       "a": "Toplumun sağlığını korumak",
+       "x": "Yaşama ve sağlık hakkını korumak için bazı haklar geçici olarak sınırlanabilir.",
+       "zorluk": "çok zor",
+       "id": "sos-4-t3-11",
+       "kod": "SB.5.4.3"
+      },
+      {
+       "s": "Atatürk öğretmenlere, \"Cumhuriyet sizden fikri hür, vicdanı hür, irfanı hür nesiller ister.\" demiştir. Bu sözle cumhuriyetin **en çok** hangi yönü vurgulanmıştır?",
+       "c": [
+        "Özgür düşünen insanlarla yaşayacağı",
+        "Kısa süreli bir yönetim olduğu",
+        "Tek kişinin yönetimine dayandığı",
+        "Yalnız yaşlılarca korunacağı"
+       ],
+       "a": "Özgür düşünen insanlarla yaşayacağı",
+       "x": "\"Hür\" özgür demektir. Söz, özgür düşünen gençlerin cumhuriyeti yaşatacağını anlatır.",
+       "zorluk": "çok zor",
+       "id": "sos-4-t3-12",
+       "kod": "SB.5.4.1",
+       "cikmisTarzi": true
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "sorular": [
+      {
+       "s": "5-A sınıfı gezi yerini seçecektir. Aşağıdakilerden hangisi **en demokratik** yoldur?",
+       "c": [
+        "Öneriler dinlenip oylama yapılması",
+        "Yalnız başarılı öğrencilere sorulması",
+        "En yüksek sesle bağıranın seçmesi",
+        "Başkanın istediği yere gidilmesi"
+       ],
+       "a": "Öneriler dinlenip oylama yapılması",
+       "x": "Önce farklı görüşler dinlenir, sonra herkesin eşit oyuyla karar verilir.",
+       "zorluk": "zor",
+       "id": "sos-4-t4-01",
+       "kod": "SB.5.4.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![Okul bahçesi için yapılan oylama: basketbol sahası %45, çiçek bahçesi %30, satranç masaları %25](gorsel/katilim-pasta.svg)\nOkul müdürü \"Basketbol sahası yapılacak, bahçenin bir köşesine de çiçek ekilecek ve satranç masası konacak.\" dedi. Bu karar neyi gösterir?",
+       "c": [
+        "Oylamanın sonucuna uyulmadığını",
+        "Az oy alan görüşlere de değer verildiğini",
+        "Çiçek bahçesinin birinci olduğunu",
+        "Öğrencilerin kararlara katılamadığını"
+       ],
+       "a": "Az oy alan görüşlere de değer verildiğini",
+       "x": "En çok oyu alan saha yapılacak, diğer istekler de dikkate alınacaktır. Bu çoğulculuğun gereğidir.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/katilim-pasta.svg"
+       ],
+       "id": "sos-4-t4-02",
+       "kod": "SB.5.4.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "(I) Mahallede su borusu patladı. (II) Ahmet Bey durumu hemen belediyeye bildirdi. (III) Ayşe Hanım komşularını suyu boşa harcamamaları için uyardı. (IV) Bir araç suyun içinden hızla geçip yayaları ıslattı.\n\nEtkin vatandaş davranışı hangi cümlelerde anlatılmıştır?",
+       "c": [
+        "III ve IV",
+        "I ve IV",
+        "II ve III",
+        "I ve II"
+       ],
+       "a": "II ve III",
+       "x": "Ahmet Bey sorunu bildirmiş, Ayşe Hanım komşularını uyarmıştır. I. cümle bir olay, IV. cümle sorumsuz bir davranıştır.",
+       "zorluk": "zor",
+       "id": "sos-4-t4-03",
+       "kod": "SB.5.4.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "\"Özgürlük, başkasına zarar vermeden istediğini yapabilmektir.\"\n\nBu tanıma göre hangisi özgürlük **sayılmaz**?",
+       "c": [
+        "Hafta sonu spor yapmak",
+        "Fikrini saygıyla söylemek",
+        "İstediği kitabı okumak",
+        "Yasak yerde piknik ateşi yakmak"
+       ],
+       "a": "Yasak yerde piknik ateşi yakmak",
+       "x": "Yasak yerde ateş yakmak orman yangınına yol açıp herkese zarar verebilir.",
+       "zorluk": "çok zor",
+       "id": "sos-4-t4-04",
+       "kod": "SB.5.4.3",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![Bir sokakta çukurlu yol, yanmayan sokak lambası, taşmış çöp kutusu](gorsel/sokak-sorun.svg)\nBelediyeye yapılacak başvuruda \"Geceleri sokak karanlık, yürürken korkuyoruz.\" cümlesi hangi sorunla ilgilidir?",
+       "c": [
+        "I ve III",
+        "III",
+        "I",
+        "II"
+       ],
+       "a": "II",
+       "x": "II numara yanmayan sokak lambasını gösterir.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/sokak-sorun.svg"
+       ],
+       "id": "sos-4-t4-05",
+       "kod": "SB.5.4.4"
+      },
+      {
+       "s": "Deniz, bir kurumun telefonunu bir forum sayfasında ve kurumun resmî sitesinde farklı gördü. Ne yapması **en uygundur**?",
+       "c": [
+        "Resmî sitedeki numarayı kullanması",
+        "Forumdaki numarayı kullanması",
+        "Kuruma hiç ulaşmaması",
+        "İkisinin ortasını yazması"
+       ],
+       "a": "Resmî sitedeki numarayı kullanması",
+       "x": "Resmî kurumların kendi siteleri daha güvenilir ve güncel kaynaktır.",
+       "zorluk": "çok zor",
+       "id": "sos-4-t4-06",
+       "kod": "SB.5.4.4",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Aşağıda bir ülkenin özellikleri verilmiştir.\n\n• Başkan beş yılda bir halk tarafından seçilir.\n• Gazeteler farklı görüşleri yazabilir.\n• Yöneticiler de kanunlara uyar.\n\nBu ülke için hangisi **söylenemez**?",
+       "c": [
+        "Düşünce özgürlüğü vardır",
+        "Yönetim aynı ailede kalır",
+        "Halk yönetime katılır",
+        "Kanunlar herkes içindir"
+       ],
+       "a": "Yönetim aynı ailede kalır",
+       "x": "Başkan seçimle geldiğine göre yönetim bir ailede kalmaz.",
+       "zorluk": "çok zor",
+       "id": "sos-4-t4-07",
+       "kod": "SB.5.4.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Seçimde \"Benim bir oyumla ne değişir?\" diyerek oy vermeyen kişi sayısı çok artarsa ne olur?",
+       "c": [
+        "Seçim daha adil olur",
+        "Yönetime katılım artar",
+        "Herkesin görüşü daha iyi duyulur",
+        "Halkın isteği yönetime tam yansımaz"
+       ],
+       "a": "Halkın isteği yönetime tam yansımaz",
+       "x": "Oy kullanmayanların görüşü sonuca yansımaz, katılım azalır.",
+       "zorluk": "çok zor",
+       "id": "sos-4-t4-08",
+       "kod": "SB.5.4.2"
+      },
+      {
+       "s": "Çocuk Hakları Sözleşmesi'ne göre her çocuğun dinlenme, oyun oynama ve eğitim alma hakkı vardır. 10 yaşındaki Yiğit ise okul yerine her gün bir atölyede çalıştırılmaktadır.\n\nYiğit'in hangi hakları engellenmektedir?",
+       "c": [
+        "Eğitim, oyun ve dinlenme",
+        "Yalnız dinlenme",
+        "Yalnız oyun",
+        "Oy kullanma ve seyahat"
+       ],
+       "a": "Eğitim, oyun ve dinlenme",
+       "x": "Her gün çalıştırılan Yiğit okula gidemez, oynayamaz ve dinlenemez.",
+       "zorluk": "çok zor",
+       "id": "sos-4-t4-09",
+       "kod": "SB.5.4.3",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![Dört çocuğun temel haklar hakkındaki sözleri](gorsel/hak-balon.svg)\nNaz'ın sözündeki hangi kelime, hakkını kullanırken **sorumluluğunu da** bildiğini gösterir?",
+       "c": [
+        "Naz",
+        "söylerim",
+        "saygıyla",
+        "fikrimi"
+       ],
+       "a": "saygıyla",
+       "x": "\"Saygıyla\" sözü, başkalarını incitmeden konuştuğunu gösterir.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/hak-balon.svg"
+       ],
+       "id": "sos-4-t4-10",
+       "kod": "SB.5.4.3",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![Belediyeye yazılmış, bazı bölümleri numaralanmış dilekçe](gorsel/dilekce.svg)\nDilekçeden 3 numaralı bölüm çıkarılırsa hangi bilgi **eksik** kalır?",
+       "c": [
+        "Kimin başvurduğu",
+        "Başvurunun ne zaman yapıldığı",
+        "Neyin istendiği",
+        "Nereye başvurulduğu"
+       ],
+       "a": "Başvurunun ne zaman yapıldığı",
+       "x": "3 numara tarihi gösterir.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/dilekce.svg"
+       ],
+       "id": "sos-4-t4-11",
+       "kod": "SB.5.4.4"
+      },
+      {
+       "s": "Aşağıdaki sonuçlardan hangisi etkin vatandaşların **az** olduğu bir yerde görülür?",
+       "c": [
+        "Ortak alanların temiz kalması",
+        "Yardımlaşmanın artması",
+        "Sorunların uzun süre çözülmemesi",
+        "Kurallara daha çok uyulması"
+       ],
+       "a": "Sorunların uzun süre çözülmemesi",
+       "x": "Sorunları bildiren ve sorumluluk alan kişi azsa sorunlar çözülmeden kalır.",
+       "zorluk": "çok zor",
+       "id": "sos-4-t4-12",
+       "kod": "SB.5.4.2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sos-5",
+   "ad": "Hayatımızdaki Ekonomi",
+   "unite": 5,
+   "uniteAd": "Hayatımızdaki Ekonomi",
+   "kodlar": [
+    "SB.5.5.1",
+    "SB.5.5.2",
+    "SB.5.5.3"
+   ],
+   "haftalar": null,
+   "not": "### 1. Kaynakları verimli kullanmak\n**Kaynak:** Su, toprak, orman, maden gibi ihtiyaçlarımızı karşılayan varlıklar. Kaynaklar **sınırlıdır**.\n\n- **Tasarruf:** Gerektiği kadar kullanmak. Cimrilik değildir.\n- **İsraf:** Gereksiz yere harcamak.\n- **Sürdürülebilirlik:** Kaynakları bugün kullanırken gelecek nesilleri de düşünmek.\n- **Sıfır Atık:** Atığı azaltmayı, ayrı toplamayı ve geri kazandırmayı amaçlayan projedir.\n\n| Verimli kullanım | Doğaya ve insana yararı |\n|---|---|\n| Kâğıdı geri dönüştürmek | Daha az ağaç kesilir |\n| Damla sulama yapmak | Su boşa gitmez, göller korunur |\n| Gereksiz ışığı kapatmak | Enerji ve para tasarrufu sağlanır |\n\n### 2. Bütçe\n- **Gelir:** Elimize geçen para (harçlık, maaş).\n- **Gider:** Harcadığımız para.\n- **Bütçe:** Belirli bir süredeki gelir ve giderlerin planıdır.\n- **İhtiyaç** olmadan yaşamak zordur (yemek, barınma, kırtasiye). **İstek** olmasa da olur (üçüncü oyuncak). Önce **ihtiyaçlar** karşılanır.\n\n> **Örnek:** Harçlık 200 ₺, yol 80 ₺, yemek 70 ₺ ise gider 150 ₺ olur. Kalan 50 ₺ biriktirilebilir.\n\n**Gelir > gider** ise birikim yapılır. **Gider > gelir** ise borç oluşur.\n\n**Bilinçli tüketici:** Fiyatları karşılaştırır, son kullanma tarihine bakar, fişini alır, ihtiyacı kadar alır.\n\n### 3. Ekonomik faaliyetler\nİnsanların geçimini sağlamak için yaptığı üretim, dağıtım ve hizmet işleridir.\n\n| Faaliyet | Örnek |\n|---|---|\n| Tarım | Rize'de çay, Malatya'da kayısı |\n| Hayvancılık | Süt, et, yün, arıcılık |\n| Balıkçılık | Karadeniz'de hamsi avcılığı |\n| Madencilik | Zonguldak'ta taş kömürü |\n| Sanayi | Ham maddeyi fabrikada ürüne dönüştürmek |\n| Ticaret | Alım satım |\n| Turizm | Antalya'da oteller |\n\nBir ilin **yeryüzü şekilleri, iklimi, yer altı kaynakları ve konumu** oradaki ekonomik faaliyetleri etkiler.\n\n### Sık yapılan hatalar\n- İstek ile ihtiyacı karıştırmak: \"Çok istiyorum\" demek ihtiyaç olduğunu göstermez.\n- Ucuz olanı hep kârlı sanmak: **Birim fiyata** bakmak gerekir.\n- Sanayi ile tarımı karıştırmak: Domates yetiştirmek tarım, salça yapmak sanayidir.",
+   "testler": [
+    {
+     "no": 1,
+     "sorular": [
+      {
+       "s": "Bir kaynağı gerektiği kadar, boşa harcamadan kullanmaya ne denir?",
+       "c": [
+        "İsraf",
+        "Gelir",
+        "Ticaret",
+        "Tasarruf"
+       ],
+       "a": "Tasarruf",
+       "x": "Boşa harcamadan kullanmak tasarruf, gereksiz harcamak israftır.",
+       "zorluk": "kolay",
+       "id": "sos-5-t1-01",
+       "kod": "SB.5.5.1"
+      },
+      {
+       "s": "Harçlık bir öğrencinin bütçesinde hangi bölüme yazılır?",
+       "c": [
+        "Fatura",
+        "Borç",
+        "Gider",
+        "Gelir"
+       ],
+       "a": "Gelir",
+       "x": "Harçlık öğrencinin eline geçen paradır, gelirdir.",
+       "zorluk": "kolay",
+       "id": "sos-5-t1-02",
+       "kod": "SB.5.5.2"
+      },
+      {
+       "s": "Hangi görsel **turizm** faaliyetini gösterir?",
+       "c": [
+        "![Deniz kıyısında şemsiye ve şezlong](gorsel/is-turizm.svg)",
+        "![Çayırda otlayan koyunlar](gorsel/is-hayvan.svg)",
+        "![Bacası tüten fabrika](gorsel/is-sanayi.svg)",
+        "![Kasklı madenci ve kömür dolu vagon](gorsel/is-maden.svg)"
+       ],
+       "a": "![Deniz kıyısında şemsiye ve şezlong](gorsel/is-turizm.svg)",
+       "x": "Deniz kıyısında şemsiye ve şezlong tatil ve turizmle ilgilidir.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/is-turizm.svg",
+        "gorsel/is-maden.svg",
+        "gorsel/is-sanayi.svg",
+        "gorsel/is-hayvan.svg"
+       ],
+       "id": "sos-5-t1-03",
+       "kod": "SB.5.5.3"
+      },
+      {
+       "s": "![Renkli dört geri dönüşüm kutusu: mavi kâğıt, sarı plastik, yeşil cam, gri metal](gorsel/atik-kutu.svg)\nBoş cam kavanoz hangi renkteki kutuya atılmalıdır?",
+       "c": [
+        "Sarı",
+        "Yeşil",
+        "Mavi",
+        "Gri"
+       ],
+       "a": "Yeşil",
+       "x": "Üzerinde \"CAM\" yazan kutu yeşildir.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/atik-kutu.svg"
+       ],
+       "id": "sos-5-t1-04",
+       "kod": "SB.5.5.1"
+      },
+      {
+       "s": "Hangisi bir **ihtiyaçtır**?",
+       "c": [
+        "Yeni bir oyun almak",
+        "Su içmek",
+        "Pahalı saat takmak",
+        "Çizgi film çıkartması toplamak"
+       ],
+       "a": "Su içmek",
+       "x": "Susuz yaşanamaz. Diğerleri istektir.",
+       "zorluk": "kolay",
+       "id": "sos-5-t1-05",
+       "kod": "SB.5.5.2"
+      },
+      {
+       "s": "![Tarlada çalışan traktör](gorsel/is-tarim.svg)\nGörselde hangi ekonomik faaliyet vardır?",
+       "c": [
+        "Turizm",
+        "Balıkçılık",
+        "Tarım",
+        "Madencilik"
+       ],
+       "a": "Tarım",
+       "x": "Traktörle tarla sürmek tarım işidir.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/is-tarim.svg"
+       ],
+       "id": "sos-5-t1-06",
+       "kod": "SB.5.5.3"
+      },
+      {
+       "s": "![İki çocuk diş fırçalıyor: birinin musluğu açık, diğerininki kapalı](gorsel/musluk.svg)\nHangi çocuk suyu **verimli** kullanıyor?",
+       "c": [
+        "II. çocuk",
+        "Hiçbiri",
+        "İkisi de",
+        "I. çocuk"
+       ],
+       "a": "II. çocuk",
+       "x": "II. çocuk dişini fırçalarken musluğu kapatmıştır.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/musluk.svg"
+       ],
+       "id": "sos-5-t1-07",
+       "kod": "SB.5.5.1"
+      },
+      {
+       "s": "Gelir ve giderlerin planlanmasına ne denir?",
+       "c": [
+        "Kumbara",
+        "Vergi",
+        "Bütçe",
+        "Alışveriş"
+       ],
+       "a": "Bütçe",
+       "x": "Bütçe, gelir ve giderlerin planıdır.",
+       "zorluk": "kolay",
+       "id": "sos-5-t1-08",
+       "kod": "SB.5.5.2"
+      },
+      {
+       "s": "Rize ilimiz **en çok** hangi ürünüyle tanınır?",
+       "c": [
+        "Kayısı",
+        "Pamuk",
+        "Çay",
+        "Muz"
+       ],
+       "a": "Çay",
+       "x": "Yağışlı iklimi çay yetiştirmeye uygundur.",
+       "zorluk": "kolay",
+       "id": "sos-5-t1-09",
+       "kod": "SB.5.5.3"
+      },
+      {
+       "s": "Kâğıtları geri dönüşüme vermek doğaya nasıl yarar sağlar?",
+       "c": [
+        "Su kaynakları azalır",
+        "Daha az ağaç kesilir",
+        "Daha çok çöp oluşur",
+        "Hava kirlenir"
+       ],
+       "a": "Daha az ağaç kesilir",
+       "x": "Eski kâğıttan yeni kâğıt yapılınca ağaç kesme ihtiyacı azalır.",
+       "zorluk": "kolay",
+       "id": "sos-5-t1-10",
+       "kod": "SB.5.5.1"
+      },
+      {
+       "s": "![Kumbara ve üzerinde birikim hedefi notu](gorsel/kumbara.svg)\nGörseldeki çocuk kitap seti için ne yapıyor?",
+       "c": [
+        "Para biriktiriyor",
+        "Borç alıyor",
+        "Kitap satıyor",
+        "Vergi ödüyor"
+       ],
+       "a": "Para biriktiriyor",
+       "x": "Kumbara ve \"Biriken: 200 ₺\" yazısı birikim yaptığını gösterir.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/kumbara.svg"
+       ],
+       "id": "sos-5-t1-11",
+       "kod": "SB.5.5.2"
+      },
+      {
+       "s": "Fabrikada domatesten salça üretmek hangi faaliyettir?",
+       "c": [
+        "Turizm",
+        "Tarım",
+        "Balıkçılık",
+        "Sanayi"
+       ],
+       "a": "Sanayi",
+       "x": "Ham maddenin fabrikada işlenip yeni ürüne dönüşmesi sanayidir.",
+       "zorluk": "orta",
+       "id": "sos-5-t1-12",
+       "kod": "SB.5.5.3"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "sorular": [
+      {
+       "s": "![Bir ailenin aylık su tüketimi: Ocak 18, Şubat 16, Mart 12, Nisan 10 metreküp](gorsel/su-tuketim.svg)\nYılmaz ailesinin su tüketimi ocaktan nisana nasıl değişmiştir?",
+       "c": [
+        "Azalmıştır",
+        "Değişmemiştir",
+        "Önce azalmış, sonra artmıştır",
+        "Artmıştır"
+       ],
+       "a": "Azalmıştır",
+       "x": "Tüketim 18 metreküpten 10 metreküpe düşmüştür.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/su-tuketim.svg"
+       ],
+       "id": "sos-5-t2-01",
+       "kod": "SB.5.5.1"
+      },
+      {
+       "s": "![Zeynep'in haftalık harcama listesi: harçlık 200, simit 60, ulaşım 80, oyuncak 90](gorsel/harcama-fis.svg)\nZeynep'in toplam gideri kaç liradır?",
+       "c": [
+        "200",
+        "140",
+        "230",
+        "430"
+       ],
+       "a": "230",
+       "x": "60 + 80 + 90 = 230 liradır. 200 lira ise geliridir.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/harcama-fis.svg"
+       ],
+       "id": "sos-5-t2-02",
+       "kod": "SB.5.5.2"
+      },
+      {
+       "s": "![Buğday tarlası, un fabrikası ve fırın; aralarında oklar](gorsel/uretim-zinciri.svg)\nII numaralı yerde hangi ekonomik faaliyet yapılır?",
+       "c": [
+        "Sanayi",
+        "Hayvancılık",
+        "Tarım",
+        "Madencilik"
+       ],
+       "a": "Sanayi",
+       "x": "Fabrikada buğday una dönüştürülür. Bu sanayidir.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/uretim-zinciri.svg"
+       ],
+       "id": "sos-5-t2-03",
+       "kod": "SB.5.5.3"
+      },
+      {
+       "s": "Alışverişte bilinçli bir tüketici hangisini **yapmaz**?",
+       "c": [
+        "Fiş istemek",
+        "Reklamda gördüğü her şeyi almak",
+        "Son kullanma tarihine bakmak",
+        "Fiyatları karşılaştırmak"
+       ],
+       "a": "Reklamda gördüğü her şeyi almak",
+       "x": "Bilinçli tüketici ihtiyacı olanı alır, reklama göre hareket etmez.",
+       "zorluk": "orta",
+       "id": "sos-5-t2-04",
+       "kod": "SB.5.5.2"
+      },
+      {
+       "s": "Hangisi enerjinin verimli kullanılmasına örnektir?",
+       "c": [
+        "Buzdolabının kapağını açık tutmak",
+        "Boş odanın ışığını kapatmak",
+        "Gündüz lamba yakmak",
+        "Televizyonu açık bırakıp uyumak"
+       ],
+       "a": "Boş odanın ışığını kapatmak",
+       "x": "Kullanılmayan ışığı kapatmak enerji tasarrufu sağlar.",
+       "zorluk": "orta",
+       "id": "sos-5-t2-05",
+       "kod": "SB.5.5.1"
+      },
+      {
+       "s": "![Türkiye haritasında Rize, Malatya, Zonguldak ve Antalya illeri ve ürünleri; Zonguldak’ın yanında soru işareti](gorsel/harita-urun.svg)\nHaritada Zonguldak için \"?\" yerine ne yazılmalıdır?",
+       "c": [
+        "çay",
+        "pamuk",
+        "muz",
+        "taş kömürü"
+       ],
+       "a": "taş kömürü",
+       "x": "Zonguldak, taş kömürü madenleriyle tanınır.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/harita-urun.svg"
+       ],
+       "id": "sos-5-t2-06",
+       "kod": "SB.5.5.3"
+      },
+      {
+       "s": "![İki defter paketi: A paketinde 5 defter 100 lira, B paketinde 3 defter 75 lira](gorsel/etiket.svg)\nDefterlerin **bir tanesi** hangi pakette daha ucuzdur?",
+       "c": [
+        "İkisinde eşit",
+        "A paketinde, 20 ₺",
+        "B paketinde, 25 ₺",
+        "B paketinde, 20 ₺"
+       ],
+       "a": "A paketinde, 20 ₺",
+       "x": "A: 100 ÷ 5 = 20 ₺. B: 75 ÷ 3 = 25 ₺. A paketi birim fiyatta daha ucuzdur.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/etiket.svg"
+       ],
+       "id": "sos-5-t2-07",
+       "kod": "SB.5.5.2"
+      },
+      {
+       "s": "![Denizde balıkçı teknesi ve ağ](gorsel/is-balik.svg)\nGörseldeki faaliyetin gelişmesi **en çok** nerede beklenir?",
+       "c": [
+        "Deniz kıyısındaki bir ilde",
+        "Kömür ocaklarının çevresinde",
+        "Yüksek dağların arasında",
+        "Geniş buğday ovalarında"
+       ],
+       "a": "Deniz kıyısındaki bir ilde",
+       "x": "Denizden balık avlanır. Bu faaliyet doğrudan kıyıda olmaya bağlıdır.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/is-balik.svg"
+       ],
+       "id": "sos-5-t2-08",
+       "kod": "SB.5.5.3"
+      },
+      {
+       "s": "\"Bugün kullandığımız suyu torunlarımızın da kullanabilmesi gerekir.\" sözü hangi kavramla ilgilidir?",
+       "c": [
+        "Gider",
+        "Reklam",
+        "Sürdürülebilirlik",
+        "Ticaret"
+       ],
+       "a": "Sürdürülebilirlik",
+       "x": "Gelecek nesilleri düşünerek kaynak kullanmak sürdürülebilirliktir.",
+       "zorluk": "orta",
+       "id": "sos-5-t2-09",
+       "kod": "SB.5.5.1"
+      },
+      {
+       "s": "![Aile bütçesinde giderlerin payı: mutfak %35, kira %30, faturalar %15, ulaşım %10, birikim %10](gorsel/butce-pasta.svg)\nDemir ailesinin en büyük gideri hangisidir?",
+       "c": [
+        "Ulaşım",
+        "Faturalar",
+        "Kira",
+        "Mutfak"
+       ],
+       "a": "Mutfak",
+       "x": "Mutfak %35 ile en büyük dilimdir.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/butce-pasta.svg"
+       ],
+       "id": "sos-5-t2-10",
+       "kod": "SB.5.5.2"
+      },
+      {
+       "s": "Aşağıdaki mesleklerden hangisi hizmet verir, ürün **üretmez**?",
+       "c": [
+        "Çiftçi",
+        "Fırıncı",
+        "Öğretmen",
+        "Marangoz"
+       ],
+       "a": "Öğretmen",
+       "x": "Öğretmen eğitim hizmeti verir. Diğerleri ürün ortaya koyar.",
+       "zorluk": "zor",
+       "id": "sos-5-t2-11",
+       "kod": "SB.5.5.3"
+      },
+      {
+       "s": "Tarlasını damla sulamayla sulayan çiftçi neyi amaçlar?",
+       "c": [
+        "Ürün yetiştirmemeyi",
+        "Toprağı kurutmayı",
+        "Daha çok su tüketmeyi",
+        "Suyu boşa harcamamayı"
+       ],
+       "a": "Suyu boşa harcamamayı",
+       "x": "Damla sulama suyu doğrudan bitkinin köküne verir, kayıp azalır.",
+       "zorluk": "zor",
+       "id": "sos-5-t2-12",
+       "kod": "SB.5.5.1"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "sorular": [
+      {
+       "s": "![Zeynep'in haftalık harcama listesi: harçlık 200, simit 60, ulaşım 80, oyuncak 90](gorsel/harcama-fis.svg)\nZeynep'in gelecek hafta bütçesini dengelemesi için **en uygun** yol hangisidir?",
+       "c": [
+        "Oyuncak almaktan vazgeçmesi",
+        "Öğle yemeği yememesi",
+        "Harçlığından fazla harcaması",
+        "Okula gitmemesi"
+       ],
+       "a": "Oyuncak almaktan vazgeçmesi",
+       "x": "Gider geliri 30 ₺ aşmıştır. Oyuncak bir istektir, ondan vazgeçilebilir. Ulaşım ve yemek ihtiyaçtır.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/harcama-fis.svg"
+       ],
+       "id": "sos-5-t3-01",
+       "kod": "SB.5.5.2"
+      },
+      {
+       "s": "![Bir ailenin aylık su tüketimi: Ocak 18, Şubat 16, Mart 12, Nisan 10 metreküp](gorsel/su-tuketim.svg)\nAilenin su tüketimini değiştiren davranış hangisi **olamaz**?",
+       "c": [
+        "Her gün halı yıkamaları",
+        "Bozuk musluğu onarmaları",
+        "Kısa duş almaları",
+        "Makineyi dolunca çalıştırmaları"
+       ],
+       "a": "Her gün halı yıkamaları",
+       "x": "Grafikte tüketim azalıyor. Her gün halı yıkamak ise su tüketimini artırır.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/su-tuketim.svg"
+       ],
+       "id": "sos-5-t3-02",
+       "kod": "SB.5.5.1"
+      },
+      {
+       "s": "![Bir ilde çalışanların dağılımı: tarım 50, sanayi 20, turizm 10, ticaret 20 (her yüz kişiden)](gorsel/sektor-il.svg)\nGülova ili için hangisi **söylenebilir**?",
+       "c": [
+        "Sanayide çalışan, ticaretten fazladır",
+        "Tarımda çalışan kimse yoktur",
+        "Çalışanların yarısı tarımla uğraşır",
+        "En çok çalışan turizmdedir"
+       ],
+       "a": "Çalışanların yarısı tarımla uğraşır",
+       "x": "Her 100 çalışanın 50'si tarımdadır. Bu, yarısı demektir. Sanayi ve ticaret eşittir.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/sektor-il.svg"
+       ],
+       "id": "sos-5-t3-03",
+       "kod": "SB.5.5.3"
+      },
+      {
+       "s": "![Kumbara ve üzerinde birikim hedefi notu](gorsel/kumbara.svg)\nÇocuk her hafta 50 ₺ biriktirmeyi sürdürürse hedefine kaç hafta sonra ulaşır?",
+       "c": [
+        "6",
+        "12",
+        "8",
+        "4"
+       ],
+       "a": "8",
+       "x": "Kalan 600 - 200 = 400 ₺'dir. 400 ÷ 50 = 8 hafta.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/kumbara.svg"
+       ],
+       "id": "sos-5-t3-04",
+       "kod": "SB.5.5.2"
+      },
+      {
+       "s": "I. Kayısı bahçesi\nII. Kayısı kurutma fabrikası\nIII. Kuru kayısı satan dükkân\n\nBu yerlerdeki ekonomik faaliyetler **sırasıyla** hangisidir?",
+       "c": [
+        "Tarım – ticaret – sanayi",
+        "Ticaret – sanayi – tarım",
+        "Sanayi – tarım – ticaret",
+        "Tarım – sanayi – ticaret"
+       ],
+       "a": "Tarım – sanayi – ticaret",
+       "x": "Bahçede ürün yetiştirilir, fabrikada işlenir, dükkânda satılır.",
+       "zorluk": "zor",
+       "id": "sos-5-t3-05",
+       "kod": "SB.5.5.3",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Bir madenin hızla ve plansız çıkarılması hangi sonuca yol **açar**?",
+       "c": [
+        "Madenin çoğalmasına",
+        "Gelecekte madenin tükenmesine",
+        "Yeni ormanların oluşmasına",
+        "Doğanın temizlenmesine"
+       ],
+       "a": "Gelecekte madenin tükenmesine",
+       "x": "Madenler yenilenmeyen kaynaklardır, kullanıldıkça azalır.",
+       "zorluk": "zor",
+       "id": "sos-5-t3-06",
+       "kod": "SB.5.5.1"
+      },
+      {
+       "s": "Haftalık harçlığı 150 ₺ olan Barış'ın giderleri şöyledir:\n\n| Gider | Tutar |\n|---|---|\n| Ulaşım | 50 ₺ |\n| Yemek | 60 ₺ |\n| Kalem ve defter | 20 ₺ |\n\nBarış haftada en çok kaç lira biriktirebilir?",
+       "c": [
+        "130",
+        "40",
+        "30",
+        "20"
+       ],
+       "a": "20",
+       "x": "Giderler 50 + 60 + 20 = 130 ₺. Kalan 150 - 130 = 20 ₺'dir.",
+       "zorluk": "zor",
+       "id": "sos-5-t3-07",
+       "kod": "SB.5.5.2"
+      },
+      {
+       "s": "Bir ilde geniş otlaklar, peynir ve süt fabrikaları bulunmaktadır. Bu ilde hangi faaliyetin **en yaygın** olması beklenir?",
+       "c": [
+        "Hayvancılık",
+        "Deniz turizmi",
+        "Balıkçılık",
+        "Madencilik"
+       ],
+       "a": "Hayvancılık",
+       "x": "Otlaklar hayvan beslemeye uygundur. Süt ve peynir hayvansal üründür.",
+       "zorluk": "zor",
+       "id": "sos-5-t3-08",
+       "kod": "SB.5.5.3"
+      },
+      {
+       "s": "![Renkli dört geri dönüşüm kutusu: mavi kâğıt, sarı plastik, yeşil cam, gri metal](gorsel/atik-kutu.svg)\nSınıfta gazete, pet şişe ve teneke kutu toplanmıştır. Bunlar **sırasıyla** hangi kutulara atılmalıdır?",
+       "c": [
+        "Gri – sarı – mavi",
+        "Sarı – mavi – yeşil",
+        "Mavi – sarı – gri",
+        "Mavi – yeşil – gri"
+       ],
+       "a": "Mavi – sarı – gri",
+       "x": "Gazete kâğıttır (mavi), pet şişe plastiktir (sarı), teneke metaldir (gri).",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/atik-kutu.svg"
+       ],
+       "id": "sos-5-t3-09",
+       "kod": "SB.5.5.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "\"Kumbaram doldu. Önce eskiyen okul ayakkabımı yeniledim. Kalan parayla da küçük bir yapboz aldım.\"\n\nBu sözleri söyleyen çocuk için hangisi **doğrudur**?",
+       "c": [
+        "Borç alarak alışveriş yapmıştır",
+        "Önce isteğini, sonra ihtiyacını karşılamıştır",
+        "Yalnız isteklerine para harcamıştır",
+        "Önce ihtiyacını, sonra isteğini karşılamıştır"
+       ],
+       "a": "Önce ihtiyacını, sonra isteğini karşılamıştır",
+       "x": "Eskiyen ayakkabıyı yenilemek ihtiyaç, yapboz ise istektir.",
+       "zorluk": "zor",
+       "id": "sos-5-t3-10",
+       "kod": "SB.5.5.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![Türkiye haritasında Rize, Malatya, Zonguldak ve Antalya illeri ve ürünleri; Zonguldak’ın yanında soru işareti](gorsel/harita-urun.svg)\nHaritadaki bilgilere göre hangi eşleştirme **yanlıştır**?",
+       "c": [
+        "Rize – tarım",
+        "Malatya – balıkçılık",
+        "Malatya – tarım",
+        "Antalya – turizm"
+       ],
+       "a": "Malatya – balıkçılık",
+       "x": "Haritada Malatya kayısıyla gösterilmiştir. Kayısı yetiştirmek tarımdır, balıkçılık değildir.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/harita-urun.svg"
+       ],
+       "id": "sos-5-t3-11",
+       "kod": "SB.5.5.3",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Hangisi kaynakların verimli kullanılmasının insanlara yararlarından biri **değildir**?",
+       "c": [
+        "Aile bütçesine katkı sağlanması",
+        "Ürünlerin gereksiz yere çöpe gitmesi",
+        "Gelecek nesillere kaynak kalması",
+        "Daha temiz bir çevrede yaşanması"
+       ],
+       "a": "Ürünlerin gereksiz yere çöpe gitmesi",
+       "x": "Ürünlerin çöpe gitmesi israftır, verimli kullanımın yararı değildir.",
+       "zorluk": "çok zor",
+       "id": "sos-5-t3-12",
+       "kod": "SB.5.5.1"
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "sorular": [
+      {
+       "s": "![Aile bütçesinde giderlerin payı: mutfak %35, kira %30, faturalar %15, ulaşım %10, birikim %10](gorsel/butce-pasta.svg)\nDemir ailesinin aylık geliri 40 000 ₺'dir. Ailenin aylık **birikimi** kaç liradır?",
+       "c": [
+        "4 000",
+        "6 000",
+        "10 000",
+        "400"
+       ],
+       "a": "4 000",
+       "x": "Birikim %10'dur. 40 000'in %10'u 4 000 ₺'dir.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/butce-pasta.svg"
+       ],
+       "id": "sos-5-t4-01",
+       "kod": "SB.5.5.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![İki defter paketi: A paketinde 5 defter 100 lira, B paketinde 3 defter 75 lira](gorsel/etiket.svg)\nSena'nın yalnızca 3 deftere ihtiyacı vardır ve 80 ₺'si vardır. Hangisini seçmesi doğru olur?",
+       "c": [
+        "Hiçbirini, çünkü parası ikisine de yetmez",
+        "İki paketi de, çünkü defter her zaman gerekir",
+        "B paketini, çünkü ihtiyacı ve parası buna uygun",
+        "A paketini, çünkü birim fiyatı daha düşük"
+       ],
+       "a": "B paketini, çünkü ihtiyacı ve parası buna uygun",
+       "x": "Sena'nın 80 ₺'si A paketine (100 ₺) yetmez. B paketi 75 ₺'dir ve ihtiyacı kadar defter içerir.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/etiket.svg"
+       ],
+       "id": "sos-5-t4-02",
+       "kod": "SB.5.5.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "(I) Amasya'nın elması ünlüdür. (II) Elmalar meyve suyu fabrikasında işlenir. (III) Meyve suları marketlerde satılır. (IV) Yeşilırmak kentin içinden geçer.\n\nHangi cümlede ekonomik faaliyetten söz **edilmemiştir**?",
+       "c": [
+        "III",
+        "IV",
+        "II",
+        "I"
+       ],
+       "a": "IV",
+       "x": "IV. cümle bir doğal özelliği anlatır. I tarım, II sanayi, III ticaretle ilgilidir.",
+       "zorluk": "zor",
+       "id": "sos-5-t4-03",
+       "kod": "SB.5.5.3",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![Aynı gölün 1985 ve 2025 çizimi: önce dolu göl ve kuşlar, sonra çok küçülmüş göl ve çatlak toprak](gorsel/degisim-golkurak.svg)\nAşağıdakilerden hangisi gölün 2025'teki duruma gelmesini **önleyebilirdi**?",
+       "c": [
+        "Göle fabrika atığı bırakılması",
+        "Çok su isteyen ürünlerin ekilmesi",
+        "Daha çok kuyu açılması",
+        "Tarlalarda damla sulamaya geçilmesi"
+       ],
+       "a": "Tarlalarda damla sulamaya geçilmesi",
+       "x": "Damla sulama daha az su harcar. Diğerleri suyu azaltır ya da kirletir.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/degisim-golkurak.svg"
+       ],
+       "id": "sos-5-t4-04",
+       "kod": "SB.5.5.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![Bir ilde çalışanların dağılımı: tarım 50, sanayi 20, turizm 10, ticaret 20 (her yüz kişiden)](gorsel/sektor-il.svg)\nGülova'ya büyük bir fabrika açılır ve 10 çiftçi (her 100 çalışandan) tarımı bırakıp orada çalışırsa hangisi gerçekleşir?",
+       "c": [
+        "Tarım 40, sanayi 30 olur",
+        "Tarım 40, ticaret 30 olur",
+        "Tarım 60, sanayi 10 olur",
+        "Sanayi 20'de kalır"
+       ],
+       "a": "Tarım 40, sanayi 30 olur",
+       "x": "Tarım 50 - 10 = 40, sanayi 20 + 10 = 30 olur.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/sektor-il.svg"
+       ],
+       "id": "sos-5-t4-05",
+       "kod": "SB.5.5.3"
+      },
+      {
+       "s": "Reklamda şöyle yazıyor: \"Son gün! Üç alana bir bedava. Herkes alıyor, sen de kaçırma!\"\n\nBilinçli bir tüketici önce kendine hangi soruyu sormalıdır?",
+       "c": [
+        "Arkadaşlarım aldı mı?",
+        "En pahalısı hangisi?",
+        "Reklam kaç dakika sürüyor?",
+        "Buna gerçekten ihtiyacım var mı?"
+       ],
+       "a": "Buna gerçekten ihtiyacım var mı?",
+       "x": "Reklam insanı aceleye getirir. Önce ihtiyaç düşünülür.",
+       "zorluk": "çok zor",
+       "id": "sos-5-t4-06",
+       "kod": "SB.5.5.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Bir okulda atıklar ayrı toplanmaya başlandı. Altı ay sonra çöp miktarı yarıya indi, kâğıt satışından gelen parayla kütüphaneye kitap alındı.\n\nBu metne göre hangisi **söylenemez**?",
+       "c": [
+        "Çalışmanın eğitime katkısı olmuştur",
+        "Geri dönüşüm okula zarar vermiştir",
+        "Ayrı toplama çöpü azaltmıştır",
+        "Atıklar ekonomik değer taşır"
+       ],
+       "a": "Geri dönüşüm okula zarar vermiştir",
+       "x": "Çöp azalmış ve kitap alınmıştır. Yani çalışma okula yarar sağlamıştır.",
+       "zorluk": "çok zor",
+       "id": "sos-5-t4-07",
+       "kod": "SB.5.5.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "| İl | Yeryüzü ve iklim | Kaynak |\n|---|---|---|\n| A | geniş ve sulak ova | verimli toprak |\n| B | dağlık, uzun süre karlı | kayak pisti |\n| C | deniz kıyısı, doğal liman | balık |\n\nBu illerde gelişmesi beklenen faaliyetler **sırasıyla** hangisidir?",
+       "c": [
+        "Balıkçılık – tarım – kış turizmi",
+        "Tarım – balıkçılık – kış turizmi",
+        "Kış turizmi – balıkçılık – tarım",
+        "Tarım – kış turizmi – balıkçılık"
+       ],
+       "a": "Tarım – kış turizmi – balıkçılık",
+       "x": "Verimli ova tarıma, karlı dağ kış turizmine, deniz kıyısı balıkçılığa uygundur.",
+       "zorluk": "çok zor",
+       "id": "sos-5-t4-08",
+       "kod": "SB.5.5.3",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Bir aile her ay gelirinden fazla harcamaktadır. Bu durum sürerse **ilk** ne olur?",
+       "c": [
+        "Geliri yükselir",
+        "Aile borçlanır",
+        "Birikimi artar",
+        "Giderleri kendiliğinden biter"
+       ],
+       "a": "Aile borçlanır",
+       "x": "Gider gelirden fazlaysa fark borçla kapatılır.",
+       "zorluk": "çok zor",
+       "id": "sos-5-t4-09",
+       "kod": "SB.5.5.2"
+      },
+      {
+       "s": "![İki çocuk diş fırçalıyor: birinin musluğu açık, diğerininki kapalı](gorsel/musluk.svg)\nAçık musluktan dakikada 6 litre su akıyor. I. çocuk dişini 3 dakikada fırçalıyor. Günde iki kez fırçalarsa kaç litre su boşa gider?",
+       "c": [
+        "9",
+        "18",
+        "36",
+        "12"
+       ],
+       "a": "36",
+       "x": "6 × 3 = 18 litre, günde iki kez 18 × 2 = 36 litredir.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/musluk.svg"
+       ],
+       "id": "sos-5-t4-10",
+       "kod": "SB.5.5.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![Buğday tarlası, un fabrikası ve fırın; aralarında oklar](gorsel/uretim-zinciri.svg)\nKuraklık nedeniyle I. yerde ürün çok azalırsa III. yerde **ne beklenir**?",
+       "c": [
+        "Ekmeğin fiyatı artabilir",
+        "Hiçbir şey değişmez",
+        "Ekmek üretimi iki katına çıkar",
+        "Fabrikada un bollaşır"
+       ],
+       "a": "Ekmeğin fiyatı artabilir",
+       "x": "Buğday azalınca un azalır, ekmek yapmak pahalılaşır. Faaliyetler birbirine bağlıdır.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/uretim-zinciri.svg"
+       ],
+       "id": "sos-5-t4-11",
+       "kod": "SB.5.5.3"
+      },
+      {
+       "s": "Aşağıdaki davranışlardan hangisi hem bütçeyi hem doğayı korur?",
+       "c": [
+        "Her yıl yeni çanta almak",
+        "Tek kullanımlık bardak almak",
+        "Eski kitapları arkadaşlarla değiştirmek",
+        "Sağlam eşyayı çöpe atmak"
+       ],
+       "a": "Eski kitapları arkadaşlarla değiştirmek",
+       "x": "Kitap değişimi para harcatmaz ve yeni kitap için kâğıt kullanımını azaltır.",
+       "zorluk": "çok zor",
+       "id": "sos-5-t4-12",
+       "kod": "SB.5.5.2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sos-6",
+   "ad": "Teknoloji ve Sosyal Bilimler",
+   "unite": 6,
+   "uniteAd": "Teknoloji ve Sosyal Bilimler",
+   "kodlar": [
+    "SB.5.6.1",
+    "SB.5.6.2"
+   ],
+   "haftalar": null,
+   "not": "### 1. Teknoloji toplumu nasıl değiştirir?\n**Teknoloji:** İnsanların işlerini kolaylaştırmak için bilgiyle geliştirdiği araç ve yöntemler. Tekerlek de akıllı telefon da teknolojidir.\n\n| Alan | Olumlu etki | Dikkat edilmesi gereken |\n|---|---|---|\n| İletişim | Uzaktakilerle anında konuşmak | Yüz yüze sohbetin azalması |\n| Ulaşım | Kısa sürede yolculuk | Hava kirliliği |\n| Sağlık | Erken tanı, yeni tedaviler | Yanlış bilgilere inanmak |\n| Eğitim | Uzaktan ders, çevrim içi kütüphane | Hazıra alışmak |\n| Ekonomi | E-ticaret, internet bankacılığı | Dolandırıcılık |\n| Kültür | Sanal müze, e-kitap | Geleneklerin unutulması |\n\nBir görüşü savunurken **gerekçe** ve **kanıt** gösterilir. \"Bence öyle\" demek yeterli değildir.\n\n### 2. Önemli kavramlar\n- **Genel ağ (internet):** Dünyadaki bilgisayarları birbirine bağlayan ağ.\n- **E-ticaret:** İnternet üzerinden alışveriş.\n- **Dijital ayak izi:** İnternette bıraktığımız bütün izler: paylaşımlar, aramalar, yorumlar, konum. Silinse bile kopyası kalabilir.\n\n### 3. Bilinçli kullanım\n- **Kişisel bilgileri koru:** T.C. kimlik numarası, adres, telefon, parola ve konum paylaşılmaz.\n- **Güçlü parola:** Uzun olur; büyük ve küçük harf, rakam, işaret içerir. Doğum tarihi olmaz.\n- **Bilgiyi doğrula:** En az iki güvenilir kaynağa bak.\n- **Süreyi sınırla:** Ara ver, uyku saatinden önce ekranı kapat.\n- **Cihazı doğru kullan:** Kılavuzuna uy, bir prize çok sayıda fiş takma, ıslak elle dokunma.\n- Rahatsız eden bir mesaj alırsan **cevap verme, silme, güvendiğin bir yetişkine göster.**\n\n> **Örnek:** Tanımadığın bir numara \"Telefon kazandın, bilgilerini yaz.\" diyorsa bu bir tuzaktır.\n\n### Sık yapılan hatalar\n- Teknolojiyi yalnız bilgisayar sanmak: Ampul, çamaşır makinesi ve tekerlek de teknolojidir.\n- Sildiğim paylaşım yok olur sanmak: Başkası kaydetmiş olabilir.\n- Adres çubuğundaki kilidi tek başına yeterli sanmak: Satıcının adresine, iade koşullarına da bakılır.",
+   "testler": [
+    {
+     "no": 1,
+     "sorular": [
+      {
+       "s": "Hangisi haberleşmeyi kolaylaştıran bir teknolojik üründür?",
+       "c": [
+        "Ütü",
+        "Çamaşır makinesi",
+        "Buzdolabı",
+        "Telefon"
+       ],
+       "a": "Telefon",
+       "x": "Telefon uzaktaki insanlarla konuşmayı sağlar.",
+       "zorluk": "kolay",
+       "id": "sos-6-t1-01",
+       "kod": "SB.5.6.1"
+      },
+      {
+       "s": "![Aydınlatma araçları: mum, gaz lambası, ampul](gorsel/aydinlatma.svg)\nBu araçlardan **en yeni** olan hangisidir?",
+       "c": [
+        "I",
+        "I ve II",
+        "III",
+        "II"
+       ],
+       "a": "III",
+       "x": "III. görseldeki ampul, elektrikle çalışır ve mum ile gaz lambasından sonra bulunmuştur.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/aydinlatma.svg"
+       ],
+       "id": "sos-6-t1-02",
+       "kod": "SB.5.6.1"
+      },
+      {
+       "s": "İnternette paylaşılması **sakıncalı** olan hangisidir?",
+       "c": [
+        "Sevilen kitabın adı",
+        "Ev adresi",
+        "Bir şiir",
+        "Gökkuşağı fotoğrafı"
+       ],
+       "a": "Ev adresi",
+       "x": "Ev adresi kişisel bilgidir, kötü niyetli kişilerin eline geçebilir.",
+       "zorluk": "kolay",
+       "id": "sos-6-t1-03",
+       "kod": "SB.5.6.2"
+      },
+      {
+       "s": "İnternet üzerinden yapılan alışverişe ne denir?",
+       "c": [
+        "E-posta",
+        "E-okul",
+        "E-ticaret",
+        "E-kitap"
+       ],
+       "a": "E-ticaret",
+       "x": "Genel ağ üzerinden yapılan alım satım e-ticarettir.",
+       "zorluk": "kolay",
+       "id": "sos-6-t1-04",
+       "kod": "SB.5.6.1"
+      },
+      {
+       "s": "![İçinde paylaşım, arama, yorum ve konum yazan büyük bir ayak izi](gorsel/ayak-izi.svg)\nGörselde anlatılan kavram hangisidir?",
+       "c": [
+        "Dijital ayak izi",
+        "Göreceli konum",
+        "Dijital saat",
+        "Genel bütçe"
+       ],
+       "a": "Dijital ayak izi",
+       "x": "Paylaşımlar, aramalar, yorumlar ve konum internette bıraktığımız izlerdir.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/ayak-izi.svg"
+       ],
+       "id": "sos-6-t1-05",
+       "kod": "SB.5.6.2"
+      },
+      {
+       "s": "![Evinde bilgisayardan canlı ders izleyen öğrenci](gorsel/uzaktan-egitim.svg)\nGörselde teknoloji hangi alanda kullanılıyor?",
+       "c": [
+        "Ulaşım",
+        "Eğitim",
+        "Tarım",
+        "Madencilik"
+       ],
+       "a": "Eğitim",
+       "x": "Öğrenci evinden canlı ders izliyor.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/uzaktan-egitim.svg"
+       ],
+       "id": "sos-6-t1-06",
+       "kod": "SB.5.6.1"
+      },
+      {
+       "s": "Hangisi daha **güçlü** bir paroladır?",
+       "c": [
+        "Kr7!mavi_Dag",
+        "parola",
+        "123456",
+        "ali2015"
+       ],
+       "a": "Kr7!mavi_Dag",
+       "x": "Uzun olan, büyük-küçük harf, rakam ve işaret içeren parola daha güçlüdür.",
+       "zorluk": "kolay",
+       "id": "sos-6-t1-07",
+       "kod": "SB.5.6.2"
+      },
+      {
+       "s": "![Cep telefonuna bilinmeyen numaradan gelen ödül mesajı](gorsel/mesaj-sahte.svg)\nBöyle bir mesaj alan kişi ne yapmalıdır?",
+       "c": [
+        "Kart şifresini yollamalı",
+        "Mesajı bütün arkadaşlarına göndermeli",
+        "Bilgilerini hemen yazmalı",
+        "Linke tıklamayıp bir yetişkine göstermeli"
+       ],
+       "a": "Linke tıklamayıp bir yetişkine göstermeli",
+       "x": "Mesaj bilgileri çalmak için hazırlanmış bir tuzaktır.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/mesaj-sahte.svg"
+       ],
+       "id": "sos-6-t1-08",
+       "kod": "SB.5.6.2"
+      },
+      {
+       "s": "Teknoloji sayesinde hangi iş eskisine göre **kolaylaşmıştır**?",
+       "c": [
+        "Uzak bir kente gitmek",
+        "Sabretmek",
+        "Dürüst olmak",
+        "Dostluk kurmak"
+       ],
+       "a": "Uzak bir kente gitmek",
+       "x": "Uçak, hızlı tren gibi araçlar yolculuğu kısaltmıştır.",
+       "zorluk": "kolay",
+       "id": "sos-6-t1-09",
+       "kod": "SB.5.6.1"
+      },
+      {
+       "s": "![Bir çoklu prize takılmış çok sayıda fiş; kablolar ısınmış](gorsel/priz.svg)\nGörseldeki kullanım hangi tehlikeye yol **açabilir**?",
+       "c": [
+        "Depreme",
+        "Sele",
+        "Su israfına",
+        "Yangına"
+       ],
+       "a": "Yangına",
+       "x": "Bir prize çok sayıda alet takılırsa kablolar ısınır ve yangın çıkabilir.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/priz.svg"
+       ],
+       "id": "sos-6-t1-10",
+       "kod": "SB.5.6.2"
+      },
+      {
+       "s": "Dünyadaki bilgisayarları birbirine bağlayan ağa ne ad verilir?",
+       "c": [
+        "Höyük",
+        "Genel ağ",
+        "Posta",
+        "Bütçe"
+       ],
+       "a": "Genel ağ",
+       "x": "İnternetin Türkçe karşılığı genel ağdır.",
+       "zorluk": "orta",
+       "id": "sos-6-t1-11",
+       "kod": "SB.5.6.1"
+      },
+      {
+       "s": "Uzun süre tablete bakan bir çocuğun ne yapması doğrudur?",
+       "c": [
+        "Uykusunu ertelemesi",
+        "Ekrana daha çok yaklaşması",
+        "Ara verip dinlenmesi",
+        "Karanlıkta devam etmesi"
+       ],
+       "a": "Ara verip dinlenmesi",
+       "x": "Ara vermek göz ve beden sağlığını korur.",
+       "zorluk": "orta",
+       "id": "sos-6-t1-12",
+       "kod": "SB.5.6.2"
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "sorular": [
+      {
+       "s": "![Haberleşme araçları: I mektup, II çevirmeli telefon, III tuşlu cep telefonu, IV akıllı telefon](gorsel/iletisim-serit.svg)\nHaberleşme araçlarının sırası neyi gösterir?",
+       "c": [
+        "Araçların hep aynı kaldığını",
+        "Teknolojinin zamanla geliştiğini",
+        "Mektubun en yeni araç olduğunu",
+        "Telefonun hiç değişmediğini"
+       ],
+       "a": "Teknolojinin zamanla geliştiğini",
+       "x": "Mektuptan akıllı telefona doğru araçlar gelişmiştir.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/iletisim-serit.svg"
+       ],
+       "id": "sos-6-t2-01",
+       "kod": "SB.5.6.1"
+      },
+      {
+       "s": "![Bir ilçede internet kullanan her 100 evin sayısı: 2005 10, 2010 35, 2015 60, 2020 85, 2025 95](gorsel/internet-kullanim.svg)\n2015'te her 100 evden kaçında internet kullanılıyordu?",
+       "c": [
+        "85",
+        "60",
+        "95",
+        "35"
+       ],
+       "a": "60",
+       "x": "Grafikte 2015 noktası 60 çizgisindedir.",
+       "zorluk": "kolay",
+       "gorsel": [
+        "gorsel/internet-kullanim.svg"
+       ],
+       "id": "sos-6-t2-02",
+       "kod": "SB.5.6.1"
+      },
+      {
+       "s": "![Bir öğrencinin herkese açık sosyal medya paylaşımı](gorsel/paylasim.svg)\nBu paylaşımın **en büyük** sakıncası nedir?",
+       "c": [
+        "Evin boş olduğunu herkese duyurması",
+        "Yazının kısa olması",
+        "Paylaşımın çok az beğeni toplaması",
+        "Tatilin uzun sürmesi"
+       ],
+       "a": "Evin boş olduğunu herkese duyurması",
+       "x": "Adres, tatil süresi ve anahtarın yeri herkese açık yazılmıştır. Bu, hırsızlığa davet çıkarır.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/paylasim.svg"
+       ],
+       "id": "sos-6-t2-03",
+       "kod": "SB.5.6.2"
+      },
+      {
+       "s": "Hastanede görüntüleme cihazlarının kullanılması hangisini sağlar?",
+       "c": [
+        "Doktorlara gerek kalmamasını",
+        "Hastaların hastanede daha çok beklemesini",
+        "Hastalıkların çoğalmasını",
+        "Hastalıkların erken fark edilmesini"
+       ],
+       "a": "Hastalıkların erken fark edilmesini",
+       "x": "Vücudun içini gösteren cihazlar erken tanıya yardımcı olur.",
+       "zorluk": "orta",
+       "id": "sos-6-t2-04",
+       "kod": "SB.5.6.1"
+      },
+      {
+       "s": "![Deniz'in günlük ekran süresi (dakika): Pzt 60, Sal 90, Çar 60, Per 120, Cum 150](gorsel/ekran-suresi.svg)\nDeniz en uzun süre hangi gün ekran başında kalmıştır?",
+       "c": [
+        "Pazartesi",
+        "Cuma",
+        "Salı",
+        "Perşembe"
+       ],
+       "a": "Cuma",
+       "x": "Cuma sütunu 150 dakikayla en uzundur.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/ekran-suresi.svg"
+       ],
+       "id": "sos-6-t2-05",
+       "kod": "SB.5.6.2"
+      },
+      {
+       "s": "İnternetteki bir bilginin doğru olup olmadığını anlamak için ne yapılmalıdır?",
+       "c": [
+        "Yazının kaç beğeni aldığına bakılmalı",
+        "Yazının rengine bakılmalı",
+        "Güvenilir başka kaynaklara bakılmalı",
+        "İlk çıkan siteye inanılmalı"
+       ],
+       "a": "Güvenilir başka kaynaklara bakılmalı",
+       "x": "Bilgi en az iki güvenilir kaynaktan doğrulanır.",
+       "zorluk": "orta",
+       "id": "sos-6-t2-06",
+       "kod": "SB.5.6.2"
+      },
+      {
+       "s": "![Aynı yolun gidiş süresi: kervan 20 gün, buharlı tren 2 gün, uçak 1 saat](gorsel/ulasim-sure.svg)\nGrafiğe göre yolculuk süresi zamanla nasıl değişmiştir?",
+       "c": [
+        "Önce kısalıp sonra uzamıştır",
+        "Aynı kalmıştır",
+        "Uzamıştır",
+        "Kısalmıştır"
+       ],
+       "a": "Kısalmıştır",
+       "x": "20 günlük yol trenle 2 güne, uçakla 1 saate inmiştir.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/ulasim-sure.svg"
+       ],
+       "id": "sos-6-t2-07",
+       "kod": "SB.5.6.1"
+      },
+      {
+       "s": "Arkadaşının fotoğrafını internette paylaşmak isteyen biri **önce** ne yapmalıdır?",
+       "c": [
+        "Arkadaşından izin almalı",
+        "Hemen paylaşmalı",
+        "Fotoğrafa komik bir yazı eklemeli",
+        "Arkadaşını etiketlemeli"
+       ],
+       "a": "Arkadaşından izin almalı",
+       "x": "Kişinin görüntüsü onun özel bilgisidir, izinsiz paylaşılmaz.",
+       "zorluk": "orta",
+       "id": "sos-6-t2-08",
+       "kod": "SB.5.6.2"
+      },
+      {
+       "s": "Hangisi e-ticaretin yararlarından biridir?",
+       "c": [
+        "Ürünün önceden denenebilmesi",
+        "Her ürünün bedava ve hemen gelmesi",
+        "Evden çıkmadan alışveriş yapılabilmesi",
+        "Dolandırıcılığın hiç olmaması"
+       ],
+       "a": "Evden çıkmadan alışveriş yapılabilmesi",
+       "x": "E-ticaret zaman kazandırır. Ancak dikkatli olmak gerekir.",
+       "zorluk": "orta",
+       "id": "sos-6-t2-09",
+       "kod": "SB.5.6.1"
+      },
+      {
+       "s": "![İki alışveriş sitesinin adres çubuğu ve bilgileri](gorsel/eticaret.svg)\nAlışveriş için hangi site daha **güvenilirdir**, neden?",
+       "c": [
+        "I, çünkü adresi daha kısa yazılmış",
+        "II, çünkü daha ucuz",
+        "I, çünkü adres ve iade bilgisi var",
+        "II, çünkü hemen para istiyor"
+       ],
+       "a": "I, çünkü adres ve iade bilgisi var",
+       "x": "I. sitede iletişim, iade ve güvenli ödeme bilgileri vardır.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/eticaret.svg"
+       ],
+       "id": "sos-6-t2-10",
+       "kod": "SB.5.6.2"
+      },
+      {
+       "s": "Teknolojik bir ürünü ilk kez kullanmadan önce ne yapmak **en doğrudur**?",
+       "c": [
+        "Islak elle prize takmak",
+        "İçini açıp parçalarına bakmak",
+        "Kutusunu hemen atmak",
+        "Kullanma kılavuzunu okumak"
+       ],
+       "a": "Kullanma kılavuzunu okumak",
+       "x": "Kılavuz, ürünün güvenli ve doğru kullanımını anlatır.",
+       "zorluk": "zor",
+       "id": "sos-6-t2-11",
+       "kod": "SB.5.6.2"
+      },
+      {
+       "s": "Hangi teknolojik ürün ev işlerini kolaylaştırır?",
+       "c": [
+        "Bulaşık makinesi",
+        "Uçak",
+        "Traktör",
+        "Mikroskop"
+       ],
+       "a": "Bulaşık makinesi",
+       "x": "Bulaşık makinesi evde zaman ve emek kazandırır.",
+       "zorluk": "zor",
+       "id": "sos-6-t2-12",
+       "kod": "SB.5.6.1"
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "sorular": [
+      {
+       "s": "![Sofrada oturan dört kişilik ailede herkes telefonuna bakıyor](gorsel/sofra-telefon.svg)\nGörselde teknolojinin hangi olumsuz etkisi anlatılmıştır?",
+       "c": [
+        "Elektriğin kesilmesi",
+        "Yolculuğun uzaması",
+        "Aile içi iletişimin azalması",
+        "Yemek malzemelerinin pahalanması"
+       ],
+       "a": "Aile içi iletişimin azalması",
+       "x": "Aile bir arada ama herkes telefonuna bakıyor, kimse konuşmuyor.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/sofra-telefon.svg"
+       ],
+       "id": "sos-6-t3-01",
+       "kod": "SB.5.6.1"
+      },
+      {
+       "s": "![Bir ilçede internet kullanan her 100 evin sayısı: 2005 10, 2010 35, 2015 60, 2020 85, 2025 95](gorsel/internet-kullanim.svg)\nGrafiğe göre artış hangi yıllar arasında **en azdır**?",
+       "c": [
+        "2010-2015",
+        "2020-2025",
+        "2015-2020",
+        "2005-2010"
+       ],
+       "a": "2020-2025",
+       "x": "Son aralıkta artış 85'ten 95'e, yani 10'dur. Diğer aralıkların hepsinde 25'tir.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/internet-kullanim.svg"
+       ],
+       "id": "sos-6-t3-02",
+       "kod": "SB.5.6.1"
+      },
+      {
+       "s": "![Teknoloji kullanım amaçları: oyun %50, video %25, ders %15, haberleşme %10](gorsel/zaman-pasta.svg)\nMert tableti **en çok ders için** kullandığını söylüyor. Grafiğe göre hangisi doğrudur?",
+       "c": [
+        "Yanlış söylüyor, en çok video izliyor",
+        "Doğru söylüyor, ders ve oyun eşit",
+        "Doğru söylüyor, ders grafikteki en büyük dilim",
+        "Yanlış söylüyor, en çok oyun oynuyor"
+       ],
+       "a": "Yanlış söylüyor, en çok oyun oynuyor",
+       "x": "Oyun %50, ders ise %15'tir.",
+       "zorluk": "orta",
+       "gorsel": [
+        "gorsel/zaman-pasta.svg"
+       ],
+       "id": "sos-6-t3-03",
+       "kod": "SB.5.6.2"
+      },
+      {
+       "s": "Sude: \"Teknoloji insanları hep uzaklaştırır.\"\nKerem: \"Ama ben yurt dışındaki dedemle her akşam görüntülü konuşuyorum.\"\n\nKerem'in sözü için hangisi söylenebilir?",
+       "c": [
+        "Sude'nin görüşünü kanıtla desteklemiştir",
+        "Teknolojiyi kötülemiştir",
+        "Sude'nin görüşünü örnekle çürütmüştür",
+        "Konuyla ilgisiz konuşmuştur"
+       ],
+       "a": "Sude'nin görüşünü örnekle çürütmüştür",
+       "x": "Sude \"hep\" diyerek genelleme yapmış, Kerem buna uymayan bir örnek vermiştir.",
+       "zorluk": "zor",
+       "id": "sos-6-t3-04",
+       "kod": "SB.5.6.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Hangisi dijital ayak izi **bırakmaz**?",
+       "c": [
+        "Kütüphanede basılı kitap okumak",
+        "Haritada konum paylaşmak",
+        "Videoya yorum yazmak",
+        "Fotoğraf yüklemek"
+       ],
+       "a": "Kütüphanede basılı kitap okumak",
+       "x": "Basılı kitap okurken internet kullanılmaz. Diğerleri iz bırakır.",
+       "zorluk": "zor",
+       "id": "sos-6-t3-05",
+       "kod": "SB.5.6.2"
+      },
+      {
+       "s": "![Deniz'in günlük ekran süresi (dakika): Pzt 60, Sal 90, Çar 60, Per 120, Cum 150](gorsel/ekran-suresi.svg)\nDeniz'in günlük ekran süresi sınırı 90 dakikadır. Deniz sınırını hangi günler aşmıştır?",
+       "c": [
+        "Perşembe ve cuma",
+        "Pazartesi ve çarşamba",
+        "Salı ve perşembe",
+        "Yalnız cuma"
+       ],
+       "a": "Perşembe ve cuma",
+       "x": "Perşembe 120, cuma 150 dakikadır. Salı tam 90 dakikadır, sınırı aşmaz.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/ekran-suresi.svg"
+       ],
+       "id": "sos-6-t3-06",
+       "kod": "SB.5.6.2"
+      },
+      {
+       "s": "Aşağıdaki tabloda gelişmeler ve etkiledikleri alanlar verilmiştir.\n\n| Gelişme | Alan |\n|---|---|\n| Hızlı tren | ulaşım |\n| Sanal müze gezisi | ? |\n| İnternet bankacılığı | ? |\n\n\"?\" yerlerine **sırasıyla** ne yazılmalıdır?",
+       "c": [
+        "ekonomi – sağlık",
+        "sağlık – kültür",
+        "kültür – ekonomi",
+        "ulaşım – eğitim"
+       ],
+       "a": "kültür – ekonomi",
+       "x": "Müze gezmek kültürle, bankacılık ekonomiyle ilgilidir.",
+       "zorluk": "zor",
+       "id": "sos-6-t3-07",
+       "kod": "SB.5.6.1"
+      },
+      {
+       "s": "![Cep telefonuna bilinmeyen numaradan gelen ödül mesajı](gorsel/mesaj-sahte.svg)\nMesajın **sahte** olduğunu gösteren ipucu hangisi **değildir**?",
+       "c": [
+        "Gönderenin bilinmemesi",
+        "Kart şifresi istenmesi",
+        "Katılmadığın bir ödülün verilmesi",
+        "Mesajın cep telefonuna gelmesi"
+       ],
+       "a": "Mesajın cep telefonuna gelmesi",
+       "x": "Gerçek mesajlar da telefona gelir, bu bir ipucu değildir. Diğerleri tuzak belirtisidir.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/mesaj-sahte.svg"
+       ],
+       "id": "sos-6-t3-08",
+       "kod": "SB.5.6.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Traktörün yaygınlaşması köylerde hangi sonuca yol **açmıştır**?",
+       "c": [
+        "Tarlaların küçülmesine",
+        "Tarımın tamamen bitmesine",
+        "Tarla işlerinin uzamasına",
+        "Tarlaların daha kısa sürede sürülmesine"
+       ],
+       "a": "Tarlaların daha kısa sürede sürülmesine",
+       "x": "Makine, insan ve hayvan gücüyle günlerce süren işi kısa sürede yapar.",
+       "zorluk": "zor",
+       "id": "sos-6-t3-09",
+       "kod": "SB.5.6.1"
+      },
+      {
+       "s": "(I) Ece parolasını yalnız annesiyle paylaştı. (II) Doruk oyun arkadaşına okulunun adını ve telefonunu verdi. (III) Işıl, tanımadığı birinin arkadaşlık isteğini reddetti.\n\nHangi çocuk ya da çocuklar **yanlış** davranmıştır?",
+       "c": [
+        "Yalnız Doruk",
+        "Yalnız Işıl",
+        "Ece ve Doruk",
+        "Ece ve Işıl"
+       ],
+       "a": "Yalnız Doruk",
+       "x": "Doruk kişisel bilgilerini internette tanıdığı birine vermiştir. Parolayı anneyle paylaşmak güvenlidir.",
+       "zorluk": "zor",
+       "id": "sos-6-t3-10",
+       "kod": "SB.5.6.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Bozulan pilleri çöpe atmak yerine atık pil kutusuna bırakmak neden önemlidir?",
+       "c": [
+        "Piller çok ağır olduğu için",
+        "Piller toprağı ve suyu kirlettiği için",
+        "Çöp kutusu küçük olduğu için",
+        "Piller yeniden dolduğu için"
+       ],
+       "a": "Piller toprağı ve suyu kirlettiği için",
+       "x": "Pillerin içindeki zararlı maddeler toprağa ve suya karışabilir.",
+       "zorluk": "çok zor",
+       "id": "sos-6-t3-11",
+       "kod": "SB.5.6.2"
+      },
+      {
+       "s": "\"Eskiden dedem, askerdeki ağabeyinden haber almak için haftalarca mektup beklermiş. Bugün ben ablamla her an konuşabiliyorum.\"\n\nBu metinde teknolojinin hangi etkisinden söz edilmiştir?",
+       "c": [
+        "Askerliğin kısalması",
+        "Haberleşmenin hızlanması",
+        "Mektubun güzelleşmesi",
+        "Yolculuğun ucuzlaması"
+       ],
+       "a": "Haberleşmenin hızlanması",
+       "x": "Haftalar süren haberleşme artık anında yapılabiliyor.",
+       "zorluk": "çok zor",
+       "id": "sos-6-t3-12",
+       "kod": "SB.5.6.1",
+       "cikmisTarzi": true
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "sorular": [
+      {
+       "s": "Sınıfta \"Teknoloji eğitime yararlı mı?\" konusu tartışılıyor. Hangi öğrencinin görüşü **kanıta** dayanmaktadır?",
+       "c": [
+        "\"Okulumuzda e-kitap gelince okunan kitap sayısı 40'tan 70'e çıktı.\"",
+        "\"Herkes yararlı diyor, öyleyse doğrudur.\"",
+        "\"Yararsız, çünkü sevmiyorum.\"",
+        "\"Bence yararlı, çünkü ben çok seviyorum.\""
+       ],
+       "a": "\"Okulumuzda e-kitap gelince okunan kitap sayısı 40'tan 70'e çıktı.\"",
+       "x": "Sayılarla desteklenen görüş kanıta dayanır. Diğerleri kişisel beğeni veya kalabalığın sözüdür.",
+       "zorluk": "zor",
+       "id": "sos-6-t4-01",
+       "kod": "SB.5.6.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![Bir öğrencinin herkese açık sosyal medya paylaşımı](gorsel/paylasim.svg)\nBu paylaşım ertesi gün silinmiştir. Hangisi **doğrudur**?",
+       "c": [
+        "Kimse görmemiş demektir",
+        "Birileri kopyasını almış olabilir",
+        "Dijital ayak izi oluşmamıştır",
+        "Silindiği için tehlike kesinlikle bitmiştir"
+       ],
+       "a": "Birileri kopyasını almış olabilir",
+       "x": "Paylaşım silinse de biri ekran görüntüsü almış olabilir. İnternetteki izler kolay kaybolmaz.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/paylasim.svg"
+       ],
+       "id": "sos-6-t4-02",
+       "kod": "SB.5.6.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![Aynı yolun gidiş süresi: kervan 20 gün, buharlı tren 2 gün, uçak 1 saat](gorsel/ulasim-sure.svg)\nGrafikten hangisi **çıkarılamaz**?",
+       "c": [
+        "Tren kervandan hızlıdır",
+        "Uçak bileti trenden ucuzdur",
+        "Kervanla yolculuk en uzun sürer",
+        "Uçak en hızlı araçtır"
+       ],
+       "a": "Uçak bileti trenden ucuzdur",
+       "x": "Grafik yalnız süreyi gösterir, fiyat bilgisi yoktur.",
+       "zorluk": "zor",
+       "gorsel": [
+        "gorsel/ulasim-sure.svg"
+       ],
+       "id": "sos-6-t4-03",
+       "kod": "SB.5.6.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Sosyal medyada beğeni toplayan bir \"mucize ilaç\" videosunu izleyen kişi ne yapmalıdır?",
+       "c": [
+        "Beğeni çoksa inanmalı",
+        "Videoyu yakınlarına göndermeli",
+        "Önce bir doktora danışmalı",
+        "İlacı hemen kullanmalı"
+       ],
+       "a": "Önce bir doktora danışmalı",
+       "x": "Sağlıkla ilgili bilgiler uzmanlardan doğrulanmalıdır. Beğeni sayısı doğruluğu göstermez.",
+       "zorluk": "çok zor",
+       "id": "sos-6-t4-04",
+       "kod": "SB.5.6.1"
+      },
+      {
+       "s": "![Teknoloji kullanım amaçları: oyun %50, video %25, ders %15, haberleşme %10](gorsel/zaman-pasta.svg)\nMert tableti günde 120 dakika kullanıyor. Oyun süresini **yarıya** indirip kalan zamanı derse ayırırsa derse kaç dakika ayırmış olur?",
+       "c": [
+        "60",
+        "30",
+        "18",
+        "48"
+       ],
+       "a": "48",
+       "x": "Oyun 120'nin %50'si, 60 dakikadır; yarısı 30'dur. Ders 120'nin %15'i, 18 dakikadır. 18 + 30 = 48.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/zaman-pasta.svg"
+       ],
+       "id": "sos-6-t4-05",
+       "kod": "SB.5.6.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Bir oyun uygulaması kurulurken rehbere, konuma ve mikrofona izin istiyor. Oyun bir yapboz oyunudur.\n\n**En bilinçli** davranış hangisidir?",
+       "c": [
+        "Uygulamayı arkadaşlarına önermek",
+        "Oyun açılsın diye bütün izinleri hemen vermek",
+        "İzinleri okumadan \"Tamam\"a basmak",
+        "Gereksiz izinleri vermemek ve ailesine danışmak"
+       ],
+       "a": "Gereksiz izinleri vermemek ve ailesine danışmak",
+       "x": "Yapboz oyununun rehbere ya da konuma ihtiyacı yoktur. Gereksiz izin kişisel bilgileri tehlikeye atar.",
+       "zorluk": "çok zor",
+       "id": "sos-6-t4-06",
+       "kod": "SB.5.6.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "Robotlar bir fabrikada ağır yükleri taşımaya başladı. İşçilerin yaralanması azaldı, ancak bazı işçiler yeni meslek öğrenmek zorunda kaldı.\n\nBu metne göre teknoloji için hangisi söylenebilir?",
+       "c": [
+        "Her zaman zararlıdır",
+        "Topluma hiçbir etkisi yoktur",
+        "Hem olumlu hem olumsuz etkileri olabilir",
+        "Yalnızca fabrikada çalışanları etkiler"
+       ],
+       "a": "Hem olumlu hem olumsuz etkileri olabilir",
+       "x": "Yaralanmaların azalması olumlu, iş değiştirme zorunluluğu ise zorlayıcı bir etkidir.",
+       "zorluk": "çok zor",
+       "id": "sos-6-t4-07",
+       "kod": "SB.5.6.1",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![Bir çoklu prize takılmış çok sayıda fiş; kablolar ısınmış](gorsel/priz.svg)\nGörseldeki tehlikeyi **önlemek** için ne yapılmalıdır?",
+       "c": [
+        "Aletleri farklı prizlere dağıtmak",
+        "Kablonun üstüne halı sermek",
+        "Aynı prize yedinci aleti de takmak",
+        "Prizi ıslak bezle silmek"
+       ],
+       "a": "Aletleri farklı prizlere dağıtmak",
+       "x": "Aletler farklı prizlere takılırsa kablolar aşırı ısınmaz.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/priz.svg"
+       ],
+       "id": "sos-6-t4-08",
+       "kod": "SB.5.6.2"
+      },
+      {
+       "s": "Ayaz'a bir oyunda tanımadığı biri \"Kimseye söyleme, bana fotoğrafını gönder.\" yazmıştır. Ayaz'ın yapması gereken **en doğru** davranış hangisidir?",
+       "c": [
+        "Mesajı hemen silip kimseye söylememek",
+        "O kişiyle buluşmak",
+        "Gizlice fotoğraf göndermek",
+        "Cevap vermeyip ailesine göstermek"
+       ],
+       "a": "Cevap vermeyip ailesine göstermek",
+       "x": "\"Kimseye söyleme\" sözü tehlike işaretidir. Mesaj silinmeden güvenilen bir yetişkine gösterilir.",
+       "zorluk": "çok zor",
+       "id": "sos-6-t4-09",
+       "kod": "SB.5.6.2",
+       "cikmisTarzi": true
+      },
+      {
+       "s": "![Haberleşme araçları: I mektup, II çevirmeli telefon, III tuşlu cep telefonu, IV akıllı telefon](gorsel/iletisim-serit.svg)\nHangi araçtan sonra insanlar **yolda yürürken** de telefonla konuşabilmiştir?",
+       "c": [
+        "I",
+        "III",
+        "IV",
+        "II"
+       ],
+       "a": "III",
+       "x": "Tuşlu cep telefonu (III) ilk taşınabilir telefondur. Çevirmeli telefon kabloyla duvara bağlıdır.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/iletisim-serit.svg"
+       ],
+       "id": "sos-6-t4-10",
+       "kod": "SB.5.6.1"
+      },
+      {
+       "s": "![İki alışveriş sitesinin adres çubuğu ve bilgileri](gorsel/eticaret.svg)\nII. siteden alışveriş yapıp ürünü gelmeyen biri neden **zor durumda** kalır?",
+       "c": [
+        "Satıcıya ulaşacak adres ve telefon olmadığı için",
+        "Ürün çok ucuz olduğu için",
+        "Müşteri yorumu çok olduğu için",
+        "İade koşulları sitede açıkça yazılı olduğu için"
+       ],
+       "a": "Satıcıya ulaşacak adres ve telefon olmadığı için",
+       "x": "II. sitede adres, telefon ve iade bilgisi yoktur. Bu yüzden hakkını araması zorlaşır.",
+       "zorluk": "çok zor",
+       "gorsel": [
+        "gorsel/eticaret.svg"
+       ],
+       "id": "sos-6-t4-11",
+       "kod": "SB.5.6.2"
+      },
+      {
+       "s": "I. El yazması kitapların matbaada basılması\nII. Mektubun yerini e-postanın alması\nIII. Evlerde mumun yerini ampulün alması\n\nBu gelişmelerden hangileri **bilginin yayılmasını** doğrudan hızlandırmıştır?",
+       "c": [
+        "II ve III",
+        "I ve III",
+        "I ve II",
+        "Yalnız III"
+       ],
+       "a": "I ve II",
+       "x": "Matbaa ve e-posta bilginin insanlara ulaşmasını hızlandırır. Ampul ise aydınlatmayla ilgilidir.",
+       "zorluk": "çok zor",
+       "id": "sos-6-t4-12",
+       "kod": "SB.5.6.1",
+       "cikmisTarzi": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

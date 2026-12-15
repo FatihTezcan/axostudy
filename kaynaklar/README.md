@@ -86,3 +86,61 @@ python3 kaynaklar/fen/pdf/kitap.py    # fen.json → soru bankası PDF'i (Chrome
 
 - Soruların ve çalışma notlarının tamamı. Henüz bir öğretmen incelemedi.
 - Dinleme, konuşma, yazma ve akıcı okuma testle ölçülemez; içerik okuduğunu anlama, söz varlığı, dil yapıları, yazım ve noktalamayı yoklar.
+
+## Sosyal Bilgiler (5. sınıf)
+
+### Resmî kaynaklar (MEB)
+
+- TYMM Sosyal Bilgiler dersi, 5. sınıf sayfaları:
+  - [1. Birlikte Yaşamak](https://tymm.meb.gov.tr/sosyal-bilgiler-dersi/unite/379)
+  - [2. Evimiz Dünya](https://tymm.meb.gov.tr/sosyal-bilgiler-dersi/unite/383)
+  - [3. Ortak Mirasımız](https://tymm.meb.gov.tr/sosyal-bilgiler-dersi/unite/389)
+  - [4. Yaşayan Demokrasimiz](https://tymm.meb.gov.tr/sosyal-bilgiler-dersi/unite/394)
+  - [5. Hayatımızdaki Ekonomi](https://tymm.meb.gov.tr/sosyal-bilgiler-dersi/unite/402)
+  - [6. Teknoloji ve Sosyal Bilimler](https://tymm.meb.gov.tr/sosyal-bilgiler-dersi/unite/405)
+- Bursluluk sınavı (İOKBS) 5. sınıf kitapçığı: [2024](https://odsgm.meb.gov.tr/meb_iys_dosyalar/2024_04/22174119_5_sinif_a_24.pdf). Yalnız soru tarzı için incelendi, soru alınmadı.
+
+### Repodaki içerik
+
+| Dosya | Ne var |
+|---|---|
+| [kaynaklar/sosyal/README.md](sosyal/README.md) | İçeriğin açıklaması, düzenleme ve derleme talimatı |
+| [kaynaklar/sosyal/kaynak/](sosyal/kaynak/) | 6 temanın çalışma notları ve 4'er testi (düz metin, düzenlenebilir) |
+| [kaynaklar/sosyal/kaynak/seviye.md](sosyal/kaynak/seviye.md) | 18 soruluk seviye belirleme sınavı ve puanlama kuralları |
+| [kaynaklar/sosyal/gorsel/](sosyal/gorsel/) | Sorularda kullanılan 108 özgün resim (SVG) |
+| [kaynaklar/sosyal/sosyal.json](sosyal/sosyal.json) | Uygulamanın kullanacağı derlenmiş veri (288 test sorusu + 18 seviye sorusu, 143'ü resimli) |
+| [kaynaklar/sosyal/pdf/sosyal-5-soru-bankasi.pdf](sosyal/pdf/sosyal-5-soru-bankasi.pdf) | Basılabilir konu özetli soru bankası |
+
+### Öğretmen kontrolü bekleyenler
+
+- Soruların, çalışma notlarının ve haritaların tamamı. Henüz bir öğretmen incelemedi.
+- Tarihler ve komşu ülke bilgileri (sınır uzunlukları yaklaşıktır) ders kitabıyla karşılaştırılmalı.
+
+## İngilizce (5. sınıf)
+
+### Resmî kaynaklar (MEB)
+
+- [TYMM İngilizce dersi, 5. sınıf](https://tymm.meb.gov.tr/ogretim-programlari/ingilizce-dersi-temel-egitim/6). Temalar:
+  - [1. School Life](https://tymm.meb.gov.tr/ingilizce-dersi-temel-egitim/unite/716)
+  - [2. Classroom Life](https://tymm.meb.gov.tr/ingilizce-dersi-temel-egitim/unite/718)
+  - [3. Personal Life](https://tymm.meb.gov.tr/ingilizce-dersi-temel-egitim/unite/724)
+  - [4. Family Life](https://tymm.meb.gov.tr/ingilizce-dersi-temel-egitim/unite/729)
+  - [5. Life in the Neighbourhood & City](https://tymm.meb.gov.tr/ingilizce-dersi-temel-egitim/unite/736)
+  - [6. Life in the World](https://tymm.meb.gov.tr/ingilizce-dersi-temel-egitim/unite/740)
+  - [7. Life in Nature](https://tymm.meb.gov.tr/ingilizce-dersi-temel-egitim/unite/747)
+  - [8. Life in the Universe & Future](https://tymm.meb.gov.tr/ingilizce-dersi-temel-egitim/unite/750)
+
+### Repodaki içerik
+
+| Dosya | Ne var |
+|---|---|
+| [kaynaklar/ingilizce/README.md](ingilizce/README.md) | İçeriğin açıklaması, düzenleme ve derleme talimatı |
+| [kaynaklar/ingilizce/kaynak/](ingilizce/kaynak/) | 8 temanın çalışma notları ve 4'er testi (düz metin, düzenlenebilir) |
+| [kaynaklar/ingilizce/kaynak/seviye.md](ingilizce/kaynak/seviye.md) | 24 soruluk seviye belirleme sınavı ve puanlama kuralları |
+| [kaynaklar/ingilizce/gorsel/](ingilizce/gorsel/) | Sorularda kullanılan 165 resim (SVG) |
+| [kaynaklar/ingilizce/ingilizce.json](ingilizce/ingilizce.json) | Uygulamanın kullanacağı derlenmiş veri (384 test sorusu + 24 seviye sorusu, 189'u resimli) |
+| [kaynaklar/ingilizce/pdf/ingilizce-5-soru-bankasi.pdf](ingilizce/pdf/ingilizce-5-soru-bankasi.pdf) | Basılabilir konu özetli soru bankası |
+
+### Öğretmen kontrolü bekleyenler
+
+- Soruların, çalışma notlarının ve Türkçe açıklamaların tamamı. Henüz bir İngilizce öğretmeni incelemedi.
