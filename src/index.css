@@ -1322,3 +1322,58 @@ body::before {
   --ink-secondary: #2e5560;
   --ink-muted: #4f7580;
 }
+
+/* ===== Lab ve Hazine: kart ızgarası yerine satır listesi ===== */
+.item-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.item-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 230px;
+  align-items: center;
+  gap: 8px 18px;
+  padding: 14px 6px;
+  border-top: 1px solid var(--border-hairline);
+}
+
+.item-row:first-child {
+  border-top: 0;
+}
+
+.item-row.is-on {
+  margin: 0 -8px;
+  padding-left: 14px;
+  padding-right: 14px;
+  border-radius: 14px;
+  border-top-color: transparent;
+  background: rgba(20, 128, 138, 0.1);
+}
+
+.item-row + .item-row.is-on,
+.item-row.is-on + .item-row {
+  border-top-color: transparent;
+}
+
+@media (max-width: 560px) {
+  .item-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Karne özeti: istatistik kutuları yerine düz cümle */
+.report-sentence {
+  margin: 0;
+  max-width: 60ch;
+  font-size: 17px;
+  line-height: 1.55;
+  color: var(--ink-primary);
+}
+
+.report-sentence strong {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.25em;
+  color: var(--brand-teal-dark);
+}

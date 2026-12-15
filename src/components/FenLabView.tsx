@@ -443,7 +443,7 @@ export const FenLabView: React.FC<FenLabViewProps> = ({
           </span>
         </div>
 
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(250px, 1fr))', gap: 12 }}>
+        <div className="item-list">
           {FEN_TRAITS.map((trait) => {
             const unlocked = isUnlocked(trait.id);
             const equipped = isEquipped(trait.id);
@@ -453,17 +453,8 @@ export const FenLabView: React.FC<FenLabViewProps> = ({
             return (
               <div
                 key={trait.id}
+                className={equipped ? 'item-row is-on' : 'item-row'}
                 onMouseEnter={() => !isBusy && setSelectedTrait(trait)}
-                style={{
-                  borderRadius: 16,
-                  border: `1.5px solid ${equipped ? 'var(--brand-teal)' : 'var(--border-hairline)'}`,
-                  background: equipped ? '#F3FAFA' : '#FFFFFF',
-                  padding: 14,
-                  display: 'flex',
-                  flexDirection: 'column',
-                  justifyContent: 'space-between',
-                  gap: 10,
-                }}
               >
                 <div>
                   <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 8, marginBottom: 6 }}>
