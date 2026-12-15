@@ -565,7 +565,7 @@ export const WaterwayPath: React.FC<WaterwayPathProps> = ({
                 style={{ cursor: phase === 'idle' ? 'pointer' : 'default' }}
                 role="button"
                 tabIndex={0}
-                aria-label={`${unit.title} konusuna git`}
+                aria-label={`${unit.shortTitle} konusuna git`}
               >
                 {/* Gentle water ring around island */}
                 <ellipse

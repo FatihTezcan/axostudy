@@ -49,12 +49,12 @@ function nextStep(report: SubjectReport[]): { unit: UnitReport; subjectName: str
   return null;
 }
 
-/** Bir konunun tek durumu: tekrar, bitti, yarım ya da başlamadı. */
-function unitLook(u: UnitReport): { cls: string; label: string; action: string | null } {
-  if (u.needsReview) return { cls: 'is-review', label: 'Tekrar et', action: 'Tekrar et' };
+/** Bir konunun tek durumu: tekrar, bitti, yarım ya da başlamadı. Öğretmene üçüncü şahısla yazılır. */
+function unitLook(u: UnitReport, forTeacher: boolean): { cls: string; label: string; action: string | null } {
+  if (u.needsReview) return { cls: 'is-review', label: forTeacher ? 'Tekrar etmeli' : 'Tekrar et', action: 'Tekrar et' };
   if (u.status === 'bitti') return { cls: 'is-done', label: 'Bitti', action: null };
   if (u.status === 'yarim') return { cls: 'is-half', label: 'Yarım kaldı', action: 'Devam et' };
-  return { cls: 'is-new', label: 'Başlamadın', action: 'Başla' };
+  return { cls: 'is-new', label: forTeacher ? 'Başlamadı' : 'Başlamadın', action: 'Başla' };
 }
 
 const UnitIcon: React.FC<{ cls: string }> = ({ cls }) => (
@@ -75,18 +75,26 @@ const SubjectCard: React.FC<{
   const done = r.units.filter((u) => u.status === 'bitti').length;
   const review = r.units.filter((u) => u.needsReview).length;
   const pct = Math.round((done / r.units.length) * 100);
+  const HeadTag = forTeacher ? 'div' : 'button';
   const note =
     review > 0
       ? `${review} konu tekrar bekliyor`
       : done === r.units.length
         ? 'Hepsi bitti, harika!'
         : done === 0 && r.pct === null
-          ? 'Henüz başlamadın'
+          ? forTeacher
+            ? 'Henüz başlamadı'
+            : 'Henüz başlamadın'
           : 'Güzel gidiyor';
 
   return (
     <section className={`report-subject${open ? ' is-open' : ''}`} style={{ ['--sub' as string]: r.subject.accent }}>
-      <button type="button" className="report-subject-head" aria-expanded={open} onClick={onToggle}>
+      {/* Öğretmende her ders hep açık: başlık tıklanmaz, ok gösterilmez */}
+      <HeadTag
+        {...(forTeacher
+          ? { className: 'report-subject-head is-static' }
+          : { type: 'button' as const, className: 'report-subject-head', 'aria-expanded': open, onClick: onToggle })}
+      >
         <span className="report-subject-name">{r.subject.name}</span>
         <Stars count={starsFor(r.pct)} />
         <span className="report-bar" aria-hidden="true">
@@ -96,15 +104,15 @@ const SubjectCard: React.FC<{
           <strong>
             {done}/{r.units.length} konu
           </strong>
-          <span className={review > 0 ? 'is-review' : ''}>{forTeacher ? note.replace('başlamadın', 'başlamadı') : note}</span>
+          <span className={review > 0 ? 'is-review' : ''}>{note}</span>
         </span>
-        <ChevronDown size={18} className="report-chevron" aria-hidden="true" />
-      </button>
+        {!forTeacher && <ChevronDown size={18} className="report-chevron" aria-hidden="true" />}
+      </HeadTag>
 
       {open && (
         <ul className="report-units">
           {r.units.map((u) => {
-            const look = unitLook(u);
+            const look = unitLook(u, forTeacher);
             return (
               <li key={u.id} className="report-unit">
                 <UnitIcon cls={look.cls} />
