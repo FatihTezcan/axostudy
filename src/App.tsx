@@ -45,6 +45,7 @@ import {
   GROUPS_STORAGE_KEY,
   assignmentSolvedCount,
   createId,
+  localDay,
   joinGroup,
   loadGroups,
 } from './utils/classroom';
@@ -53,7 +54,7 @@ const STORAGE_KEY = 'axostudy_state_v1';
 const TEACHER_HASH = '#ogretmen';
 
 function todayStr() {
-  return new Date().toISOString().slice(0, 10);
+  return localDay(new Date());
 }
 
 const DEFAULT_STATE: PlayerState = {

@@ -20,7 +20,7 @@ export const EggHatchScreen: React.FC<EggHatchScreenProps> = ({
   const [hatchedSpecies, setHatchedSpecies] = useState<SpeciesId | null>(null);
 
   const handleEggTap = () => {
-    if (hatchedSpecies) return;
+    if (hatchedSpecies || taps >= 3) return;
     const nextTaps = taps + 1;
     setTaps(nextTaps);
     setWobbleKey((k) => k + 1);

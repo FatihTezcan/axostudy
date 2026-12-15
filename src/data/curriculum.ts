@@ -510,7 +510,7 @@ export const CURRICULUM_UNITS: Record<SubjectId, CurriculumUnit[]> = {
           prompt: 'Sıcaklık hangi araçla ölçülür?',
           options: ['Termometre', 'Dinamometre', 'Kronometre'],
           correctIndex: 0,
-          hint: 'Birimi derece Celcius (°C) olarak okunur.',
+          hint: 'Birimi derece Celsius (°C) olarak okunur.',
         },
         {
           id: 'f5-q2',
