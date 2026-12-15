@@ -47,13 +47,15 @@ import {
   createId,
   joinGroup,
   loadGroups,
+  localDay,
 } from './utils/classroom';
 
 const STORAGE_KEY = 'axostudy_state_v1';
 const TEACHER_HASH = '#ogretmen';
 
 function todayStr() {
-  return new Date().toISOString().slice(0, 10);
+  // UTC değil yerel gün: TR saatiyle 00:00-03:00 arası dün sayılmasın
+  return localDay(new Date());
 }
 
 const DEFAULT_STATE: PlayerState = {
@@ -349,7 +351,9 @@ export function App() {
   };
 
   const handleNewEgg = () => {
-    if (window.confirm('Yeni bir yumurta çatlatıp rastgele başka bir aksolotl türüyle başlamak ister misin?')) {
+    if (window.confirm(
+        'Yeni yumurta çatlatırsan şunlar SİLİNİR: tokenların, bitirdiğin üniteler, ilerlemen, kazandığın malzemeler, kıyafetler ve özellikler. Sadece adın, sesin, karne kayıtların ve grup görevlerin kalır. Bu işlem geri alınamaz. Devam etmek istiyor musun?'
+      )) {
       setState({
         ...DEFAULT_STATE,
         studentName: state.studentName,
@@ -402,7 +406,7 @@ export function App() {
           </button>
 
           {/* Primary Navigation */}
-          <nav aria-label="Ana menü" style={{ display: 'flex', alignItems: 'center', gap: 6, flexWrap: 'wrap' }}>
+          <nav aria-label="Ana menü" className="top-nav">
             {[
               { id: 'anasayfa', label: 'Anasayfa', icon: Home },
               { id: 'patika', label: 'Su Patikası', icon: Waves },
@@ -416,6 +420,8 @@ export function App() {
                 <button
                   key={item.id}
                   type="button"
+                  className="top-nav-btn"
+                  aria-current={active ? 'page' : undefined}
                   onClick={() => setNavTab(item.id as typeof navTab)}
                   style={{
                     border: active ? '1px solid #C2DFE2' : '1px solid transparent',

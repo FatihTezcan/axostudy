@@ -20,7 +20,7 @@ export const EggHatchScreen: React.FC<EggHatchScreenProps> = ({
   const [hatchedSpecies, setHatchedSpecies] = useState<SpeciesId | null>(null);
 
   const handleEggTap = () => {
-    if (hatchedSpecies) return;
+    if (hatchedSpecies || taps >= 3) return;
     const nextTaps = taps + 1;
     setTaps(nextTaps);
     setWobbleKey((k) => k + 1);
@@ -85,7 +85,7 @@ export const EggHatchScreen: React.FC<EggHatchScreenProps> = ({
             </h1>
             <p style={{ margin: '0 auto 20px', maxWidth: 400, color: 'var(--ink-secondary)', fontSize: 14.5 }}>
               10 farklı aksolotl türünden hangisi çıkacak? Yumurtaya{' '}
-              <strong>{3 - taps} kez</strong> dokunup çatlat!
+              <strong>{Math.max(0, 3 - taps)} kez</strong> dokunup çatlat!
             </p>
 
             {/* Optional Name Input */}

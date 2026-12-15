@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { BookOpen, CheckCircle2, ChevronRight, Sparkles } from 'lucide-react';
 import { DAILY_IDIOMS, DAILY_WORDS } from '../data/gameData';
 import { soundEngine } from '../utils/sound';
+import { dayNumber } from '../utils/classroom';
 
 interface DailySpotlightProps {
   solvedWordIds: string[];
@@ -16,8 +17,8 @@ export const DailySpotlight: React.FC<DailySpotlightProps> = ({
   onSolveWord,
   onSolveIdiom,
 }) => {
-  const [wordIdx, setWordIdx] = useState(0);
-  const [idiomIdx, setIdiomIdx] = useState(0);
+  const [wordIdx, setWordIdx] = useState(() => dayNumber() % DAILY_WORDS.length);
+  const [idiomIdx, setIdiomIdx] = useState(() => dayNumber() % DAILY_IDIOMS.length);
 
   const [wordQuizOpen, setWordQuizOpen] = useState(false);
   const [wordFeedback, setWordFeedback] = useState<'none' | 'correct' | 'retry'>('none');
