@@ -148,7 +148,7 @@ export const WardrobeView: React.FC<WardrobeViewProps> = ({
           <div style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
             <div>
               <h2 style={{ margin: '0 0 10px', fontSize: 16 }}>Aksesuarlar</h2>
-              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(210px, 1fr))', gap: 10 }}>
+              <div className="item-list">
                 {accessories.map((item) => {
                   const owned = state.unlockedWardrobe.includes(item.id);
                   const equipped = state.equippedAccessory === item.id;
@@ -157,16 +157,7 @@ export const WardrobeView: React.FC<WardrobeViewProps> = ({
                   return (
                     <div
                       key={item.id}
-                      style={{
-                        borderRadius: 15,
-                        border: `1.5px solid ${equipped ? 'var(--brand-teal)' : 'var(--border-hairline)'}`,
-                        background: equipped ? '#F4FAFA' : '#FFFFFF',
-                        padding: 13,
-                        display: 'flex',
-                        flexDirection: 'column',
-                        justifyContent: 'space-between',
-                        gap: 10,
-                      }}
+                      className={equipped ? 'item-row is-on' : 'item-row'}
                     >
                       <div>
                         <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 4 }}>

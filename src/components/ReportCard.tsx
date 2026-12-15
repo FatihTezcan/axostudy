@@ -74,14 +74,11 @@ export const ReportCard: React.FC<ReportCardProps> = ({ studentName, progress, s
         <div style={{ ...secondaryStyle, fontSize: 13.5, marginBottom: 14 }}>
           Bugüne kadar çözülen tüm sorulara göre
         </div>
-        <dl className="report-totals tabular-nums">
-          {totals.map((t) => (
-            <div key={t.label}>
-              <dt>{t.label}</dt>
-              <dd className="font-display">{t.value}</dd>
-            </div>
-          ))}
-        </dl>
+        <p className="report-sentence tabular-nums">
+          <strong>{totals[0].value}</strong> konu bitti, <strong>{totals[1].value}</strong> yarım kaldı,{' '}
+          <strong>{totals[2].value}</strong> konuyu tekrar etmelisin ve <strong>{totals[3].value}</strong> konuya
+          henüz başlamadın.
+        </p>
       </section>
 
       <div className="report-grid">
