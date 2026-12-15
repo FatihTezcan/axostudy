@@ -59,7 +59,8 @@ haftalar: 16-19
    - Mide, bağırsak ve karaciğer
    - Beyin, omurilik ve sinir
    > İskelet kemik, kıkırdak ve eklemlerden oluşur.
-3. [FB.5.3.3] İki ya da daha fazla kemiğin birleştiği yere ne ad verilir?
+3. [FB.5.3.3] Görselde iki ya da daha fazla kemiğin birleştiği ve ok ile gösterilen yere ne ad verilir?
+   ![Kol kemiği ile ön kol kemiklerinin dirsekte birleştiği yer; bu yer soru işaretli okla gösterilmiş](gorsel/eklem-ok.svg)
    + Eklem
    - Kıkırdak
    - Kas
@@ -71,7 +72,8 @@ haftalar: 16-19
    - Eklem
    - Düz kas
    > Kıkırdak kemikten yumuşak ve esnektir.
-5. [FB.5.3.3] Uyluk kemiği hangi kemik çeşidine örnektir?
+5. [FB.5.3.3] Görseldeki uyluk kemiği hangi kemik çeşidine örnektir?
+   ![Uyluk kemiği: iki ucu şişkin, uzun bir kemik](gorsel/uyluk-kemigi.svg)
    + Uzun kemik
    - Kısa kemik
    - Yassı kemik
@@ -89,7 +91,8 @@ haftalar: 16-19
    - Oynamaz eklem
    - Kıkırdak eklem
    > Diz, dirsek, omuz ve kalça çok hareketli oynar eklemlerdir.
-8. [FB.5.3.3] Kafatası kemikleri arasındaki eklem hangi çeşittir?
+8. [FB.5.3.3] Görselde kafatası kemiklerinin birleştiği yerler kırmızı çizgilerle gösterilmiştir. Kafatası kemikleri arasındaki bu eklem hangi çeşittir?
+   ![Kafatası; kemiklerin birleştiği yerler kırmızı zikzak çizgilerle gösterilmiş](gorsel/kafatasi-eklem.svg)
    + Oynamaz eklem
    - Oynar eklem
    - Yarı oynar eklem
@@ -127,13 +130,15 @@ haftalar: 16-19
    - Kol ve bacaklarda bulunur.
    - Sadece uyurken çalışır.
    > Kalp kası istemsiz çalışır ve ömür boyu durmaz.
-2. [FB.5.3.3] Omurlar arasındaki eklem hangi eklem çeşididir?
+2. [FB.5.3.3] Görselde omurganın bir bölümü verilmiştir. Omurlar arasındaki eklem hangi eklem çeşididir?
+   ![Omurganın bir bölümü: üst üste omurlar ve aralarında mavi renkli yumuşak diskler](gorsel/omurga.svg)
    + Yarı oynar eklem
    - Oynar eklem
    - Oynamaz eklem
    - Yassı eklem
    > Omurlar arası eklemler az hareketlidir.
-3. [FB.5.3.3] Kaburgaların görevi hangisidir?
+3. [FB.5.3.3] Görseldeki göğüs kafesini oluşturan kaburgaların görevi hangisidir?
+   ![Göğüs kafesi: ortada göğüs kemiği, iki yanda kavisli kaburgalar; içeride kalp ve akciğerler görülüyor](gorsel/kaburga.svg)
    + Kalp ve akciğerleri korumak
    - Beyni korumak
    - Besinleri sindirmek
@@ -157,12 +162,12 @@ haftalar: 16-19
    - Kalp kası
    - Mide kası
    > İskelet kası isteğimizle çalışır.
-7. [FB.5.3.4] Okul çantasını taşırken hangisi doğrudur?
-   + Çantayı iki omuza takmak
-   - Çantayı tek omuzda taşımak
-   - Çantayı olabildiğince ağır doldurmak
-   - Çantayı sürekli elde sallayarak taşımak
-   > İki omuz kullanılınca yük dengeli dağılır, omurga korunur.
+7. [FB.5.3.4] Okul çantasını taşıyan öğrencilerden hangisi doğru davranmaktadır?
+   + ![Sırt çantasının iki askısı iki omzunda olan öğrenci](gorsel/canta-iki-omuz.svg)
+   - ![Çantasını tek omzuna asmış öğrenci](gorsel/canta-tek-omuz.svg)
+   - ![Çok dolu ve ağır bir çantayı taşırken öne eğilmiş öğrenci](gorsel/canta-agir.svg)
+   - ![Çantasını elinde sallayarak taşıyan öğrenci](gorsel/canta-elde.svg)
+   > Çanta iki omuza takılırsa yük iki tarafa eşit dağılır ve omurga zorlanmaz. Tek omuzda taşımak, çok ağır doldurmak ya da elde sallamak omurgaya zarar verir.
 8. [FB.5.3.4] Uzun süre başını eğerek telefona bakmak hangi soruna yol açabilir?
    + Boyun ve sırt ağrılarına, duruş bozukluğuna
    - Kemiklerin uzamasına
@@ -195,13 +200,15 @@ haftalar: 16-19
    > Hareket, kemik ve kasların gelişmesine yardım eder.
 
 ## Test 3
-1. [FB.5.3.3] Bir öğrenci kemikleri gruplandırıyor: Grup 1: uyluk kemiği, kol kemiği. Grup 2: kafatası, kaburga. Grup 3: el bileği kemikleri. Gruplar sırasıyla hangi kemik çeşitleridir?
+1. [FB.5.3.3] Bir öğrenci kemikleri görseldeki gibi gruplandırıyor. Gruplar sırasıyla hangi kemik çeşitleridir?
+   ![Kemik grupları: Grup 1 uyluk kemiği ve kol kemiği; Grup 2 kafatası ve kaburga; Grup 3 el bileği kemikleri](gorsel/kemik-gruplari.svg)
    + Uzun, yassı, kısa
    - Kısa, uzun, yassı
    - Yassı, kısa, uzun
    - Uzun, kısa, yassı
    > Kol-bacak uzun, kafatası-kaburga yassı, bilek kemikleri kısa kemiktir.
-2. [FB.5.3.3] Bir öğrenci kendi vücudunda hareket deneyi yapıyor: Dirseğini kolayca büküyor, omurgasını biraz eğebiliyor, kafatası kemiklerini hiç oynatamıyor. Bu gözlemler hangi eklem çeşitlerini sırasıyla gösterir?
+2. [FB.5.3.3] Bir öğrenci kendi vücudunda hareket deneyi yapıyor ve gözlemlerini görseldeki gibi çiziyor: dirseğini kolayca büküyor, omurgasını biraz eğebiliyor, kafatası kemiklerini hiç oynatamıyor. Bu gözlemler hangi eklem çeşitlerini sırasıyla gösterir?
+   ![Üç gözlem: dirsek kolayca bükülüyor, omurga biraz eğiliyor, kafatası kemikleri hiç oynamıyor](gorsel/eklem-hareket.svg)
    + Oynar, yarı oynar, oynamaz
    - Oynamaz, oynar, yarı oynar
    - Yarı oynar, oynamaz, oynar
@@ -231,7 +238,8 @@ haftalar: 16-19
    - Bir reklam broşürü
    - Arkadaşının tahmini
    > Güvenilir bilgi uzman kuruluşlardan elde edilir.
-7. [FB.5.3.3] Etiketleme: Kafatası (1), kaburga (2), uyluk kemiği (3), diz (4). Hangisi bir eklemdir?
+7. [FB.5.3.3] Görseldeki iskelette kafatası (1), kaburgalar (2), uyluk kemiği (3) ve diz (4) numaralandırılmıştır. Hangisi bir eklemdir?
+   ![Sadeleştirilmiş insan iskeleti; dört yer numaralanmış: 1 kafatası, 2 kaburgalar, 3 uyluk kemiği, 4 diz](gorsel/iskelet-numarali.svg)
    + 4
    - 1
    - 2
@@ -269,7 +277,8 @@ haftalar: 16-19
    > İskelet kemik, kıkırdak ve eklemlerden oluşur.
 
 ## Test 4
-1. [FB.5.3.3] Bir robot kol tasarlayan öğrenciler, kolun dirsekten bükülebilmesi ama bileğin de hareket edebilmesi için hangi yapıyı taklit etmelidir?
+1. [FB.5.3.3] Öğrenciler görseldeki robot kolu tasarlıyor. Kolun dirsekten bükülebilmesi ama bileğin de hareket edebilmesi için hangi yapıyı taklit etmelidirler?
+   ![Öğrencilerin tasarladığı robot kol: omuz, dirsek ve bilek yerlerinde dönebilen bağlantılar, ucunda tutucu](gorsel/robot-kol.svg)
    + Oynar eklemleri
    - Oynamaz eklemleri
    - Yassı kemikleri
@@ -281,7 +290,8 @@ haftalar: 16-19
    - İskelet kası
    - Kol kası
    > Kalp kası istemsizdir ve yalnızca kalpte bulunur.
-3. [FB.5.3.3] Bir öğrencinin kavram haritası: Destek ve hareket sistemi → İskelet (kemik, kıkırdak, eklem) ve Kaslar (iskelet kası, düz kas, X). X yerine ne yazılmalıdır?
+3. [FB.5.3.3] Bir öğrencinin kavram haritası görseldeki gibidir. X yerine ne yazılmalıdır?
+   ![Kavram haritası: Destek ve hareket sistemi; altında İskelet (kemik, kıkırdak, eklem) ve Kaslar (iskelet kası, düz kas, X)](gorsel/kavram-haritasi-destek.svg)
    + Kalp kası
    - Kıkırdak
    - Yassı kemik
@@ -299,7 +309,8 @@ haftalar: 16-19
    - Besinleri sindirmek
    - Dizi hareketsiz yapmak
    > Eklemlerdeki kıkırdak kemik uçlarını korur.
-6. [FB.5.3.3] Sınıflandırma tablosunda hangi yapı yanlış yere yazılmıştır?
+6. [FB.5.3.3] Bir öğrencinin kemik sınıflandırma tablosu görseldeki gibidir. Tabloda hangi yapı yanlış yere yazılmıştır?
+   ![Öğrencinin sınıflandırma tablosu: uzun kemik kol kemiği; yassı kemik göğüs kemiği; yassı kemik el bileği kemikleri; kısa kemik ayak bileği kemikleri](gorsel/kemik-tablo.svg)
    + Yassı kemik: El bileği kemikleri
    - Uzun kemik: Kol kemiği
    - Yassı kemik: Göğüs kemiği

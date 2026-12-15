@@ -63,7 +63,8 @@ haftalar: 20
    - Dairesel
    - Zikzaklı
    > Işık düz bir çizgi boyunca yayılır.
-6. [FB.5.4.1] Bir ışık kaynağından çıkan ışık hangi yönlere yayılır?
+6. [FB.5.4.1] Görselde yanan bir ampulden çıkan ışık oklarla gösterilmiştir. Bu çizime göre ışık kaynaktan hangi yönlere yayılır?
+   ![Ortada yanan bir ampul ve ampulden her yöne çıkan düz oklar](gorsel/lamba-her-yon.svg)
    + Her yöne
    - Sadece yukarı
    - Sadece aşağı
@@ -75,7 +76,8 @@ haftalar: 20
    - Daire ile
    - Nokta ile
    > Işın, düz çizgi ve yönü gösteren okla çizilir.
-8. [FB.5.4.1] Duvarın arkasındaki bir arkadaşımızı neden göremeyiz?
+8. [FB.5.4.1] Görseldeki çocuk, duvarın arkasındaki arkadaşını göremiyor. Bunun nedeni nedir?
+   ![Bir duvarın iki yanında iki çocuk; birinden diğerine çizilen düz çizgi duvara çarpıp kesiliyor](gorsel/duvar-arkasi.svg)
    + Işık köşeyi dönemediği için
    - Işık çok yavaş olduğu için
    - Duvar ışık kaynağı olduğu için
@@ -87,7 +89,8 @@ haftalar: 20
    - Buzun erimesi
    - Topun zıplaması
    > Işık hüzmelerinin düz olması doğrusal yayılmayı gösterir.
-10. [FB.5.4.1] Bir cismi görebilmemiz için ne gerekir?
+10. [FB.5.4.1] Görselde çocuğun masadaki elmayı görmesi oklarla gösterilmiştir. Bu çizime göre bir cismi görebilmemiz için ne gerekir?
+   ![Lambadan çıkan ışık elmaya, elmadan da çocuğun gözüne giden oklarla gösterilmiş](gorsel/gorme.svg)
    + Cisimden gelen ışığın gözümüze ulaşması
    - Gözümüzden ışık çıkması
    - Cismin sıcak olması
@@ -131,12 +134,12 @@ haftalar: 20
    - Topun ışık ürettiği için
    - Gözlerimizden ışık çıkmadığı için
    > Görmek için cisimden göze ışık gelmelidir; karanlıkta ışık yoktur.
-5. [FB.5.4.1] Bir ışın çizimi için hangisi doğrudur?
-   + Kaynaktan başlayıp düz çizgiyle ilerler, ok yönü gösterir.
-   - Kaynağa doğru kıvrılarak gelir.
-   - Daire şeklinde çizilir.
-   - Yönü belirtilmez.
-   > Işın düz çizgi ve ok ile gösterilir.
+5. [FB.5.4.1] Bir ışın aşağıdakilerden hangisindeki gibi çizilir?
+   + ![Lambadan başlayıp düz bir çizgiyle uzaklaşan, ucunda ok olan çizgi](gorsel/isin-dogru.svg)
+   - ![Uzaktan kıvrılarak lambaya doğru gelen oklu çizgi](gorsel/isin-kivrik.svg)
+   - ![Lambanın çevresine çizilmiş bir daire](gorsel/isin-daire.svg)
+   - ![Lambadan çıkan, ucunda ok olmayan düz çizgi](gorsel/isin-oksuz.svg)
+   > Işın, kaynaktan başlayan düz bir çizgiyle çizilir; ucundaki ok ışığın gittiği yönü gösterir.
 6. [FB.5.4.1] Bir öğrenci "Ay geceleri ışık verdiğine göre bir ışık kaynağıdır." diyor. Bu düşünceyi düzeltmek için hangi bilgi kullanılmalıdır?
    + Ay, Güneş'ten aldığı ışığı yansıtır.
    - Ay sadece geceleri ışık üretir.
@@ -149,7 +152,8 @@ haftalar: 20
    - Ağaç dallarından sızan düz ışık hüzmeleri
    - Delikli kartonlar hizalanınca mumun görünmesi
    > Buharlaşma ışıkla ilgili değildir.
-8. [FB.5.4.1] Bir deniz fenerinin ışığını farklı yönlerdeki gemilerin görebilmesi neyi gösterir?
+8. [FB.5.4.1] Görselde bir deniz fenerinin ışığını farklı yönlerdeki gemilerin görebildiği gösterilmiştir. Bu durum neyi gösterir?
+   ![Deniz feneri; fenerden çıkan ışık farklı yönlerdeki üç gemiye ulaşıyor](gorsel/deniz-feneri.svg)
    + Işığın kaynaktan her yöne yayıldığını
    - Işığın kıvrıldığını
    - Işığın sadece bir yöne gittiğini
@@ -167,7 +171,8 @@ haftalar: 20
    - Ayna
    - Beyaz kâğıt
    > Ateş böceği canlı bir doğal ışık kaynağıdır.
-11. [FB.5.4.1] Uzun bir borunun bir ucundan bakınca diğer uçtaki lambayı görebiliyoruz. Boru bükülünce lambayı göremiyoruz. Bunun nedeni nedir?
+11. [FB.5.4.1] Görseldeki gibi düz bir borunun bir ucundan bakınca diğer uçtaki lamba görülüyor; boru bükülünce görülmüyor. Bunun nedeni nedir?
+   ![Üstte düz boru: gözden bakınca boru ucundaki lamba görülüyor. Altta bükülmüş boru: lamba görülmüyor](gorsel/boru-duz-bukuk.svg)
    + Işığın doğrusal yayılması ve bükülen borunun içinde ilerleyememesi
    - Borunun ışığı yok etmesi
    - Lambanın sönmesi
@@ -181,7 +186,8 @@ haftalar: 20
    > Güneş ışığı hava olmayan uzay boşluğunu geçerek Dünya'ya gelir.
 
 ## Test 3
-1. [FB.5.4.1] Deney: Ortasında delik olan üç karton arka arkaya diziliyor, en arkada yanan bir mum var. Kartonlar aynı hizada iken mum görülüyor. Ortadaki karton biraz kaydırılınca mum görülmüyor. Bu deneyin sonucu nedir?
+1. [FB.5.4.1] Görseldeki deneyde ortası delikli üç karton arka arkaya dizilmiş, en arkada yanan bir mum var. Kartonlar aynı hizadayken mum görülüyor; ortadaki karton kaydırılınca görülmüyor. Bu deneyin sonucu nedir?
+   ![Ortası delikli üç karton, arkada yanan mum ve göz. Üstte kartonlar aynı hizada, altta ortadaki karton aşağı kaydırılmış](gorsel/uc-karton.svg)
    + Işık doğrusal bir yol izler.
    - Işık her yöne kıvrılarak gider.
    - Işık kartonlardan geçer.
@@ -193,17 +199,18 @@ haftalar: 20
    - Mumun rengi
    - Kartonların rengi
    > Değiştirilen kartonların konumu; gözlenen sonuç mumun görünmesidir.
-3. [FB.5.4.1] Bir öğrenci el fenerini duvara tutuyor ve feneri duvara yaklaştırdıkça duvardaki aydınlık alanın küçüldüğünü, uzaklaştırdıkça büyüdüğünü kaydediyor. Bu gözlem neyi gösterir?
+3. [FB.5.4.1] Bir öğrenci el fenerini duvara tutuyor. Fener duvara yakınken ve uzakken duvarda oluşan aydınlık alan görseldeki gibidir. Bu gözlem neyi gösterir?
+   ![El feneri duvara yakın tutulunca duvardaki aydınlık alan küçük, uzak tutulunca büyük](gorsel/fener-duvar.svg)
    + Işığın kaynaktan çıkıp yayılarak (açılarak) ilerlediğini
    - Işığın hiç yayılmadığını
    - Işığın kıvrıldığını
    - Duvarın ışık kaynağı olduğunu
    > Işık kaynaktan çıkıp yayıldığı için uzaklık arttıkça aydınlık alan genişler.
 4. [FB.5.4.1] Bir öğrencinin ışın çizimlerinden hangisi doğrudur?
-   + Lambadan her yöne çıkan düz oklar
-   - Lambaya doğru giden kıvrımlı çizgiler
-   - Lambadan tek yöne giden dalgalı çizgi
-   - Gözden lambaya giden düz oklar
+   + ![Lambadan her yöne çıkan düz oklar](gorsel/cizim-her-yon.svg)
+   - ![Lambaya doğru giden kıvrımlı çizgiler](gorsel/cizim-ice.svg)
+   - ![Lambadan tek yöne giden dalgalı çizgi](gorsel/cizim-tek-dalga.svg)
+   - ![Gözden lambaya giden düz ok](gorsel/cizim-gozden.svg)
    > Işınlar kaynaktan çıkar, düzdür ve her yöne yayılır.
 5. [FB.5.4.1] Bir öğrenci sisli bir sabah araba farlarının ışığını gözlemleyip defterine "ışık düz bir çizgi hâlinde ilerliyor" yazıyor. Öğrenci bilimsel gözlemin hangi basamağını uygulamıştır?
    + Verileri kaydetme
@@ -255,7 +262,8 @@ haftalar: 20
    > Spot ışığın yönü ayarlanır; ışık düz gider ve sadece o bölgeyi aydınlatır.
 
 ## Test 4
-1. [FB.5.4.1] Bir kampta çadırın içindeki fener yandığında çadırın her tarafı aydınlanıyor. Dışarıdaki bir kişi ise feneri değil, çadırın aydınlık kumaşını görüyor. Bu durumda dışarıdaki kişinin gözüne gelen ışık nereden gelmektedir?
+1. [FB.5.4.1] Görselde içinde fener yanan bir çadır ve dışarıda çadıra bakan bir kişi var. Kişi feneri değil, çadırın aydınlık kumaşını görüyor. Kişinin gözüne gelen ışık nereden gelmektedir?
+   ![Gece içinde fener yanan çadır; çadırın kumaşı aydınlık, dışarıda bir kişi çadıra bakıyor](gorsel/cadir.svg)
    + Fenerden çıkıp çadır kumaşından geçen ışıktan
    - Kişinin gözünden çıkan ışıktan
    - Ay'ın ürettiği ışıktan
@@ -279,7 +287,8 @@ haftalar: 20
    - Lazeri daha yavaş yapmak
    - Engelleri boyamak
    > Işık kendiliğinden kıvrılmaz; ancak düz gidebileceği bir yol gerekir.
-5. [FB.5.4.1] Bir öğrencinin gözlem tablosu: El feneri: ışık kaynağı ✓, Ateş böceği: ✓, Ay: ✓, Mum: ✓. Tablodaki hata hangisidir?
+5. [FB.5.4.1] Bir öğrencinin gözlem tablosu görseldeki gibidir. Tablodaki hata hangisidir?
+   ![Öğrencinin gözlem tablosu: el feneri, ateş böceği, Ay ve mum ışık kaynağı olarak işaretlenmiş](gorsel/isik-kaynagi-tablo.svg)
    + Ay ışık kaynağı olarak işaretlenmiştir.
    - El feneri ışık kaynağı olarak işaretlenmiştir.
    - Mum ışık kaynağı olarak işaretlenmiştir.
@@ -303,7 +312,8 @@ haftalar: 20
    - Işık uzayda kıvrılarak gider.
    - Işık uzayda durur.
    > Uzay boşluğunda hava yoktur, ama ışık yayılır.
-9. [FB.5.4.1] Bir tünelin girişinden bakan kişi tünel düz ise çıkıştaki ışığı görür, tünel kıvrımlı ise göremez. Bu gözlem hangi genellemeyi destekler?
+9. [FB.5.4.1] Görseldeki gibi tünel düz ise girişten bakan kişi çıkıştaki ışığı görüyor, tünel kıvrımlı ise göremiyor. Bu gözlem hangi genellemeyi destekler?
+   ![Üstte düz tünel: girişten bakan kişi çıkıştaki ışığı görüyor. Altta kıvrımlı tünel: çıkıştaki ışık görünmüyor](gorsel/tunel.svg)
    + Işık doğrusal yayılır.
    - Işık kıvrılarak yayılır.
    - Işık sadece tünellerde yayılır.

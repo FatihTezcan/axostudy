@@ -612,7 +612,7 @@
        "kod": "FB.5.1.1"
       },
       {
-       "s": "Güneş'in yüzeyinde görülen ve çevresine göre daha koyu olan bölgelere ne denir?",
+       "s": "Görselde Güneş'in yüzeyinde ok ile gösterilen, çevresine göre daha koyu olan bölgelere ne denir?\n![Güneş'in yüzeyinde koyu lekeler; lekelerden biri okla gösterilmiş, yanında soru işareti var](gorsel/gunes-leke.svg)",
        "c": [
         "Güneş lekesi",
         "Ay evresi",
@@ -621,6 +621,9 @@
        ],
        "a": "Güneş lekesi",
        "x": "Güneş lekeleri, çevresinden daha az sıcak olduğu için koyu görünen bölgelerdir.",
+       "gorsel": [
+        "gorsel/gunes-leke.svg"
+       ],
        "id": "fen-1-1-t1-06",
        "kod": "FB.5.1.1"
       },
@@ -651,7 +654,7 @@
        "kod": "FB.5.1.1"
       },
       {
-       "s": "Güneş ile Dünya'yı büyüklük bakımından karşılaştırdığımızda hangisi doğrudur?",
+       "s": "Görselde Güneş ile Dünya aynı ölçekte çizilmiştir. Buna göre Güneş ile Dünya'yı büyüklük bakımından karşılaştırdığımızda hangisi doğrudur?\n![Aynı ölçekte çizilmiş Güneş ve Dünya: Güneş'in yalnız bir kısmı sayfaya sığıyor, Dünya küçük bir nokta kadar](gorsel/gunes-dunya-olcek.svg)",
        "c": [
         "Güneş, Ay ile aynı büyüklüktedir.",
         "Güneş, Dünya'dan çok daha büyüktür.",
@@ -660,6 +663,9 @@
        ],
        "a": "Güneş, Dünya'dan çok daha büyüktür.",
        "x": "Güneş'in içine yaklaşık 1 milyon 300 bin Dünya sığabilir.",
+       "gorsel": [
+        "gorsel/gunes-dunya-olcek.svg"
+       ],
        "id": "fen-1-1-t1-09",
        "kod": "FB.5.1.1"
       },
@@ -677,7 +683,7 @@
        "kod": "FB.5.1.1"
       },
       {
-       "s": "Güneş'in yapısında içe doğru gidildikçe sıcaklık nasıl değişir?",
+       "s": "Görselde Güneş'in katmanları sadeleştirilerek çizilmiştir. 1'den 3'e doğru, yani içe doğru gidildikçe sıcaklık nasıl değişir?\n![Güneş'in iç içe katmanları: dıştan içe 1, 2 ve 3 numaralı katmanlar; içe doğru ok](gorsel/gunes-katman.svg)",
        "c": [
         "Değişmez",
         "Artar",
@@ -686,6 +692,9 @@
        ],
        "a": "Artar",
        "x": "Güneş katmanlardan oluşur ve merkeze doğru gidildikçe sıcaklık artar.",
+       "gorsel": [
+        "gorsel/gunes-katman.svg"
+       ],
        "id": "fen-1-1-t1-11",
        "kod": "FB.5.1.1"
       },
@@ -721,7 +730,7 @@
        "kod": "FB.5.1.1"
       },
       {
-       "s": "Bilim insanları Güneş lekelerinin birkaç gün içinde hep aynı yöne kaydığını gözlemlemiştir. Bu gözlem neyi gösterir?",
+       "s": "Bilim insanları bir Güneş lekesinin yerini birkaç gün boyunca görseldeki gibi kaydetmiştir. Bu gözlem neyi gösterir?\n![Güneş'in yüzeyinde aynı lekenin 1., 3. ve 5. günlerdeki yerleri; leke hep aynı yöne kaymış](gorsel/gunes-leke-yol.svg)",
        "c": [
         "Güneş'in kendi ekseni etrafında döndüğünü",
         "Güneş'in giderek küçüldüğünü",
@@ -730,6 +739,9 @@
        ],
        "a": "Güneş'in kendi ekseni etrafında döndüğünü",
        "x": "Lekelerin düzenli olarak aynı yöne kayması Güneş'in döndüğünün kanıtıdır.",
+       "gorsel": [
+        "gorsel/gunes-leke-yol.svg"
+       ],
        "id": "fen-1-1-t2-02",
        "kod": "FB.5.1.1"
       },
@@ -747,7 +759,7 @@
        "kod": "FB.5.1.1"
       },
       {
-       "s": "Uzaktan geçen büyük bir yolcu uçağı gökyüzünde çok küçük görünür. Bu durum Güneş ile ilgili hangi bilgiyi anlamamıza yardım eder?",
+       "s": "Görselde aynı büyüklükteki iki uçaktan uzakta olanı çok küçük görünüyor. Bu durum Güneş ile ilgili hangi bilgiyi anlamamıza yardım eder?\n![Gökyüzünde aynı büyüklükte iki uçak: yakındaki büyük, uzaktaki çok küçük görünüyor; aşağıda bakan bir çocuk](gorsel/ucak-uzak.svg)",
        "c": [
         "Güneş'in uçaklardan küçük olduğunu",
         "Güneş'in ışığının zayıf olduğunu",
@@ -756,6 +768,9 @@
        ],
        "a": "Güneş'in çok büyük olmasına rağmen uzak olduğu için küçük göründüğünü",
        "x": "Uzaklık arttıkça cisimler küçük görünür; Güneş de çok uzakta olduğu için küçük görünür.",
+       "gorsel": [
+        "gorsel/ucak-uzak.svg"
+       ],
        "id": "fen-1-1-t2-04",
        "kod": "FB.5.1.1"
       },
@@ -773,7 +788,7 @@
        "kod": "FB.5.1.1"
       },
       {
-       "s": "Güneş ve Dünya ile ilgili hangisi ikisinin ortak özelliğidir?",
+       "s": "Görselde Güneş ve Dünya'nın birer hareketi oklarla gösterilmiştir. Gösterilen hareket ikisinin hangi ortak özelliğidir?\n![Güneş ve Dünya; ikisinin önünde de kendi çevresinde dönmeyi gösteren eğri oklar](gorsel/gunes-dunya-donme.svg)",
        "c": [
         "Çok sıcak gazlardan oluşmaları",
         "Kendi ışığını üretmeleri",
@@ -782,6 +797,9 @@
        ],
        "a": "Kendi ekseni etrafında dönmeleri",
        "x": "Hem Güneş hem Dünya kendi ekseni etrafında döner. Işık üretmek ve gazdan oluşmak yalnızca Güneş'in özelliğidir.",
+       "gorsel": [
+        "gorsel/gunes-dunya-donme.svg"
+       ],
        "id": "fen-1-1-t2-06",
        "kod": "FB.5.1.1"
       },
@@ -869,7 +887,7 @@
      "no": 3,
      "sorular": [
       {
-       "s": "Bir öğrenci 3 gün boyunca, özel filtreli bir teleskopla Güneş'in fotoğraflarını çekiyor. 1. gün solda olan bir leke 2. gün ortaya, 3. gün sağa doğru kaymıştır. Öğrenci bu gözlemden hangi sonuca ulaşmalıdır?",
+       "s": "Bir öğrenci 3 gün boyunca, özel filtreli bir teleskopla Güneş'in fotoğraflarını çekiyor. Fotoğraflardaki lekenin yeri görseldeki gibidir. Öğrenci bu gözlemden hangi sonuca ulaşmalıdır?\n![Üç günde çekilen Güneş fotoğrafları: leke 1. gün solda, 2. gün ortada, 3. gün sağda](gorsel/gunes-leke-3gun.svg)",
        "c": [
         "Güneş, Dünya'nın etrafında dolanmaktadır.",
         "Teleskop bozulmuştur.",
@@ -878,6 +896,9 @@
        ],
        "a": "Güneş kendi ekseni etrafında dönmektedir.",
        "x": "Lekenin düzenli olarak aynı yöne kayması Güneş'in dönmesinden kaynaklanır.",
+       "gorsel": [
+        "gorsel/gunes-leke-3gun.svg"
+       ],
        "id": "fen-1-1-t3-01",
        "kod": "FB.5.1.1"
       },
@@ -921,7 +942,7 @@
        "kod": "FB.5.1.1"
       },
       {
-       "s": "Ayşe, aynı büyüklükteki iki topu biri yakına, biri uzağa koyup uzaktaki topun daha küçük göründüğünü gözlemliyor. Bu etkinlik hangi soruyu cevaplamak için yapılmış olabilir?",
+       "s": "Ayşe, görseldeki gibi aynı büyüklükteki iki topu biri yakına, biri uzağa koyup uzaktaki topun daha küçük göründüğünü gözlemliyor. Bu etkinlik hangi soruyu cevaplamak için yapılmış olabilir?\n![Göz, yakındaki ve uzaktaki aynı büyüklükte iki top; gözden toplara çizilen çizgiler uzaktaki top için daha dar açı yapıyor](gorsel/top-uzaklik.svg)",
        "c": [
         "Güneş neden sıcaktır?",
         "Güneş çok büyük olduğu hâlde neden küçük görünür?",
@@ -930,6 +951,9 @@
        ],
        "a": "Güneş çok büyük olduğu hâlde neden küçük görünür?",
        "x": "Etkinlik, uzaklığın cisimlerin görünen büyüklüğünü etkilediğini gösterir.",
+       "gorsel": [
+        "gorsel/top-uzaklik.svg"
+       ],
        "id": "fen-1-1-t3-05",
        "kod": "FB.5.1.1"
       },
@@ -1012,7 +1036,7 @@
        "kod": "FB.5.1.1"
       },
       {
-       "s": "Bir öğrenci Güneş lekelerini her gün aynı saatte gözlemleyip tabloya işliyor. Tablo tutmasının amacı nedir?",
+       "s": "Bir öğrenci Güneş lekelerini her gün aynı saatte gözlemleyip görseldeki tabloya işliyor. Tablo tutmasının amacı nedir?\n![Güneş lekesi gözlem tablosu: gün, saat, leke sayısı ve lekenin yeri](gorsel/leke-tablo.svg)",
        "c": [
         "Gözlem verilerini kaydedip karşılaştırabilmek",
         "Güneş'i daha parlak göstermek",
@@ -1021,6 +1045,9 @@
        ],
        "a": "Gözlem verilerini kaydedip karşılaştırabilmek",
        "x": "Kayıt tutmak, verilerin karşılaştırılıp sonuç çıkarılmasını sağlar.",
+       "gorsel": [
+        "gorsel/leke-tablo.svg"
+       ],
        "id": "fen-1-1-t3-12",
        "kod": "FB.5.1.1"
       }
@@ -1056,7 +1083,7 @@
        "kod": "FB.5.1.1"
       },
       {
-       "s": "Ali: \"Güneş lekeleri Güneş'teki deliklerdir.\" Ece: \"Güneş lekeleri çevresinden daha az sıcak bölgelerdir.\" Kerem: \"Güneş lekeleri Ay'ın Güneş'e düşen gölgesidir.\" Hangi öğrencinin açıklaması doğrudur?",
+       "s": "Üç öğrenci Güneş lekelerini görseldeki gibi açıklıyor. Hangi öğrencinin açıklaması doğrudur?\n![Ali, Ece ve Kerem Güneş lekeleri hakkında konuşma balonlarında açıklama yapıyor](gorsel/leke-tartisma.svg)",
        "c": [
         "Yalnız Ece",
         "Ali ve Kerem",
@@ -1065,6 +1092,9 @@
        ],
        "a": "Yalnız Ece",
        "x": "Güneş lekeleri çevresinden daha az sıcak olduğu için koyu görünen bölgelerdir.",
+       "gorsel": [
+        "gorsel/leke-tartisma.svg"
+       ],
        "id": "fen-1-1-t4-03",
        "kod": "FB.5.1.1"
       },
@@ -1082,7 +1112,7 @@
        "kod": "FB.5.1.1"
       },
       {
-       "s": "Güneş lekeleri bir gün Güneş'in sağ kenarında kaybolup yaklaşık iki hafta sonra sol kenarda yeniden görünüyor. Bu gözlem hangi düşünceyi destekler?",
+       "s": "Görselde Güneş'in üstten görünüşü çizilmiştir. Güneş lekeleri bir gün Güneş'in sağ kenarında kaybolup yaklaşık iki hafta sonra sol kenarda yeniden görünüyor. Bu gözlem hangi düşünceyi destekler?\n![Güneş'in üstten görünüşü: dönme yönünü gösteren ok, Dünya'ya bakan yüzde bir leke ve aşağıda Dünya yönü](gorsel/gunes-ustten.svg)",
        "c": [
         "Güneş iki haftada bir söner.",
         "Güneş döndüğü için lekeler arka tarafa geçip tekrar ön tarafa gelir.",
@@ -1091,6 +1121,9 @@
        ],
        "a": "Güneş döndüğü için lekeler arka tarafa geçip tekrar ön tarafa gelir.",
        "x": "Dönen Güneş'te lekeler görünmeyen yüze geçer ve dönüşü tamamlayınca yeniden görünür.",
+       "gorsel": [
+        "gorsel/gunes-ustten.svg"
+       ],
        "id": "fen-1-1-t4-05",
        "kod": "FB.5.1.1"
       },
@@ -1147,15 +1180,18 @@
        "kod": "FB.5.1.1"
       },
       {
-       "s": "Bir öğrenci, Güneş hakkında topladığı bilgileri \"bilgi kartı\" hâline getiriyor. Kartlardan hangisinde bilimsel bir hata vardır?",
+       "s": "Bir öğrenci, Güneş hakkında topladığı bilgileri görseldeki \"bilgi kartları\" hâline getiriyor. Hangi kartta bilimsel bir hata vardır?\n![Güneş hakkında dört bilgi kartı: 1 Güneş, Güneş Sistemi'nin merkezindedir; 2 Güneş ışık ve ısı kaynağıdır; 3 Güneş, Dünya'nın etrafında dolanır; 4 Güneş kendi ekseni etrafında döner](gorsel/bilgi-kartlari-gunes.svg)",
        "c": [
-        "\"Güneş, Dünya'nın etrafında dolanır.\"",
-        "\"Güneş ışık ve ısı kaynağıdır.\"",
-        "\"Güneş, Güneş Sistemi'nin merkezindedir.\"",
-        "\"Güneş kendi ekseni etrafında döner.\""
+        "3. kart",
+        "2. kart",
+        "1. kart",
+        "4. kart"
        ],
-       "a": "\"Güneş, Dünya'nın etrafında dolanır.\"",
+       "a": "3. kart",
        "x": "Dünya, Güneş'in etrafında dolanır; Güneş, Dünya'nın etrafında dolanmaz.",
+       "gorsel": [
+        "gorsel/bilgi-kartlari-gunes.svg"
+       ],
        "id": "fen-1-1-t4-10",
        "kod": "FB.5.1.1"
       },
@@ -1231,7 +1267,7 @@
        "kod": "FB.5.1.2"
       },
       {
-       "s": "Ay'ın yüzeyinde göktaşı çarpmalarıyla oluşmuş çukurlara ne ad verilir?",
+       "s": "Görselde Ay'ın yüzeyinde ok ile gösterilen, göktaşı çarpmalarıyla oluşmuş çukurlara ne ad verilir?\n![Ay'ın yüzeyi; çukurlardan biri okla gösterilmiş, yanında soru işareti var](gorsel/ay-krater.svg)",
        "c": [
         "Vadi",
         "Krater",
@@ -1240,6 +1276,9 @@
        ],
        "a": "Krater",
        "x": "Ay yüzeyindeki çukurlara krater denir.",
+       "gorsel": [
+        "gorsel/ay-krater.svg"
+       ],
        "id": "fen-1-2-t1-03",
        "kod": "FB.5.1.2"
       },
@@ -1283,15 +1322,21 @@
        "kod": "FB.5.1.3"
       },
       {
-       "s": "Ay'ın tamamının aydınlık göründüğü evre hangisidir?",
+       "s": "Ay'ın tamamının aydınlık göründüğü Dolunay evresinde Ay, Dünya'dan nasıl görünür?",
        "c": [
-        "Son Dördün",
-        "Yeni Ay",
-        "İlk Dördün",
-        "Dolunay"
+        "![Dünya'dan görünen Ay: sol yarısı aydınlık](gorsel/evre-6.svg)",
+        "![Dünya'dan görünen Ay: hiç aydınlık kısım görünmüyor](gorsel/evre-0.svg)",
+        "![Dünya'dan görünen Ay: sağ yarısı aydınlık](gorsel/evre-2.svg)",
+        "![Dünya'dan görünen Ay: tamamı aydınlık](gorsel/evre-4.svg)"
        ],
-       "a": "Dolunay",
-       "x": "Dolunayda Ay'ın Güneş'ten aydınlanan yarısının tamamı Dünya'dan görünür.",
+       "a": "![Dünya'dan görünen Ay: tamamı aydınlık](gorsel/evre-4.svg)",
+       "x": "Dolunayda Ay'ın Dünya'ya bakan yüzünün tamamı aydınlıktır; Yeni Ay'da hiç görünmez, dördün evrelerinde yarısı aydınlık görünür.",
+       "gorsel": [
+        "gorsel/evre-4.svg",
+        "gorsel/evre-0.svg",
+        "gorsel/evre-2.svg",
+        "gorsel/evre-6.svg"
+       ],
        "id": "fen-1-2-t1-07",
        "kod": "FB.5.1.3"
       },
@@ -1335,15 +1380,18 @@
        "kod": "FB.5.1.2"
       },
       {
-       "s": "İlk Dördün evresinde Ay nasıl görünür?",
+       "s": "Görseldeki gibi sağ yarısı aydınlık görünen Ay evresinin adı nedir?\n![Dünya'dan görünen Ay: sağ yarısı aydınlık](gorsel/evre-2.svg)",
        "c": [
-        "Hiç görünmez",
-        "Sol yarısı aydınlık",
-        "Sağ yarısı aydınlık",
-        "Tamamı aydınlık"
+        "Yeni Ay",
+        "Son Dördün",
+        "İlk Dördün",
+        "Dolunay"
        ],
-       "a": "Sağ yarısı aydınlık",
-       "x": "İlk Dördünde Ay'ın sağ yarısı aydınlık görünür (Türkiye'den bakınca).",
+       "a": "İlk Dördün",
+       "x": "İlk Dördün'de Ay'ın sağ yarısı, Son Dördün'de sol yarısı aydınlık görünür.",
+       "gorsel": [
+        "gorsel/evre-2.svg"
+       ],
        "id": "fen-1-2-t1-11",
        "kod": "FB.5.1.3"
       },
@@ -1418,7 +1466,7 @@
        "kod": "FB.5.1.2"
       },
       {
-       "s": "Bir gece Ay'ın sol yarısını aydınlık gören bir öğrenci, Ay'ın hangi evresini görmüştür?",
+       "s": "Bir gece Ay'ı görseldeki gibi sol yarısı aydınlık gören bir öğrenci, Ay'ın hangi evresini görmüştür?\n![Dünya'dan görünen Ay: sol yarısı aydınlık](gorsel/evre-6.svg)",
        "c": [
         "Yeni Ay",
         "Dolunay",
@@ -1427,6 +1475,9 @@
        ],
        "a": "Son Dördün",
        "x": "Son Dördünde Ay'ın sol yarısı aydınlık görünür.",
+       "gorsel": [
+        "gorsel/evre-6.svg"
+       ],
        "id": "fen-1-2-t2-05",
        "kod": "FB.5.1.3"
       },
@@ -1470,7 +1521,7 @@
        "kod": "FB.5.1.3"
       },
       {
-       "s": "Ay ile Dünya'yı karşılaştıran ifadelerden hangisi doğrudur?",
+       "s": "Görselde Dünya ile Ay aynı ölçekte çizilmiştir. Buna göre Ay ile Dünya'yı karşılaştıran ifadelerden hangisi doğrudur?\n![Aynı ölçekte çizilmiş Dünya ve Ay: Ay'ın çapı Dünya'nınkinin yaklaşık dörtte biri kadar](gorsel/dunya-ay-olcek.svg)",
        "c": [
         "Ay, Dünya'dan büyüktür.",
         "Ay ve Dünya eşit büyüklüktedir.",
@@ -1479,11 +1530,14 @@
        ],
        "a": "Dünya, Ay'dan yaklaşık 4 kat büyüktür.",
        "x": "Ay'ın çapı Dünya'nın çapının yaklaşık dörtte biri kadardır.",
+       "gorsel": [
+        "gorsel/dunya-ay-olcek.svg"
+       ],
        "id": "fen-1-2-t2-09",
        "kod": "FB.5.1.2"
       },
       {
-       "s": "Ay'ın evrelerini modellemek için lamba, top ve öğrencinin başı kullanılıyor. Lamba neyi temsil eder?",
+       "s": "Ay'ın evrelerini modellemek için görseldeki gibi lamba, top ve öğrencinin başı kullanılıyor. Lamba neyi temsil eder?\n![Ay evreleri modeli: masada yanan lamba, elinde top tutan öğrenci](gorsel/ay-model-lamba.svg)",
        "c": [
         "Güneş'i",
         "Yıldızları",
@@ -1492,6 +1546,9 @@
        ],
        "a": "Güneş'i",
        "x": "Lamba ışık kaynağı olan Güneş'i, top Ay'ı, öğrencinin başı Dünya'yı temsil eder.",
+       "gorsel": [
+        "gorsel/ay-model-lamba.svg"
+       ],
        "id": "fen-1-2-t2-10",
        "kod": "FB.5.1.3"
       },
@@ -1553,7 +1610,7 @@
        "kod": "FB.5.1.3"
       },
       {
-       "s": "Bir öğrencinin gözlem tablosu: 1. gün Yeni Ay, 8. gün İlk Dördün, 15. gün Dolunay. Öğrenci 22. gün hangi evreyi görmeyi tahmin etmelidir?",
+       "s": "Bir öğrencinin Ay gözlem tablosu görselde verilmiştir. Öğrenci 22. gün hangi evreyi görmeyi tahmin etmelidir?\n![Ay gözlem tablosu: 1. gün Yeni Ay, 8. gün İlk Dördün, 15. gün Dolunay, 22. gün soru işareti](gorsel/ay-gunluk-tablo.svg)",
        "c": [
         "İlk Dördün",
         "Son Dördün",
@@ -1562,11 +1619,14 @@
        ],
        "a": "Son Dördün",
        "x": "Ana evreler yaklaşık 7 gün arayla gelir; Dolunaydan sonra Son Dördün gelir.",
+       "gorsel": [
+        "gorsel/ay-gunluk-tablo.svg"
+       ],
        "id": "fen-1-2-t3-03",
        "kod": "FB.5.1.3"
       },
       {
-       "s": "Lamba-top modelinde öğrenci topu lamba ile kendi başı arasına getiriyor. Öğrenci topun hangi görünümünü görür?",
+       "s": "Lamba-top modelinde öğrenci topu görseldeki gibi lamba ile kendi başı arasına getiriyor. Öğrenci topun hangi görünümünü görür?\n![Modelin üstten görünüşü: solda lamba, ortada top, sağda topa bakan öğrencinin başı](gorsel/ay-model-yeniay.svg)",
        "c": [
         "Topun sol yarısını aydınlık (Son Dördün)",
         "Topun karanlık yüzünü (Yeni Ay)",
@@ -1575,6 +1635,9 @@
        ],
        "a": "Topun karanlık yüzünü (Yeni Ay)",
        "x": "Ay Güneş ile Dünya arasındayken aydınlık yüzü Güneş'e döner, bize karanlık yüzü görünür.",
+       "gorsel": [
+        "gorsel/ay-model-yeniay.svg"
+       ],
        "id": "fen-1-2-t3-04",
        "kod": "FB.5.1.3"
       },
@@ -1605,7 +1668,7 @@
        "kod": "FB.5.1.2"
       },
       {
-       "s": "Bir öğrenci 10 gün boyunca Ay'ın aydınlık kısmının her gece büyüdüğünü kaydediyor. Öğrenci hangi dönemde gözlem yapmıştır?",
+       "s": "Bir öğrenci 10 gün boyunca Ay'ı gözlemleyip görseldeki çizimleri yapıyor. Öğrenci hangi dönemde gözlem yapmıştır?\n![On günlük Ay çizimleri: 2. gün ince hilal, 6. gün yarısı aydınlık, 10. gün yarısından fazlası aydınlık](gorsel/ay-10gun.svg)",
        "c": [
         "Yalnızca Dolunay gecesinde",
         "Yeni Ay'dan Dolunay'a giden dönemde",
@@ -1614,6 +1677,9 @@
        ],
        "a": "Yeni Ay'dan Dolunay'a giden dönemde",
        "x": "Aydınlık kısmın büyüdüğü dönem Yeni Ay'dan Dolunay'a doğrudur.",
+       "gorsel": [
+        "gorsel/ay-10gun.svg"
+       ],
        "id": "fen-1-2-t3-07",
        "kod": "FB.5.1.3"
       },
@@ -1766,7 +1832,7 @@
        "kod": "FB.5.1.2"
       },
       {
-       "s": "Bir öğrencinin gözlem defterinde 5 gün arayla çizilmiş Ay şekilleri: ince hilal → yarım (sağ taraf aydınlık) → yarıdan fazla → tam yuvarlak. Bu gözlemler hangi dönemde yapılmıştır?",
+       "s": "Bir öğrencinin gözlem defterinde 5 gün arayla çizilmiş Ay şekilleri görseldeki gibidir. Bu gözlemler hangi dönemde yapılmıştır?\n![Gözlem defterindeki Ay çizimleri: ince hilal, sağ yarısı aydınlık, yarısından fazlası aydınlık, tam yuvarlak; aralarında 5 gün](gorsel/ay-defter.svg)",
        "c": [
         "Son Dördün'den Yeni Ay'a giderken",
         "Sadece Dolunay haftasında",
@@ -1775,6 +1841,9 @@
        ],
        "a": "Yeni Ay'dan Dolunay'a giderken",
        "x": "Aydınlık kısmın sürekli büyümesi Yeni Ay'dan Dolunay'a geçişi gösterir.",
+       "gorsel": [
+        "gorsel/ay-defter.svg"
+       ],
        "id": "fen-1-2-t4-07",
        "kod": "FB.5.1.3"
       },
@@ -1792,7 +1861,7 @@
        "kod": "FB.5.1.2"
       },
       {
-       "s": "Ay'ın evreleri ile ilgili bir modelde öğrenciler topu sırasıyla 4 farklı konuma getiriyor. Topun Güneş'i temsil eden lambadan en uzak konumda olduğu ve tamamen aydınlık göründüğü evre hangisidir?",
+       "s": "Görseldeki modelde öğrenci, başının çevresinde topu sırasıyla 1, 2, 3 ve 4 konumlarına getiriyor. Top 3 konumundayken, yani lambadan en uzak konumdayken öğrenci topu tamamen aydınlık görüyor. Bu konum hangi evreyi temsil eder?\n![Modelin üstten görünüşü: solda lamba, ortada öğrencinin başı; top başın çevresinde 1 (lambaya doğru), 2, 3 (lambanın tersi), 4 konumlarında](gorsel/ay-model-4konum.svg)",
        "c": [
         "Yeni Ay",
         "Son Dördün",
@@ -1801,6 +1870,9 @@
        ],
        "a": "Dolunay",
        "x": "Dolunayda Ay, Dünya'nın Güneş'e göre öbür tarafındadır.",
+       "gorsel": [
+        "gorsel/ay-model-4konum.svg"
+       ],
        "id": "fen-1-2-t4-09",
        "kod": "FB.5.1.3"
       },
@@ -1818,7 +1890,7 @@
        "kod": "FB.5.1.2"
       },
       {
-       "s": "İlk Dördün evresinden yaklaşık 2 hafta sonra hangi evre gözlenir?",
+       "s": "Bir öğrenci bu akşam Ay'ı görseldeki gibi görüyor. Yaklaşık 2 hafta sonra hangi evreyi gözler?\n![Bu akşam görülen Ay: sağ yarısı aydınlık; yaklaşık 2 hafta sonra görülecek evre soru işareti](gorsel/ay-iki-hafta.svg)",
        "c": [
         "Dolunay",
         "İlk Dördün",
@@ -1827,6 +1899,9 @@
        ],
        "a": "Son Dördün",
        "x": "İlk Dördün → (1 hafta) Dolunay → (1 hafta) Son Dördün.",
+       "gorsel": [
+        "gorsel/ay-iki-hafta.svg"
+       ],
        "id": "fen-1-2-t4-11",
        "kod": "FB.5.1.3"
       },
@@ -1875,7 +1950,7 @@
        "kod": "FB.5.1.4"
       },
       {
-       "s": "Gece ve gündüzün oluşmasının nedeni hangisidir?",
+       "s": "Görselde Güneş ışınlarının geldiği Dünya ve Dünya'nın bir hareketi gösterilmiştir. Gece ve gündüzün oluşmasının nedeni hangisidir?\n![Soldan Güneş ışınları gelen Dünya: sol yarısı aydınlık, sağ yarısı karanlık; Dünya'nın önünde dönme oku](gorsel/gece-gunduz.svg)",
        "c": [
         "Dünya'nın Güneş etrafında dolanması",
         "Ay'ın Dünya etrafında dolanması",
@@ -1884,11 +1959,14 @@
        ],
        "a": "Dünya'nın kendi ekseni etrafında dönmesi",
        "x": "Dünya döndükçe Güneş'e bakan yarıda gündüz, diğer yarıda gece olur.",
+       "gorsel": [
+        "gorsel/gece-gunduz.svg"
+       ],
        "id": "fen-1-3-t1-02",
        "kod": "FB.5.1.4"
       },
       {
-       "s": "Dünya, Güneş'in etrafında bir turunu yaklaşık ne kadar sürede tamamlar?",
+       "s": "Görselde Dünya'nın Güneş etrafındaki hareketi gösterilmiştir. Dünya, Güneş'in etrafında bir turunu yaklaşık ne kadar sürede tamamlar?\n![Ortada Güneş, çevresindeki yörüngede Dünya ve dolanma yönünü gösteren ok](gorsel/dunya-yorunge.svg)",
        "c": [
         "1 gün",
         "1 hafta",
@@ -1897,6 +1975,9 @@
        ],
        "a": "1 yıl",
        "x": "Dünya, Güneş etrafındaki dolanma hareketini yaklaşık 365 günde tamamlar.",
+       "gorsel": [
+        "gorsel/dunya-yorunge.svg"
+       ],
        "id": "fen-1-3-t1-03",
        "kod": "FB.5.1.4"
       },
@@ -1992,7 +2073,7 @@
        "kod": "FB.5.1.4"
       },
       {
-       "s": "Dünya'nın Güneş'e bakan tarafında ne yaşanır?",
+       "s": "Görselde Güneş ışınlarının geldiği Dünya üzerinde K ve L noktaları işaretlenmiştir. Dünya'nın Güneş'e bakan tarafındaki K noktasında ne yaşanır?\n![Soldan Güneş ışınları gelen Dünya; aydınlık tarafta K, karanlık tarafta L noktası](gorsel/dunya-kl.svg)",
        "c": [
         "Gece",
         "Yeni Ay",
@@ -2001,11 +2082,14 @@
        ],
        "a": "Gündüz",
        "x": "Güneş ışığı alan yarıda gündüz yaşanır.",
+       "gorsel": [
+        "gorsel/dunya-kl.svg"
+       ],
        "id": "fen-1-3-t1-11",
        "kod": "FB.5.1.4"
       },
       {
-       "s": "Bir model ile ilgili hangisi doğrudur?",
+       "s": "Görseldeki küre, Dünya'nın bir modelidir. Bir model ile ilgili hangisi doğrudur?\n![Ayaklı bir küre: Dünya'nın küçültülmüş modeli](gorsel/kure.svg)",
        "c": [
         "Gerçek şeyin aynısıdır.",
         "Gerçek bir şeyi daha basit ve küçük olarak temsil eder.",
@@ -2014,6 +2098,9 @@
        ],
        "a": "Gerçek bir şeyi daha basit ve küçük olarak temsil eder.",
        "x": "Modeller gerçeği basitleştirerek anlatır ve yeni kanıtlarla yenilenebilir.",
+       "gorsel": [
+        "gorsel/kure.svg"
+       ],
        "id": "fen-1-3-t1-12",
        "kod": "FB.5.1.4"
       }
@@ -2062,7 +2149,7 @@
        "kod": "FB.5.1.4"
       },
       {
-       "s": "Ali modelinde Ay için bir basketbol topu, Dünya için bir tenis topu kullanıyor. Modelindeki hata nedir?",
+       "s": "Ali'nin Güneş, Dünya ve Ay modelinde kullandığı iki malzeme görselde verilmiştir. Modelindeki hata nedir?\n![Ali'nin modelindeki iki malzeme: Ay için basketbol topu, Dünya için tenis topu](gorsel/ali-model.svg)",
        "c": [
         "Hiçbir hata yoktur.",
         "Toplar yuvarlak seçilmiştir.",
@@ -2071,11 +2158,14 @@
        ],
        "a": "Ay, Dünya'dan büyük gösterilmiştir.",
        "x": "Gerçekte Dünya, Ay'dan yaklaşık 4 kat büyüktür (çap olarak).",
+       "gorsel": [
+        "gorsel/ali-model.svg"
+       ],
        "id": "fen-1-3-t2-04",
        "kod": "FB.5.1.4"
       },
       {
-       "s": "Türkiye'de öğlen saatlerinde gündüz yaşanırken Dünya'nın tam öbür tarafındaki bir ülkede ne yaşanır?",
+       "s": "Görselde Türkiye ve Dünya'nın tam öbür tarafındaki bir ülke işaretlenmiştir. Türkiye'de öğlen saatlerinde gündüz yaşanırken işaretli ülkede ne yaşanır?\n![Soldan Güneş ışınları gelen Dünya; aydınlık tarafta Türkiye, tam öbür tarafta soru işaretli bir ülke](gorsel/dunya-iki-ulke.svg)",
        "c": [
         "Sabah",
         "Gece",
@@ -2084,6 +2174,9 @@
        ],
        "a": "Gece",
        "x": "Dünya'nın Güneş'e bakmayan tarafında gece yaşanır.",
+       "gorsel": [
+        "gorsel/dunya-iki-ulke.svg"
+       ],
        "id": "fen-1-3-t2-05",
        "kod": "FB.5.1.4"
       },
@@ -2101,7 +2194,7 @@
        "kod": "FB.5.1.4"
       },
       {
-       "s": "Ay ve Güneş gökyüzünde yaklaşık aynı büyüklükte görünür. Bunun nedeni hangisidir?",
+       "s": "Görselde gözden çıkan iki çizgi hem Ay'ın hem de Güneş'in kenarlarına değiyor; bu yüzden Ay ve Güneş gökyüzünde yaklaşık aynı büyüklükte görünür. Bunun nedeni hangisidir?\n![Gözden çıkan iki çizgi yakındaki küçük Ay'ın ve çok uzaktaki büyük Güneş'in kenarlarına değiyor (ölçekli değil)](gorsel/ay-gunes-aci.svg)",
        "c": [
         "Güneş, Ay'dan çok büyük olduğu kadar çok da uzaktır.",
         "Ay, Güneş'ten büyüktür.",
@@ -2110,6 +2203,9 @@
        ],
        "a": "Güneş, Ay'dan çok büyük olduğu kadar çok da uzaktır.",
        "x": "Görünen büyüklük hem gerçek büyüklüğe hem uzaklığa bağlıdır.",
+       "gorsel": [
+        "gorsel/ay-gunes-aci.svg"
+       ],
        "id": "fen-1-3-t2-07",
        "kod": "FB.5.1.4"
       },
@@ -2184,7 +2280,7 @@
      "no": 3,
      "sorular": [
       {
-       "s": "Bir öğrenci el feneri ile karanlık odada bir küreyi aydınlatıp küreyi kendi etrafında döndürüyor. Bu deney hangi olayı modellemektedir?",
+       "s": "Bir öğrenci görseldeki gibi karanlık odada el feneri ile bir küreyi aydınlatıp küreyi kendi etrafında döndürüyor. Bu deney hangi olayı modellemektedir?\n![Karanlık odada el feneriyle aydınlatılan küre; kürenin fenere bakan yüzü aydınlık, öbür yüzü karanlık; küre dönüyor](gorsel/fener-kure.svg)",
        "c": [
         "Güneş lekelerini",
         "Ay'ın evrelerini",
@@ -2193,6 +2289,9 @@
        ],
        "a": "Gece ve gündüzün oluşmasını",
        "x": "El feneri Güneş'i, dönen küre Dünya'yı temsil eder; ışık alan yüz gündüz, diğer yüz gecedir.",
+       "gorsel": [
+        "gorsel/fener-kure.svg"
+       ],
        "id": "fen-1-3-t3-01",
        "kod": "FB.5.1.4"
       },
@@ -2210,7 +2309,7 @@
        "kod": "FB.5.1.4"
       },
       {
-       "s": "Bir modelde üç öğrenci rol alıyor: Biri ortada duruyor, ikincisi onun etrafında büyük bir çember çiziyor, üçüncüsü de ikincinin etrafında küçük çemberler çiziyor. Üçüncü öğrenci neyi temsil eder?",
+       "s": "Bir modelde üç öğrenci görseldeki gibi rol alıyor: 1. öğrenci ortada duruyor, 2. öğrenci onun etrafında büyük bir çember çiziyor, 3. öğrenci de 2. öğrencinin etrafında küçük çemberler çiziyor. 3. öğrenci neyi temsil eder?\n![Üç öğrencinin modeli (üstten): 1 ortada, 2 büyük çember üzerinde, 3 de 2’nin çevresindeki küçük çemberde](gorsel/rol-model.svg)",
        "c": [
         "Dünya",
         "Bir yıldız",
@@ -2219,11 +2318,14 @@
        ],
        "a": "Ay",
        "x": "Ortadaki Güneş, onun etrafında dolanan Dünya, Dünya'nın etrafında dolanan Ay'dır.",
+       "gorsel": [
+        "gorsel/rol-model.svg"
+       ],
        "id": "fen-1-3-t3-03",
        "kod": "FB.5.1.4"
       },
       {
-       "s": "Tablo: Gök cismi A: Kendi ışığını üretir, en büyüktür. Gök cismi B: Kendi etrafında 1 günde döner. Gök cismi C: B'nin etrafında dolanır. A, B ve C sırasıyla hangileridir?",
+       "s": "Görseldeki tabloda üç gök cisminin özellikleri verilmiştir. A, B ve C sırasıyla hangileridir?\n![Gök cismi tablosu: A kendi ışığını üretir ve en büyüktür; B kendi etrafında 1 günde döner; C, B’nin etrafında dolanır](gorsel/gok-cismi-tablo.svg)",
        "c": [
         "Ay, Dünya, Güneş",
         "Güneş, Dünya, Ay",
@@ -2232,6 +2334,9 @@
        ],
        "a": "Güneş, Dünya, Ay",
        "x": "Işık üreten ve en büyük Güneş, 1 günde dönen Dünya, Dünya'nın etrafında dolanan Ay'dır.",
+       "gorsel": [
+        "gorsel/gok-cismi-tablo.svg"
+       ],
        "id": "fen-1-3-t3-04",
        "kod": "FB.5.1.4"
       },
@@ -2262,7 +2367,7 @@
        "kod": "FB.5.1.4"
       },
       {
-       "s": "Bir öğrenci modelinde Ay'ı Güneş'in etrafında, Dünya'yı da Ay'ın etrafında dolandırıyor. Bu modeldeki yanlışlık nedir?",
+       "s": "Bir öğrencinin modeli görseldeki gibidir. Bu modeldeki yanlışlık nedir?\n![Bir öğrencinin modeli: ortada Güneş, Güneş'in etrafında Ay, Ay'ın etrafında Dünya dolanıyor](gorsel/yanlis-model.svg)",
        "c": [
         "Ay hiç gösterilmemelidir.",
         "Güneş, Ay'ın etrafında dolanmalıdır.",
@@ -2271,6 +2376,9 @@
        ],
        "a": "Ay, Dünya'nın etrafında dolanmalıdır.",
        "x": "Dünya, Güneş'in; Ay ise Dünya'nın etrafında dolanır.",
+       "gorsel": [
+        "gorsel/yanlis-model.svg"
+       ],
        "id": "fen-1-3-t3-07",
        "kod": "FB.5.1.4"
       },
@@ -2345,7 +2453,7 @@
      "no": 4,
      "sorular": [
       {
-       "s": "Defne'nin modeli: Güneş = karpuz, Dünya = portakal, Ay = mandalina. Arkadaşı Emre modele \"Güneş'in içine yaklaşık 1 milyon 300 bin Dünya sığar.\" bilgisini hatırlatıyor. Defne modelini nasıl yenilemelidir?",
+       "s": "Defne'nin Güneş, Dünya ve Ay modeli görseldeki gibidir.\n![Defne'nin modeli: Güneş için karpuz, Dünya için portakal, Ay için mandalina](gorsel/defne-model.svg)\nArkadaşı Emre modele \"Güneş'in içine yaklaşık 1 milyon 300 bin Dünya sığar.\" bilgisini hatırlatıyor. Defne modelini nasıl yenilemelidir?",
        "c": [
         "Dünya ve Ay'ı karpuza göre çok daha küçük malzemelerle değiştirmelidir.",
         "Güneş'i portakal ile değiştirmelidir.",
@@ -2354,11 +2462,14 @@
        ],
        "a": "Dünya ve Ay'ı karpuza göre çok daha küçük malzemelerle değiştirmelidir.",
        "x": "Güneş ile Dünya arasındaki büyüklük farkı çok fazladır; portakal bunu yansıtmaz.",
+       "gorsel": [
+        "gorsel/defne-model.svg"
+       ],
        "id": "fen-1-3-t4-01",
        "kod": "FB.5.1.4"
       },
       {
-       "s": "Bir öğrenci el feneri (Güneş) ve dönen bir küre (Dünya) ile model kuruyor. Kürenin üzerine Türkiye'yi gösteren bir çıkartma yapıştırıyor. Çıkartma ışığı görmeyen tarafa geçtiğinde Türkiye'de ne olur?",
+       "s": "Bir öğrenci el feneri (Güneş) ve dönen bir küre (Dünya) ile model kuruyor. Kürenin üzerine Türkiye'yi gösteren bir işaret yapıştırıyor. Küre dönerken işaret görseldeki gibi ışığı görmeyen tarafa geçtiğinde Türkiye'de ne olur?\n![El feneriyle aydınlatılan dönen küre; Türkiye’yi gösteren kırmızı işaret kürenin ışık almayan tarafında](gorsel/fener-kure-isaret.svg)",
        "c": [
         "Gece başlar.",
         "Gündüz başlar.",
@@ -2367,6 +2478,9 @@
        ],
        "a": "Gece başlar.",
        "x": "Dünya'nın Güneş ışığı almayan tarafında gece yaşanır.",
+       "gorsel": [
+        "gorsel/fener-kure-isaret.svg"
+       ],
        "id": "fen-1-3-t4-02",
        "kod": "FB.5.1.4"
       },
@@ -2436,7 +2550,7 @@
        "kod": "FB.5.1.4"
       },
       {
-       "s": "Modeller ile ilgili Zeynep: \"Model gerçeğin aynısıdır.\" Burak: \"Model yeni bilgilerle yenilenebilir.\" Selin: \"Modelin sınırlılıkları olabilir.\" Hangi öğrencilerin ifadesi doğrudur?",
+       "s": "Üç öğrenci modeller hakkında görseldeki görüşleri bildiriyor. Hangi öğrencilerin ifadesi doğrudur?\n![Zeynep, Burak ve Selin modeller hakkında konuşma balonlarında görüş bildiriyor](gorsel/model-tartisma.svg)",
        "c": [
         "Zeynep ve Burak",
         "Zeynep ve Selin",
@@ -2445,6 +2559,9 @@
        ],
        "a": "Burak ve Selin",
        "x": "Modeller gerçeği basitleştirir, sınırlılıkları vardır ve yeni kanıtlarla yenilenir.",
+       "gorsel": [
+        "gorsel/model-tartisma.svg"
+       ],
        "id": "fen-1-3-t4-08",
        "kod": "FB.5.1.4"
       },
@@ -2533,15 +2650,21 @@
        "kod": "FB.5.2.1"
       },
       {
-       "s": "Kuvvet hangi araçla ölçülür?",
+       "s": "Kuvvet aşağıdaki araçlardan hangisiyle ölçülür?",
        "c": [
-        "Dinamometre",
-        "Cetvel",
-        "Eşit kollu terazi",
-        "Termometre"
+        "![Halkalı, içinde yay ve ölçek bulunan, altında kanca olan ölçme aracı](gorsel/arac-dinamometre.svg)",
+        "![Üzerinde santimetre çizgileri olan düz ölçme aracı](gorsel/arac-cetvel.svg)",
+        "![İki kefeli, ortadan dayanaklı ölçme aracı](gorsel/arac-terazi.svg)",
+        "![Kırmızı sıvılı, dereceli cam boru şeklindeki ölçme aracı](gorsel/arac-termometre.svg)"
        ],
-       "a": "Dinamometre",
-       "x": "Kuvvet dinamometre ile ölçülür.",
+       "a": "![Halkalı, içinde yay ve ölçek bulunan, altında kanca olan ölçme aracı](gorsel/arac-dinamometre.svg)",
+       "x": "Kuvvet, içinde yay bulunan dinamometre ile ölçülür. Termometre sıcaklığı, eşit kollu terazi kütleyi, cetvel uzunluğu ölçer.",
+       "gorsel": [
+        "gorsel/arac-dinamometre.svg",
+        "gorsel/arac-termometre.svg",
+        "gorsel/arac-terazi.svg",
+        "gorsel/arac-cetvel.svg"
+       ],
        "id": "fen-2-1-t1-02",
        "kod": "FB.5.2.1"
       },
@@ -2585,7 +2708,7 @@
        "kod": "FB.5.2.1"
       },
       {
-       "s": "Hamuru elimizle sıktığımızda kuvvet hamurda hangi değişikliğe neden olur?",
+       "s": "Görseldeki gibi hamuru elimizle sıktığımızda kuvvet hamurda hangi değişikliğe neden olur?\n![Önce yuvarlak bir oyun hamuru, sonra elle sıkılıp ezilmiş ve basıklaşmış hamur](gorsel/hamur.svg)",
        "c": [
         "Sıcaklığını düşürür.",
         "Şeklini değiştirir.",
@@ -2594,6 +2717,9 @@
        ],
        "a": "Şeklini değiştirir.",
        "x": "Kuvvet cisimlerin şeklini değiştirebilir.",
+       "gorsel": [
+        "gorsel/hamur.svg"
+       ],
        "id": "fen-2-1-t1-06",
        "kod": "FB.5.2.1"
       },
@@ -2624,7 +2750,7 @@
        "kod": "FB.5.2.1"
       },
       {
-       "s": "Büyük kuvvetleri ölçmek için nasıl bir dinamometre seçilmelidir?",
+       "s": "Görselde yayları farklı iki dinamometre verilmiştir. Büyük kuvvetleri ölçmek için nasıl bir dinamometre seçilmelidir?\n![İki dinamometre: A’nın yayı ince, B’nin yayı kalın](gorsel/dinamometre-ab-yay.svg)",
        "c": [
         "Yaysız",
         "İnce yaylı",
@@ -2633,6 +2759,9 @@
        ],
        "a": "Kalın yaylı",
        "x": "Kalın yaylar büyük kuvvetlere dayanır ve daha az uzar.",
+       "gorsel": [
+        "gorsel/dinamometre-ab-yay.svg"
+       ],
        "id": "fen-2-1-t1-09",
        "kod": "FB.5.2.1"
       },
@@ -2681,7 +2810,7 @@
      "no": 2,
      "sorular": [
       {
-       "s": "Futbolcunun gelen topa kafa vurup topu başka yöne göndermesi kuvvetin hangi etkisidir?",
+       "s": "Görselde futbolcu gelen topa kafa vurup topu başka yöne gönderiyor. Bu, kuvvetin hangi etkisidir?\n![Futbolcu gelen topa kafa vuruyor; topun geliş yolu ve çarpıştıktan sonra başka yöne giden yolu oklarla gösterilmiş](gorsel/kafa-vurus.svg)",
        "c": [
         "Duran cismi hareket ettirme",
         "Yön değiştirme",
@@ -2690,6 +2819,9 @@
        ],
        "a": "Yön değiştirme",
        "x": "Kafa vuruşu topun hareket yönünü değiştirir.",
+       "gorsel": [
+        "gorsel/kafa-vurus.svg"
+       ],
        "id": "fen-2-1-t2-01",
        "kod": "FB.5.2.1"
       },
@@ -2707,7 +2839,7 @@
        "kod": "FB.5.2.1"
       },
       {
-       "s": "Bir dinamometre en fazla 10 N ölçebiliyor. 30 N'luk bir kuvvet ölçülmek istenirse ne olabilir?",
+       "s": "Görseldeki dinamometre en fazla 10 N ölçebiliyor. Bu dinamometreyle yanındaki 30 N'luk kutunun ağırlığı ölçülmek istenirse ne olabilir?\n![En çok 10 N ölçebilen dinamometre ve yanında 30 N ağırlığında bir kutu](gorsel/dinamometre-10n-30n.svg)",
        "c": [
         "Hiçbir şey olmaz.",
         "Yay kısalır.",
@@ -2716,6 +2848,9 @@
        ],
        "a": "Yay aşırı uzayıp bozulabilir.",
        "x": "Dinamometrenin sınırı aşılırsa yay esnekliğini kaybedebilir.",
+       "gorsel": [
+        "gorsel/dinamometre-10n-30n.svg"
+       ],
        "id": "fen-2-1-t2-03",
        "kod": "FB.5.2.1"
       },
@@ -2785,7 +2920,7 @@
        "kod": "FB.5.2.1"
       },
       {
-       "s": "Ali lastik bantla dinamometre yapıyor. Lastiğe ilk bilyeyi asınca lastik 2 cm, ikinci bilyeyi asınca toplam 4 cm uzuyor. Üç bilye asarsa lastiğin toplamda yaklaşık ne kadar uzamasını bekler?",
+       "s": "Ali lastik bantla görseldeki dinamometre modelini yapıyor. Lastiğe bir bilye asınca lastik 2 cm, iki bilye asınca toplam 4 cm uzuyor. Üç bilye asarsa lastiğin toplamda yaklaşık ne kadar uzamasını bekler?\n![Lastikli dinamometre modeli: 0 bilyede uzama yok, 1 bilyede 2 cm, 2 bilyede 4 cm uzama; 3 bilyede soru işareti](gorsel/lastik-bilye.svg)",
        "c": [
         "6 cm",
         "10 cm",
@@ -2794,6 +2929,9 @@
        ],
        "a": "6 cm",
        "x": "Her bilye lastiği yaklaşık 2 cm daha uzatmaktadır.",
+       "gorsel": [
+        "gorsel/lastik-bilye.svg"
+       ],
        "id": "fen-2-1-t2-09",
        "kod": "FB.5.2.2"
       },
@@ -2855,7 +2993,7 @@
        "kod": "FB.5.2.1"
       },
       {
-       "s": "Bir dinamometrenin ölçeği 0'dan 10 N'a kadar bölmelendirilmiştir ve iki çizgi arası 1 N'dur. İbre 7. çizgide duruyorsa ölçülen kuvvet ne kadardır?",
+       "s": "Görseldeki dinamometrenin ölçeği 0'dan 10 N'a kadar bölmelendirilmiştir ve iki çizgi arası 1 N'dur. Dinamometrenin ölçtüğü kuvvet ne kadardır?\n![Ölçeği 0-10 N arasında, iki çizgi arası 1 N olan dinamometre; ibre bir çizginin hizasında](gorsel/dinamometre-7.svg)",
        "c": [
         "1 N",
         "70 N",
@@ -2864,6 +3002,9 @@
        ],
        "a": "7 N",
        "x": "Her bölme 1 N olduğuna göre 7. çizgi 7 N'u gösterir.",
+       "gorsel": [
+        "gorsel/dinamometre-7.svg"
+       ],
        "id": "fen-2-1-t3-02",
        "kod": "FB.5.2.1"
       },
@@ -2894,7 +3035,7 @@
        "kod": "FB.5.2.1"
       },
       {
-       "s": "Bir öğrenci dinamometreyle ölçüm yaparken ibrenin başlangıçta 1 N'u gösterdiğini fark etmeden ölçüm yapıp 5 N okuyor. Cismin gerçek ağırlığı kaç N'dur?",
+       "s": "Bir öğrenci dinamometreyle ölçüm yaparken ibrenin başlangıçta sıfırda olmadığını fark etmiyor. Dinamometrenin boşkenki ve cisim asıldıktan sonraki hâli görseldeki gibidir. Cismin gerçek ağırlığı kaç N'dur?\n![Aynı dinamometrenin boşken ibresi 1’i, cisim asılınca 5’i gösteriyor](gorsel/dinamometre-sifir.svg)",
        "c": [
         "4 N",
         "6 N",
@@ -2903,6 +3044,9 @@
        ],
        "a": "4 N",
        "x": "İbre başta 1 N'da olduğu için okunan değerden 1 N çıkarılmalıdır.",
+       "gorsel": [
+        "gorsel/dinamometre-sifir.svg"
+       ],
        "id": "fen-2-1-t3-05",
        "kod": "FB.5.2.1"
       },
@@ -2933,7 +3077,7 @@
        "kod": "FB.5.2.1"
       },
       {
-       "s": "Öğrencinin yaptığı lastikli dinamometre, gerçek dinamometrenin 3 N gösterdiği cisim için 5 N gösteriyor. Öğrenci ne yapmalıdır?",
+       "s": "Bir öğrenci aynı cismi görseldeki gibi gerçek bir dinamometreye ve kendi yaptığı lastikli dinamometre modeline asıyor. Öğrenci ne yapmalıdır?\n![Aynı cisim gerçek dinamometreye asılınca 3 N, öğrencinin lastikli modeline asılınca 5 N gösteriyor](gorsel/model-gercek.svg)",
        "c": [
         "Gerçek dinamometreyi atmalıdır.",
         "Kendi modelinin doğru olduğunu kabul etmelidir.",
@@ -2942,6 +3086,9 @@
        ],
        "a": "Modelinin ölçeğini gerçek dinamometreye göre yeniden düzenlemelidir.",
        "x": "Model, karşılaştırmadan elde edilen yeni kanıta göre yenilenir.",
+       "gorsel": [
+        "gorsel/model-gercek.svg"
+       ],
        "id": "fen-2-1-t3-08",
        "kod": "FB.5.2.2"
       },
@@ -2959,7 +3106,7 @@
        "kod": "FB.5.2.1"
       },
       {
-       "s": "Bir market arabasına aynı yönde iki kişi kuvvet uygularsa ne olur?",
+       "s": "Görseldeki gibi bir market arabasına aynı yönde iki kişi kuvvet uygularsa ne olur?\n![İki çocuk bir market arabasını aynı yöne doğru itiyor; iki kuvvet oku da aynı yönde](gorsel/market-arabasi.svg)",
        "c": [
         "Araba hiç hareket etmez.",
         "Araba tek kişinin ittiğinden daha kolay hareket eder.",
@@ -2968,6 +3115,9 @@
        ],
        "a": "Araba tek kişinin ittiğinden daha kolay hareket eder.",
        "x": "Aynı yöndeki kuvvetler birbirine destek olur, etki büyür.",
+       "gorsel": [
+        "gorsel/market-arabasi.svg"
+       ],
        "id": "fen-2-1-t3-10",
        "kod": "FB.5.2.1"
       },
@@ -3003,7 +3153,7 @@
      "no": 4,
      "sorular": [
       {
-       "s": "Ece 2 N, 3 N ve 20 N'luk kuvvetleri ölçecek. Elinde en çok 5 N ölçen ince yaylı (A) ve en çok 50 N ölçen kalın yaylı (B) iki dinamometre var. Hangi seçim doğrudur?",
+       "s": "Ece 2 N, 3 N ve 20 N'luk kuvvetleri ölçecek. Elindeki iki dinamometre görselde verilmiştir. Hangi seçim doğrudur?\n![İki dinamometre: A ince yaylı, en çok 5 N ölçer; B kalın yaylı, en çok 50 N ölçer](gorsel/iki-dinamometre-ab.svg)",
        "c": [
         "2 N ve 3 N için A, 20 N için B",
         "2 N için B, 3 N ve 20 N için A",
@@ -3012,11 +3162,14 @@
        ],
        "a": "2 N ve 3 N için A, 20 N için B",
        "x": "Küçük kuvvetler ince yayla hassas ölçülür; 20 N A'nın sınırını aşar.",
+       "gorsel": [
+        "gorsel/iki-dinamometre-ab.svg"
+       ],
        "id": "fen-2-1-t4-01",
        "kod": "FB.5.2.1"
       },
       {
-       "s": "Tablo (lastikli model): 1 bilye → 2 cm, 2 bilye → 4 cm, 3 bilye → 6 cm, 4 bilye → 15 cm. 4. ölçümdeki ani değişiklik neyi gösterir?",
+       "s": "Bir öğrencinin lastikli dinamometre modelinden aldığı veriler görseldeki grafikte verilmiştir. 4. ölçümdeki ani değişiklik neyi gösterir?\n![Lastikli model: 1 bilyede 2 cm, 2 bilyede 4 cm, 3 bilyede 6 cm, 4 bilyede 15 cm uzama](gorsel/lastik-sutun.svg)",
        "c": [
         "Lastiğin kısaldığını",
         "Ölçümlerin hepsinin yanlış olduğunu",
@@ -3025,6 +3178,9 @@
        ],
        "a": "Lastiğin esneklik sınırına yaklaşıldığını, daha kalın lastik gerektiğini",
        "x": "Düzenli uzama bozuluyorsa lastik zorlanıyordur; model yenilenmelidir.",
+       "gorsel": [
+        "gorsel/lastik-sutun.svg"
+       ],
        "id": "fen-2-1-t4-02",
        "kod": "FB.5.2.2"
       },
@@ -3081,7 +3237,7 @@
        "kod": "FB.5.2.2"
       },
       {
-       "s": "Bir cisim dinamometreye asıldığında ibre 4 ile 5 arasında tam ortada duruyor (bölmeler 1 N). Ölçülen değer yaklaşık nedir?",
+       "s": "Görseldeki dinamometrede bölmeler 1 N'dur ve ibre iki çizginin tam ortasında duruyor. Ölçülen değer yaklaşık nedir?\n![Bölmeleri 1 N olan dinamometre; ibre iki çizginin tam ortasında](gorsel/dinamometre-45.svg)",
        "c": [
         "4 N",
         "45 N",
@@ -3090,6 +3246,9 @@
        ],
        "a": "4,5 N",
        "x": "İki çizginin tam ortası 4,5 N'dur.",
+       "gorsel": [
+        "gorsel/dinamometre-45.svg"
+       ],
        "id": "fen-2-1-t4-07",
        "kod": "FB.5.2.1"
       },
@@ -3203,15 +3362,21 @@
        "kod": "FB.5.2.3"
       },
       {
-       "s": "Kütle hangi araçla ölçülür?",
+       "s": "Kütle aşağıdaki araçlardan hangisiyle ölçülür?",
        "c": [
-        "Eşit kollu terazi",
-        "Termometre",
-        "Dinamometre",
-        "Cetvel"
+        "![İki kefeli, ortadan dayanaklı ölçme aracı](gorsel/arac-terazi.svg)",
+        "![Kırmızı sıvılı, dereceli cam boru şeklindeki ölçme aracı](gorsel/arac-termometre.svg)",
+        "![Halkalı, içinde yay ve ölçek bulunan, altında kanca olan ölçme aracı](gorsel/arac-dinamometre.svg)",
+        "![Üzerinde santimetre çizgileri olan düz ölçme aracı](gorsel/arac-cetvel.svg)"
        ],
-       "a": "Eşit kollu terazi",
-       "x": "Kütle eşit kollu terazi ile ölçülür.",
+       "a": "![İki kefeli, ortadan dayanaklı ölçme aracı](gorsel/arac-terazi.svg)",
+       "x": "Kütle eşit kollu terazi ile ölçülür. Dinamometre ağırlığı (kuvveti), termometre sıcaklığı, cetvel uzunluğu ölçer.",
+       "gorsel": [
+        "gorsel/arac-terazi.svg",
+        "gorsel/arac-dinamometre.svg",
+        "gorsel/arac-termometre.svg",
+        "gorsel/arac-cetvel.svg"
+       ],
        "id": "fen-2-2-t1-03",
        "kod": "FB.5.2.3"
       },
@@ -3255,7 +3420,7 @@
        "kod": "FB.5.2.3"
       },
       {
-       "s": "Bir cisim Dünya'dan Ay'a götürüldüğünde hangisi değişmez?",
+       "s": "Görseldeki 3 kg'lık kutu Dünya'dan Ay'a götürülüyor. Kutunun hangi özelliği değişmez?\n![Dünya'daki 3 kg'lık kutu Ay'a götürülüyor; Ay'daki kutunun üzerinde soru işareti](gorsel/dunya-ay-kutu.svg)",
        "c": [
         "Dinamometrede gösterdiği değer",
         "Kütlesi",
@@ -3264,6 +3429,9 @@
        ],
        "a": "Kütlesi",
        "x": "Kütle bulunulan yere göre değişmez.",
+       "gorsel": [
+        "gorsel/dunya-ay-kutu.svg"
+       ],
        "id": "fen-2-2-t1-07",
        "kod": "FB.5.2.3"
       },
@@ -3307,7 +3475,7 @@
        "kod": "FB.5.2.3"
       },
       {
-       "s": "Bir cismin Ay'daki ağırlığı Dünya'dakinin yaklaşık ne kadarıdır?",
+       "s": "Görselde aynı cisim Dünya'da ve Ay'da dinamometre ile ölçülmüştür. Buna göre bir cismin Ay'daki ağırlığı Dünya'dakinin yaklaşık ne kadarıdır?\n![Aynı cisim Dünya'da dinamometreyle 60 N, Ay'da 10 N ölçülüyor](gorsel/dinamometre-dunya-ay.svg)",
        "c": [
         "İki katı",
         "Yarısının iki katı",
@@ -3316,6 +3484,9 @@
        ],
        "a": "Altıda biri",
        "x": "Ay'ın çekim etkisi Dünya'nınkinin yaklaşık altıda biridir.",
+       "gorsel": [
+        "gorsel/dinamometre-dunya-ay.svg"
+       ],
        "id": "fen-2-2-t1-11",
        "kod": "FB.5.2.3"
       },
@@ -3364,7 +3535,7 @@
        "kod": "FB.5.2.3"
       },
       {
-       "s": "Eşit kollu terazinin iki kefesine konulan cisimler dengede ise ne söylenebilir?",
+       "s": "Görseldeki eşit kollu terazinin kefelerine konulan cisimler dengededir. Bu cisimler için ne söylenebilir?\n![Eşit kollu terazinin bir kefesinde elma, öbür kefesinde armut; terazi dengede](gorsel/terazi-denge.svg)",
        "c": [
         "Hacimleri eşittir.",
         "Renkleri aynıdır.",
@@ -3373,6 +3544,9 @@
        ],
        "a": "Kütleleri eşittir.",
        "x": "Eşit kollu terazi dengede ise kefelerdeki kütleler eşittir.",
+       "gorsel": [
+        "gorsel/terazi-denge.svg"
+       ],
        "id": "fen-2-2-t2-03",
        "kod": "FB.5.2.3"
       },
@@ -3403,7 +3577,7 @@
        "kod": "FB.5.2.3"
       },
       {
-       "s": "Ay'da yürüyen astronotların zıplayarak kolayca ilerlemesinin nedeni nedir?",
+       "s": "Görselde Ay'da yürüyen bir astronot zıplayarak kolayca ilerliyor. Bunun nedeni nedir?\n![Ay yüzeyinde zıplayarak ilerleyen astronot; zıplama yolu kesik çizgiyle gösterilmiş](gorsel/astronot-zipla.svg)",
        "c": [
         "Ay'da ağırlıklarının Dünya'dakinden az olması",
         "Ay'da havanın onları taşıması",
@@ -3412,6 +3586,9 @@
        ],
        "a": "Ay'da ağırlıklarının Dünya'dakinden az olması",
        "x": "Ay'ın çekim etkisi az olduğu için ağırlıkları azalır, kolay zıplarlar.",
+       "gorsel": [
+        "gorsel/astronot-zipla.svg"
+       ],
        "id": "fen-2-2-t2-06",
        "kod": "FB.5.2.3"
       },
@@ -3468,7 +3645,7 @@
        "kod": "FB.5.2.3"
       },
       {
-       "s": "Bir cismin Dünya'daki ağırlığı 60 N'dur. Aynı cismin Ay'daki ağırlığı yaklaşık kaç N olur?",
+       "s": "Görseldeki cismin Dünya'daki ağırlığı dinamometreyle ölçülmüştür. Aynı cismin Ay'daki ağırlığı yaklaşık kaç N olur?\n![Dünya'da dinamometreye asılan cisim; dinamometre 60 N gösteriyor](gorsel/dinamometre-60n.svg)",
        "c": [
         "0 N",
         "360 N",
@@ -3477,6 +3654,9 @@
        ],
        "a": "10 N",
        "x": "Ay'daki ağırlık Dünya'dakinin yaklaşık altıda biridir: 60'ın altıda biri 10'dur.",
+       "gorsel": [
+        "gorsel/dinamometre-60n.svg"
+       ],
        "id": "fen-2-2-t2-11",
        "kod": "FB.5.2.3"
       },
@@ -3538,7 +3718,7 @@
        "kod": "FB.5.2.3"
       },
       {
-       "s": "Eşit kollu terazinin bir kefesine elma, diğerine 200 g'lık kütle konuluyor. Terazi elmanın olduğu tarafa doğru eğiliyor. Elmanın kütlesi için ne söylenebilir?",
+       "s": "Eşit kollu terazinin bir kefesine elma, diğerine 200 g'lık kütle konuluyor. Terazi görseldeki gibi elmanın olduğu tarafa doğru eğiliyor. Elmanın kütlesi için ne söylenebilir?\n![Eşit kollu terazinin sol kefesinde elma, sağ kefesinde 200 g'lık ağırlık; terazi elmanın olduğu tarafa eğilmiş](gorsel/terazi-elma-200.svg)",
        "c": [
         "200 g'dan azdır.",
         "200 g'dan fazladır.",
@@ -3547,11 +3727,14 @@
        ],
        "a": "200 g'dan fazladır.",
        "x": "Terazi kütlesi büyük olan tarafa eğilir.",
+       "gorsel": [
+        "gorsel/terazi-elma-200.svg"
+       ],
        "id": "fen-2-2-t3-04",
        "kod": "FB.5.2.3"
       },
       {
-       "s": "İki kutu aynı yerde dinamometreyle ölçülüyor: A kutusu 30 N, B kutusu 15 N. Kütleleri için ne söylenebilir?",
+       "s": "A ve B kutuları aynı yerde görseldeki gibi dinamometreyle ölçülüyor. Kütleleri için ne söylenebilir?\n![Aynı yerde dinamometreyle ölçülen iki kutu: A kutusu 30 N, B kutusu 15 N](gorsel/iki-kutu-ab.svg)",
        "c": [
         "Kütleleri sıfırdır.",
         "A'nın kütlesi B'ninkinden büyüktür.",
@@ -3560,6 +3743,9 @@
        ],
        "a": "A'nın kütlesi B'ninkinden büyüktür.",
        "x": "Aynı yerde ağırlığı büyük olanın kütlesi de büyüktür.",
+       "gorsel": [
+        "gorsel/iki-kutu-ab.svg"
+       ],
        "id": "fen-2-2-t3-05",
        "kod": "FB.5.2.3"
       },
@@ -3577,7 +3763,7 @@
        "kod": "FB.5.2.3"
       },
       {
-       "s": "Tablo: Dünya'da 12 N gelen bir oyuncak Ay'da 2 N geliyor. Bu veriye göre hangi çıkarım yapılabilir?",
+       "s": "Bir oyuncağın Dünya'da ve Ay'da ölçülen ağırlıkları görseldeki tabloda verilmiştir. Bu veriye göre hangi çıkarım yapılabilir?\n![Bir oyuncağın ağırlığı: Dünya'da 12 N, Ay'da 2 N](gorsel/oyuncak-tablo.svg)",
        "c": [
         "Dinamometre bozuktur.",
         "Ay'ın çekim etkisi Dünya'nınkinden fazladır.",
@@ -3586,6 +3772,9 @@
        ],
        "a": "Ay'ın çekim etkisi Dünya'nınkinden azdır.",
        "x": "Ağırlığın azalması Ay'ın çekiminin daha az olmasından kaynaklanır.",
+       "gorsel": [
+        "gorsel/oyuncak-tablo.svg"
+       ],
        "id": "fen-2-2-t3-07",
        "kod": "FB.5.2.3"
       },
@@ -3616,7 +3805,7 @@
        "kod": "FB.5.2.3"
       },
       {
-       "s": "Bir öğrenci evde banyo baskülüne çıkıp \"38\" okuyor. Bu baskülün gösterdiği değer günlük hayatta hangi büyüklük olarak kullanılır?",
+       "s": "Bir öğrenci evde banyo baskülüne çıkıp görseldeki değeri okuyor. Bu baskülün gösterdiği değer günlük hayatta hangi büyüklük olarak kullanılır?\n![Banyo baskülü; ekranında 38 yazıyor](gorsel/baskul.svg)",
        "c": [
         "Kütle (kg)",
         "Hacim (cm³)",
@@ -3625,6 +3814,9 @@
        ],
        "a": "Kütle (kg)",
        "x": "Banyo baskülleri değeri kilogram olarak, yani kütle cinsinden gösterir.",
+       "gorsel": [
+        "gorsel/baskul.svg"
+       ],
        "id": "fen-2-2-t3-10",
        "kod": "FB.5.2.3"
       },
@@ -3660,7 +3852,7 @@
      "no": 4,
      "sorular": [
       {
-       "s": "Bir uzay görevinde astronotun Dünya'daki ölçümleri: kütle 70 kg, ağırlık 700 N. Ay'daki ölçümleri ile ilgili hangisi doğrudur?",
+       "s": "Bir uzay görevindeki astronotun Dünya'daki ölçümleri görseldeki tabloda verilmiştir. Ay'daki ölçümleri ile ilgili hangisi doğrudur?\n![Astronotun ölçümleri: Dünya'da kütle 70 kg, ağırlık 700 N; Ay'da kütle ve ağırlık soru işareti](gorsel/astronot-tablo.svg)",
        "c": [
         "Kütle 70 kg, ağırlık 700 N",
         "Kütle 70 kg, ağırlık yaklaşık 117 N",
@@ -3669,11 +3861,14 @@
        ],
        "a": "Kütle 70 kg, ağırlık yaklaşık 117 N",
        "x": "Kütle değişmez; ağırlık yaklaşık altıda birine iner (700 ÷ 6 ≈ 117).",
+       "gorsel": [
+        "gorsel/astronot-tablo.svg"
+       ],
        "id": "fen-2-2-t4-01",
        "kod": "FB.5.2.3"
       },
       {
-       "s": "Ayşe: \"Ay'a giden astronot zayıflar, kütlesi azalır.\" Kerem: \"Astronotun sadece ağırlığı azalır.\" Bu tartışmada kim haklıdır ve neden?",
+       "s": "Ayşe ve Kerem, Ay'a giden bir astronot hakkında görseldeki gibi tartışıyor. Bu tartışmada kim haklıdır ve neden?\n![Ayşe ve Kerem astronotun kütlesi ve ağırlığı hakkında konuşuyor](gorsel/kutle-tartisma.svg)",
        "c": [
         "Hiçbiri; ağırlık da değişmez.",
         "İkisi de; kütle ve ağırlık aynı şeydir.",
@@ -3682,6 +3877,9 @@
        ],
        "a": "Kerem; madde miktarı değişmez, sadece çekim kuvveti azalır.",
        "x": "Kütle (madde miktarı) sabittir; ağırlık Ay'da azalır.",
+       "gorsel": [
+        "gorsel/kutle-tartisma.svg"
+       ],
        "id": "fen-2-2-t4-02",
        "kod": "FB.5.2.3"
       },
@@ -3712,7 +3910,7 @@
        "kod": "FB.5.2.3"
       },
       {
-       "s": "Bir öğrenci kütle ve ağırlıkla ilgili kavram haritası hazırlıyor. \"Yer çekimi kuvveti\" kutusu hangi kavrama bağlanmalıdır?",
+       "s": "Bir öğrenci kütle ve ağırlıkla ilgili görseldeki kavram haritasını hazırlıyor. \"Yer çekimi kuvveti\" kutusu hangi kavrama bağlanmalıdır?\n![Kavram haritası: Kütle (kg, eşit kollu terazi) ve Ağırlık (N, dinamometre) kutuları; ayrıca hangi kavrama bağlanacağı soru işaretiyle gösterilen Yer çekimi kuvveti kutusu](gorsel/kavram-haritasi-kutle.svg)",
        "c": [
         "Ağırlık",
         "Kilogram",
@@ -3721,6 +3919,9 @@
        ],
        "a": "Ağırlık",
        "x": "Ağırlık, cisme etki eden yer çekimi kuvvetidir.",
+       "gorsel": [
+        "gorsel/kavram-haritasi-kutle.svg"
+       ],
        "id": "fen-2-2-t4-05",
        "kod": "FB.5.2.3"
       },
@@ -3847,15 +4048,18 @@
        "kod": "FB.5.2.4"
       },
       {
-       "s": "Sürtünme kuvvetinin yönü için hangisi doğrudur?",
+       "s": "Görselde zeminde sağa doğru kayan bir kutu ve dört ok verilmiştir. Kutuya etki eden sürtünme kuvvetinin yönünü hangi ok gösterir?\n![Zeminde sağa doğru kayan kutu; kutudan dört yöne çıkan numaralı oklar: 1 sağa, 2 sola, 3 yukarı, 4 aşağı](gorsel/surtunme-yon.svg)",
        "c": [
-        "Yönü yoktur.",
-        "Her zaman yukarı doğrudur.",
-        "Harekete zıt yöndedir.",
-        "Hareketle aynı yöndedir."
+        "4",
+        "3",
+        "2",
+        "1"
        ],
-       "a": "Harekete zıt yöndedir.",
-       "x": "Sürtünme, hareketi zorlaştırmak için ters yönde etki eder.",
+       "a": "2",
+       "x": "Sürtünme kuvveti harekete zıt yöndedir. Kutu sağa kaydığı için sürtünme kuvveti sola doğrudur (2 numaralı ok).",
+       "gorsel": [
+        "gorsel/surtunme-yon.svg"
+       ],
        "id": "fen-2-3-t1-02",
        "kod": "FB.5.2.4"
       },
@@ -3899,7 +4103,7 @@
        "kod": "FB.5.2.4"
       },
       {
-       "s": "Paraşütün paraşütçüyü yavaşça yere indirmesini sağlayan nedir?",
+       "s": "Görseldeki paraşütün paraşütçüyü yavaşça yere indirmesini sağlayan nedir?\n![Açık paraşütle yavaşça yere inen paraşütçü](gorsel/parasut.svg)",
        "c": [
         "Esneklik",
         "Mıknatıs kuvveti",
@@ -3908,6 +4112,9 @@
        ],
        "a": "Hava direnci",
        "x": "Paraşüt geniş yüzeyiyle hava direncini artırır.",
+       "gorsel": [
+        "gorsel/parasut.svg"
+       ],
        "id": "fen-2-3-t1-06",
        "kod": "FB.5.2.4"
       },
@@ -3938,7 +4145,7 @@
        "kod": "FB.5.2.4"
       },
       {
-       "s": "Kışın karlı yollarda araç lastiklerine zincir takılmasının amacı nedir?",
+       "s": "Kışın karlı yollarda araç lastiklerine görseldeki gibi zincir takılmasının amacı nedir?\n![Karlı yolda araç tekerleği; lastiğin üzerine çapraz zincirler takılmış](gorsel/zincirli-teker.svg)",
        "c": [
         "Sürtünmeyi azaltmak",
         "Sürtünmeyi artırmak",
@@ -3947,6 +4154,9 @@
        ],
        "a": "Sürtünmeyi artırmak",
        "x": "Zincir yüzeyi pürüzlü yapar, kaymayı önler.",
+       "gorsel": [
+        "gorsel/zincirli-teker.svg"
+       ],
        "id": "fen-2-3-t1-09",
        "kod": "FB.5.2.4"
       },
@@ -3995,7 +4205,7 @@
      "no": 2,
      "sorular": [
       {
-       "s": "Aynı oyuncak araba eşit kuvvetle halı, parke ve buz üzerinde itiliyor. Araba hangisinde en uzağa gider?",
+       "s": "Aynı oyuncak araba görseldeki halı, parke ve buz zeminlerde eşit kuvvetle itiliyor. Araba hangisinde en uzağa gider?\n![Aynı oyuncak araba halı, parke ve buz zeminlerde başlangıç çizgisinde](gorsel/araba-zeminler.svg)",
        "c": [
         "Parke",
         "Buz",
@@ -4004,6 +4214,9 @@
        ],
        "a": "Buz",
        "x": "Buz en az pürüzlü yüzeydir, sürtünme en azdır.",
+       "gorsel": [
+        "gorsel/araba-zeminler.svg"
+       ],
        "id": "fen-2-3-t2-01",
        "kod": "FB.5.2.4"
       },
@@ -4034,7 +4247,7 @@
        "kod": "FB.5.2.4"
       },
       {
-       "s": "Hızlı trenlerin ve uçakların ön kısımlarının sivri yapılmasının amacı nedir?",
+       "s": "Görseldeki hızlı trenin ön kısmının sivri yapılmasının amacı nedir? (Uçakların burnu da aynı nedenle sivridir.)\n![Ön kısmı sivri yapılmış hızlı tren](gorsel/hizli-tren.svg)",
        "c": [
         "Ağırlığı artırmak",
         "Hava direncini artırmak",
@@ -4043,6 +4256,9 @@
        ],
        "a": "Hava direncini azaltmak",
        "x": "Sivri şekil havayı kolay yarar ve hava direncini azaltır.",
+       "gorsel": [
+        "gorsel/hizli-tren.svg"
+       ],
        "id": "fen-2-3-t2-04",
        "kod": "FB.5.2.4"
       },
@@ -4099,7 +4315,7 @@
        "kod": "FB.5.2.4"
       },
       {
-       "s": "Ağır bir dolabı taşırken altına tekerlekli bir taşıyıcı konulmasının nedeni nedir?",
+       "s": "Ağır bir dolabı taşırken altına görseldeki gibi tekerlekli bir taşıyıcı konulmasının nedeni nedir?\n![Ağır bir dolap tekerlekli taşıyıcının üzerinde; bir kişi itiyor](gorsel/dolap-tasiyici.svg)",
        "c": [
         "Dolabın hacmini azaltmak",
         "Sürtünmeyi artırmak",
@@ -4108,6 +4324,9 @@
        ],
        "a": "Sürtünmeyi azaltarak dolabı kolay hareket ettirmek",
        "x": "Tekerlekler kayma yerine yuvarlanmayı sağlar, sürtünme azalır.",
+       "gorsel": [
+        "gorsel/dolap-tasiyici.svg"
+       ],
        "id": "fen-2-3-t2-09",
        "kod": "FB.5.2.4"
       },
@@ -4156,7 +4375,7 @@
      "no": 3,
      "sorular": [
       {
-       "s": "Bir öğrenci aynı tahta bloğu farklı yüzeylerde çekip dinamometredeki değerleri yazıyor: Cam: 2 N, Tahta: 4 N, Zımpara: 8 N. Bu verilerden hangi genelleme yapılabilir?",
+       "s": "Bir öğrenci aynı tahta bloğu farklı yüzeylerde çekip dinamometrede okuduğu değerleri görseldeki grafiğe işliyor. Bu verilerden hangi genelleme yapılabilir?\n![Aynı blok çekilirken dinamometre: camda 2 N, tahtada 4 N, zımparada 8 N](gorsel/blok-yuzey-sutun.svg)",
        "c": [
         "Cam en pürüzlü yüzeydir.",
         "Yüzey pürüzlüleştikçe sürtünme kuvveti artar.",
@@ -4165,6 +4384,9 @@
        ],
        "a": "Yüzey pürüzlüleştikçe sürtünme kuvveti artar.",
        "x": "Pürüzlü yüzeyde bloğu çekmek için daha büyük kuvvet gerekir.",
+       "gorsel": [
+        "gorsel/blok-yuzey-sutun.svg"
+       ],
        "id": "fen-2-3-t3-01",
        "kod": "FB.5.2.4"
       },
@@ -4208,7 +4430,7 @@
        "kod": "FB.5.2.4"
       },
       {
-       "s": "Farklı paraşüt modellerinin düşme süreleri: Küçük paraşüt 2 saniye, orta paraşüt 4 saniye, büyük paraşüt 6 saniye. Bu verilerden hangi sonuca ulaşılır?",
+       "s": "Farklı büyüklükteki paraşüt modellerinin aynı yükseklikten düşme süreleri görseldeki grafikte verilmiştir. Bu verilerden hangi sonuca ulaşılır?\n![Paraşüt modellerinin düşme süreleri: küçük paraşüt 2 saniye, orta 4 saniye, büyük 6 saniye](gorsel/parasut-sure.svg)",
        "c": [
         "Paraşütün yüzeyi büyüdükçe hava direnci artar, düşüş yavaşlar.",
         "Hava direnci yoktur.",
@@ -4217,6 +4439,9 @@
        ],
        "a": "Paraşütün yüzeyi büyüdükçe hava direnci artar, düşüş yavaşlar.",
        "x": "Geniş yüzey daha çok hava direnciyle karşılaşır.",
+       "gorsel": [
+        "gorsel/parasut-sure.svg"
+       ],
        "id": "fen-2-3-t3-05",
        "kod": "FB.5.2.4"
       },
@@ -4247,7 +4472,7 @@
        "kod": "FB.5.2.4"
       },
       {
-       "s": "Bir deneyde öğrenci tahta bloğu masada çekerken dinamometre 3 N gösteriyor. Masanın üzerine bir zımpara kâğıdı serip tekrar çekiyor. Dinamometrenin değeri için ne beklenir?",
+       "s": "Bir deneyde öğrenci tahta bloğu önce masada, sonra masanın üzerine serdiği zımpara kâğıdında görseldeki gibi çekiyor. Dinamometrenin ikinci değeri için ne beklenir?\n![Birinci düzenekte tahta blok masada çekiliyor ve dinamometre 3 N gösteriyor; ikinci düzenekte aynı blok zımpara kâğıdı üzerinde çekiliyor, değer soru işareti](gorsel/blok-zimpara.svg)",
        "c": [
         "3 N'dan küçük olur.",
         "3 N'dan büyük olur.",
@@ -4256,6 +4481,9 @@
        ],
        "a": "3 N'dan büyük olur.",
        "x": "Zımpara yüzeyi pürüzlüdür; sürtünme artar.",
+       "gorsel": [
+        "gorsel/blok-zimpara.svg"
+       ],
        "id": "fen-2-3-t3-08",
        "kod": "FB.5.2.4"
       },
@@ -4317,7 +4545,7 @@
      "no": 4,
      "sorular": [
       {
-       "s": "Bir öğrencinin gözlem notları: \"Halıda top çabuk durur. Çimde top bir süre gider. Betonda top uzağa gider.\" Öğrenci bu gözlemlerden genelleme yapmak istiyor. Hangisi doğru bir genellemedir?",
+       "s": "Bir öğrenci aynı topu halı, çim ve beton zeminlerde eşit kuvvetle itiyor ve topun aldığı yolları görseldeki gibi çiziyor. Öğrenci bu gözlemlerden genelleme yapmak istiyor. Hangisi doğru bir genellemedir?\n![Aynı kuvvetle itilen top: halıda kısa, çimde orta, betonda uzun yol alıyor](gorsel/top-zeminler.svg)",
        "c": [
         "Zemin pürüzlüleştikçe top daha uzun yol alır.",
         "Sadece halıda sürtünme vardır.",
@@ -4326,6 +4554,9 @@
        ],
        "a": "Zemin pürüzlüleştikçe top daha kısa yol alır.",
        "x": "Örneklerden ortak sonuca ulaşmak tümevarımsal akıl yürütmedir.",
+       "gorsel": [
+        "gorsel/top-zeminler.svg"
+       ],
        "id": "fen-2-3-t4-01",
        "kod": "FB.5.2.4"
       },
@@ -4356,7 +4587,7 @@
        "kod": "FB.5.2.4"
       },
       {
-       "s": "Aynı kutu üç farklı rampada aşağı kaydırılıyor. Kutu A rampasında hiç kaymıyor, B'de yavaş, C'de hızlı kayıyor. Rampaların yüzeyleri pürüzlüden kaygana doğru nasıl sıralanır?",
+       "s": "Aynı kutu, eğimleri aynı olan üç farklı rampada aşağı kaydırılıyor. Sonuçlar görseldeki gibidir. Rampaların yüzeyleri pürüzlüden kaygana doğru nasıl sıralanır?\n![Aynı kutu üç rampada: A rampasında hiç kaymıyor, B rampasında yavaş, C rampasında hızlı kayıyor](gorsel/uc-rampa.svg)",
        "c": [
         "A, C, B",
         "C, B, A",
@@ -4365,6 +4596,9 @@
        ],
        "a": "A, B, C",
        "x": "En pürüzlü yüzeyde sürtünme en fazladır, kutu kaymaz.",
+       "gorsel": [
+        "gorsel/uc-rampa.svg"
+       ],
        "id": "fen-2-3-t4-04",
        "kod": "FB.5.2.4"
       },
@@ -4408,7 +4642,7 @@
        "kod": "FB.5.2.4"
       },
       {
-       "s": "Deney: Masa üzerinde bloğu çekmek için 5 N gerekiyor. Bloğun altına 4 kalem yerleştirilince (yuvarlanması için) 1 N yetiyor. Bu deneyin sonucu hangisidir?",
+       "s": "Görseldeki deneyde masa üzerindeki bloğu çekmek için 5 N gerekiyor. Bloğun altına 4 kalem yerleştirilince (yuvarlanması için) 1 N yetiyor. Bu deneyin sonucu hangisidir?\n![Birinci düzenekte blok masada 5 N ile, ikinci düzenekte altına 4 kalem konulan blok 1 N ile çekiliyor](gorsel/blok-kalem.svg)",
        "c": [
         "Kalemler bloğu ağırlaştırır.",
         "Kalemler sürtünmeyi artırır.",
@@ -4417,6 +4651,9 @@
        ],
        "a": "Yuvarlanma, kaymaya göre sürtünmeyi azaltır.",
        "x": "Tekerlek ve rulmanların sürtünmeyi azaltma prensibi budur.",
+       "gorsel": [
+        "gorsel/blok-kalem.svg"
+       ],
        "id": "fen-2-3-t4-08",
        "kod": "FB.5.2.4"
       },
@@ -4518,7 +4755,7 @@
        "kod": "FB.5.3.1"
       },
       {
-       "s": "Hücrenin yönetim merkezi olan kısım hangisidir?",
+       "s": "Görseldeki hücrede soru işaretiyle gösterilen kısım hücrenin yönetim merkezidir. Bu kısım hangisidir?\n![Hayvan hücresi; ortadaki yuvarlak yapı soru işaretli bir çizgiyle gösterilmiş](gorsel/hucre-cekirdek-ok.svg)",
        "c": [
         "Çekirdek",
         "Koful",
@@ -4527,6 +4764,9 @@
        ],
        "a": "Çekirdek",
        "x": "Çekirdek hücredeki olayları kontrol eder.",
+       "gorsel": [
+        "gorsel/hucre-cekirdek-ok.svg"
+       ],
        "id": "fen-3-1-t1-03",
        "kod": "FB.5.3.1"
       },
@@ -4557,7 +4797,7 @@
        "kod": "FB.5.3.1"
       },
       {
-       "s": "Sadece bitki hücresinde bulunan ve besin üreten organel hangisidir?",
+       "s": "Görseldeki bitki hücresinde 1 ile gösterilen, sadece bitki hücresinde bulunan ve besin üreten organel hangisidir?\n![Bitki hücresi; içindeki küçük yeşil yapılardan biri 1 numarayla gösterilmiş](gorsel/bitki-kloroplast-ok.svg)",
        "c": [
         "Sentrozom",
         "Mitokondri",
@@ -4566,6 +4806,9 @@
        ],
        "a": "Kloroplast",
        "x": "Kloroplast Güneş ışığıyla besin üretir ve bitkiye yeşil rengini verir.",
+       "gorsel": [
+        "gorsel/bitki-kloroplast-ok.svg"
+       ],
        "id": "fen-3-1-t1-06",
        "kod": "FB.5.3.1"
       },
@@ -4635,7 +4878,7 @@
        "kod": "FB.5.3.2"
       },
       {
-       "s": "Su ve çeşitli maddeleri depolayan organel hangisidir?",
+       "s": "Görseldeki bitki hücresinde 1 ile gösterilen, su ve çeşitli maddeleri depolayan organel hangisidir?\n![Bitki hücresi; ortadaki büyük, içi sıvı dolu yapı 1 numarayla gösterilmiş](gorsel/bitki-koful-ok.svg)",
        "c": [
         "Çekirdek",
         "Mitokondri",
@@ -4644,6 +4887,9 @@
        ],
        "a": "Koful",
        "x": "Koful hücrede depolama görevi yapar.",
+       "gorsel": [
+        "gorsel/bitki-koful-ok.svg"
+       ],
        "id": "fen-3-1-t1-12",
        "kod": "FB.5.3.1"
       }
@@ -4653,7 +4899,7 @@
      "no": 2,
      "sorular": [
       {
-       "s": "Bitki hücresinin köşeli görünmesinin nedeni hangisidir?",
+       "s": "Görselde bir bitki hücresi ile bir hayvan hücresi verilmiştir. Bitki hücresinin köşeli görünmesinin nedeni hangisidir?\n![Solda köşeli bitki hücresi, sağda yuvarlak hayvan hücresi](gorsel/bitki-hayvan-hucre.svg)",
        "c": [
         "Sitoplazmasının olmaması",
         "Mitokondrisinin olmaması",
@@ -4662,6 +4908,9 @@
        ],
        "a": "Hücre duvarının bulunması",
        "x": "Sert hücre duvarı bitki hücresine belirli, köşeli bir şekil verir.",
+       "gorsel": [
+        "gorsel/bitki-hayvan-hucre.svg"
+       ],
        "id": "fen-3-1-t2-01",
        "kod": "FB.5.3.1"
       },
@@ -4731,7 +4980,7 @@
        "kod": "FB.5.3.2"
       },
       {
-       "s": "Hücre-doku-organ-sistem-organizma ilişkisi \"ev-mahalle-ilçe-il-ülke\" ile benzetiliyor. \"Mahalle\" hangisine karşılık gelir?",
+       "s": "Görselde hücre-doku-organ-sistem-organizma ilişkisi \"ev-mahalle-ilçe-il-ülke\" ile benzetilmiştir. \"Mahalle\" hangisine karşılık gelir?\n![Benzetme: ev, mahalle, ilçe, il, ülke dizisinin altında hücre, soru işareti, soru işareti, soru işareti, organizma dizisi](gorsel/benzetme-zincir.svg)",
        "c": [
         "Sistem",
         "Doku",
@@ -4740,6 +4989,9 @@
        ],
        "a": "Doku",
        "x": "Ev hücreye, mahalle dokuya, ilçe organa, il sisteme, ülke organizmaya karşılık gelir.",
+       "gorsel": [
+        "gorsel/benzetme-zincir.svg"
+       ],
        "id": "fen-3-1-t2-07",
        "kod": "FB.5.3.2"
       },
@@ -4796,7 +5048,7 @@
        "kod": "FB.5.3.2"
       },
       {
-       "s": "Hücre duvarı ile hücre zarı için hangisi doğrudur?",
+       "s": "Görseldeki bitki hücresinde 1 ile hücre duvarı, 2 ile hücre zarı gösterilmiştir. Hücre duvarı ile hücre zarı için hangisi doğrudur?\n![Bitki hücresi; en dıştaki kalın tabaka 1, onun hemen içindeki ince tabaka 2 numarayla gösterilmiş](gorsel/bitki-duvar-zar.svg)",
        "c": [
         "Hücre zarı sadece bitki hücresinde bulunur.",
         "İkisi aynı yapıdır.",
@@ -4805,6 +5057,9 @@
        ],
        "a": "Bitki hücresinde ikisi de bulunur, hücre duvarı zarın dışındadır.",
        "x": "Bitki hücresinde hücre zarının dışında ayrıca hücre duvarı vardır.",
+       "gorsel": [
+        "gorsel/bitki-duvar-zar.svg"
+       ],
        "id": "fen-3-1-t2-12",
        "kod": "FB.5.3.1"
       }
@@ -4814,7 +5069,7 @@
      "no": 3,
      "sorular": [
       {
-       "s": "Mikroskopla incelenen bir hücrede hücre duvarı ve kloroplast görülüyor. Bu hücre hangi canlıya ait olabilir?",
+       "s": "Mikroskopla incelenen bir örnekte görseldeki hücreler görülüyor; hücrelerde hücre duvarı ve kloroplast var. Bu hücreler hangi canlıya ait olabilir?\n![Mikroskopta görülen hücreler: köşeli, kalın duvarlı ve içlerinde yeşil küçük taneler var](gorsel/mikroskop-yaprak.svg)",
        "c": [
         "Balık kası",
         "Ispanak yaprağı",
@@ -4823,19 +5078,25 @@
        ],
        "a": "Ispanak yaprağı",
        "x": "Hücre duvarı ve kloroplast bitki hücresine özgüdür.",
+       "gorsel": [
+        "gorsel/mikroskop-yaprak.svg"
+       ],
        "id": "fen-3-1-t3-01",
        "kod": "FB.5.3.1"
       },
       {
-       "s": "Bir öğrencinin bitki ve hayvan hücresi karşılaştırma tablosunda hangi satır yanlıştır?",
+       "s": "Bir öğrencinin bitki ve hayvan hücresi karşılaştırma tablosu görseldeki gibidir. Tablonun hangi satırı yanlıştır?\n![Öğrencinin tablosu: çekirdek bitki hücresinde var, hayvan hücresinde var; hücre duvarı bitkide var, hayvanda yok; mitokondri bitkide var, hayvanda yok; sentrozom bitkide yok, hayvanda var](gorsel/hucre-karsilastirma-tablo.svg)",
        "c": [
-        "Mitokondri: sadece bitki hücresinde",
-        "Hücre duvarı: sadece bitki hücresinde",
-        "Sentrozom: sadece hayvan hücresinde",
-        "Çekirdek: her ikisinde"
+        "Mitokondri satırı",
+        "Hücre duvarı satırı",
+        "Sentrozom satırı",
+        "Çekirdek satırı"
        ],
-       "a": "Mitokondri: sadece bitki hücresinde",
+       "a": "Mitokondri satırı",
        "x": "Mitokondri hem bitki hem hayvan hücresinde bulunur.",
+       "gorsel": [
+        "gorsel/hucre-karsilastirma-tablo.svg"
+       ],
        "id": "fen-3-1-t3-02",
        "kod": "FB.5.3.1"
       },
@@ -4853,7 +5114,7 @@
        "kod": "FB.5.3.1"
       },
       {
-       "s": "Kavram eşleştirme: I. Kas hücresi II. Kas dokusu III. Kalp IV. Dolaşım sistemi. Bu yapıları küçükten büyüğe doğru hangi sıra verir?",
+       "s": "Görselde dört yapı verilmiştir: I. Kas hücresi, II. Kas dokusu, III. Kalp, IV. Dolaşım sistemi. Bu yapıları küçükten büyüğe doğru hangi sıra verir?\n![Dört yapı: I tek bir kas hücresi, II yan yana kas hücrelerinden oluşan kas dokusu, III kalp, IV kalp ve damarlardan oluşan dolaşım sistemi](gorsel/kas-yapilar.svg)",
        "c": [
         "I, III, II, IV",
         "II, I, III, IV",
@@ -4862,6 +5123,9 @@
        ],
        "a": "I, II, III, IV",
        "x": "Hücre → doku → organ → sistem sıralaması.",
+       "gorsel": [
+        "gorsel/kas-yapilar.svg"
+       ],
        "id": "fen-3-1-t3-04",
        "kod": "FB.5.3.2"
       },
@@ -4905,7 +5169,7 @@
        "kod": "FB.5.3.1"
       },
       {
-       "s": "Mikroskopta görüntü bulanık görünüyorsa öğrenci hangi parçayı kullanmalıdır?",
+       "s": "Mikroskopta görüntü bulanık görünüyorsa öğrenci görseldeki mikroskobun hangi parçasını kullanmalıdır?\n![Mikroskop ve parçaları: göz merceği, mercek, tabla, ayar vidası, ışık kaynağı](gorsel/mikroskop.svg)",
        "c": [
         "Lameli",
         "Ayar vidalarını",
@@ -4914,6 +5178,9 @@
        ],
        "a": "Ayar vidalarını",
        "x": "Ayar vidaları görüntüyü netleştirmek için kullanılır.",
+       "gorsel": [
+        "gorsel/mikroskop.svg"
+       ],
        "id": "fen-3-1-t3-08",
        "kod": "FB.5.3.1"
       },
@@ -4975,7 +5242,7 @@
      "no": 4,
      "sorular": [
       {
-       "s": "Elif mikroskopta iki örnek inceliyor. A: köşeli hücreler, yeşil küçük yapılar var. B: yuvarlak hücreler, yeşil yapı yok. A ve B sırasıyla hangisi olabilir?",
+       "s": "Elif mikroskopta iki örnek inceliyor; gördükleri görseldeki gibidir. A ve B sırasıyla hangisi olabilir?\n![Mikroskopta görülen iki örnek: A’da köşeli hücreler ve yeşil küçük yapılar, B’de yuvarlak hücreler, yeşil yapı yok](gorsel/mikroskop-ab.svg)",
        "c": [
         "A: yanak hücresi, B: yaprak hücresi",
         "A ve B: yaprak hücresi",
@@ -4984,11 +5251,14 @@
        ],
        "a": "A: yaprak hücresi, B: yanak hücresi",
        "x": "Köşeli şekil ve kloroplast bitkiye; yuvarlak şekil ve kloroplast yokluğu hayvana işaret eder.",
+       "gorsel": [
+        "gorsel/mikroskop-ab.svg"
+       ],
        "id": "fen-3-1-t4-01",
        "kod": "FB.5.3.1"
       },
       {
-       "s": "Bir hücre modelinde kullanılan malzemeler: dış kutu = ayakkabı kutusu, içindeki poşet = zar, ceviz = çekirdek, yeşil boncuklar = kloroplast, büyük su balonu = koful. Bu model hangi hücreyi temsil eder?",
+       "s": "Bir öğrencinin hücre modeli görseldeki gibidir: dış kutu = ayakkabı kutusu, içindeki poşet = zar, ceviz = çekirdek, yeşil boncuklar = kloroplast, büyük su balonu = koful. Bu model hangi hücreyi temsil eder?\n![Hücre modeli: dış kısım ayakkabı kutusu, içinde poşet, poşetin içinde ceviz, yeşil boncuklar ve büyük su balonu](gorsel/hucre-modeli-kutu.svg)",
        "c": [
         "Hiçbiri",
         "Hem bitki hem hayvan hücresi",
@@ -4997,6 +5267,9 @@
        ],
        "a": "Bitki hücresi",
        "x": "Hücre duvarı (kutu), kloroplast ve büyük koful bitki hücresini gösterir.",
+       "gorsel": [
+        "gorsel/hucre-modeli-kutu.svg"
+       ],
        "id": "fen-3-1-t4-02",
        "kod": "FB.5.3.1"
       },
@@ -5105,7 +5378,7 @@
        "kod": "FB.5.3.1"
       },
       {
-       "s": "Bir hücreyle ilgili veriler: hücre zarı var, hücre duvarı yok, sentrozom var, kloroplast yok. Bu hücre hangi canlıya aittir?",
+       "s": "Bir hücreyle ilgili veriler görseldeki tabloda verilmiştir. Bu hücre hangi canlıya aittir?\n![Bir hücreyle ilgili veriler: hücre zarı var, hücre duvarı yok, sentrozom var, kloroplast yok](gorsel/hucre-veri-tablo.svg)",
        "c": [
         "Papatya",
         "Kedi",
@@ -5114,6 +5387,9 @@
        ],
        "a": "Kedi",
        "x": "Sentrozom olması ve hücre duvarı olmaması hayvan hücresini gösterir.",
+       "gorsel": [
+        "gorsel/hucre-veri-tablo.svg"
+       ],
        "id": "fen-3-1-t4-11",
        "kod": "FB.5.3.1"
       },
@@ -5176,7 +5452,7 @@
        "kod": "FB.5.3.3"
       },
       {
-       "s": "İki ya da daha fazla kemiğin birleştiği yere ne ad verilir?",
+       "s": "Görselde iki ya da daha fazla kemiğin birleştiği ve ok ile gösterilen yere ne ad verilir?\n![Kol kemiği ile ön kol kemiklerinin dirsekte birleştiği yer; bu yer soru işaretli okla gösterilmiş](gorsel/eklem-ok.svg)",
        "c": [
         "Eklem",
         "Kas",
@@ -5185,6 +5461,9 @@
        ],
        "a": "Eklem",
        "x": "Kemiklerin birleşme yerine eklem denir.",
+       "gorsel": [
+        "gorsel/eklem-ok.svg"
+       ],
        "id": "fen-3-2-t1-03",
        "kod": "FB.5.3.3"
       },
@@ -5202,7 +5481,7 @@
        "kod": "FB.5.3.3"
       },
       {
-       "s": "Uyluk kemiği hangi kemik çeşidine örnektir?",
+       "s": "Görseldeki uyluk kemiği hangi kemik çeşidine örnektir?\n![Uyluk kemiği: iki ucu şişkin, uzun bir kemik](gorsel/uyluk-kemigi.svg)",
        "c": [
         "Kıkırdak",
         "Kısa kemik",
@@ -5211,6 +5490,9 @@
        ],
        "a": "Uzun kemik",
        "x": "Kol ve bacak kemikleri uzun kemiklerdir.",
+       "gorsel": [
+        "gorsel/uyluk-kemigi.svg"
+       ],
        "id": "fen-3-2-t1-05",
        "kod": "FB.5.3.3"
       },
@@ -5241,7 +5523,7 @@
        "kod": "FB.5.3.3"
       },
       {
-       "s": "Kafatası kemikleri arasındaki eklem hangi çeşittir?",
+       "s": "Görselde kafatası kemiklerinin birleştiği yerler kırmızı çizgilerle gösterilmiştir. Kafatası kemikleri arasındaki bu eklem hangi çeşittir?\n![Kafatası; kemiklerin birleştiği yerler kırmızı zikzak çizgilerle gösterilmiş](gorsel/kafatasi-eklem.svg)",
        "c": [
         "Kısa eklem",
         "Oynamaz eklem",
@@ -5250,6 +5532,9 @@
        ],
        "a": "Oynamaz eklem",
        "x": "Kafatası kemikleri hareket etmeyecek şekilde birleşmiştir.",
+       "gorsel": [
+        "gorsel/kafatasi-eklem.svg"
+       ],
        "id": "fen-3-2-t1-08",
        "kod": "FB.5.3.3"
       },
@@ -5324,7 +5609,7 @@
        "kod": "FB.5.3.3"
       },
       {
-       "s": "Omurlar arasındaki eklem hangi eklem çeşididir?",
+       "s": "Görselde omurganın bir bölümü verilmiştir. Omurlar arasındaki eklem hangi eklem çeşididir?\n![Omurganın bir bölümü: üst üste omurlar ve aralarında mavi renkli yumuşak diskler](gorsel/omurga.svg)",
        "c": [
         "Oynar eklem",
         "Yassı eklem",
@@ -5333,11 +5618,14 @@
        ],
        "a": "Yarı oynar eklem",
        "x": "Omurlar arası eklemler az hareketlidir.",
+       "gorsel": [
+        "gorsel/omurga.svg"
+       ],
        "id": "fen-3-2-t2-02",
        "kod": "FB.5.3.3"
       },
       {
-       "s": "Kaburgaların görevi hangisidir?",
+       "s": "Görseldeki göğüs kafesini oluşturan kaburgaların görevi hangisidir?\n![Göğüs kafesi: ortada göğüs kemiği, iki yanda kavisli kaburgalar; içeride kalp ve akciğerler görülüyor](gorsel/kaburga.svg)",
        "c": [
         "Beyni korumak",
         "Besinleri sindirmek",
@@ -5346,6 +5634,9 @@
        ],
        "a": "Kalp ve akciğerleri korumak",
        "x": "Kaburgalar göğüs kafesini oluşturur ve iç organları korur.",
+       "gorsel": [
+        "gorsel/kaburga.svg"
+       ],
        "id": "fen-3-2-t2-03",
        "kod": "FB.5.3.3"
       },
@@ -5389,15 +5680,21 @@
        "kod": "FB.5.3.3"
       },
       {
-       "s": "Okul çantasını taşırken hangisi doğrudur?",
+       "s": "Okul çantasını taşıyan öğrencilerden hangisi doğru davranmaktadır?",
        "c": [
-        "Çantayı olabildiğince ağır doldurmak",
-        "Çantayı iki omuza takmak",
-        "Çantayı sürekli elde sallayarak taşımak",
-        "Çantayı tek omuzda taşımak"
+        "![Çok dolu ve ağır bir çantayı taşırken öne eğilmiş öğrenci](gorsel/canta-agir.svg)",
+        "![Sırt çantasının iki askısı iki omzunda olan öğrenci](gorsel/canta-iki-omuz.svg)",
+        "![Çantasını elinde sallayarak taşıyan öğrenci](gorsel/canta-elde.svg)",
+        "![Çantasını tek omzuna asmış öğrenci](gorsel/canta-tek-omuz.svg)"
        ],
-       "a": "Çantayı iki omuza takmak",
-       "x": "İki omuz kullanılınca yük dengeli dağılır, omurga korunur.",
+       "a": "![Sırt çantasının iki askısı iki omzunda olan öğrenci](gorsel/canta-iki-omuz.svg)",
+       "x": "Çanta iki omuza takılırsa yük iki tarafa eşit dağılır ve omurga zorlanmaz. Tek omuzda taşımak, çok ağır doldurmak ya da elde sallamak omurgaya zarar verir.",
+       "gorsel": [
+        "gorsel/canta-iki-omuz.svg",
+        "gorsel/canta-tek-omuz.svg",
+        "gorsel/canta-agir.svg",
+        "gorsel/canta-elde.svg"
+       ],
        "id": "fen-3-2-t2-07",
        "kod": "FB.5.3.4"
       },
@@ -5472,7 +5769,7 @@
      "no": 3,
      "sorular": [
       {
-       "s": "Bir öğrenci kemikleri gruplandırıyor: Grup 1: uyluk kemiği, kol kemiği. Grup 2: kafatası, kaburga. Grup 3: el bileği kemikleri. Gruplar sırasıyla hangi kemik çeşitleridir?",
+       "s": "Bir öğrenci kemikleri görseldeki gibi gruplandırıyor. Gruplar sırasıyla hangi kemik çeşitleridir?\n![Kemik grupları: Grup 1 uyluk kemiği ve kol kemiği; Grup 2 kafatası ve kaburga; Grup 3 el bileği kemikleri](gorsel/kemik-gruplari.svg)",
        "c": [
         "Uzun, kısa, yassı",
         "Kısa, uzun, yassı",
@@ -5481,11 +5778,14 @@
        ],
        "a": "Uzun, yassı, kısa",
        "x": "Kol-bacak uzun, kafatası-kaburga yassı, bilek kemikleri kısa kemiktir.",
+       "gorsel": [
+        "gorsel/kemik-gruplari.svg"
+       ],
        "id": "fen-3-2-t3-01",
        "kod": "FB.5.3.3"
       },
       {
-       "s": "Bir öğrenci kendi vücudunda hareket deneyi yapıyor: Dirseğini kolayca büküyor, omurgasını biraz eğebiliyor, kafatası kemiklerini hiç oynatamıyor. Bu gözlemler hangi eklem çeşitlerini sırasıyla gösterir?",
+       "s": "Bir öğrenci kendi vücudunda hareket deneyi yapıyor ve gözlemlerini görseldeki gibi çiziyor: dirseğini kolayca büküyor, omurgasını biraz eğebiliyor, kafatası kemiklerini hiç oynatamıyor. Bu gözlemler hangi eklem çeşitlerini sırasıyla gösterir?\n![Üç gözlem: dirsek kolayca bükülüyor, omurga biraz eğiliyor, kafatası kemikleri hiç oynamıyor](gorsel/eklem-hareket.svg)",
        "c": [
         "Oynar, oynamaz, yarı oynar",
         "Oynar, yarı oynar, oynamaz",
@@ -5494,6 +5794,9 @@
        ],
        "a": "Oynar, yarı oynar, oynamaz",
        "x": "Eklemler hareket yeteneklerine göre sınıflandırılır.",
+       "gorsel": [
+        "gorsel/eklem-hareket.svg"
+       ],
        "id": "fen-3-2-t3-02",
        "kod": "FB.5.3.3"
       },
@@ -5550,7 +5853,7 @@
        "kod": "FB.5.3.4"
       },
       {
-       "s": "Etiketleme: Kafatası (1), kaburga (2), uyluk kemiği (3), diz (4). Hangisi bir eklemdir?",
+       "s": "Görseldeki iskelette kafatası (1), kaburgalar (2), uyluk kemiği (3) ve diz (4) numaralandırılmıştır. Hangisi bir eklemdir?\n![Sadeleştirilmiş insan iskeleti; dört yer numaralanmış: 1 kafatası, 2 kaburgalar, 3 uyluk kemiği, 4 diz](gorsel/iskelet-numarali.svg)",
        "c": [
         "3",
         "2",
@@ -5559,6 +5862,9 @@
        ],
        "a": "4",
        "x": "Diz bir oynar eklemdir; diğerleri kemiktir.",
+       "gorsel": [
+        "gorsel/iskelet-numarali.svg"
+       ],
        "id": "fen-3-2-t3-07",
        "kod": "FB.5.3.3"
       },
@@ -5633,7 +5939,7 @@
      "no": 4,
      "sorular": [
       {
-       "s": "Bir robot kol tasarlayan öğrenciler, kolun dirsekten bükülebilmesi ama bileğin de hareket edebilmesi için hangi yapıyı taklit etmelidir?",
+       "s": "Öğrenciler görseldeki robot kolu tasarlıyor. Kolun dirsekten bükülebilmesi ama bileğin de hareket edebilmesi için hangi yapıyı taklit etmelidirler?\n![Öğrencilerin tasarladığı robot kol: omuz, dirsek ve bilek yerlerinde dönebilen bağlantılar, ucunda tutucu](gorsel/robot-kol.svg)",
        "c": [
         "Oynamaz eklemleri",
         "Düz kasları",
@@ -5642,6 +5948,9 @@
        ],
        "a": "Oynar eklemleri",
        "x": "Hareketli bölümler oynar eklemlerle sağlanır.",
+       "gorsel": [
+        "gorsel/robot-kol.svg"
+       ],
        "id": "fen-3-2-t4-01",
        "kod": "FB.5.3.3"
       },
@@ -5659,7 +5968,7 @@
        "kod": "FB.5.3.3"
       },
       {
-       "s": "Bir öğrencinin kavram haritası: Destek ve hareket sistemi → İskelet (kemik, kıkırdak, eklem) ve Kaslar (iskelet kası, düz kas, X). X yerine ne yazılmalıdır?",
+       "s": "Bir öğrencinin kavram haritası görseldeki gibidir. X yerine ne yazılmalıdır?\n![Kavram haritası: Destek ve hareket sistemi; altında İskelet (kemik, kıkırdak, eklem) ve Kaslar (iskelet kası, düz kas, X)](gorsel/kavram-haritasi-destek.svg)",
        "c": [
         "Kıkırdak",
         "Yassı kemik",
@@ -5668,6 +5977,9 @@
        ],
        "a": "Kalp kası",
        "x": "Kas çeşitleri iskelet kası, düz kas ve kalp kasıdır.",
+       "gorsel": [
+        "gorsel/kavram-haritasi-destek.svg"
+       ],
        "id": "fen-3-2-t4-03",
        "kod": "FB.5.3.3"
       },
@@ -5698,7 +6010,7 @@
        "kod": "FB.5.3.3"
       },
       {
-       "s": "Sınıflandırma tablosunda hangi yapı yanlış yere yazılmıştır?",
+       "s": "Bir öğrencinin kemik sınıflandırma tablosu görseldeki gibidir. Tabloda hangi yapı yanlış yere yazılmıştır?\n![Öğrencinin sınıflandırma tablosu: uzun kemik kol kemiği; yassı kemik göğüs kemiği; yassı kemik el bileği kemikleri; kısa kemik ayak bileği kemikleri](gorsel/kemik-tablo.svg)",
        "c": [
         "Uzun kemik: Kol kemiği",
         "Yassı kemik: El bileği kemikleri",
@@ -5707,6 +6019,9 @@
        ],
        "a": "Yassı kemik: El bileği kemikleri",
        "x": "El bileği kemikleri kısa kemiktir.",
+       "gorsel": [
+        "gorsel/kemik-tablo.svg"
+       ],
        "id": "fen-3-2-t4-06",
        "kod": "FB.5.3.3"
       },
@@ -5872,7 +6187,7 @@
        "kod": "FB.5.4.1"
       },
       {
-       "s": "Bir ışık kaynağından çıkan ışık hangi yönlere yayılır?",
+       "s": "Görselde yanan bir ampulden çıkan ışık oklarla gösterilmiştir. Bu çizime göre ışık kaynaktan hangi yönlere yayılır?\n![Ortada yanan bir ampul ve ampulden her yöne çıkan düz oklar](gorsel/lamba-her-yon.svg)",
        "c": [
         "Her yöne",
         "Sadece aşağı",
@@ -5881,6 +6196,9 @@
        ],
        "a": "Her yöne",
        "x": "Işık kaynaktan her yöne yayılır.",
+       "gorsel": [
+        "gorsel/lamba-her-yon.svg"
+       ],
        "id": "fen-4-1-t1-06",
        "kod": "FB.5.4.1"
       },
@@ -5898,7 +6216,7 @@
        "kod": "FB.5.4.1"
       },
       {
-       "s": "Duvarın arkasındaki bir arkadaşımızı neden göremeyiz?",
+       "s": "Görseldeki çocuk, duvarın arkasındaki arkadaşını göremiyor. Bunun nedeni nedir?\n![Bir duvarın iki yanında iki çocuk; birinden diğerine çizilen düz çizgi duvara çarpıp kesiliyor](gorsel/duvar-arkasi.svg)",
        "c": [
         "Gözlerimiz yorgun olduğu için",
         "Işık köşeyi dönemediği için",
@@ -5907,6 +6225,9 @@
        ],
        "a": "Işık köşeyi dönemediği için",
        "x": "Işık doğrusal yayılır, duvarın arkasına kıvrılamaz.",
+       "gorsel": [
+        "gorsel/duvar-arkasi.svg"
+       ],
        "id": "fen-4-1-t1-08",
        "kod": "FB.5.4.1"
       },
@@ -5924,7 +6245,7 @@
        "kod": "FB.5.4.1"
       },
       {
-       "s": "Bir cismi görebilmemiz için ne gerekir?",
+       "s": "Görselde çocuğun masadaki elmayı görmesi oklarla gösterilmiştir. Bu çizime göre bir cismi görebilmemiz için ne gerekir?\n![Lambadan çıkan ışık elmaya, elmadan da çocuğun gözüne giden oklarla gösterilmiş](gorsel/gorme.svg)",
        "c": [
         "Gözümüzden ışık çıkması",
         "Cismin sıcak olması",
@@ -5933,6 +6254,9 @@
        ],
        "a": "Cisimden gelen ışığın gözümüze ulaşması",
        "x": "Cisimden yansıyan ya da çıkan ışık gözümüze gelince görürüz.",
+       "gorsel": [
+        "gorsel/gorme.svg"
+       ],
        "id": "fen-4-1-t1-10",
        "kod": "FB.5.4.1"
       },
@@ -6020,15 +6344,21 @@
        "kod": "FB.5.4.1"
       },
       {
-       "s": "Bir ışın çizimi için hangisi doğrudur?",
+       "s": "Bir ışın aşağıdakilerden hangisindeki gibi çizilir?",
        "c": [
-        "Yönü belirtilmez.",
-        "Daire şeklinde çizilir.",
-        "Kaynağa doğru kıvrılarak gelir.",
-        "Kaynaktan başlayıp düz çizgiyle ilerler, ok yönü gösterir."
+        "![Lambadan çıkan, ucunda ok olmayan düz çizgi](gorsel/isin-oksuz.svg)",
+        "![Lambanın çevresine çizilmiş bir daire](gorsel/isin-daire.svg)",
+        "![Uzaktan kıvrılarak lambaya doğru gelen oklu çizgi](gorsel/isin-kivrik.svg)",
+        "![Lambadan başlayıp düz bir çizgiyle uzaklaşan, ucunda ok olan çizgi](gorsel/isin-dogru.svg)"
        ],
-       "a": "Kaynaktan başlayıp düz çizgiyle ilerler, ok yönü gösterir.",
-       "x": "Işın düz çizgi ve ok ile gösterilir.",
+       "a": "![Lambadan başlayıp düz bir çizgiyle uzaklaşan, ucunda ok olan çizgi](gorsel/isin-dogru.svg)",
+       "x": "Işın, kaynaktan başlayan düz bir çizgiyle çizilir; ucundaki ok ışığın gittiği yönü gösterir.",
+       "gorsel": [
+        "gorsel/isin-dogru.svg",
+        "gorsel/isin-kivrik.svg",
+        "gorsel/isin-daire.svg",
+        "gorsel/isin-oksuz.svg"
+       ],
        "id": "fen-4-1-t2-05",
        "kod": "FB.5.4.1"
       },
@@ -6059,7 +6389,7 @@
        "kod": "FB.5.4.1"
       },
       {
-       "s": "Bir deniz fenerinin ışığını farklı yönlerdeki gemilerin görebilmesi neyi gösterir?",
+       "s": "Görselde bir deniz fenerinin ışığını farklı yönlerdeki gemilerin görebildiği gösterilmiştir. Bu durum neyi gösterir?\n![Deniz feneri; fenerden çıkan ışık farklı yönlerdeki üç gemiye ulaşıyor](gorsel/deniz-feneri.svg)",
        "c": [
         "Işığın yavaş olduğunu",
         "Işığın kaynaktan her yöne yayıldığını",
@@ -6068,6 +6398,9 @@
        ],
        "a": "Işığın kaynaktan her yöne yayıldığını",
        "x": "Işık her yöne yayıldığı için farklı yönlerdeki gemiler görebilir.",
+       "gorsel": [
+        "gorsel/deniz-feneri.svg"
+       ],
        "id": "fen-4-1-t2-08",
        "kod": "FB.5.4.1"
       },
@@ -6098,7 +6431,7 @@
        "kod": "FB.5.4.1"
       },
       {
-       "s": "Uzun bir borunun bir ucundan bakınca diğer uçtaki lambayı görebiliyoruz. Boru bükülünce lambayı göremiyoruz. Bunun nedeni nedir?",
+       "s": "Görseldeki gibi düz bir borunun bir ucundan bakınca diğer uçtaki lamba görülüyor; boru bükülünce görülmüyor. Bunun nedeni nedir?\n![Üstte düz boru: gözden bakınca boru ucundaki lamba görülüyor. Altta bükülmüş boru: lamba görülmüyor](gorsel/boru-duz-bukuk.svg)",
        "c": [
         "Işığın sadece bükülmüş yollarda ilerlemesi",
         "Lambanın sönmesi",
@@ -6107,6 +6440,9 @@
        ],
        "a": "Işığın doğrusal yayılması ve bükülen borunun içinde ilerleyememesi",
        "x": "Işık düz gider; bükülen boru ışığın yolunu kapatır.",
+       "gorsel": [
+        "gorsel/boru-duz-bukuk.svg"
+       ],
        "id": "fen-4-1-t2-11",
        "kod": "FB.5.4.1"
       },
@@ -6129,7 +6465,7 @@
      "no": 3,
      "sorular": [
       {
-       "s": "Deney: Ortasında delik olan üç karton arka arkaya diziliyor, en arkada yanan bir mum var. Kartonlar aynı hizada iken mum görülüyor. Ortadaki karton biraz kaydırılınca mum görülmüyor. Bu deneyin sonucu nedir?",
+       "s": "Görseldeki deneyde ortası delikli üç karton arka arkaya dizilmiş, en arkada yanan bir mum var. Kartonlar aynı hizadayken mum görülüyor; ortadaki karton kaydırılınca görülmüyor. Bu deneyin sonucu nedir?\n![Ortası delikli üç karton, arkada yanan mum ve göz. Üstte kartonlar aynı hizada, altta ortadaki karton aşağı kaydırılmış](gorsel/uc-karton.svg)",
        "c": [
         "Işık kartonlardan geçer.",
         "Işık doğrusal bir yol izler.",
@@ -6138,6 +6474,9 @@
        ],
        "a": "Işık doğrusal bir yol izler.",
        "x": "Delikler hizada olmazsa düz giden ışık göze ulaşamaz.",
+       "gorsel": [
+        "gorsel/uc-karton.svg"
+       ],
        "id": "fen-4-1-t3-01",
        "kod": "FB.5.4.1"
       },
@@ -6155,7 +6494,7 @@
        "kod": "FB.5.4.1"
       },
       {
-       "s": "Bir öğrenci el fenerini duvara tutuyor ve feneri duvara yaklaştırdıkça duvardaki aydınlık alanın küçüldüğünü, uzaklaştırdıkça büyüdüğünü kaydediyor. Bu gözlem neyi gösterir?",
+       "s": "Bir öğrenci el fenerini duvara tutuyor. Fener duvara yakınken ve uzakken duvarda oluşan aydınlık alan görseldeki gibidir. Bu gözlem neyi gösterir?\n![El feneri duvara yakın tutulunca duvardaki aydınlık alan küçük, uzak tutulunca büyük](gorsel/fener-duvar.svg)",
        "c": [
         "Işığın kıvrıldığını",
         "Işığın hiç yayılmadığını",
@@ -6164,19 +6503,28 @@
        ],
        "a": "Işığın kaynaktan çıkıp yayılarak (açılarak) ilerlediğini",
        "x": "Işık kaynaktan çıkıp yayıldığı için uzaklık arttıkça aydınlık alan genişler.",
+       "gorsel": [
+        "gorsel/fener-duvar.svg"
+       ],
        "id": "fen-4-1-t3-03",
        "kod": "FB.5.4.1"
       },
       {
        "s": "Bir öğrencinin ışın çizimlerinden hangisi doğrudur?",
        "c": [
-        "Lambadan her yöne çıkan düz oklar",
-        "Lambaya doğru giden kıvrımlı çizgiler",
-        "Gözden lambaya giden düz oklar",
-        "Lambadan tek yöne giden dalgalı çizgi"
+        "![Lambadan her yöne çıkan düz oklar](gorsel/cizim-her-yon.svg)",
+        "![Lambaya doğru giden kıvrımlı çizgiler](gorsel/cizim-ice.svg)",
+        "![Gözden lambaya giden düz ok](gorsel/cizim-gozden.svg)",
+        "![Lambadan tek yöne giden dalgalı çizgi](gorsel/cizim-tek-dalga.svg)"
        ],
-       "a": "Lambadan her yöne çıkan düz oklar",
+       "a": "![Lambadan her yöne çıkan düz oklar](gorsel/cizim-her-yon.svg)",
        "x": "Işınlar kaynaktan çıkar, düzdür ve her yöne yayılır.",
+       "gorsel": [
+        "gorsel/cizim-her-yon.svg",
+        "gorsel/cizim-ice.svg",
+        "gorsel/cizim-tek-dalga.svg",
+        "gorsel/cizim-gozden.svg"
+       ],
        "id": "fen-4-1-t3-04",
        "kod": "FB.5.4.1"
       },
@@ -6290,7 +6638,7 @@
      "no": 4,
      "sorular": [
       {
-       "s": "Bir kampta çadırın içindeki fener yandığında çadırın her tarafı aydınlanıyor. Dışarıdaki bir kişi ise feneri değil, çadırın aydınlık kumaşını görüyor. Bu durumda dışarıdaki kişinin gözüne gelen ışık nereden gelmektedir?",
+       "s": "Görselde içinde fener yanan bir çadır ve dışarıda çadıra bakan bir kişi var. Kişi feneri değil, çadırın aydınlık kumaşını görüyor. Kişinin gözüne gelen ışık nereden gelmektedir?\n![Gece içinde fener yanan çadır; çadırın kumaşı aydınlık, dışarıda bir kişi çadıra bakıyor](gorsel/cadir.svg)",
        "c": [
         "Fenerden çıkıp çadır kumaşından geçen ışıktan",
         "Ay'ın ürettiği ışıktan",
@@ -6299,6 +6647,9 @@
        ],
        "a": "Fenerden çıkıp çadır kumaşından geçen ışıktan",
        "x": "Görmek için cisimden gelen ışık göze ulaşmalıdır; ışık fenerden gelir.",
+       "gorsel": [
+        "gorsel/cadir.svg"
+       ],
        "id": "fen-4-1-t4-01",
        "kod": "FB.5.4.1"
       },
@@ -6342,7 +6693,7 @@
        "kod": "FB.5.4.1"
       },
       {
-       "s": "Bir öğrencinin gözlem tablosu: El feneri: ışık kaynağı ✓, Ateş böceği: ✓, Ay: ✓, Mum: ✓. Tablodaki hata hangisidir?",
+       "s": "Bir öğrencinin gözlem tablosu görseldeki gibidir. Tablodaki hata hangisidir?\n![Öğrencinin gözlem tablosu: el feneri, ateş böceği, Ay ve mum ışık kaynağı olarak işaretlenmiş](gorsel/isik-kaynagi-tablo.svg)",
        "c": [
         "Mum ışık kaynağı olarak işaretlenmiştir.",
         "Ay ışık kaynağı olarak işaretlenmiştir.",
@@ -6351,6 +6702,9 @@
        ],
        "a": "Ay ışık kaynağı olarak işaretlenmiştir.",
        "x": "Ay ışık kaynağı değildir.",
+       "gorsel": [
+        "gorsel/isik-kaynagi-tablo.svg"
+       ],
        "id": "fen-4-1-t4-05",
        "kod": "FB.5.4.1"
       },
@@ -6394,7 +6748,7 @@
        "kod": "FB.5.4.1"
       },
       {
-       "s": "Bir tünelin girişinden bakan kişi tünel düz ise çıkıştaki ışığı görür, tünel kıvrımlı ise göremez. Bu gözlem hangi genellemeyi destekler?",
+       "s": "Görseldeki gibi tünel düz ise girişten bakan kişi çıkıştaki ışığı görüyor, tünel kıvrımlı ise göremiyor. Bu gözlem hangi genellemeyi destekler?\n![Üstte düz tünel: girişten bakan kişi çıkıştaki ışığı görüyor. Altta kıvrımlı tünel: çıkıştaki ışık görünmüyor](gorsel/tunel.svg)",
        "c": [
         "Işık sadece tünellerde yayılır.",
         "Işık doğrusal yayılır.",
@@ -6403,6 +6757,9 @@
        ],
        "a": "Işık doğrusal yayılır.",
        "x": "Kıvrımlı tünelde ışık köşeyi dönemez.",
+       "gorsel": [
+        "gorsel/tunel.svg"
+       ],
        "id": "fen-4-1-t4-09",
        "kod": "FB.5.4.1"
       },
@@ -6464,7 +6821,7 @@
      "no": 1,
      "sorular": [
       {
-       "s": "Işığı tamamen geçiren maddelere ne ad verilir?",
+       "s": "Görselde el fenerinin ışığı K, L ve M maddelerine tutulmuş ve arkalarındaki ekranlar gösterilmiştir. Işığı tamamen geçiren K maddesi gibi maddelere ne ad verilir?\n![El feneri ışığı üç maddeye tutuluyor: K’nin arkasındaki ekran çok aydınlık, L’nin arkasındaki az aydınlık, M’nin arkasındaki karanlık](gorsel/isik-gecirme-uc.svg)",
        "c": [
         "Yarı saydam madde",
         "Işık kaynağı",
@@ -6473,6 +6830,9 @@
        ],
        "a": "Saydam madde",
        "x": "Saydam maddeler ışığı tamamen geçirir, arkası net görünür.",
+       "gorsel": [
+        "gorsel/isik-gecirme-uc.svg"
+       ],
        "id": "fen-4-2-t1-01",
        "kod": "FB.5.4.2"
       },
@@ -6516,15 +6876,18 @@
        "kod": "FB.5.4.2"
       },
       {
-       "s": "Hangisi yarı saydam bir maddedir?",
+       "s": "Görseldeki tül perdenin arkasındaki ağaç bulanık görünüyor. Tül perde ışığı geçirme durumuna göre hangi gruptadır?\n![Pencereye asılmış ince, beyaz tül perde; dışarıdaki ağaç perdenin arkasından bulanık görünüyor](gorsel/tul-perde.svg)",
        "c": [
-        "Tül perde",
-        "Taş",
-        "Temiz su",
-        "Metal tepsi"
+        "Yarı saydam",
+        "Saydam olmayan",
+        "Saydam",
+        "Işık kaynağı"
        ],
-       "a": "Tül perde",
-       "x": "Tül perde ışığın bir kısmını geçirir.",
+       "a": "Yarı saydam",
+       "x": "Tül perde ışığın bir kısmını geçirir; arkası bulanık görünür. Bu yüzden yarı saydamdır.",
+       "gorsel": [
+        "gorsel/tul-perde.svg"
+       ],
        "id": "fen-4-2-t1-05",
        "kod": "FB.5.4.2"
       },
@@ -6555,7 +6918,7 @@
        "kod": "FB.5.4.2"
       },
       {
-       "s": "Banyo pencerelerinde buzlu cam kullanılmasının nedeni nedir?",
+       "s": "Görseldeki banyo penceresinde buzlu cam kullanılmıştır. Bunun nedeni nedir?\n![Banyo penceresinde buzlu cam: ışık içeri giriyor ama dışarıdan içerisi net görünmüyor](gorsel/buzlu-cam-pencere.svg)",
        "c": [
         "Odanın ısınması",
         "Işığın hiç girmemesi",
@@ -6564,6 +6927,9 @@
        ],
        "a": "Işık geçerken içerinin net görünmemesi",
        "x": "Buzlu cam yarı saydamdır; ışık girer ama mahremiyet korunur.",
+       "gorsel": [
+        "gorsel/buzlu-cam-pencere.svg"
+       ],
        "id": "fen-4-2-t1-08",
        "kod": "FB.5.4.2"
       },
@@ -6651,7 +7017,7 @@
        "kod": "FB.5.4.2"
       },
       {
-       "s": "Tek kat tül perdeden ışık geçerken beş kat üst üste konulan tülden çok az ışık geçiyor. Bu gözlemin sonucu hangisidir?",
+       "s": "Görselde tek kat tülden ve beş kat üst üste konmuş tülden geçen ışık gösterilmiştir. Bu gözlemin sonucu hangisidir?\n![Fenerin önüne konan tek kat tülden geçen ışık ekranda parlak; beş kat üst üste tülden geçen ışık çok sönük](gorsel/tul-kat.svg)",
        "c": [
         "Tül ışık kaynağıdır.",
         "Kalınlık arttıkça geçen ışık artar.",
@@ -6660,6 +7026,9 @@
        ],
        "a": "Kalınlık arttıkça geçen ışık azalır.",
        "x": "Katman sayısı arttıkça madde kalınlaşır ve daha az ışık geçirir.",
+       "gorsel": [
+        "gorsel/tul-kat.svg"
+       ],
        "id": "fen-4-2-t2-03",
        "kod": "FB.5.4.2"
       },
@@ -6677,7 +7046,7 @@
        "kod": "FB.5.4.2"
       },
       {
-       "s": "Derin denizlerin dibinin karanlık olmasının nedeni hangisidir?",
+       "s": "Görselde derine inildikçe denizin karardığı gösterilmiştir. Derin denizlerin dibinin karanlık olmasının nedeni hangisidir?\n![Denizin kesiti: yüzeyde Güneş ışığı var, derine inildikçe ışık azalıyor ve dip karanlık](gorsel/deniz-derinlik.svg)",
        "c": [
         "Suyun saydam olmayan bir madde olması",
         "Suyun ışık kaynağı olması",
@@ -6686,6 +7055,9 @@
        ],
        "a": "Su kalınlaştıkça ışığın derine ulaşamaması",
        "x": "Saydam su bile çok kalın olduğunda ışığı geçirmez hâle gelir.",
+       "gorsel": [
+        "gorsel/deniz-derinlik.svg"
+       ],
        "id": "fen-4-2-t2-05",
        "kod": "FB.5.4.2"
       },
@@ -6729,7 +7101,7 @@
        "kod": "FB.5.4.2"
       },
       {
-       "s": "Bir sera örtüsü hangi maddeden yapılmamalıdır?",
+       "s": "Görseldeki sera bitki yetiştirmek için kullanılıyor. Seranın örtüsü hangi maddeden yapılmamalıdır?\n![Bitkilerin yetiştirildiği, üstü örtülü bir sera](gorsel/sera.svg)",
        "c": [
         "Yarı saydam",
         "Saydam",
@@ -6738,6 +7110,9 @@
        ],
        "a": "Saydam olmayan",
        "x": "Bitkilerin Güneş ışığı alabilmesi için örtü ışık geçirmelidir.",
+       "gorsel": [
+        "gorsel/sera.svg"
+       ],
        "id": "fen-4-2-t2-09",
        "kod": "FB.5.4.2"
       },
@@ -6799,7 +7174,7 @@
        "kod": "FB.5.4.2"
       },
       {
-       "s": "Bir deneyde aynı kâğıttan 1, 3 ve 6 kat yapılıp arkalarına el feneri tutuluyor. Bu deneyde bağımsız değişken hangisidir?",
+       "s": "Görseldeki deneyde aynı kâğıttan 1, 3 ve 6 katlı parçalar yapılıp arkalarına el feneri tutuluyor. Bu deneyde bağımsız değişken hangisidir?\n![Aynı kâğıttan yapılmış 1, 3 ve 6 katlı kâğıtların arkasına el feneri tutuluyor; her birinin önünde ekran var](gorsel/kagit-kat-deney.svg)",
        "c": [
         "Kâğıdın rengi",
         "Kâğıdın kat sayısı (kalınlığı)",
@@ -6808,6 +7183,9 @@
        ],
        "a": "Kâğıdın kat sayısı (kalınlığı)",
        "x": "Değiştirilen değişken kat sayısıdır; ölçülen geçen ışıktır.",
+       "gorsel": [
+        "gorsel/kagit-kat-deney.svg"
+       ],
        "id": "fen-4-2-t3-02",
        "kod": "FB.5.4.2"
       },
@@ -6851,7 +7229,7 @@
        "kod": "FB.5.4.2"
       },
       {
-       "s": "Bir bardak suya azar azar süt eklenip el fenerinin ışığı bardaktan geçiriliyor. Süt arttıkça ne gözlenir?",
+       "s": "Görseldeki gibi bardaklardaki suya giderek daha çok süt eklenip el fenerinin ışığı bardaklardan geçiriliyor. Süt arttıkça ne gözlenir?\n![Üç bardak su: birincide hiç süt yok, ikincide biraz, üçüncüde daha çok süt var; fener ışığı bardaklardan geçiyor](gorsel/sut-su.svg)",
        "c": [
         "Geçen ışık artar.",
         "Hiçbir değişiklik olmaz.",
@@ -6860,11 +7238,14 @@
        ],
        "a": "Geçen ışık azalır, su önce yarı saydam sonra opağa yakın hâle gelir.",
        "x": "Süt parçacıkları ışığı engelledikçe geçirgenlik azalır.",
+       "gorsel": [
+        "gorsel/sut-su.svg"
+       ],
        "id": "fen-4-2-t3-06",
        "kod": "FB.5.4.2"
       },
       {
-       "s": "Bir öğrenci üç maddeyi gözlemliyor: X'in arkasındaki yazı net okunuyor, Y'nin arkasındaki yazı bulanık, Z'nin arkasındaki yazı hiç görünmüyor. X, Y, Z için hangisi doğrudur?",
+       "s": "Bir öğrenci üç maddenin arkasına aynı yazıyı koyup gözlem yapıyor; gördükleri görseldeki gibidir. X, Y, Z için hangisi doğrudur?\n![Üç maddenin arkasına konan \"FEN\" yazısı: X’in arkasındaki yazı net, Y’nin arkasındaki bulanık, Z’nin arkasındaki hiç görünmüyor](gorsel/yazi-xyz.svg)",
        "c": [
         "X saydam olmayan, Y saydam, Z yarı saydam",
         "X saydam, Y yarı saydam, Z saydam olmayan",
@@ -6873,6 +7254,9 @@
        ],
        "a": "X saydam, Y yarı saydam, Z saydam olmayan",
        "x": "Arkanın görünme durumu maddenin ışık geçirgenliğini gösterir.",
+       "gorsel": [
+        "gorsel/yazi-xyz.svg"
+       ],
        "id": "fen-4-2-t3-07",
        "kod": "FB.5.4.2"
       },
@@ -6947,7 +7331,7 @@
      "no": 4,
      "sorular": [
       {
-       "s": "Ayşe odasına ışığın girmesini ama komşuların içeriyi net görememesini istiyor; geceleri ise odasını tamamen karartmak istiyor. Hangi perde düzeni en uygundur?",
+       "s": "Ayşe odasına ışığın girmesini ama komşuların içeriyi net görememesini istiyor; geceleri ise odasını tamamen karartmak istiyor. Görseldeki tül perde ve kalın bir karartma perdesi olduğuna göre hangi düzen en uygundur?\n![Pencereye asılmış ince, beyaz tül perde; dışarıdaki ağaç perdenin arkasından bulanık görünüyor](gorsel/tul-perde.svg)",
        "c": [
         "Her zaman tül perde",
         "Gündüz karartma perdesi, gece tül perde",
@@ -6956,11 +7340,14 @@
        ],
        "a": "Gündüz tül perde, gece kalın karartma perdesi",
        "x": "Tül yarı saydam, karartma perdesi saydam olmayandır.",
+       "gorsel": [
+        "gorsel/tul-perde.svg"
+       ],
        "id": "fen-4-2-t4-01",
        "kod": "FB.5.4.2"
       },
       {
-       "s": "Bir deneyde farklı malzemeler için ışık ölçerle geçen ışık ölçülüyor: A: 100, B: 40, C: 0, D: 95 birim. Hangi malzemeler saydam olarak etiketlenir?",
+       "s": "Bir deneyde farklı malzemelerden geçen ışık ölçülmüş ve sonuçlar grafikte gösterilmiştir. Hangi malzemeler saydam olarak etiketlenir?\n![Işık ölçerle ölçülen, malzemeden geçen ışık: A 100, B 40, C 0, D 95 birim](gorsel/isik-olcer.svg)",
        "c": [
         "Yalnız A",
         "A ve D",
@@ -6969,6 +7356,9 @@
        ],
        "a": "A ve D",
        "x": "Neredeyse tüm ışığı geçiren malzemeler saydamdır.",
+       "gorsel": [
+        "gorsel/isik-olcer.svg"
+       ],
        "id": "fen-4-2-t4-02",
        "kod": "FB.5.4.2"
       },
@@ -7090,7 +7480,7 @@
        "kod": "FB.5.4.2"
       },
       {
-       "s": "Kalınlığı farklı üç cam levhadan (1 cm, 5 cm, 20 cm) geçen ışık ölçülüyor. Hangi sonuç beklenir?",
+       "s": "Görseldeki kalınlıkları farklı üç cam levhaya aynı fenerle ışık tutuluyor ve geçen ışık ölçülüyor. Hangi sonuç beklenir?\n![Kalınlığı 1 cm, 5 cm ve 20 cm olan üç cam levha; her birine aynı fenerle ışık tutuluyor](gorsel/cam-kalinlik.svg)",
        "c": [
         "En çok ışık 1 cm'lik camdan, en az 20 cm'lik camdan geçer.",
         "Hiçbirinden ışık geçmez.",
@@ -7099,6 +7489,9 @@
        ],
        "a": "En çok ışık 1 cm'lik camdan, en az 20 cm'lik camdan geçer.",
        "x": "Saydam maddelerde bile kalınlık arttıkça geçen ışık azalır.",
+       "gorsel": [
+        "gorsel/cam-kalinlik.svg"
+       ],
        "id": "fen-4-2-t4-12",
        "kod": "FB.5.4.2"
       }
@@ -7121,7 +7514,7 @@
      "no": 1,
      "sorular": [
       {
-       "s": "Saydam olmayan bir cismin ışığın yolunu kesmesiyle arkasında oluşan karanlık bölgeye ne ad verilir?",
+       "s": "Görselde ışık kaynağı ile ekran arasına saydam olmayan bir cisim konmuştur. Ekranda soru işaretiyle gösterilen karanlık bölgeye ne ad verilir?\n![Işık kaynağı, top ve ekran; ekrandaki karanlık bölge soru işaretli okla gösterilmiş](gorsel/golge-temel.svg)",
        "c": [
         "Yansıma",
         "Işık kaynağı",
@@ -7130,6 +7523,9 @@
        ],
        "a": "Tam gölge",
        "x": "Işık alamayan karanlık bölge tam gölgedir.",
+       "gorsel": [
+        "gorsel/golge-temel.svg"
+       ],
        "id": "fen-4-3-t1-01",
        "kod": "FB.5.4.3"
       },
@@ -7199,7 +7595,7 @@
        "kod": "FB.5.4.3"
       },
       {
-       "s": "Ekran sabitken cisim ışık kaynağına yaklaştırılırsa gölge nasıl değişir?",
+       "s": "Görseldeki düzenekte ekran sabitken cisim ok yönünde ışık kaynağına yaklaştırılıyor. Gölge nasıl değişir?\n![Işık kaynağı, top ve ekran düzeneği; top, ok yönünde ışık kaynağına doğru yaklaştırılıyor](gorsel/golge-yaklastir.svg)",
        "c": [
         "Kaybolur.",
         "Büyür.",
@@ -7208,6 +7604,9 @@
        ],
        "a": "Büyür.",
        "x": "Kaynağa yaklaşan cisim daha çok ışığı keser, gölge büyür.",
+       "gorsel": [
+        "gorsel/golge-yaklastir.svg"
+       ],
        "id": "fen-4-3-t1-07",
        "kod": "FB.5.4.3"
       },
@@ -7264,7 +7663,7 @@
        "kod": "FB.5.4.3"
       },
       {
-       "s": "Aynı yerde duran büyük ve küçük iki top için hangisi doğrudur?",
+       "s": "Görselde aynı düzeneklere konmuş büyük ve küçük iki top verilmiştir. Ekrandaki gölgeler için hangisi doğrudur?\n![Aynı düzenekte biri büyük biri küçük iki top; ekrandaki gölgeler soru işaretiyle gösterilmiş](gorsel/golge-buyuk-kucuk.svg)",
        "c": [
         "Büyük topun gölgesi daha büyüktür.",
         "Küçük topun gölgesi daha büyüktür.",
@@ -7273,6 +7672,9 @@
        ],
        "a": "Büyük topun gölgesi daha büyüktür.",
        "x": "Diğer koşullar aynıysa büyük cisim büyük gölge oluşturur.",
+       "gorsel": [
+        "gorsel/golge-buyuk-kucuk.svg"
+       ],
        "id": "fen-4-3-t1-12",
        "kod": "FB.5.4.3"
       }
@@ -7282,7 +7684,7 @@
      "no": 2,
      "sorular": [
       {
-       "s": "Bir öğrenci el fenerini sabit tutup elini fenere yaklaştırıyor. Duvardaki gölge için ne gözler?",
+       "s": "Görseldeki öğrenci el fenerini sabit tutup elini ok yönünde fenere yaklaştırıyor. Duvardaki gölge için ne gözler?\n![El feneri sabit; el fenere doğru yaklaştırılıyor, duvarda elin gölgesi var](gorsel/el-golge.svg)",
        "c": [
         "Kaybolduğunu",
         "Büyüdüğünü",
@@ -7291,6 +7693,9 @@
        ],
        "a": "Büyüdüğünü",
        "x": "El ışık kaynağına yaklaşınca gölge büyür.",
+       "gorsel": [
+        "gorsel/el-golge.svg"
+       ],
        "id": "fen-4-3-t2-01",
        "kod": "FB.5.4.3"
       },
@@ -7321,7 +7726,7 @@
        "kod": "FB.5.4.3"
       },
       {
-       "s": "Karagöz oyununda tasvirin perdedeki gölgesini büyütmek isteyen oyuncu ne yapmalıdır?",
+       "s": "Görselde bir gölge oyunu düzeneği verilmiştir. Tasvirin perdedeki gölgesini büyütmek isteyen oyuncu ne yapmalıdır?\n![Gölge oyunu: arkada lamba, önde beyaz perde; çubuğa takılı insan biçimli bir tasvir lamba ile perde arasında](gorsel/golge-oyunu.svg)",
        "c": [
         "Işığı söndürmelidir.",
         "Tasviri ışık kaynağına yaklaştırmalıdır.",
@@ -7330,6 +7735,9 @@
        ],
        "a": "Tasviri ışık kaynağına yaklaştırmalıdır.",
        "x": "Cisim kaynağa yaklaştıkça gölge büyür.",
+       "gorsel": [
+        "gorsel/golge-oyunu.svg"
+       ],
        "id": "fen-4-3-t2-04",
        "kod": "FB.5.4.3"
       },
@@ -7347,7 +7755,7 @@
        "kod": "FB.5.4.3"
       },
       {
-       "s": "Bir küpün gölgesinin ekranda kare görünmesi neyi gösterir?",
+       "s": "Görseldeki küpün ekrandaki gölgesi kare görünüyor. Bu durum neyi gösterir?\n![Işık kaynağının önünde bir küp ve ekranda küpün kare şeklindeki gölgesi](gorsel/kup-golge.svg)",
        "c": [
         "Işık kaynağının kare olduğunu",
         "Gölgenin hep kare olduğunu",
@@ -7356,6 +7764,9 @@
        ],
        "a": "Gölgenin cismin dış hatlarına benzediğini",
        "x": "Gölge cismin ışığa bakan yüzünün dış çizgisine benzer.",
+       "gorsel": [
+        "gorsel/kup-golge.svg"
+       ],
        "id": "fen-4-3-t2-06",
        "kod": "FB.5.4.3"
       },
@@ -7443,7 +7854,7 @@
      "no": 3,
      "sorular": [
       {
-       "s": "Deney tablosu (ekran sabit): Cisim-kaynak uzaklığı 10 cm → gölge 30 cm; 20 cm → gölge 15 cm; 30 cm → gölge 10 cm. Bu verilerden hangi sonuca ulaşılır?",
+       "s": "Ekran sabitken yapılan bir deneyin sonuçları grafikte verilmiştir. Bu verilerden hangi sonuca ulaşılır?\n![Ekran sabitken: cisim kaynaktan 10 cm uzakta gölge 30 cm, 20 cm uzakta 15 cm, 30 cm uzakta 10 cm](gorsel/golge-grafik.svg)",
        "c": [
         "Cisim kaynaktan uzaklaştıkça gölge küçülür.",
         "Cisim kaynaktan uzaklaştıkça gölge büyür.",
@@ -7452,6 +7863,9 @@
        ],
        "a": "Cisim kaynaktan uzaklaştıkça gölge küçülür.",
        "x": "Uzaklık arttıkça gölge boyu azalmıştır.",
+       "gorsel": [
+        "gorsel/golge-grafik.svg"
+       ],
        "id": "fen-4-3-t3-01",
        "kod": "FB.5.4.3"
       },
@@ -7495,7 +7909,7 @@
        "kod": "FB.5.4.3"
       },
       {
-       "s": "Bir öğrenci aynı yerde aynı büyüklükte cam ve tahta iki levhayı el feneriyle aydınlatıyor. Hangi sonucu gözler?",
+       "s": "Görseldeki öğrenci aynı büyüklükte cam ve tahta iki levhayı aynı el feneriyle aydınlatıyor. Hangi sonucu gözler?\n![Aynı büyüklükte cam levha ve tahta levha, aynı el feneriyle aydınlatılıyor; arkalarındaki ekranda ne oluştuğu soru işaretiyle gösterilmiş](gorsel/cam-tahta-levha.svg)",
        "c": [
         "Sadece cam levhanın tam gölgesi oluşur.",
         "İkisinin de aynı gölgesi oluşur.",
@@ -7504,6 +7918,9 @@
        ],
        "a": "Sadece tahta levhanın tam gölgesi oluşur.",
        "x": "Cam saydamdır, ışığı geçirir; tahta saydam değildir.",
+       "gorsel": [
+        "gorsel/cam-tahta-levha.svg"
+       ],
        "id": "fen-4-3-t3-05",
        "kod": "FB.5.4.3"
       },
@@ -7573,7 +7990,7 @@
        "kod": "FB.5.4.3"
       },
       {
-       "s": "Bir topun gölgesini çizen öğrenci, ışık kaynağından topun üst ve alt kenarlarına iki ışın çizip ekrana uzatıyor. Ekranda bu iki ışının arasında kalan bölge nedir?",
+       "s": "Görselde bir topun gölgesini çizen öğrenci, ışık kaynağından topun üst ve alt kenarlarına iki ışın çizip ekrana uzatmıştır. Ekranda bu iki ışının arasında kalan ve soru işaretiyle gösterilen bölge nedir?\n![Işık kaynağından topun üst ve alt kenarlarına çizilen iki ışın ekrana uzatılmış; ekranda iki ışın arasında kalan bölge soru işaretiyle gösterilmiş](gorsel/golge-isin-bolge.svg)",
        "c": [
         "Işık kaynağı",
         "Topun yansıması",
@@ -7582,6 +7999,9 @@
        ],
        "a": "Tam gölge",
        "x": "Bu bölgeye ışık ulaşamaz.",
+       "gorsel": [
+        "gorsel/golge-isin-bolge.svg"
+       ],
        "id": "fen-4-3-t3-11",
        "kod": "FB.5.4.3"
       },
@@ -7682,7 +8102,7 @@
        "kod": "FB.5.4.3"
       },
       {
-       "s": "Bir öğrenci ışık kaynağını hareket ettirmeden ekranı geriye çekiyor (cismin yeri aynı). Gölge için ne beklenir?",
+       "s": "Görseldeki öğrenci ışık kaynağını ve cismi hareket ettirmeden ekranı ok yönünde geriye çekiyor. Gölge için ne beklenir?\n![Işık kaynağı ve top yerinde duruyor; ekran ok yönünde geriye çekiliyor](gorsel/golge-ekran-geri.svg)",
        "c": [
         "Gölge küçülür.",
         "Gölge büyür.",
@@ -7691,6 +8111,9 @@
        ],
        "a": "Gölge büyür.",
        "x": "Işınlar ekrana kadar daha uzun yol alıp daha çok açılır, gölge büyür.",
+       "gorsel": [
+        "gorsel/golge-ekran-geri.svg"
+       ],
        "id": "fen-4-3-t4-07",
        "kod": "FB.5.4.3"
       },
@@ -7708,7 +8131,7 @@
        "kod": "FB.5.4.3"
       },
       {
-       "s": "Bir öğrenci aynı topu kullanarak şu verileri topluyor: Kaynak-top 15 cm → gölge 24 cm; kaynak-top 30 cm → gölge 12 cm. Topu kaynaktan 20 cm uzağa koyarsa gölge boyunun hangi aralıkta olmasını bekler?",
+       "s": "Bir öğrenci aynı topu kullanarak görseldeki tabloda yer alan verileri topluyor. Topu kaynaktan 20 cm uzağa koyarsa gölge boyunun hangi aralıkta olmasını bekler?\n![Öğrencinin verileri: kaynak-top uzaklığı 15 cm iken gölge 24 cm, 30 cm iken gölge 12 cm, 20 cm iken soru işareti](gorsel/golge-veri.svg)",
        "c": [
         "12 cm'den küçük",
         "Tam 0 cm",
@@ -7717,6 +8140,9 @@
        ],
        "a": "12 cm ile 24 cm arasında",
        "x": "20 cm, 15 ile 30 cm arasında olduğu için gölge de iki değer arasında olur.",
+       "gorsel": [
+        "gorsel/golge-veri.svg"
+       ],
        "id": "fen-4-3-t4-09",
        "kod": "FB.5.4.3"
       },
@@ -7747,7 +8173,7 @@
        "kod": "FB.5.4.3"
       },
       {
-       "s": "Bir öğrenci kum saati şeklindeki bir vazonun gölgesini duvarda kum saati şeklinde görüyor. Vazoyu döndürmeden ışık kaynağına yaklaştırırsa ne değişir?",
+       "s": "Görselde kum saati şeklindeki bir vazonun duvardaki gölgesi verilmiştir. Vazo döndürülmeden ok yönünde ışık kaynağına yaklaştırılırsa ne değişir?\n![Kum saati biçimli vazo ışık kaynağı ile duvar arasında; duvarda kum saati biçimli gölge; vazo ok yönünde kaynağa yaklaştırılıyor](gorsel/vazo-golge.svg)",
        "c": [
         "Gölgenin şekli aynı kalır, büyüklüğü artar.",
         "Gölge küçülür.",
@@ -7756,6 +8182,9 @@
        ],
        "a": "Gölgenin şekli aynı kalır, büyüklüğü artar.",
        "x": "Şekil cismin dış hatlarına bağlıdır; uzaklık değişince sadece büyüklük değişir.",
+       "gorsel": [
+        "gorsel/vazo-golge.svg"
+       ],
        "id": "fen-4-3-t4-12",
        "kod": "FB.5.4.3"
       }
