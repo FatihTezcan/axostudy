@@ -171,3 +171,27 @@ python3 kaynaklar/fen/pdf/kitap.py    # fen.json → soru bankası PDF'i (Chrome
 ### Öğretmen kontrolü bekleyenler
 
 - Soruların, çalışma notlarının ve açıklamaların tamamı. Henüz bir bilişim öğretmeni incelemedi.
+
+## Din Kültürü ve Ahlak Bilgisi (5. sınıf)
+
+### Resmî kaynaklar (MEB)
+
+- [TYMM Din Kültürü ve Ahlak Bilgisi Dersi (Temel Eğitim) öğretim programı](https://tymm.meb.gov.tr/ogretim-programlari/din-kulturu-ve-ahlak-bilgisi-dersi-temel-egitim/6), 5. sınıf ünite sayfaları. Hazırlık sırasında okulların yayımladığı [konu ve kazanım listesi](https://nerminahmethasoglukizaihl.meb.k12.tr/meb_iys_dosyalar/34/40/768307/dosyalar/2025_02/11103426_10214200_5.sinifdinkulturuburslulukkonuvekazanimlaritymmkapsaminda2025.pdf) ve [Aydın İl MEB'in ortak yazılı belgesi](https://aydin.meb.gov.tr/meb_iys_dosyalar/2024_09/23151931_dinkulturuveahlakbilgisi_ortaokul.pdf) de kullanıldı.
+- Üniteler: 1. Allah İnancı, 2. Namaz, 3. Kur'an-ı Kerim, 4. Peygamber Kıssaları, 5. Mimarimizde Dinî Motifler (18 öğrenme çıktısı).
+
+### Repodaki içerik
+
+| Dosya | Ne var |
+|---|---|
+| [kaynaklar/din/README.md](din/README.md) | İçeriğin açıklaması, düzenleme ve derleme talimatı |
+| [kaynaklar/din/kaynak/](din/kaynak/) | 5 ünitenin çalışma notları ve 4'er testi (düz metin, düzenlenebilir) |
+| [kaynaklar/din/kaynak/seviye.md](din/kaynak/seviye.md) | 15 soruluk seviye belirleme sınavı ve puanlama kuralları |
+| [kaynaklar/din/din.json](din/din.json) | Uygulamanın kullanacağı derlenmiş veri (240 test sorusu + 15 seviye sorusu) |
+| [kaynaklar/din/pdf/din-5-soru-bankasi.pdf](din/pdf/din-5-soru-bankasi.pdf) | Basılabilir konu özetli soru bankası (67 sayfa) |
+
+### Öğretmen kontrolü bekleyenler
+
+- Soruların ve çalışma notlarının tamamı. Henüz bir öğretmen incelemedi.
+- Kıssa seçimi (8 peygamber) ve cami örnekleri ders kitabıyla karşılaştırılmalı. Programın 4. ünitede andığı kıssalar Hz. Nuh, Hz. İbrahim, Hz. Musa ve Hz. İsa (ayrıca Hz. Meryem).
+- Sure ve duaların okunuş ve meal metinleri ders kitabındaki metinle aynı olmayabilir.
+
