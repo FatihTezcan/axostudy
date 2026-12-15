@@ -4164,3 +4164,19 @@ body::before {
     animation: none;
   }
 }
+
+/* ---------- Soru görselleri (kaynaklar/<ders>/gorsel) ---------- */
+.rich-img {
+  display: block;
+  max-width: 100%;
+  max-height: 240px;
+  height: auto;
+  margin: 6px 0;
+  border-radius: 10px;
+}
+/* Şık olarak gelen görsel: küçük ve satır içinde */
+button .rich-img,
+.level-review .rich-img {
+  max-height: 96px;
+  margin: 2px 0;
+}

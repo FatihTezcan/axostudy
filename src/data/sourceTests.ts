@@ -47,14 +47,54 @@ interface SourceSubject {
 
 export type LevelStatus = 'eksik' | 'tekrar' | 'tamam';
 
+/** kaynaklar/<ders>/gorsel/*.svg → derlenmiş dosya adresi */
+const IMAGE_URLS = import.meta.glob('../../kaynaklar/*/gorsel/*.svg', {
+  query: '?url',
+  import: 'default',
+  eager: true,
+}) as Record<string, string>;
+
+/** Metindeki `![açıklama](gorsel/x.svg)` yollarını o dersin görsel adresine çevirir. */
+function resolveImages(text: string, ders: string): string {
+  return text.replace(/\]\((gorsel\/[^)\s]+)\)/g, (all, path: string) => {
+    const url = IMAGE_URLS[`../../kaynaklar/${ders}/${path}`];
+    return url ? `](${url})` : all;
+  });
+}
+
+function withImages<Q extends SourceQuestion>(q: Q, ders: string): Q {
+  return {
+    ...q,
+    s: resolveImages(q.s, ders),
+    c: q.c.map((c) => resolveImages(c, ders)),
+    a: resolveImages(q.a, ders),
+    x: resolveImages(q.x, ders),
+  };
+}
+
+/** Kaynağı bir kez dolaşıp soru, şık ve açıklamalardaki görsel yollarını çözer. */
+function prepare(raw: unknown): SourceSubject {
+  const subject = raw as SourceSubject;
+  const ders = subject.ders;
+  return {
+    ...subject,
+    konular: subject.konular.map((k) => ({
+      ...k,
+      not: resolveImages(k.not ?? '', ders),
+      testler: k.testler.map((t) => ({ ...t, sorular: t.sorular.map((q) => withImages(q, ders)) })),
+    })),
+    seviyeBelirleme: subject.seviyeBelirleme && {
+      ...subject.seviyeBelirleme,
+      sorular: subject.seviyeBelirleme.sorular.map((q) => withImages(q, ders)),
+    },
+  };
+}
+
 /** Testleri uygulamaya bağlı dersler. Sosyal ve İngilizce testlerinde görsel var, onlar henüz bağlı değil. */
-const SOURCES = [fenJson, matematikJson, turkceJson, dinJson] as unknown as SourceSubject[];
+const SOURCES = [fenJson, matematikJson, turkceJson, dinJson].map(prepare);
 
 /** Notlar ve PDF için bütün derslerin kaynağı. */
-const NOTE_SOURCES = [
-  ...SOURCES,
-  ...([sosyalJson, ingilizceJson] as unknown as SourceSubject[]),
-];
+const NOTE_SOURCES = [...SOURCES, ...[sosyalJson, ingilizceJson].map(prepare)];
 
 /** Bir testteki soru sayısı. Çok konulu Fen ünitelerinde de toplam bu kadar olur. */
 export const TEST_LENGTH = 12;
@@ -235,9 +275,16 @@ export function pickSourceTest(
   return questions.length > 0 ? questions : null;
 }
 
-/** Raporda tek satır: ilk paragraf, kalın işaretleri olmadan. */
+/** Raporda tek satır: görseller çıkarılmış ilk paragraf, kalın işaretleri olmadan. */
 function plainPrompt(text: string): string {
-  return text.split('\n')[0].replace(/\*\*/g, '').trim();
+  const firstLine = text
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, '')
+    .split('\n')
+    .map((l) => l.trim())
+    .find((l) => l.length > 0);
+  if (firstLine) return firstLine.replace(/\*\*/g, '');
+  const alt = /!\[([^\]]*)\]/.exec(text)?.[1];
+  return alt ? `Görsel: ${alt}` : '';
 }
 
 /** Kaynak sorularının metni (öğretmen raporunda "zorlanılan sorular" için). */
@@ -291,7 +338,7 @@ export function unitLevelCheck(unit: CurriculumUnit): LevelCheck | null {
   if (!seviye || topics.length === 0) return null;
   const ids = new Set(topics.map((t) => t.id));
   const questions = seviye.sorular
-    .filter((q) => ids.has(q.konu) && !q.gorsel?.length)
+    .filter((q) => ids.has(q.konu))
     .map((q) => {
       // Seviye tespitinde açıklama sınav bitince, doğru cevapla birlikte gösterilir;
       // bu yüzden kaynaktaki açıklama (q.x) cevabı ele verse de olduğu gibi kullanılır.
