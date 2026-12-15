@@ -9,9 +9,9 @@
 
   --ink-primary: #0a2a33;
   --ink-secondary: #2e5560;
-  --ink-muted: #4f7580;
+  --ink-muted: #416571;
 
-  --brand-teal: #14808a;
+  --brand-teal: #0f747e;
   --brand-teal-dark: #0c5f68;
   --brand-teal-soft: #d4eff0;
 
@@ -21,7 +21,7 @@
   --accent-amber: #c98418;
   --accent-amber-soft: #fff0cc;
 
-  --accent-sage: #1c8a5c;
+  --accent-sage: #167a4f;
   --accent-sage-soft: #daf5e8;
 
   --glow: #3de6c4;
@@ -1376,4 +1376,20 @@ body::before {
   font-weight: 800;
   font-size: 1.25em;
   color: var(--brand-teal-dark);
+}
+
+/* Üst çubuk koyu: yazı rengi açık değişkenden gelsin, yumuşak düğme de açık yazılı olsun */
+.top-bar {
+  color: var(--ink-primary);
+}
+
+.top-bar .btn-soft {
+  background: transparent;
+  border: 1.5px solid rgba(234, 252, 248, 0.4);
+  color: var(--ink-primary);
+}
+
+.top-bar .btn-soft:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: #eafcf8;
 }

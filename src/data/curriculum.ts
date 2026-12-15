@@ -8,7 +8,7 @@ export const SUBJECTS: SubjectMeta[] = [
     waterTint: '#BCE5EB',
     waterDeep: '#84C9D6',
     bankTint: '#EAF5F3',
-    accent: '#2B8396',
+    accent: '#277687',
     note: '2026–2027 MEB sırası: Geometrik Şekiller ile başlar',
   },
   {
@@ -18,7 +18,7 @@ export const SUBJECTS: SubjectMeta[] = [
     waterTint: '#BDEBD9',
     waterDeep: '#7FD1B5',
     bankTint: '#ECF7F1',
-    accent: '#288C6F',
+    accent: '#237B62',
     note: 'Her üniteden Fen Laboratuvarı malzemesi kazanılır',
   },
   {
@@ -28,7 +28,7 @@ export const SUBJECTS: SubjectMeta[] = [
     waterTint: '#CFE6DC',
     waterDeep: '#95C6B5',
     bankTint: '#F6F2EA',
-    accent: '#C46854',
+    accent: '#A55747',
     note: '6 tema · Okuma, anlama ve dil zenginliği',
   },
   {
@@ -38,7 +38,7 @@ export const SUBJECTS: SubjectMeta[] = [
     waterTint: '#C8E2E8',
     waterDeep: '#8EBBC7',
     bankTint: '#F5F0E6',
-    accent: '#B57B3A',
+    accent: '#91622E',
     note: 'Birlikte yaşam, ortak miras ve demokrasi',
   },
   {
@@ -48,7 +48,7 @@ export const SUBJECTS: SubjectMeta[] = [
     waterTint: '#C4E0F2',
     waterDeep: '#8BBFE3',
     bankTint: '#EEF4FA',
-    accent: '#4A76B5',
+    accent: '#466FAA',
     note: '8 tema · Günlük yaşam ve doğa İngilizcesi',
   },
 ];

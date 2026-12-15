@@ -463,9 +463,9 @@ export const FenLabView: React.FC<FenLabViewProps> = ({
                         display: 'inline-flex',
                         alignItems: 'center',
                         gap: 6,
-                        fontSize: 11.5,
+                        fontSize: 12,
                         fontWeight: 800,
-                        color: trait.liquidColor,
+                        color: 'var(--ink-secondary)',
                       }}
                     >
                       <span
