@@ -36,7 +36,8 @@ haftalar: 22-23
 - ✗ "Cam bardak da tam gölge oluşturur." → Saydam maddeler ışığı geçirir, tam gölge oluşturmaz.
 
 ## Test 1
-1. [FB.5.4.3] Saydam olmayan bir cismin ışığın yolunu kesmesiyle arkasında oluşan karanlık bölgeye ne ad verilir?
+1. [FB.5.4.3] Görselde ışık kaynağı ile ekran arasına saydam olmayan bir cisim konmuştur. Ekranda soru işaretiyle gösterilen karanlık bölgeye ne ad verilir?
+   ![Işık kaynağı, top ve ekran; ekrandaki karanlık bölge soru işaretli okla gösterilmiş](gorsel/golge-temel.svg)
    + Tam gölge
    - Işık kaynağı
    - Işın
@@ -72,7 +73,8 @@ haftalar: 22-23
    - Her zaman daireye
    - Ekranın şekline
    > Gölgenin şekli cismin dış hatlarına benzer.
-7. [FB.5.4.3] Ekran sabitken cisim ışık kaynağına yaklaştırılırsa gölge nasıl değişir?
+7. [FB.5.4.3] Görseldeki düzenekte ekran sabitken cisim ok yönünde ışık kaynağına yaklaştırılıyor. Gölge nasıl değişir?
+   ![Işık kaynağı, top ve ekran düzeneği; top, ok yönünde ışık kaynağına doğru yaklaştırılıyor](gorsel/golge-yaklastir.svg)
    + Büyür.
    - Küçülür.
    - Değişmez.
@@ -102,7 +104,8 @@ haftalar: 22-23
    - Cismin ortasından yukarı doğru
    - Gözden cisme doğru
    > Kaynaktan cismin kenarlarına teğet ışınlar çizilip ekrana uzatılır.
-12. [FB.5.4.3] Aynı yerde duran büyük ve küçük iki top için hangisi doğrudur?
+12. [FB.5.4.3] Görselde aynı düzeneklere konmuş büyük ve küçük iki top verilmiştir. Ekrandaki gölgeler için hangisi doğrudur?
+   ![Aynı düzenekte biri büyük biri küçük iki top; ekrandaki gölgeler soru işaretiyle gösterilmiş](gorsel/golge-buyuk-kucuk.svg)
    + Büyük topun gölgesi daha büyüktür.
    - Küçük topun gölgesi daha büyüktür.
    - Gölgeleri eşittir.
@@ -110,7 +113,8 @@ haftalar: 22-23
    > Diğer koşullar aynıysa büyük cisim büyük gölge oluşturur.
 
 ## Test 2
-1. [FB.5.4.3] Bir öğrenci el fenerini sabit tutup elini fenere yaklaştırıyor. Duvardaki gölge için ne gözler?
+1. [FB.5.4.3] Görseldeki öğrenci el fenerini sabit tutup elini ok yönünde fenere yaklaştırıyor. Duvardaki gölge için ne gözler?
+   ![El feneri sabit; el fenere doğru yaklaştırılıyor, duvarda elin gölgesi var](gorsel/el-golge.svg)
    + Büyüdüğünü
    - Küçüldüğünü
    - Kaybolduğunu
@@ -128,7 +132,8 @@ haftalar: 22-23
    - Sadece sarı kartonun gölgesi renklidir.
    - Gölgeler beyazdır.
    > Gölge renk taşımaz.
-4. [FB.5.4.3] Karagöz oyununda tasvirin perdedeki gölgesini büyütmek isteyen oyuncu ne yapmalıdır?
+4. [FB.5.4.3] Görselde bir gölge oyunu düzeneği verilmiştir. Tasvirin perdedeki gölgesini büyütmek isteyen oyuncu ne yapmalıdır?
+   ![Gölge oyunu: arkada lamba, önde beyaz perde; çubuğa takılı insan biçimli bir tasvir lamba ile perde arasında](gorsel/golge-oyunu.svg)
    + Tasviri ışık kaynağına yaklaştırmalıdır.
    - Tasviri perdeye yaklaştırmalıdır.
    - Işığı söndürmelidir.
@@ -140,7 +145,8 @@ haftalar: 22-23
    - Yarı saydam maddenin
    - Hiçbirinin
    > Tam gölge, ışığı hiç geçirmeyen maddelerin arkasında oluşur.
-6. [FB.5.4.3] Bir küpün gölgesinin ekranda kare görünmesi neyi gösterir?
+6. [FB.5.4.3] Görseldeki küpün ekrandaki gölgesi kare görünüyor. Bu durum neyi gösterir?
+   ![Işık kaynağının önünde bir küp ve ekranda küpün kare şeklindeki gölgesi](gorsel/kup-golge.svg)
    + Gölgenin cismin dış hatlarına benzediğini
    - Gölgenin hep kare olduğunu
    - Işık kaynağının kare olduğunu
@@ -184,7 +190,8 @@ haftalar: 22-23
    > Tek bir değişken değiştirilip diğerleri sabit tutulmalıdır.
 
 ## Test 3
-1. [FB.5.4.3] Deney tablosu (ekran sabit): Cisim-kaynak uzaklığı 10 cm → gölge 30 cm; 20 cm → gölge 15 cm; 30 cm → gölge 10 cm. Bu verilerden hangi sonuca ulaşılır?
+1. [FB.5.4.3] Ekran sabitken yapılan bir deneyin sonuçları grafikte verilmiştir. Bu verilerden hangi sonuca ulaşılır?
+   ![Ekran sabitken: cisim kaynaktan 10 cm uzakta gölge 30 cm, 20 cm uzakta 15 cm, 30 cm uzakta 10 cm](gorsel/golge-grafik.svg)
    + Cisim kaynaktan uzaklaştıkça gölge küçülür.
    - Cisim kaynaktan uzaklaştıkça gölge büyür.
    - Uzaklık gölgeyi etkilemez.
@@ -208,7 +215,8 @@ haftalar: 22-23
    - Gölge 15 cm olmalıdır.
    - Gölge hiç oluşmaz.
    > Uzaklık arttıkça gölge küçülmektedir.
-5. [FB.5.4.3] Bir öğrenci aynı yerde aynı büyüklükte cam ve tahta iki levhayı el feneriyle aydınlatıyor. Hangi sonucu gözler?
+5. [FB.5.4.3] Görseldeki öğrenci aynı büyüklükte cam ve tahta iki levhayı aynı el feneriyle aydınlatıyor. Hangi sonucu gözler?
+   ![Aynı büyüklükte cam levha ve tahta levha, aynı el feneriyle aydınlatılıyor; arkalarındaki ekranda ne oluştuğu soru işaretiyle gösterilmiş](gorsel/cam-tahta-levha.svg)
    + Sadece tahta levhanın tam gölgesi oluşur.
    - Sadece cam levhanın tam gölgesi oluşur.
    - İkisinin de aynı gölgesi oluşur.
@@ -244,7 +252,8 @@ haftalar: 22-23
    - Hiç gölge oluşmaz.
    - Gölge kaynağın büyüklüğündedir.
    > Cisim ekrana yaklaştıkça gölgesi cismin boyutuna yaklaşır.
-11. [FB.5.4.3] Bir topun gölgesini çizen öğrenci, ışık kaynağından topun üst ve alt kenarlarına iki ışın çizip ekrana uzatıyor. Ekranda bu iki ışının arasında kalan bölge nedir?
+11. [FB.5.4.3] Görselde bir topun gölgesini çizen öğrenci, ışık kaynağından topun üst ve alt kenarlarına iki ışın çizip ekrana uzatmıştır. Ekranda bu iki ışının arasında kalan ve soru işaretiyle gösterilen bölge nedir?
+   ![Işık kaynağından topun üst ve alt kenarlarına çizilen iki ışın ekrana uzatılmış; ekranda iki ışın arasında kalan bölge soru işaretiyle gösterilmiş](gorsel/golge-isin-bolge.svg)
    + Tam gölge
    - Aydınlık bölge
    - Işık kaynağı
@@ -294,7 +303,8 @@ haftalar: 22-23
    - Aynıdır.
    - Renklidir.
    > Yarı saydam madde ışığın bir kısmını geçirdiği için tam gölge oluşturmaz.
-7. [FB.5.4.3] Bir öğrenci ışık kaynağını hareket ettirmeden ekranı geriye çekiyor (cismin yeri aynı). Gölge için ne beklenir?
+7. [FB.5.4.3] Görseldeki öğrenci ışık kaynağını ve cismi hareket ettirmeden ekranı ok yönünde geriye çekiyor. Gölge için ne beklenir?
+   ![Işık kaynağı ve top yerinde duruyor; ekran ok yönünde geriye çekiliyor](gorsel/golge-ekran-geri.svg)
    + Gölge büyür.
    - Gölge küçülür.
    - Gölge kaybolur.
@@ -306,7 +316,8 @@ haftalar: 22-23
    - Sadece saydam bir çubuk
    - Işık kaynağı olmadan bir çubuk
    > Gölge için ışık kaynağı ve saydam olmayan bir cisim gerekir.
-9. [FB.5.4.3] Bir öğrenci aynı topu kullanarak şu verileri topluyor: Kaynak-top 15 cm → gölge 24 cm; kaynak-top 30 cm → gölge 12 cm. Topu kaynaktan 20 cm uzağa koyarsa gölge boyunun hangi aralıkta olmasını bekler?
+9. [FB.5.4.3] Bir öğrenci aynı topu kullanarak görseldeki tabloda yer alan verileri topluyor. Topu kaynaktan 20 cm uzağa koyarsa gölge boyunun hangi aralıkta olmasını bekler?
+   ![Öğrencinin verileri: kaynak-top uzaklığı 15 cm iken gölge 24 cm, 30 cm iken gölge 12 cm, 20 cm iken soru işareti](gorsel/golge-veri.svg)
    + 12 cm ile 24 cm arasında
    - 24 cm'den büyük
    - 12 cm'den küçük
@@ -324,7 +335,8 @@ haftalar: 22-23
    - Saydam olmayan cisimler ışığı geçirir.
    - Gölge ışık kaynağının içinde oluşur.
    > Işınlar düz çizilmelidir; cismin arkasında gölge oluşur.
-12. [FB.5.4.3] Bir öğrenci kum saati şeklindeki bir vazonun gölgesini duvarda kum saati şeklinde görüyor. Vazoyu döndürmeden ışık kaynağına yaklaştırırsa ne değişir?
+12. [FB.5.4.3] Görselde kum saati şeklindeki bir vazonun duvardaki gölgesi verilmiştir. Vazo döndürülmeden ok yönünde ışık kaynağına yaklaştırılırsa ne değişir?
+   ![Kum saati biçimli vazo ışık kaynağı ile duvar arasında; duvarda kum saati biçimli gölge; vazo ok yönünde kaynağa yaklaştırılıyor](gorsel/vazo-golge.svg)
    + Gölgenin şekli aynı kalır, büyüklüğü artar.
    - Gölgenin şekli daire olur.
    - Gölge küçülür.

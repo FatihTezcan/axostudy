@@ -32,7 +32,8 @@ Işık bir maddeye çarptığında madde ışığı **tamamen**, **kısmen** ge�
 - ✗ "Su her zaman saydamdır." → Bulanık su yarı saydamdır.
 
 ## Test 1
-1. [FB.5.4.2] Işığı tamamen geçiren maddelere ne ad verilir?
+1. [FB.5.4.2] Görselde el fenerinin ışığı K, L ve M maddelerine tutulmuş ve arkalarındaki ekranlar gösterilmiştir. Işığı tamamen geçiren K maddesi gibi maddelere ne ad verilir?
+   ![El feneri ışığı üç maddeye tutuluyor: K’nin arkasındaki ekran çok aydınlık, L’nin arkasındaki az aydınlık, M’nin arkasındaki karanlık](gorsel/isik-gecirme-uc.svg)
    + Saydam madde
    - Yarı saydam madde
    - Saydam olmayan madde
@@ -56,12 +57,13 @@ Işık bir maddeye çarptığında madde ışığı **tamamen**, **kısmen** ge�
    - Buzlu cam
    - Karton
    > Pencere camı ışığı tamamen geçirir.
-5. [FB.5.4.2] Hangisi yarı saydam bir maddedir?
-   + Tül perde
-   - Temiz su
-   - Taş
-   - Metal tepsi
-   > Tül perde ışığın bir kısmını geçirir.
+5. [FB.5.4.2] Görseldeki tül perdenin arkasındaki ağaç bulanık görünüyor. Tül perde ışığı geçirme durumuna göre hangi gruptadır?
+   ![Pencereye asılmış ince, beyaz tül perde; dışarıdaki ağaç perdenin arkasından bulanık görünüyor](gorsel/tul-perde.svg)
+   + Yarı saydam
+   - Saydam
+   - Saydam olmayan
+   - Işık kaynağı
+   > Tül perde ışığın bir kısmını geçirir; arkası bulanık görünür. Bu yüzden yarı saydamdır.
 6. [FB.5.4.2] Hangisi saydam olmayan bir maddedir?
    + Tahta
    - Hava
@@ -74,7 +76,8 @@ Işık bir maddeye çarptığında madde ışığı **tamamen**, **kısmen** ge�
    - Hiç görünmez
    - Daha büyük
    > Işığın bir kısmı geçtiği için arkadaki cisim bulanık görünür.
-8. [FB.5.4.2] Banyo pencerelerinde buzlu cam kullanılmasının nedeni nedir?
+8. [FB.5.4.2] Görseldeki banyo penceresinde buzlu cam kullanılmıştır. Bunun nedeni nedir?
+   ![Banyo penceresinde buzlu cam: ışık içeri giriyor ama dışarıdan içerisi net görünmüyor](gorsel/buzlu-cam-pencere.svg)
    + Işık geçerken içerinin net görünmemesi
    - Işığın hiç girmemesi
    - Odanın ısınması
@@ -118,7 +121,8 @@ Işık bir maddeye çarptığında madde ışığı **tamamen**, **kısmen** ge�
    - Işık kaynağı
    - Her zaman saydam olmayan
    > Çamur ışığın bir kısmını engeller; arkası bulanık görünür.
-3. [FB.5.4.2] Tek kat tül perdeden ışık geçerken beş kat üst üste konulan tülden çok az ışık geçiyor. Bu gözlemin sonucu hangisidir?
+3. [FB.5.4.2] Görselde tek kat tülden ve beş kat üst üste konmuş tülden geçen ışık gösterilmiştir. Bu gözlemin sonucu hangisidir?
+   ![Fenerin önüne konan tek kat tülden geçen ışık ekranda parlak; beş kat üst üste tülden geçen ışık çok sönük](gorsel/tul-kat.svg)
    + Kalınlık arttıkça geçen ışık azalır.
    - Kalınlık arttıkça geçen ışık artar.
    - Tülün rengi değişmiştir.
@@ -130,7 +134,8 @@ Işık bir maddeye çarptığında madde ışığı **tamamen**, **kısmen** ge�
    - Ürünlerin bulanık görünmesi
    - Mağazanın karanlık kalması
    > Saydam cam arkasının net görünmesini sağlar.
-5. [FB.5.4.2] Derin denizlerin dibinin karanlık olmasının nedeni hangisidir?
+5. [FB.5.4.2] Görselde derine inildikçe denizin karardığı gösterilmiştir. Derin denizlerin dibinin karanlık olmasının nedeni hangisidir?
+   ![Denizin kesiti: yüzeyde Güneş ışığı var, derine inildikçe ışık azalıyor ve dip karanlık](gorsel/deniz-derinlik.svg)
    + Su kalınlaştıkça ışığın derine ulaşamaması
    - Suyun ışık kaynağı olması
    - Suyun saydam olmayan bir madde olması
@@ -154,7 +159,8 @@ Işık bir maddeye çarptığında madde ışığı **tamamen**, **kısmen** ge�
    - Saydam olmayan
    - Işık kaynağı
    > Arkası net görünen madde saydamdır, rengi olsa da.
-9. [FB.5.4.2] Bir sera örtüsü hangi maddeden yapılmamalıdır?
+9. [FB.5.4.2] Görseldeki sera bitki yetiştirmek için kullanılıyor. Seranın örtüsü hangi maddeden yapılmamalıdır?
+   ![Bitkilerin yetiştirildiği, üstü örtülü bir sera](gorsel/sera.svg)
    + Saydam olmayan
    - Saydam
    - Yarı saydam
@@ -186,7 +192,8 @@ Işık bir maddeye çarptığında madde ışığı **tamamen**, **kısmen** ge�
    - Saydam olmayan, yarı saydam, saydam
    - Saydam, saydam olmayan, yarı saydam
    > Geçen ışık miktarına göre maddeler etiketlenir.
-2. [FB.5.4.2] Bir deneyde aynı kâğıttan 1, 3 ve 6 kat yapılıp arkalarına el feneri tutuluyor. Bu deneyde bağımsız değişken hangisidir?
+2. [FB.5.4.2] Görseldeki deneyde aynı kâğıttan 1, 3 ve 6 katlı parçalar yapılıp arkalarına el feneri tutuluyor. Bu deneyde bağımsız değişken hangisidir?
+   ![Aynı kâğıttan yapılmış 1, 3 ve 6 katlı kâğıtların arkasına el feneri tutuluyor; her birinin önünde ekran var](gorsel/kagit-kat-deney.svg)
    + Kâğıdın kat sayısı (kalınlığı)
    - Arkadan geçen ışık miktarı
    - El fenerinin türü
@@ -210,13 +217,15 @@ Işık bir maddeye çarptığında madde ışığı **tamamen**, **kısmen** ge�
    - Tuğla
    - Tahta
    > Yarı saydam buzlu cam ışık geçirir ama net görüntü vermez.
-6. [FB.5.4.2] Bir bardak suya azar azar süt eklenip el fenerinin ışığı bardaktan geçiriliyor. Süt arttıkça ne gözlenir?
+6. [FB.5.4.2] Görseldeki gibi bardaklardaki suya giderek daha çok süt eklenip el fenerinin ışığı bardaklardan geçiriliyor. Süt arttıkça ne gözlenir?
+   ![Üç bardak su: birincide hiç süt yok, ikincide biraz, üçüncüde daha çok süt var; fener ışığı bardaklardan geçiyor](gorsel/sut-su.svg)
    + Geçen ışık azalır, su önce yarı saydam sonra opağa yakın hâle gelir.
    - Geçen ışık artar.
    - Su ışık kaynağı olur.
    - Hiçbir değişiklik olmaz.
    > Süt parçacıkları ışığı engelledikçe geçirgenlik azalır.
-7. [FB.5.4.2] Bir öğrenci üç maddeyi gözlemliyor: X'in arkasındaki yazı net okunuyor, Y'nin arkasındaki yazı bulanık, Z'nin arkasındaki yazı hiç görünmüyor. X, Y, Z için hangisi doğrudur?
+7. [FB.5.4.2] Bir öğrenci üç maddenin arkasına aynı yazıyı koyup gözlem yapıyor; gördükleri görseldeki gibidir. X, Y, Z için hangisi doğrudur?
+   ![Üç maddenin arkasına konan "FEN" yazısı: X’in arkasındaki yazı net, Y’nin arkasındaki bulanık, Z’nin arkasındaki hiç görünmüyor](gorsel/yazi-xyz.svg)
    + X saydam, Y yarı saydam, Z saydam olmayan
    - X yarı saydam, Y saydam, Z saydam olmayan
    - X saydam olmayan, Y saydam, Z yarı saydam
@@ -254,13 +263,15 @@ Işık bir maddeye çarptığında madde ışığı **tamamen**, **kısmen** ge�
    > Yarı saydam kapak ışığı geçirir ama yumuşatır.
 
 ## Test 4
-1. [FB.5.4.2] Ayşe odasına ışığın girmesini ama komşuların içeriyi net görememesini istiyor; geceleri ise odasını tamamen karartmak istiyor. Hangi perde düzeni en uygundur?
+1. [FB.5.4.2] Ayşe odasına ışığın girmesini ama komşuların içeriyi net görememesini istiyor; geceleri ise odasını tamamen karartmak istiyor. Görseldeki tül perde ve kalın bir karartma perdesi olduğuna göre hangi düzen en uygundur?
+   ![Pencereye asılmış ince, beyaz tül perde; dışarıdaki ağaç perdenin arkasından bulanık görünüyor](gorsel/tul-perde.svg)
    + Gündüz tül perde, gece kalın karartma perdesi
    - Gündüz karartma perdesi, gece tül perde
    - Her zaman tül perde
    - Hiç perde kullanmamak
    > Tül yarı saydam, karartma perdesi saydam olmayandır.
-2. [FB.5.4.2] Bir deneyde farklı malzemeler için ışık ölçerle geçen ışık ölçülüyor: A: 100, B: 40, C: 0, D: 95 birim. Hangi malzemeler saydam olarak etiketlenir?
+2. [FB.5.4.2] Bir deneyde farklı malzemelerden geçen ışık ölçülmüş ve sonuçlar grafikte gösterilmiştir. Hangi malzemeler saydam olarak etiketlenir?
+   ![Işık ölçerle ölçülen, malzemeden geçen ışık: A 100, B 40, C 0, D 95 birim](gorsel/isik-olcer.svg)
    + A ve D
    - Yalnız A
    - B ve C
@@ -320,7 +331,8 @@ Işık bir maddeye çarptığında madde ışığı **tamamen**, **kısmen** ge�
    - İçerinin net görünmesini sağlamak
    - Kapıyı ısıtmak
    > Buzlu cam yarı saydamdır.
-12. [FB.5.4.2] Kalınlığı farklı üç cam levhadan (1 cm, 5 cm, 20 cm) geçen ışık ölçülüyor. Hangi sonuç beklenir?
+12. [FB.5.4.2] Görseldeki kalınlıkları farklı üç cam levhaya aynı fenerle ışık tutuluyor ve geçen ışık ölçülüyor. Hangi sonuç beklenir?
+   ![Kalınlığı 1 cm, 5 cm ve 20 cm olan üç cam levha; her birine aynı fenerle ışık tutuluyor](gorsel/cam-kalinlik.svg)
    + En çok ışık 1 cm'lik camdan, en az 20 cm'lik camdan geçer.
    - En çok ışık 20 cm'lik camdan geçer.
    - Üçünden de aynı miktarda ışık geçer.

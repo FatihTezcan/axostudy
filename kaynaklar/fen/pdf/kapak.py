@@ -77,6 +77,7 @@ KAPAK = f'''<section class="kapak">
     <ul>
       <li>Her soru programdaki öğrenme çıktısına göre kodlu</li>
       <li>Bağlam ve beceri temelli yeni soru modeli</li>
+      <li>%RESIM% resimli soru: deney düzeneği, devre, grafik</li>
       <li>MEB 2026-2027 yıllık planındaki konu sırasıyla</li>
     </ul>
   </div>

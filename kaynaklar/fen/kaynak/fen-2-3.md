@@ -45,12 +45,13 @@ haftalar: 12
    - Mıknatıs kuvveti
    - Esneklik
    > Sürtünme kuvveti harekete zıt yönde oluşur ve hareketi zorlaştırır.
-2. [FB.5.2.4] Sürtünme kuvvetinin yönü için hangisi doğrudur?
-   + Harekete zıt yöndedir.
-   - Hareketle aynı yöndedir.
-   - Her zaman yukarı doğrudur.
-   - Yönü yoktur.
-   > Sürtünme, hareketi zorlaştırmak için ters yönde etki eder.
+2. [FB.5.2.4] Görselde zeminde sağa doğru kayan bir kutu ve dört ok verilmiştir. Kutuya etki eden sürtünme kuvvetinin yönünü hangi ok gösterir?
+   ![Zeminde sağa doğru kayan kutu; kutudan dört yöne çıkan numaralı oklar: 1 sağa, 2 sola, 3 yukarı, 4 aşağı](gorsel/surtunme-yon.svg)
+   + 2
+   - 1
+   - 3
+   - 4
+   > Sürtünme kuvveti harekete zıt yöndedir. Kutu sağa kaydığı için sürtünme kuvveti sola doğrudur (2 numaralı ok).
 3. [FB.5.2.4] Hangi yüzeyde sürtünme kuvveti en fazladır?
    + Kum
    - Buz
@@ -69,7 +70,8 @@ haftalar: 12
    - Ağırlık
    - Esneklik
    > Sudaki sürtünme etkisine su direnci denir.
-6. [FB.5.2.4] Paraşütün paraşütçüyü yavaşça yere indirmesini sağlayan nedir?
+6. [FB.5.2.4] Görseldeki paraşütün paraşütçüyü yavaşça yere indirmesini sağlayan nedir?
+   ![Açık paraşütle yavaşça yere inen paraşütçü](gorsel/parasut.svg)
    + Hava direnci
    - Su direnci
    - Mıknatıs kuvveti
@@ -87,7 +89,8 @@ haftalar: 12
    - Kibrit yakabilmemiz
    - Kalemle yazı yazabilmemiz
    > Sürtünme, yüzeylerin zamanla aşınmasına neden olur.
-9. [FB.5.2.4] Kışın karlı yollarda araç lastiklerine zincir takılmasının amacı nedir?
+9. [FB.5.2.4] Kışın karlı yollarda araç lastiklerine görseldeki gibi zincir takılmasının amacı nedir?
+   ![Karlı yolda araç tekerleği; lastiğin üzerine çapraz zincirler takılmış](gorsel/zincirli-teker.svg)
    + Sürtünmeyi artırmak
    - Sürtünmeyi azaltmak
    - Aracı hafifletmek
@@ -113,7 +116,8 @@ haftalar: 12
    > Akıcı şekiller suyun direncini azaltarak kolay yüzmeyi sağlar.
 
 ## Test 2
-1. [FB.5.2.4] Aynı oyuncak araba eşit kuvvetle halı, parke ve buz üzerinde itiliyor. Araba hangisinde en uzağa gider?
+1. [FB.5.2.4] Aynı oyuncak araba görseldeki halı, parke ve buz zeminlerde eşit kuvvetle itiliyor. Araba hangisinde en uzağa gider?
+   ![Aynı oyuncak araba halı, parke ve buz zeminlerde başlangıç çizgisinde](gorsel/araba-zeminler.svg)
    + Buz
    - Halı
    - Parke
@@ -131,7 +135,8 @@ haftalar: 12
    - Arabalar kolayca fren yapardı.
    - Yürümek kolaylaşırdı.
    > Çiviyi duvarda tutan sürtünmedir; sürtünme olmasa çivi çıkar.
-4. [FB.5.2.4] Hızlı trenlerin ve uçakların ön kısımlarının sivri yapılmasının amacı nedir?
+4. [FB.5.2.4] Görseldeki hızlı trenin ön kısmının sivri yapılmasının amacı nedir? (Uçakların burnu da aynı nedenle sivridir.)
+   ![Ön kısmı sivri yapılmış hızlı tren](gorsel/hizli-tren.svg)
    + Hava direncini azaltmak
    - Hava direncini artırmak
    - Ağırlığı artırmak
@@ -161,7 +166,8 @@ haftalar: 12
    - Daha ağır olmak
    - Hava direncini artırmak
    > Kaygan yüzeyler su direncini azaltarak daha hızlı yüzmeyi sağlar.
-9. [FB.5.2.4] Ağır bir dolabı taşırken altına tekerlekli bir taşıyıcı konulmasının nedeni nedir?
+9. [FB.5.2.4] Ağır bir dolabı taşırken altına görseldeki gibi tekerlekli bir taşıyıcı konulmasının nedeni nedir?
+   ![Ağır bir dolap tekerlekli taşıyıcının üzerinde; bir kişi itiyor](gorsel/dolap-tasiyici.svg)
    + Sürtünmeyi azaltarak dolabı kolay hareket ettirmek
    - Sürtünmeyi artırmak
    - Dolabın kütlesini azaltmak
@@ -187,7 +193,8 @@ haftalar: 12
    > Sürtünme zamanla yüzeyleri aşındırır.
 
 ## Test 3
-1. [FB.5.2.4] Bir öğrenci aynı tahta bloğu farklı yüzeylerde çekip dinamometredeki değerleri yazıyor: Cam: 2 N, Tahta: 4 N, Zımpara: 8 N. Bu verilerden hangi genelleme yapılabilir?
+1. [FB.5.2.4] Bir öğrenci aynı tahta bloğu farklı yüzeylerde çekip dinamometrede okuduğu değerleri görseldeki grafiğe işliyor. Bu verilerden hangi genelleme yapılabilir?
+   ![Aynı blok çekilirken dinamometre: camda 2 N, tahtada 4 N, zımparada 8 N](gorsel/blok-yuzey-sutun.svg)
    + Yüzey pürüzlüleştikçe sürtünme kuvveti artar.
    - Yüzey pürüzlüleştikçe sürtünme kuvveti azalır.
    - Yüzey sürtünmeyi etkilemez.
@@ -211,7 +218,8 @@ haftalar: 12
    - İkisi aynı anda; hava direnci yoktur
    - Düz kâğıt; daha ağır olduğu için
    > Düz kâğıdın geniş yüzeyi daha çok hava direnciyle karşılaşır.
-5. [FB.5.2.4] Farklı paraşüt modellerinin düşme süreleri: Küçük paraşüt 2 saniye, orta paraşüt 4 saniye, büyük paraşüt 6 saniye. Bu verilerden hangi sonuca ulaşılır?
+5. [FB.5.2.4] Farklı büyüklükteki paraşüt modellerinin aynı yükseklikten düşme süreleri görseldeki grafikte verilmiştir. Bu verilerden hangi sonuca ulaşılır?
+   ![Paraşüt modellerinin düşme süreleri: küçük paraşüt 2 saniye, orta 4 saniye, büyük 6 saniye](gorsel/parasut-sure.svg)
    + Paraşütün yüzeyi büyüdükçe hava direnci artar, düşüş yavaşlar.
    - Paraşüt büyüdükçe daha hızlı düşer.
    - Paraşütün büyüklüğü düşüşü etkilemez.
@@ -229,7 +237,8 @@ haftalar: 12
    - Sürtünme sadece suda olur.
    - Sürtünme hareketi kolaylaştırır.
    > Sürtünme her ortamda harekete zıt yönde etki eder.
-8. [FB.5.2.4] Bir deneyde öğrenci tahta bloğu masada çekerken dinamometre 3 N gösteriyor. Masanın üzerine bir zımpara kâğıdı serip tekrar çekiyor. Dinamometrenin değeri için ne beklenir?
+8. [FB.5.2.4] Bir deneyde öğrenci tahta bloğu önce masada, sonra masanın üzerine serdiği zımpara kâğıdında görseldeki gibi çekiyor. Dinamometrenin ikinci değeri için ne beklenir?
+   ![Birinci düzenekte tahta blok masada çekiliyor ve dinamometre 3 N gösteriyor; ikinci düzenekte aynı blok zımpara kâğıdı üzerinde çekiliyor, değer soru işareti](gorsel/blok-zimpara.svg)
    + 3 N'dan büyük olur.
    - 3 N'dan küçük olur.
    - Yine 3 N olur.
@@ -261,7 +270,8 @@ haftalar: 12
    > Islak yolda sürtünme azalır; frenleme mesafesi uzar.
 
 ## Test 4
-1. [FB.5.2.4] Bir öğrencinin gözlem notları: "Halıda top çabuk durur. Çimde top bir süre gider. Betonda top uzağa gider." Öğrenci bu gözlemlerden genelleme yapmak istiyor. Hangisi doğru bir genellemedir?
+1. [FB.5.2.4] Bir öğrenci aynı topu halı, çim ve beton zeminlerde eşit kuvvetle itiyor ve topun aldığı yolları görseldeki gibi çiziyor. Öğrenci bu gözlemlerden genelleme yapmak istiyor. Hangisi doğru bir genellemedir?
+   ![Aynı kuvvetle itilen top: halıda kısa, çimde orta, betonda uzun yol alıyor](gorsel/top-zeminler.svg)
    + Zemin pürüzlüleştikçe top daha kısa yol alır.
    - Zemin pürüzlüleştikçe top daha uzun yol alır.
    - Topun aldığı yol zemine bağlı değildir.
@@ -279,7 +289,8 @@ haftalar: 12
    - Kapı menteşesinin gıcırdaması
    - Kayak yaparken yavaşlamak istememek
    > Kibrit, sürtünmenin oluşturduğu ısıyla yanar.
-4. [FB.5.2.4] Aynı kutu üç farklı rampada aşağı kaydırılıyor. Kutu A rampasında hiç kaymıyor, B'de yavaş, C'de hızlı kayıyor. Rampaların yüzeyleri pürüzlüden kaygana doğru nasıl sıralanır?
+4. [FB.5.2.4] Aynı kutu, eğimleri aynı olan üç farklı rampada aşağı kaydırılıyor. Sonuçlar görseldeki gibidir. Rampaların yüzeyleri pürüzlüden kaygana doğru nasıl sıralanır?
+   ![Aynı kutu üç rampada: A rampasında hiç kaymıyor, B rampasında yavaş, C rampasında hızlı kayıyor](gorsel/uc-rampa.svg)
    + A, B, C
    - C, B, A
    - B, A, C
@@ -303,7 +314,8 @@ haftalar: 12
    - Arabanın üstüne büyük bir kutu yerleştirmek
    - Arabanın kapılarını açık bırakarak gitmek
    > Akıcı şekil hava direncini azaltır, araç daha az zorlanır.
-8. [FB.5.2.4] Deney: Masa üzerinde bloğu çekmek için 5 N gerekiyor. Bloğun altına 4 kalem yerleştirilince (yuvarlanması için) 1 N yetiyor. Bu deneyin sonucu hangisidir?
+8. [FB.5.2.4] Görseldeki deneyde masa üzerindeki bloğu çekmek için 5 N gerekiyor. Bloğun altına 4 kalem yerleştirilince (yuvarlanması için) 1 N yetiyor. Bu deneyin sonucu hangisidir?
+   ![Birinci düzenekte blok masada 5 N ile, ikinci düzenekte altına 4 kalem konulan blok 1 N ile çekiliyor](gorsel/blok-kalem.svg)
    + Yuvarlanma, kaymaya göre sürtünmeyi azaltır.
    - Kalemler bloğu ağırlaştırır.
    - Kalemler sürtünmeyi artırır.

@@ -12,7 +12,7 @@ export type SpeciesId =
 
 export type GrowthStage = 1 | 2 | 3;
 
-export type SubjectId = 'matematik' | 'fen' | 'turkce' | 'sosyal' | 'ingilizce';
+export type SubjectId = 'matematik' | 'fen' | 'turkce' | 'sosyal' | 'ingilizce' | 'din';
 
 export interface SpeciesInfo {
   id: SpeciesId;

@@ -11,6 +11,8 @@ KOK = Path(__file__).resolve().parent
 VERI = json.loads((KOK.parent / 'fen.json').read_text(encoding='utf-8'))
 CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
 HARF = 'ABCD'
+RESIM = re.compile(r'^!\[([^\]]*)\]\((gorsel/[a-z0-9-]+\.svg)\)$')
+RESIMLI = sum('gorsel' in q for q in VERI['seviyeBelirleme']['sorular'] + [q for k in VERI['konular'] for t in k['testler'] for q in t['sorular']])
 
 KAZANIM = {
     'FB.5.1.1': "Güneş'in yapısı ve dönme hareketi ile ilgili bilgileri toplayabilme",
@@ -116,14 +118,33 @@ def md(metin):
     return '\n'.join(out)
 
 
+def resim(m):
+    """SVG dosyasını sayfaya gömer: ölçü anında belli olur, baskıda keskin kalır."""
+    return (KOK.parent / m[2]).read_text(encoding='utf-8')
+
+
 def kok(s):
-    satirlar = [OLUMSUZ.sub(r'<u>\1</u>', e(x)) for x in s.split('\n')]
-    return '<br>'.join(satirlar)
+    """Soru kökü: metin satırları ve ayrı satırdaki resimler (![açıklama](gorsel/ad.svg))."""
+    out, par = [], []
+    for x in s.split('\n'):
+        m = RESIM.match(x.strip())
+        if m:
+            if par:
+                out.append('<p>' + '<br>'.join(par) + '</p>')
+                par = []
+            out.append(f'<div class="gorsel">{resim(m)}</div>')
+        else:
+            par.append(OLUMSUZ.sub(r'<u>\1</u>', e(x)))
+    if par:
+        out.append('<p>' + '<br>'.join(par) + '</p>')
+    return ''.join(out)
 
 
 def soru_html(no, q):
-    siklar = ''.join(f'<li><span class="harf">{HARF[i]})</span> {e(c)}</li>' for i, c in enumerate(q['c']))
-    return f'<div class="soru"><div class="no">{no}</div><div class="govde"><p class="kok">{kok(q["s"])}</p><ol class="siklar">{siklar}</ol></div></div>'
+    r = [RESIM.match(c) for c in q['c']]
+    sinif = ' resimli' if all(r) else ''
+    siklar = ''.join(f'<li><span class="harf">{HARF[i]})</span> {resim(r[i]) if r[i] else e(c)}</li>' for i, c in enumerate(q['c']))
+    return f'<div class="soru"><div class="no">{no}</div><div class="govde"><div class="kok">{kok(q["s"])}</div><ol class="siklar{sinif}">{siklar}</ol></div></div>'
 
 
 def asama_cubugu(n, toplam=4):
@@ -142,7 +163,7 @@ def test_bas(konu, no, sayfa):
 
 def kapak():
     from kapak import KAPAK
-    return KAPAK
+    return KAPAK.replace('%RESIM%', str(RESIMLI))
 
 
 def kitabi_tani():

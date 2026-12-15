@@ -1,12 +1,15 @@
 import fenJson from '../../kaynaklar/fen/fen.json';
 import matematikJson from '../../kaynaklar/matematik/matematik.json';
 import turkceJson from '../../kaynaklar/turkce/turkce.json';
+import sosyalJson from '../../kaynaklar/sosyal/sosyal.json';
+import ingilizceJson from '../../kaynaklar/ingilizce/ingilizce.json';
+import dinJson from '../../kaynaklar/din/din.json';
 import type { AnswerRecord, CurriculumUnit, QuizQuestion } from '../types';
 
 /**
  * kaynaklar/ klasöründeki derlenmiş soru bankası (her konuda 4 test x 12 soru).
  * Dersteki "Hadi Teste!" bu sorulardan gelir; kaynağı olmayan üniteler
- * (Sosyal, İngilizce, Lab Güvenliği) eski mini testi kullanır.
+ * (Sosyal, İngilizce, Lab Güvenliği) eski mini testi kullanır. Din Kültürü de kaynaktan gelir.
  */
 
 interface SourceQuestion {
@@ -25,21 +28,44 @@ interface SourceTopic {
   testler: { no: number; sorular: SourceQuestion[] }[];
 }
 
+interface LevelQuestion extends SourceQuestion {
+  konu: string;
+  gorsel?: string[];
+}
+
 interface SourceSubject {
   ders: string;
   konular: SourceTopic[];
+  seviyeBelirleme?: {
+    puanlama: {
+      durumlar: Record<string, LevelStatus>;
+      baslangicTesti: Record<LevelStatus, number>;
+    };
+    sorular: LevelQuestion[];
+  };
 }
 
-const SOURCES = [fenJson, matematikJson, turkceJson] as unknown as SourceSubject[];
+export type LevelStatus = 'eksik' | 'tekrar' | 'tamam';
+
+/** Testleri uygulamaya bağlı dersler. Sosyal ve İngilizce testlerinde görsel var, onlar henüz bağlı değil. */
+const SOURCES = [fenJson, matematikJson, turkceJson, dinJson] as unknown as SourceSubject[];
+
+/** Notlar ve PDF için bütün derslerin kaynağı. */
+const NOTE_SOURCES = [
+  ...SOURCES,
+  ...([sosyalJson, ingilizceJson] as unknown as SourceSubject[]),
+];
 
 /** Bir testteki soru sayısı. Çok konulu Fen ünitelerinde de toplam bu kadar olur. */
 export const TEST_LENGTH = 12;
 
 const TOPICS_BY_SUBJECT = new Map(SOURCES.map((s) => [s.ders, s.konular]));
+const NOTE_TOPICS_BY_SUBJECT = new Map(NOTE_SOURCES.map((s) => [s.ders, s.konular]));
+const SUBJECT_BY_ID = new Map(SOURCES.map((s) => [s.ders, s]));
 
 /** Ünite → ona bağlı kaynak konuları. Kaynağı olmayan ünite için boş liste. */
-function topicsOfUnit(unit: CurriculumUnit): SourceTopic[] {
-  const topics = TOPICS_BY_SUBJECT.get(unit.subject);
+function topicsOfUnit(unit: CurriculumUnit, from = TOPICS_BY_SUBJECT): SourceTopic[] {
+  const topics = from.get(unit.subject);
   if (!topics) return [];
   if (unit.subject === 'fen') {
     // fen-3 ünitesi = kaynaktaki unite: 3 olan tüm konular
@@ -181,11 +207,17 @@ export function sourceTestSize(unit: CurriculumUnit): number | null {
  */
 export function pickSourceTest(
   unit: CurriculumUnit,
-  answerLog: AnswerRecord[]
+  answerLog: AnswerRecord[],
+  /** Öğrenci konu sayfasından belli bir testi seçtiyse o test gelir. */
+  chosenTestNo?: number
 ): QuizQuestion[] | null {
   const topics = topicsOfUnit(unit);
   const numbers = testNumbers(topics);
   if (numbers.length === 0) return null;
+  if (chosenTestNo !== undefined && numbers.includes(chosenTestNo)) {
+    const chosen = buildTest(topics, chosenTestNo);
+    if (chosen.length > 0) return chosen;
+  }
 
   const lastUsed = new Map<number, number>(numbers.map((n) => [n, -1]));
   for (const a of answerLog) {
@@ -219,4 +251,74 @@ export const SOURCE_PROMPTS = new Map<string, string>(
 export function sourceTestIds(unit: CurriculumUnit): string[][] {
   const topics = topicsOfUnit(unit);
   return testNumbers(topics).map((no) => buildTest(topics, no).map((q) => q.id));
+}
+
+/** Ünitenin test numaraları (kaynağı yoksa boş). */
+export function unitTestNumbers(unit: CurriculumUnit): number[] {
+  return testNumbers(topicsOfUnit(unit));
+}
+
+/** Öğrencinin en az bir sorusunu cevapladığı test numaraları. */
+export function touchedTestNumbers(unit: CurriculumUnit, answerLog: AnswerRecord[]): Set<number> {
+  const out = new Set<number>();
+  for (const a of answerLog) {
+    if (a.unitId !== unit.id) continue;
+    const m = /-t(\d+)-\d+$/.exec(a.questionId);
+    if (m) out.add(Number(m[1]));
+  }
+  return out;
+}
+
+/** Ünitenin çalışma notları: her kaynak konusu için başlık ve markdown metni. */
+export function unitNotes(unit: CurriculumUnit): { title: string; text: string }[] {
+  return topicsOfUnit(unit, NOTE_TOPICS_BY_SUBJECT)
+    .filter((t) => t.not)
+    .map((t) => ({ title: t.ad, text: t.not as string }));
+}
+
+export interface LevelCheck {
+  questions: (QuizQuestion & { topicId: string })[];
+  topics: { id: string; title: string }[];
+  /** Bir konudaki doğru sayısı → durum */
+  statusOf: (correct: number) => LevelStatus;
+  startTestOf: (status: LevelStatus) => number;
+}
+
+/** Ünitenin seviye tespit soruları (kaynaktaki seviye belirleme sınavından o konuya düşenler). */
+export function unitLevelCheck(unit: CurriculumUnit): LevelCheck | null {
+  const seviye = SUBJECT_BY_ID.get(unit.subject)?.seviyeBelirleme;
+  const topics = topicsOfUnit(unit);
+  if (!seviye || topics.length === 0) return null;
+  const ids = new Set(topics.map((t) => t.id));
+  const questions = seviye.sorular
+    .filter((q) => ids.has(q.konu) && !q.gorsel?.length)
+    .map((q) => {
+      // Seviye tespitinde açıklama sınav bitince, doğru cevapla birlikte gösterilir;
+      // bu yüzden kaynaktaki açıklama (q.x) cevabı ele verse de olduğu gibi kullanılır.
+      const correctIndex = q.c.indexOf(q.a);
+      if (correctIndex < 0) return null;
+      return { id: q.id, prompt: q.s, options: q.c, correctIndex, hint: q.x, topicId: q.konu };
+    })
+    .filter((q): q is QuizQuestion & { topicId: string } => q !== null);
+  if (questions.length === 0) return null;
+  const { durumlar, baslangicTesti } = seviye.puanlama;
+  const maxKey = Math.max(...Object.keys(durumlar).map(Number));
+  return {
+    questions,
+    topics: topics.map((t) => ({ id: t.id, title: t.ad })),
+    statusOf: (correct) => durumlar[String(Math.min(correct, maxKey))] ?? 'eksik',
+    startTestOf: (status) => baslangicTesti[status] ?? 1,
+  };
+}
+
+const PDF_URLS = import.meta.glob('../../kaynaklar/{matematik,fen,turkce,sosyal,ingilizce,din}/pdf/*-soru-bankasi.pdf', {
+  query: '?url',
+  import: 'default',
+  eager: true,
+}) as Record<string, string>;
+
+/** Dersin soru bankası PDF'inin adresi. */
+export function subjectPdfUrl(subject: CurriculumUnit['subject']): string | null {
+  const key = Object.keys(PDF_URLS).find((k) => k.includes(`/kaynaklar/${subject}/pdf/`));
+  return key ? PDF_URLS[key] : null;
 }

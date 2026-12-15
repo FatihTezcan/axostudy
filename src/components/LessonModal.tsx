@@ -50,6 +50,10 @@ interface LessonModalProps {
   onClose: () => void;
   onAnswer: (unit: CurriculumUnit, questionId: string, correct: boolean) => void;
   onCompleteUnit: (unit: CurriculumUnit, earnedTokens: number) => void;
+  /** Konu sayfasından seçilen test numarası */
+  testNo?: number;
+  /** Konu sayfasından gelince özet atlanır, doğrudan teste hazırlık açılır */
+  skipSummary?: boolean;
 }
 
 export const LessonModal: React.FC<LessonModalProps> = ({
@@ -65,8 +69,10 @@ export const LessonModal: React.FC<LessonModalProps> = ({
   onClose,
   onAnswer,
   onCompleteUnit,
+  testNo,
+  skipSummary = false,
 }) => {
-  const [step, setStep] = useState<'summary' | 'ready' | 'quiz' | 'done'>('summary');
+  const [step, setStep] = useState<'summary' | 'ready' | 'quiz' | 'done'>(skipSummary ? 'ready' : 'summary');
   const [qIndex, setQIndex] = useState(0);
   const [selectedIdx, setSelectedIdx] = useState<number | null>(null);
   const [showHint, setShowHint] = useState(false);
@@ -75,7 +81,7 @@ export const LessonModal: React.FC<LessonModalProps> = ({
   const [earnedReward, setEarnedReward] = useState(0);
   // Kaynaktaki (kaynaklar/) test; ünitenin kaynağı yoksa eski mini test
   const [questions] = useState(() =>
-    (pickSourceTest(unit, answerLog) ?? unit.questions).map(shuffleQuestion)
+    (pickSourceTest(unit, answerLog, testNo) ?? unit.questions).map(shuffleQuestion)
   );
 
   // Test sürerken yanlışlıkla kapanıp ilerleme kaybolmasın: önce sor
@@ -192,7 +198,7 @@ export const LessonModal: React.FC<LessonModalProps> = ({
         {/* Header */}
         <div style={{ paddingRight: 36, marginBottom: 16 }}>
           <div style={{ fontSize: 12, fontWeight: 800, color: 'var(--brand-teal)', marginBottom: 4 }}>
-            Ünite {unit.order} · {step === 'summary' ? 'Kısa Konu Özeti' : step === 'ready' ? 'Teste Hazırlık' : step === 'quiz' ? `Test (${qIndex + 1}/${questions.length})` : 'Ünite Tamamlandı!'}
+            Ünite {unit.order}{testNo ? ` · Test ${testNo}` : ''} · {step === 'summary' ? 'Kısa Konu Özeti' : step === 'ready' ? 'Teste Hazırlık' : step === 'quiz' ? `Test (${qIndex + 1}/${questions.length})` : 'Ünite Tamamlandı!'}
           </div>
           <h2 id="lesson-modal-title" style={{ margin: 0, fontSize: 22, color: 'var(--ink-primary)' }}>{unit.shortTitle}</h2>
           {/* Patika ve karne kısa adı kullanır; MEB tema adı altta */}
@@ -297,8 +303,8 @@ export const LessonModal: React.FC<LessonModalProps> = ({
               {questions.length} soru seni bekliyor. Takılırsan ipucu çıkar, yanlış yapmak serbest!
             </p>
             <div style={{ display: 'flex', justifyContent: 'center', gap: 10, flexWrap: 'wrap' }}>
-              <button type="button" className="btn-soft" onClick={() => setStep('summary')}>
-                Özete dön
+              <button type="button" className="btn-soft" onClick={() => (skipSummary ? onClose() : setStep('summary'))}>
+                {skipSummary ? 'Konuya dön' : 'Özete dön'}
               </button>
               <button type="button" className="btn-primary" autoFocus onClick={() => setStep('quiz')}>
                 Başlayalım!
