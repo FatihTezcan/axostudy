@@ -122,6 +122,40 @@ export interface PendingEgg {
   earnedAt: string;
 }
 
+export type HomeId = 'shell' | 'lotus' | 'mushroom' | 'dome' | 'teapot';
+
+export type YardItemId =
+  | 'lantern'
+  | 'mailbox'
+  | 'bench'
+  | 'flowers'
+  | 'fountain'
+  | 'chest'
+  | 'telescope'
+  | 'signpost'
+  | 'math'
+  | 'science'
+  | 'turkish'
+  | 'social'
+  | 'english';
+
+export interface HomeCatalogItem {
+  id: HomeId;
+  name: string;
+  description: string;
+  tokenCost: number;
+}
+
+export interface YardCatalogItem {
+  id: YardItemId;
+  name: string;
+  description: string;
+  tokenCost: number;
+  subjectId?: SubjectId;
+  subjectLabel?: string;
+  subjectAccent?: string;
+}
+
 export interface PlayerState {
   hatched: boolean;
   studentName: string;
@@ -143,6 +177,11 @@ export interface PlayerState {
   equippedAccessory: string | null;
   equippedAccessories: EquippedAccessories;
   equippedAquarium: string;
+  unlockedHomes: HomeId[];
+  equippedHome: HomeId;
+  unlockedYardItems: YardItemId[];
+  equippedYardLeft: YardItemId | null;
+  equippedYardRight: YardItemId | null;
   studentId: string;
   answerLog: AnswerRecord[];
   claimedAssignmentIds: string[];
