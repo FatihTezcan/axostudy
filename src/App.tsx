@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import {
+  ArrowLeft,
   ClipboardCheck,
   Coins,
   Flame,
@@ -41,6 +42,7 @@ import { WelcomeScreen } from './components/WelcomeScreen';
 import { HomeView } from './components/HomeView';
 import { WaterwayPath } from './components/WaterwayPath';
 import { BuddyPanel } from './components/BuddyPanel';
+import { SubjectList } from './components/SubjectList';
 import { LessonModal } from './components/LessonModal';
 import { FenLabView } from './components/FenLabView';
 import { WardrobeView } from './components/WardrobeView';
@@ -146,7 +148,8 @@ function loadState(): PlayerState {
 function AppContent() {
   const [state, setState] = useState<PlayerState>(loadState);
   const [navTab, setNavTab] = useState<'anasayfa' | 'patika' | 'lab' | 'hazine' | 'karne'>('anasayfa');
-  const [activeSubjectId, setActiveSubjectId] = useState<SubjectId>('matematik');
+  /** null: Su Patikası önce ders listesini gösterir (#14) */
+  const [activeSubjectId, setActiveSubjectId] = useState<SubjectId | null>(null);
   // Test bitince aksolotl hemen değil, pencere kapanıp patika görününce yüzsün
   const pendingSwimRef = useRef<{ subject: SubjectId; index: number } | null>(null);
   const [activeUnitModal, setActiveUnitModal] = useState<CurriculumUnit | null>(null);
@@ -209,8 +212,22 @@ function AppContent() {
     []
   );
 
-  const activeSubject = SUBJECTS.find((s) => s.id === activeSubjectId) || SUBJECTS[0];
-  const subjectUnits = CURRICULUM_UNITS[activeSubjectId];
+  const activeSubject = SUBJECTS.find((s) => s.id === activeSubjectId) ?? null;
+
+  /** Menüden Su Patikası'na her girişte ders listesi gelir. */
+  const goToTab = (tab: typeof navTab) => {
+    if (tab === 'patika') setActiveSubjectId(null);
+    setNavTab(tab);
+  };
+
+  /** Bir dersin patikasını su perdesi geçişiyle aç. */
+  const openSubjectPath = (subId: SubjectId) => {
+    soundEngine.playSwimRipple();
+    runWaterTransition(state.species, () => {
+      setActiveSubjectId(subId);
+      setNavTab('patika');
+    });
+  };
   const stage = getGrowthStage(state.growthXp);
 
   if (teacherMode) {
@@ -541,7 +558,7 @@ function AppContent() {
                   type="button"
                   className="top-nav-btn"
                   aria-current={active ? 'page' : undefined}
-                  onClick={() => setNavTab(item.id as typeof navTab)}
+                  onClick={() => goToTab(item.id as typeof navTab)}
                   style={{
                     border: active ? '1px solid #C2DFE2' : '1px solid transparent',
                     background: active ? 'var(--brand-teal-soft)' : 'transparent',
@@ -587,6 +604,27 @@ function AppContent() {
                 {state.tokens}
               </span>
             </div>
+
+            {/* Deneme için: yalnızca geliştirme sunucusunda görünür, yayına çıkmaz. */}
+            {import.meta.env.DEV && (
+              <button
+                type="button"
+                title="Deneme: 100 token ekle"
+                onClick={() => setState((prev) => ({ ...prev, tokens: prev.tokens + 100 }))}
+                style={{
+                  padding: '5px 10px',
+                  borderRadius: 999,
+                  border: '1px dashed #C9A05A',
+                  background: 'transparent',
+                  color: '#996314',
+                  fontSize: 12.5,
+                  fontWeight: 800,
+                  cursor: 'pointer',
+                }}
+              >
+                +100
+              </button>
+            )}
 
             <div
               className="tabular-nums"
@@ -657,14 +695,8 @@ function AppContent() {
           <HomeView
             state={state}
             totalUnits={totalUnits}
-            onOpenSubjectPath={(subId) => {
-              soundEngine.playSwimRipple();
-              runWaterTransition(state.species, () => {
-                setActiveSubjectId(subId);
-                setNavTab('patika');
-              });
-            }}
-            onNavigateTab={(tab) => setNavTab(tab)}
+            onOpenSubjectPath={openSubjectPath}
+            onNavigateTab={goToTab}
             onFeed={handleFeed}
             onSolveWord={handleSolveDailyWord}
             onSolveIdiom={handleSolveDailyIdiom}
@@ -676,7 +708,21 @@ function AppContent() {
           />
         )}
 
-        {navTab === 'patika' && (
+        {navTab === 'patika' && !activeSubject && (
+          <div className="workspace-grid">
+            <section className="surface-card depth-panel" aria-label="Dersler">
+              <header className="depth-head">
+                <h1 style={{ margin: 0, fontSize: 21 }}>Dersler</h1>
+                <span>Bir ders seç, kendi patikası açılsın</span>
+              </header>
+              <SubjectList completedUnits={state.completedUnits} onOpenSubject={openSubjectPath} />
+            </section>
+
+            <BuddyPanel state={state} totalUnits={totalUnits} onFeed={handleFeed} />
+          </div>
+        )}
+
+        {navTab === 'patika' && activeSubject && (
           <div className="workspace-grid">
             <section className="surface-card path-panel">
               <div
@@ -689,9 +735,28 @@ function AppContent() {
                   marginBottom: 14,
                 }}
               >
-                <div>
+                <div style={{ display: 'flex', alignItems: 'center', gap: 10, flexWrap: 'wrap' }}>
+                  <button
+                    type="button"
+                    className="subject-tab"
+                    onClick={() => setActiveSubjectId(null)}
+                    style={{
+                      display: 'inline-flex',
+                      alignItems: 'center',
+                      gap: 4,
+                      border: '1.5px solid var(--border-hairline)',
+                      background: '#FFFFFF',
+                      color: 'var(--ink-secondary)',
+                      borderRadius: 999,
+                      padding: '6px 12px 6px 8px',
+                      fontSize: 13,
+                      fontWeight: 800,
+                    }}
+                  >
+                    <ArrowLeft size={15} /> Dersler
+                  </button>
                   <h1 style={{ margin: 0, fontSize: 21, color: 'var(--ink-primary)' }}>
-                    5. Sınıf Ders Patikası
+                    {activeSubject.name} Patikası
                   </h1>
                 </div>
 
@@ -731,9 +796,9 @@ function AppContent() {
               {/* Animated Waterway River Path */}
               <WaterwayPath
                 subject={activeSubject}
-                units={subjectUnits}
+                units={CURRICULUM_UNITS[activeSubject.id]}
                 completedUnits={state.completedUnits}
-                currentNodeIndex={state.currentNodeBySubject[activeSubjectId] ?? 0}
+                currentNodeIndex={state.currentNodeBySubject[activeSubject.id] ?? 0}
                 species={state.species}
                 stage={stage}
                 equippedTraits={state.equippedTraits}
@@ -770,6 +835,12 @@ function AppContent() {
             studentName={state.studentName}
             progress={state}
             subjects={SUBJECTS.map((s) => s.id)}
+            onOpenUnit={(unitId) => {
+              const unit = Object.values(CURRICULUM_UNITS)
+                .flat()
+                .find((u) => u.id === unitId);
+              if (unit) setActiveUnitModal(unit);
+            }}
           />
         )}
       </main>
