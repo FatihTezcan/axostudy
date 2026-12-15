@@ -302,13 +302,38 @@ export function unitTestNumbers(unit: CurriculumUnit): number[] {
   return testNumbers(topicsOfUnit(unit));
 }
 
-/** Öğrencinin en az bir sorusunu cevapladığı test numaraları. */
-export function touchedTestNumbers(unit: CurriculumUnit, answerLog: AnswerRecord[]): Set<number> {
-  const out = new Set<number>();
+export interface TestScore {
+  /** Son denemede ilk seferde doğru bilinen soru sayısı */
+  correct: number;
+  /** Son denemede cevaplanan soru sayısı */
+  answered: number;
+  total: number;
+}
+
+/**
+ * Her testin son deneme puanı. Yanlıştan sonra doğru şık seçilince iki kayıt düşer;
+ * bir sorunun doğru kaydından sonraki ilk kaydı yeni bir denemedir. Puan, her sorunun
+ * son denemesindeki ilk cevabıdır (ilk seferde doğru mu).
+ */
+export function testScores(unit: CurriculumUnit, answerLog: AnswerRecord[]): Map<number, TestScore> {
+  const firstOfLast = new Map<string, boolean>();
+  const lastWasCorrect = new Map<string, boolean>();
   for (const a of answerLog) {
-    if (a.unitId !== unit.id) continue;
-    const m = /-t(\d+)-\d+$/.exec(a.questionId);
-    if (m) out.add(Number(m[1]));
+    if (a.unitId !== unit.id || !/-t\d+-\d+$/.test(a.questionId)) continue;
+    if (!firstOfLast.has(a.questionId) || lastWasCorrect.get(a.questionId)) firstOfLast.set(a.questionId, a.correct);
+    lastWasCorrect.set(a.questionId, a.correct);
+  }
+  const topics = topicsOfUnit(unit);
+  const out = new Map<number, TestScore>();
+  for (const no of testNumbers(topics)) {
+    const ids = buildTest(topics, no).map((q) => q.id);
+    const answered = ids.filter((id) => firstOfLast.has(id));
+    if (answered.length === 0) continue;
+    out.set(no, {
+      correct: answered.filter((id) => firstOfLast.get(id)).length,
+      answered: answered.length,
+      total: ids.length,
+    });
   }
   return out;
 }

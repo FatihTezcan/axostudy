@@ -14,11 +14,12 @@ import {
 import type { AnswerRecord, CurriculumUnit, SubjectMeta } from '../types';
 import {
   subjectPdfUrl,
-  touchedTestNumbers,
+  testScores,
   unitLevelCheck,
   unitNotes,
   unitTestNumbers,
   type LevelStatus,
+  type TestScore,
 } from '../data/sourceTests';
 import { Inline, RichText } from './RichText';
 import { soundEngine } from '../utils/sound';
@@ -422,6 +423,21 @@ const LevelCheckPanel: React.FC<{
 /* ---------- Konu sayfası ---------- */
 
 // kaynaklardaki README "Testlerin zorluğu" tablosundaki adlar
+/** Testin son deneme puanı: bittiyse "9/12", yarımsa "Yarım · 5/12". */
+const TestScoreBadge: React.FC<{ score: TestScore }> = ({ score }) => {
+  const finished = score.answered >= score.total;
+  const good = finished && score.correct / score.total >= 0.75;
+  return (
+    <span
+      title={finished ? 'Son denemede ilk seferde doğru bildiğin sorular' : 'Son denemede cevapladığın sorular'}
+      style={{ fontSize: 12, fontWeight: 800, color: finished ? (good ? '#2C7250' : '#9A6A16') : 'var(--ink-muted)', whiteSpace: 'nowrap' }}
+    >
+      {good && <Check size={13} strokeWidth={3} style={{ verticalAlign: -2, marginRight: 2 }} />}
+      {finished ? `${score.correct}/${score.total} doğru` : `Yarım · ${score.answered}/${score.total}`}
+    </span>
+  );
+};
+
 const TEST_LEVELS: Record<number, string> = {
   1: 'Kolay',
   2: 'Orta',
@@ -477,7 +493,7 @@ const CoverStack: React.FC<{
 export const UnitHub: React.FC<UnitHubProps> = ({ subject, unit, completed, answerLog, onBack, onStartTest }) => {
   const notes = useMemo(() => unitNotes(unit), [unit]);
   const tests = useMemo(() => unitTestNumbers(unit), [unit]);
-  const touched = useMemo(() => touchedTestNumbers(unit, answerLog), [unit, answerLog]);
+  const scores = useMemo(() => testScores(unit, answerLog), [unit, answerLog]);
   const levelCount = useMemo(() => unitLevelCheck(unit)?.questions.length ?? 0, [unit]);
   const pdfUrl = subjectPdfUrl(unit.subject);
   // null: içerik kartları; biri seçilince yalnız o açılır
@@ -638,10 +654,8 @@ export const UnitHub: React.FC<UnitHubProps> = ({ subject, unit, completed, answ
                           {TEST_LEVELS[no] ?? 'Karışık'} · 12 soru
                         </span>
                       </span>
-                      {touched.has(no) ? (
-                        <span style={{ fontSize: 12, fontWeight: 800, color: '#2C7250' }}>
-                          <Check size={13} strokeWidth={3} style={{ verticalAlign: -2 }} /> Çözüldü
-                        </span>
+                      {scores.has(no) ? (
+                        <TestScoreBadge score={scores.get(no)!} />
                       ) : (
                         <ArrowRight size={16} color="var(--ink-muted)" />
                       )}
