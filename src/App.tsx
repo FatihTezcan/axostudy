@@ -31,6 +31,7 @@ import type {
 } from './types';
 import { EggHatchScreen } from './components/EggHatchScreen';
 import { LandingPage } from './components/LandingPage';
+import { WelcomeScreen } from './components/WelcomeScreen';
 import { HomeView } from './components/HomeView';
 import { WaterwayPath } from './components/WaterwayPath';
 import { BuddyPanel } from './components/BuddyPanel';
@@ -55,6 +56,7 @@ const STORAGE_KEY = 'axostudy_state_v1';
 const TEACHER_HASH = '#ogretmen';
 const INTRO_HASH = '#tanitim';
 const INTRO_SEEN_KEY = 'axostudy_intro_seen';
+const ROLE_KEY = 'axostudy_role';
 
 function todayStr() {
   // UTC değil yerel gün: TR saatiyle 00:00-03:00 arası dün sayılmasın
@@ -132,6 +134,7 @@ export function App() {
   // Tanıtım sayfası: ilk ziyarette bir kez, sonra #tanitim adresinden her zaman
   const [introHash, setIntroHash] = useState(() => window.location.hash === INTRO_HASH);
   const [introSeen, setIntroSeen] = useState(() => localStorage.getItem(INTRO_SEEN_KEY) === '1');
+  const [roleChosen, setRoleChosen] = useState(() => localStorage.getItem(ROLE_KEY) === 'ogrenci');
 
   useEffect(() => {
     const onHashChange = () => {
@@ -195,6 +198,21 @@ export function App() {
             setIntroHash(false);
           }
           window.scrollTo(0, 0);
+        }}
+      />
+    );
+  }
+
+  // Tanıtımdan sonra: öğrenci mi öğretmen mi?
+  if (!state.hatched && !roleChosen) {
+    return (
+      <WelcomeScreen
+        onStudent={() => {
+          localStorage.setItem(ROLE_KEY, 'ogrenci');
+          setRoleChosen(true);
+        }}
+        onTeacher={() => {
+          window.location.hash = TEACHER_HASH;
         }}
       />
     );
