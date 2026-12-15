@@ -108,6 +108,20 @@ export interface WardrobeItem {
   previewColor: string;
 }
 
+/** Envanterdeki bir aksolotl. Büyüme, aksesuar ve özellikler oyuncunun; seçilen aksolotl onları giyer. */
+export interface OwnedAxolotl {
+  id: string;
+  species: SpeciesId;
+  hatchedAt: string;
+}
+
+/** Bir derste 2 ünite bitince düşen, çatlatılmayı bekleyen yumurta. */
+export interface PendingEgg {
+  id: string;
+  subject: SubjectId;
+  earnedAt: string;
+}
+
 export interface PlayerState {
   hatched: boolean;
   studentName: string;
@@ -132,6 +146,14 @@ export interface PlayerState {
   studentId: string;
   answerLog: AnswerRecord[];
   claimedAssignmentIds: string[];
+  /** Aksolotl envanteri; ilk çatlayan da burada */
+  axolotls: OwnedAxolotl[];
+  /** Şu an seçili aksolotl (species alanı onunla aynı tutulur) */
+  activeAxolotlId: string | null;
+  /** Çatlatılmayı bekleyen yumurtalar */
+  eggs: PendingEgg[];
+  /** Her derste şimdiye kadar verilen yumurta sayısı */
+  eggsGivenBySubject: Partial<Record<SubjectId, number>>;
 }
 
 /* ---- Öğretmen paneli / gruplar ---- */

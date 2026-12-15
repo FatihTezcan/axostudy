@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { BookMarked, Check, Sparkles, Palette, X } from 'lucide-react';
+import { BookMarked, Check, Egg, Sparkles, Palette, X } from 'lucide-react';
 import {
   ACCESSORY_SLOT_LABELS,
   DAILY_IDIOMS,
@@ -20,6 +20,11 @@ interface WardrobeViewProps {
   onEquipAccessory: (slot: AccessorySlot, id: string | null) => void;
   onClearAllAccessories: () => void;
   onEquipAquarium: (id: string) => void;
+  /** "Aksolotllarım" sekmesinin içeriği (yumurtalar ve envanter) */
+  axolotlTab: React.ReactNode;
+  /** Kaç yumurta bekliyor; sekme etiketinde görünür */
+  eggCount: number;
+  initialTab?: 'axolotls' | 'wardrobe' | 'journal' | 'species';
 }
 
 const AQUARIUM_BG: Record<string, string> = {
@@ -35,8 +40,11 @@ export const WardrobeView: React.FC<WardrobeViewProps> = ({
   onEquipAccessory,
   onClearAllAccessories,
   onEquipAquarium,
+  axolotlTab,
+  eggCount,
+  initialTab = 'wardrobe',
 }) => {
-  const [tab, setTab] = useState<'wardrobe' | 'journal' | 'species'>('wardrobe');
+  const [tab, setTab] = useState<'axolotls' | 'wardrobe' | 'journal' | 'species'>(initialTab);
   const [slotFilter, setSlotFilter] = useState<'all' | AccessorySlot>('all');
   const actualStage = getGrowthStage(state.growthXp);
   const [previewStage, setPreviewStage] = useState<GrowthStage>(actualStage);
@@ -232,6 +240,11 @@ export const WardrobeView: React.FC<WardrobeViewProps> = ({
           }}
         >
           {[
+            {
+              id: 'axolotls',
+              label: eggCount > 0 ? `Aksolotllarım · ${eggCount} yumurta` : 'Aksolotllarım',
+              icon: Egg,
+            },
             { id: 'wardrobe', label: 'Aksesuar & Akvaryum', icon: Palette },
             {
               id: 'journal',
@@ -560,6 +573,8 @@ export const WardrobeView: React.FC<WardrobeViewProps> = ({
             </div>
           </div>
         )}
+
+        {tab === 'axolotls' && axolotlTab}
 
         {/* TAB 3: 10 Aksolotl Türü Atlas */}
         {tab === 'species' && (

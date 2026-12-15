@@ -3195,3 +3195,100 @@ body::before {
     animation: none;
   }
 }
+
+/* ===== Aksolotl envanteri ve yumurtalar ===== */
+.axo-inv-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 150px), 1fr));
+  gap: 12px;
+}
+.axo-inv-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 12px 10px;
+  border-radius: 16px;
+  border: 1.5px solid var(--border-hairline);
+  background: #fff;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 700;
+}
+.axo-inv-card strong {
+  font-size: 14px;
+  color: var(--ink-primary);
+}
+.axo-inv-card.is-active {
+  border-color: var(--brand-teal);
+  box-shadow: 0 0 0 3px var(--brand-teal-soft);
+}
+.axo-inv-card .btn-soft {
+  margin-top: 4px;
+}
+.axo-inv-egg {
+  cursor: pointer;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  transition: transform 160ms ease;
+}
+.axo-inv-egg:active {
+  transform: scale(0.96);
+}
+.axo-inv-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  margin-top: 4px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--brand-teal);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 800;
+}
+.axo-inv-hatched {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  padding: 14px;
+  border-radius: 18px;
+  background: var(--brand-teal-soft);
+  border: 1.5px solid var(--brand-teal);
+}
+.nav-egg-badge {
+  display: inline-grid;
+  place-items: center;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 5px;
+  border-radius: 999px;
+  background: var(--accent-coral, #E8735F);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 800;
+  line-height: 1;
+}
+@media (max-width: 760px) {
+  .top-nav-btn {
+    position: relative;
+  }
+  .nav-egg-badge {
+    position: absolute;
+    top: 2px;
+    right: 18%;
+  }
+}
+.egg-notice-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  background: rgba(30, 42, 48, 0.45);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
