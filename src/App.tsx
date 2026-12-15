@@ -30,6 +30,7 @@ import type {
   WardrobeItem,
 } from './types';
 import { EggHatchScreen } from './components/EggHatchScreen';
+import { LandingPage } from './components/LandingPage';
 import { HomeView } from './components/HomeView';
 import { WaterwayPath } from './components/WaterwayPath';
 import { BuddyPanel } from './components/BuddyPanel';
@@ -52,6 +53,8 @@ import {
 
 const STORAGE_KEY = 'axostudy_state_v1';
 const TEACHER_HASH = '#ogretmen';
+const INTRO_HASH = '#tanitim';
+const INTRO_SEEN_KEY = 'axostudy_intro_seen';
 
 function todayStr() {
   // UTC değil yerel gün: TR saatiyle 00:00-03:00 arası dün sayılmasın
@@ -126,10 +129,14 @@ export function App() {
 
   const [groups, setGroups] = useState<StudentGroup[]>(loadGroups);
   const [teacherMode, setTeacherMode] = useState(() => window.location.hash === TEACHER_HASH);
+  // Tanıtım sayfası: ilk ziyarette bir kez, sonra #tanitim adresinden her zaman
+  const [introHash, setIntroHash] = useState(() => window.location.hash === INTRO_HASH);
+  const [introSeen, setIntroSeen] = useState(() => localStorage.getItem(INTRO_SEEN_KEY) === '1');
 
   useEffect(() => {
     const onHashChange = () => {
       setTeacherMode(window.location.hash === TEACHER_HASH);
+      setIntroHash(window.location.hash === INTRO_HASH);
       window.scrollTo(0, 0);
     };
     // Öğretmen ve öğrenci ekranı ayrı sekmelerde açıkken birbirinin verisini ezmesin
@@ -174,6 +181,23 @@ export function App() {
 
   if (teacherMode) {
     return <TeacherPanel groups={groups} student={state} onChangeGroups={setGroups} />;
+  }
+
+  if (introHash || (!state.hatched && !introSeen)) {
+    return (
+      <LandingPage
+        returning={state.hatched}
+        onStart={() => {
+          localStorage.setItem(INTRO_SEEN_KEY, '1');
+          setIntroSeen(true);
+          if (window.location.hash === INTRO_HASH) {
+            window.history.replaceState(null, '', window.location.pathname + window.location.search);
+            setIntroHash(false);
+          }
+          window.scrollTo(0, 0);
+        }}
+      />
+    );
   }
 
   // First-time egg hatching experience
