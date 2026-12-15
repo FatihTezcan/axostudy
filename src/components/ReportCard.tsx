@@ -1,156 +1,209 @@
-import React from 'react';
+import React, { useState } from 'react';
+import { ArrowRight, Check, ChevronDown, Play, RotateCcw, Star } from 'lucide-react';
 import type { StudentProgress, SubjectId } from '../types';
 import { buildReport, formatDay } from '../utils/classroom';
-import type { UnitReport } from '../utils/classroom';
+import type { SubjectReport, UnitReport } from '../utils/classroom';
 
 interface ReportCardProps {
   studentName: string;
   progress: StudentProgress;
   /** Öğretmen yalnızca grubunun derslerini, öğrenci tüm derslerini görür. */
   subjects: SubjectId[];
+  /** Öğretmen ekranı: yazılar öğretmene, tüm ayrıntılar açık. */
+  forTeacher?: boolean;
+  /** Öğrenci ekranı: karneden konuyu doğrudan açar. */
+  onOpenUnit?: (unitId: string) => void;
 }
 
-function remark(pct: number): string {
-  if (pct >= 75) return 'Çok iyi';
-  if (pct >= 50) return 'İyi gidiyor';
-  return 'Tekrarla güçlenecek';
+/** Doğru oranı → 0–3 yıldız. Çocuk yüzde yerine yıldız görür. */
+function starsFor(pct: number | null): number {
+  if (pct === null) return 0;
+  if (pct >= 75) return 3;
+  if (pct >= 50) return 2;
+  return 1;
 }
 
-const groupTitleStyle: React.CSSProperties = { marginTop: 12, fontSize: 13.5, fontWeight: 800 };
-const secondaryStyle: React.CSSProperties = { color: 'var(--ink-secondary)' };
-
-const StudiedUnit: React.FC<{ unit: UnitReport }> = ({ unit }) => (
-  <li style={{ padding: '7px 0' }}>
-    <div style={{ display: 'flex', justifyContent: 'space-between', gap: 12 }}>
-      <span style={{ fontWeight: 700 }}>{unit.title}</span>
-      <span
-        style={{
-          whiteSpace: 'nowrap',
-          fontWeight: 700,
-          color: unit.needsReview ? '#996314' : unit.status === 'bitti' ? '#2C7250' : 'var(--ink-secondary)',
-        }}
-      >
-        {unit.needsReview ? 'Tekrar edilmeli' : unit.status === 'bitti' ? 'Bitti' : 'Yarım kaldı'}
-      </span>
-    </div>
-    <div style={secondaryStyle}>
-      {unit.pct === null
-        ? 'Soru kaydı yok'
-        : `%${unit.pct} başarı · ${unit.correct} doğru, ${unit.wrong} yanlış cevap`}
-      {unit.needsReview && unit.status === 'yarim' && ' · Yarım kaldı'}
-      {unit.lastStudied && ` · Son çalışma ${formatDay(unit.lastStudied)}`}
-    </div>
-    {unit.hardQuestions.length > 0 && (
-      <details style={{ marginTop: 3 }}>
-        <summary style={{ cursor: 'pointer', fontWeight: 700, color: 'var(--brand-teal-dark)' }}>
-          Zorlanılan sorular ({unit.hardQuestions.length})
-        </summary>
-        <ul style={{ margin: '4px 0 0', paddingLeft: 18 }}>
-          {unit.hardQuestions.map((prompt) => (
-            <li key={prompt}>{prompt}</li>
-          ))}
-        </ul>
-      </details>
-    )}
-  </li>
+const Stars: React.FC<{ count: number; size?: number }> = ({ count, size = 16 }) => (
+  <span className="report-stars" role="img" aria-label={`3 yıldızdan ${count}`}>
+    {[0, 1, 2].map((i) => (
+      <Star key={i} size={size} className={i < count ? 'is-on' : ''} aria-hidden="true" />
+    ))}
+  </span>
 );
 
-export const ReportCard: React.FC<ReportCardProps> = ({ studentName, progress, subjects }) => {
-  const report = buildReport(progress, subjects);
-  const allUnits = report.flatMap((r) => r.units);
-  const totals = [
-    { label: 'Biten konu', value: allUnits.filter((u) => u.status === 'bitti').length },
-    { label: 'Yarım kalan', value: allUnits.filter((u) => u.status === 'yarim').length },
-    { label: 'Tekrar edilmeli', value: allUnits.filter((u) => u.needsReview).length },
-    { label: 'Eksik konu', value: allUnits.filter((u) => u.status === 'baslamadi').length },
-  ];
+/** Öğrenciye tek öneri: önce tekrar, sonra yarım kalan, sonra yeni konu. */
+function nextStep(report: SubjectReport[]): { unit: UnitReport; subjectName: string; text: string } | null {
+  const find = (test: (u: UnitReport) => boolean) => {
+    for (const r of report) {
+      const unit = r.units.find(test);
+      if (unit) return { unit, subjectName: r.subject.name };
+    }
+    return null;
+  };
+  const review = find((u) => u.needsReview);
+  if (review) return { ...review, text: 'Biraz zorlanmışsın, bir kez daha bakalım.' };
+  const half = find((u) => u.status === 'yarim');
+  if (half) return { ...half, text: 'Bitirmene az kaldı!' };
+  const fresh = find((u) => u.status === 'baslamadi');
+  if (fresh) return { ...fresh, text: 'Yeni bir konuya başla.' };
+  return null;
+}
+
+/** Bir konunun tek durumu: tekrar, bitti, yarım ya da başlamadı. */
+function unitLook(u: UnitReport): { cls: string; label: string; action: string | null } {
+  if (u.needsReview) return { cls: 'is-review', label: 'Tekrar et', action: 'Tekrar et' };
+  if (u.status === 'bitti') return { cls: 'is-done', label: 'Bitti', action: null };
+  if (u.status === 'yarim') return { cls: 'is-half', label: 'Yarım kaldı', action: 'Devam et' };
+  return { cls: 'is-new', label: 'Başlamadın', action: 'Başla' };
+}
+
+const UnitIcon: React.FC<{ cls: string }> = ({ cls }) => (
+  <span className={`report-unit-icon ${cls}`} aria-hidden="true">
+    {cls === 'is-done' && <Check size={14} strokeWidth={3} />}
+    {cls === 'is-review' && <RotateCcw size={13} strokeWidth={3} />}
+    {cls === 'is-half' && <span className="report-half-dot" />}
+  </span>
+);
+
+const SubjectCard: React.FC<{
+  r: SubjectReport;
+  open: boolean;
+  onToggle: () => void;
+  forTeacher: boolean;
+  onOpenUnit?: (unitId: string) => void;
+}> = ({ r, open, onToggle, forTeacher, onOpenUnit }) => {
+  const done = r.units.filter((u) => u.status === 'bitti').length;
+  const review = r.units.filter((u) => u.needsReview).length;
+  const pct = Math.round((done / r.units.length) * 100);
+  const note =
+    review > 0
+      ? `${review} konu tekrar bekliyor`
+      : done === r.units.length
+        ? 'Hepsi bitti, harika!'
+        : done === 0 && r.pct === null
+          ? 'Henüz başlamadın'
+          : 'Güzel gidiyor';
 
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', gap: 18, minWidth: 0 }}>
-      <section className="surface-card" style={{ padding: '20px 24px' }}>
-        <h1 style={{ margin: 0, fontSize: 24, overflowWrap: 'anywhere' }}>
-          {studentName ? `${studentName} · Karne` : 'Karnem'}
-        </h1>
-        <div style={{ ...secondaryStyle, fontSize: 13.5, marginBottom: 14 }}>
-          Bugüne kadar çözülen tüm sorulara göre
+    <section className={`report-subject${open ? ' is-open' : ''}`} style={{ ['--sub' as string]: r.subject.accent }}>
+      <button type="button" className="report-subject-head" aria-expanded={open} onClick={onToggle}>
+        <span className="report-subject-name">{r.subject.name}</span>
+        <Stars count={starsFor(r.pct)} />
+        <span className="report-bar" aria-hidden="true">
+          <i style={{ width: `${pct}%` }} />
+        </span>
+        <span className="report-subject-meta tabular-nums">
+          <strong>
+            {done}/{r.units.length} konu
+          </strong>
+          <span className={review > 0 ? 'is-review' : ''}>{forTeacher ? note.replace('başlamadın', 'başlamadı') : note}</span>
+        </span>
+        <ChevronDown size={18} className="report-chevron" aria-hidden="true" />
+      </button>
+
+      {open && (
+        <ul className="report-units">
+          {r.units.map((u) => {
+            const look = unitLook(u);
+            return (
+              <li key={u.id} className="report-unit">
+                <UnitIcon cls={look.cls} />
+                <span className="report-unit-title">
+                  {u.title}
+                  <small>
+                    {look.label}
+                    {forTeacher && u.pct !== null && ` · ${u.correct} doğru, ${u.wrong} yanlış (%${u.pct})`}
+                    {forTeacher && u.lastStudied && ` · ${formatDay(u.lastStudied)}`}
+                  </small>
+                  {forTeacher && u.hardQuestions.length > 0 && (
+                    <span className="report-hard">Zorlandığı sorular: {u.hardQuestions.join(' · ')}</span>
+                  )}
+                </span>
+                {!forTeacher && look.action && onOpenUnit && (
+                  <button type="button" className="btn-soft report-unit-go" onClick={() => onOpenUnit(u.id)}>
+                    {look.action}
+                  </button>
+                )}
+              </li>
+            );
+          })}
+        </ul>
+      )}
+    </section>
+  );
+};
+
+export const ReportCard: React.FC<ReportCardProps> = ({
+  studentName,
+  progress,
+  subjects,
+  forTeacher = false,
+  onOpenUnit,
+}) => {
+  const report = buildReport(progress, subjects);
+  const allUnits = report.flatMap((r) => r.units);
+  const doneCount = allUnits.filter((u) => u.status === 'bitti').length;
+  const overall = allUnits.length ? Math.round((doneCount / allUnits.length) * 100) : 0;
+  const suggestion = forTeacher ? null : nextStep(report);
+  // Öğrenci bir dersi açar, öğretmen hepsini açık görür
+  const [openId, setOpenId] = useState<SubjectId | null>(null);
+
+  const headline = forTeacher
+    ? `${allUnits.length} konudan ${doneCount} tanesini bitirdi.`
+    : doneCount === 0
+      ? 'Haydi, ilk konunu bitir!'
+      : `${allUnits.length} konudan ${doneCount} tanesini bitirdin!`;
+
+  return (
+    <div className="report-page">
+      <section className="surface-card report-hero">
+        <div className="report-hero-top">
+          <h1>{studentName ? `${studentName} · Karne` : 'Karnem'}</h1>
+          <span className="report-hero-pct tabular-nums">%{overall}</span>
         </div>
-        <p className="report-sentence tabular-nums">
-          <strong>{totals[0].value}</strong> konu bitti, <strong>{totals[1].value}</strong> yarım kaldı,{' '}
-          <strong>{totals[2].value}</strong> konuyu tekrar etmelisin ve <strong>{totals[3].value}</strong> konuya
-          henüz başlamadın.
-        </p>
+        <p className="report-headline">{headline}</p>
+        <span className="report-bar report-bar-big" aria-hidden="true">
+          <i style={{ width: `${overall}%` }} />
+        </span>
+
+        {suggestion && (
+          <div className="report-next">
+            <div>
+              <span className="report-next-label">Sıradaki adımın</span>
+              <strong>{suggestion.unit.title}</strong>
+              <span className="report-next-text">
+                {suggestion.subjectName} · {suggestion.text}
+              </span>
+            </div>
+            {onOpenUnit && (
+              <button type="button" className="btn-primary" onClick={() => onOpenUnit(suggestion.unit.id)}>
+                <Play size={15} /> Hemen çalış
+                <ArrowRight size={15} />
+              </button>
+            )}
+          </div>
+        )}
       </section>
 
-      <div className="report-grid">
-        {report.map((r) => {
-          const studied = r.units.filter((u) => u.status !== 'baslamadi');
-          const missing = r.units.filter((u) => u.status === 'baslamadi');
-          return (
-            <section
-              key={r.subject.id}
-              className="surface-card tabular-nums"
-              style={{ padding: '18px 20px', minWidth: 0, fontSize: 13.5 }}
-            >
-              <div style={{ display: 'flex', justifyContent: 'space-between', gap: 12 }}>
-                <h2 style={{ margin: 0, fontSize: 18, color: r.subject.accent }}>{r.subject.name}</h2>
-                <strong style={{ whiteSpace: 'nowrap' }}>
-                  {r.pct !== null
-                    ? `%${r.pct} · ${remark(r.pct)}`
-                    : studied.length === 0 && 'Henüz başlamadı'}
-                </strong>
-              </div>
-
-              {r.pct !== null && (
-                <>
-                  <div style={secondaryStyle}>
-                    {r.correct} doğru, {r.wrong} yanlış cevap
-                  </div>
-                  <div
-                    style={{
-                      height: 8,
-                      marginTop: 8,
-                      borderRadius: 999,
-                      background: 'var(--bg-subtle)',
-                      overflow: 'hidden',
-                    }}
-                  >
-                    <div
-                      style={{
-                        width: `${r.pct}%`,
-                        height: '100%',
-                        borderRadius: 999,
-                        background: r.subject.accent,
-                      }}
-                    />
-                  </div>
-                </>
-              )}
-
-              {studied.length > 0 && (
-                <>
-                  <div style={groupTitleStyle}>Çalışılan konular ({studied.length})</div>
-                  <ul style={{ listStyle: 'none', margin: 0, padding: 0 }}>
-                    {studied.map((u) => (
-                      <StudiedUnit key={u.id} unit={u} />
-                    ))}
-                  </ul>
-                </>
-              )}
-
-              {missing.length > 0 && (
-                <>
-                  <div style={groupTitleStyle}>Eksik konular ({missing.length})</div>
-                  <ul style={{ ...secondaryStyle, margin: '4px 0 0', paddingLeft: 18 }}>
-                    {missing.map((u) => (
-                      <li key={u.id}>{u.title}</li>
-                    ))}
-                  </ul>
-                </>
-              )}
-            </section>
-          );
-        })}
-      </div>
+      <section className="surface-card report-subjects" aria-label="Derslerim">
+        <h2 className="report-section-title">{forTeacher ? 'Dersler' : 'Derslerim'}</h2>
+        {!forTeacher && <p className="report-hint">Bir derse dokun, konularını gör.</p>}
+        {report.map((r) => (
+          <SubjectCard
+            key={r.subject.id}
+            r={r}
+            open={forTeacher || openId === r.subject.id}
+            onToggle={() => setOpenId((cur) => (cur === r.subject.id ? null : r.subject.id))}
+            forTeacher={forTeacher}
+            onOpenUnit={onOpenUnit}
+          />
+        ))}
+        {!forTeacher && (
+          <p className="report-legend">
+            <Stars count={3} size={13} /> Yıldızlar soruları ne kadar doğru çözdüğünü gösterir.
+          </p>
+        )}
+      </section>
     </div>
   );
 };

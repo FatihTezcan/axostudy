@@ -145,6 +145,7 @@ export const GroupDetail: React.FC<GroupDetailProps> = ({ group, student, onChan
           studentName={reportRow.member.name}
           progress={reportRow.progress}
           subjects={group.subjects}
+          forTeacher
         />
       </div>
     );

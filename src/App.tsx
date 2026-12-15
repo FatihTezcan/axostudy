@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import {
+  ArrowLeft,
   ClipboardCheck,
   Coins,
   Flame,
@@ -34,6 +35,7 @@ import type {
 } from './types';
 import { EggHatchScreen } from './components/EggHatchScreen';
 import { EggHome } from './components/EggHome';
+import { EggVisual } from './components/EggVisual';
 import { BrandMark } from './components/BrandMark';
 import { WaterHost, runWaterTransition } from './components/WaterTransition';
 import { LandingPage } from './components/LandingPage';
@@ -41,6 +43,7 @@ import { WelcomeScreen } from './components/WelcomeScreen';
 import { HomeView } from './components/HomeView';
 import { WaterwayPath } from './components/WaterwayPath';
 import { BuddyPanel } from './components/BuddyPanel';
+import { SubjectList } from './components/SubjectList';
 import { LessonModal } from './components/LessonModal';
 import { FenLabView } from './components/FenLabView';
 import { WardrobeView } from './components/WardrobeView';
@@ -48,6 +51,8 @@ import { AxolotlAvatar } from './components/AxolotlAvatar';
 import { ReportCard } from './components/ReportCard';
 import { TeacherPanel } from './components/TeacherPanel';
 import { soundEngine } from './utils/sound';
+import { awardEggs, ensureCollection, newAxolotl, pickEggSpecies } from './utils/eggs';
+import { AxolotlInventory } from './components/AxolotlInventory';
 import {
   ASSIGNMENT_REWARD,
   GROUPS_STORAGE_KEY,
@@ -100,6 +105,10 @@ const DEFAULT_STATE: PlayerState = {
   studentId: createId(),
   answerLog: [],
   claimedAssignmentIds: [],
+  axolotls: [],
+  activeAxolotlId: null,
+  eggs: [],
+  eggsGivenBySubject: {},
 };
 
 /** Kaldırılan türlerin eski kayıtları yeni türlere taşınır. */
@@ -137,7 +146,8 @@ function loadState(): PlayerState {
       merged.streak = diffDays === 1 ? merged.streak + 1 : 1;
       merged.lastVisitDate = today;
     }
-    return merged;
+    // Eski kayıt: çatlamış aksolotl envantere girer, hak edilen yumurtalar verilir
+    return awardEggs(ensureCollection(merged));
   } catch {
     return DEFAULT_STATE;
   }
@@ -146,11 +156,22 @@ function loadState(): PlayerState {
 function AppContent() {
   const [state, setState] = useState<PlayerState>(loadState);
   const [navTab, setNavTab] = useState<'anasayfa' | 'patika' | 'lab' | 'hazine' | 'karne'>('anasayfa');
-  const [activeSubjectId, setActiveSubjectId] = useState<SubjectId>('matematik');
+  /** null: Su Patikası önce ders listesini gösterir (#14) */
+  const [activeSubjectId, setActiveSubjectId] = useState<SubjectId | null>(null);
   // Test bitince aksolotl hemen değil, pencere kapanıp patika görününce yüzsün
   const pendingSwimRef = useRef<{ subject: SubjectId; index: number } | null>(null);
   const [activeUnitModal, setActiveUnitModal] = useState<CurriculumUnit | null>(null);
   const [growthCelebration, setGrowthCelebration] = useState<GrowthStage | null>(null);
+  /** Bu oturumda yeni düşen yumurta sayısı; ders penceresi kapanınca kutlanır */
+  const [eggNotice, setEggNotice] = useState(0);
+  /** Hazine Köşesi hangi sekmeyle açılsın (yumurta bildiriminden gelince envanter) */
+  const [hazineTab, setHazineTab] = useState<'axolotls' | 'wardrobe'>('wardrobe');
+  const eggCountRef = useRef(state.eggs.length);
+  useEffect(() => {
+    const gained = state.eggs.length - eggCountRef.current;
+    eggCountRef.current = state.eggs.length;
+    if (gained > 0) setEggNotice((n) => n + gained);
+  }, [state.eggs.length]);
 
   const [groups, setGroups] = useState<StudentGroup[]>(loadGroups);
   const [teacherMode, setTeacherMode] = useState(() => window.location.hash === TEACHER_HASH);
@@ -209,8 +230,23 @@ function AppContent() {
     []
   );
 
-  const activeSubject = SUBJECTS.find((s) => s.id === activeSubjectId) || SUBJECTS[0];
-  const subjectUnits = CURRICULUM_UNITS[activeSubjectId];
+  const activeSubject = SUBJECTS.find((s) => s.id === activeSubjectId) ?? null;
+
+  /** Menüden Su Patikası'na her girişte ders listesi gelir. */
+  const goToTab = (tab: typeof navTab) => {
+    if (tab === 'patika') setActiveSubjectId(null);
+    if (tab === 'hazine') setHazineTab(state.eggs.length > 0 ? 'axolotls' : 'wardrobe');
+    setNavTab(tab);
+  };
+
+  /** Bir dersin patikasını su perdesi geçişiyle aç. */
+  const openSubjectPath = (subId: SubjectId) => {
+    soundEngine.playSwimRipple();
+    runWaterTransition(state.species, () => {
+      setActiveSubjectId(subId);
+      setNavTab('patika');
+    });
+  };
   const stage = getGrowthStage(state.growthXp);
 
   if (teacherMode) {
@@ -262,12 +298,17 @@ function AppContent() {
         onComplete={(species: SpeciesId, studentName: string) =>
           runWaterTransition(species, () => {
             setNavTab('anasayfa');
-            setState((prev) => ({
-              ...prev,
-              hatched: true,
-              species,
-              studentName,
-            }));
+            setState((prev) => {
+              const first = newAxolotl(species);
+              return {
+                ...prev,
+                hatched: true,
+                species,
+                studentName,
+                axolotls: [first, ...prev.axolotls],
+                activeAxolotlId: first.id,
+              };
+            });
           })
         }
       />
@@ -342,12 +383,33 @@ function AppContent() {
 
       pendingSwimRef.current = { subject: unit.subject, index: nextNode };
 
-      return {
+      // Her dersten bir yumurta: o derste 2 ünite bitince düşer
+      return awardEggs({
         ...prev,
         tokens: prev.tokens + earnedTokens,
         completedUnits: nextCompleted,
         collectedIngredients: nextIngredients,
-      };
+      });
+    });
+  };
+
+  /** Yumurtayı çatlat: yeni aksolotl envantere girer. Çıkan türü döndürür. */
+  const handleHatchEgg = (eggId: string) => {
+    if (!state.eggs.some((e) => e.id === eggId)) return null;
+    const baby = newAxolotl(pickEggSpecies(state.axolotls));
+    setState((prev) => ({
+      ...prev,
+      eggs: prev.eggs.filter((e) => e.id !== eggId),
+      axolotls: [...prev.axolotls, baby],
+    }));
+    return baby;
+  };
+
+  /** Envanterden aksolotl seç: uygulamanın her yerinde o görünür. Yuva da bunu kullanır. */
+  const handleSelectAxolotl = (axolotlId: string) => {
+    setState((prev) => {
+      const pick = prev.axolotls.find((a) => a.id === axolotlId);
+      return pick ? { ...prev, activeAxolotlId: pick.id, species: pick.species } : prev;
     });
   };
 
@@ -479,7 +541,7 @@ function AppContent() {
 
   const handleNewEgg = () => {
     if (window.confirm(
-        'Yeni yumurta çatlatırsan şunlar SİLİNİR: tokenların, bitirdiğin üniteler, ilerlemen, kazandığın malzemeler, kıyafetler ve özellikler. Sadece adın, sesin, karne kayıtların ve grup görevlerin kalır. Bu işlem geri alınamaz. Devam etmek istiyor musun?'
+        'Yeni yumurta çatlatırsan şunlar SİLİNİR: tokenların, bitirdiğin üniteler, ilerlemen, kazandığın malzemeler, kıyafetler, özellikler, aksolotl koleksiyonun ve yumurtaların. Sadece adın, sesin, karne kayıtların ve grup görevlerin kalır. Bu işlem geri alınamaz. Devam etmek istiyor musun?'
       )) {
       setState({
         ...DEFAULT_STATE,
@@ -541,7 +603,7 @@ function AppContent() {
                   type="button"
                   className="top-nav-btn"
                   aria-current={active ? 'page' : undefined}
-                  onClick={() => setNavTab(item.id as typeof navTab)}
+                  onClick={() => goToTab(item.id as typeof navTab)}
                   style={{
                     border: active ? '1px solid #C2DFE2' : '1px solid transparent',
                     background: active ? 'var(--brand-teal-soft)' : 'transparent',
@@ -559,6 +621,11 @@ function AppContent() {
                   <Icon size={15} />
                   <span className="nav-long">{item.label}</span>
                   <span className="nav-short">{item.short}</span>
+                  {item.id === 'hazine' && state.eggs.length > 0 && (
+                    <span className="nav-egg-badge" aria-label={`${state.eggs.length} yumurta bekliyor`}>
+                      {state.eggs.length}
+                    </span>
+                  )}
                 </button>
               );
             })}
@@ -587,6 +654,27 @@ function AppContent() {
                 {state.tokens}
               </span>
             </div>
+
+            {/* Deneme için: yalnızca geliştirme sunucusunda görünür, yayına çıkmaz. */}
+            {import.meta.env.DEV && (
+              <button
+                type="button"
+                title="Deneme: 100 token ekle"
+                onClick={() => setState((prev) => ({ ...prev, tokens: prev.tokens + 100 }))}
+                style={{
+                  padding: '5px 10px',
+                  borderRadius: 999,
+                  border: '1px dashed #C9A05A',
+                  background: 'transparent',
+                  color: '#996314',
+                  fontSize: 12.5,
+                  fontWeight: 800,
+                  cursor: 'pointer',
+                }}
+              >
+                +100
+              </button>
+            )}
 
             <div
               className="tabular-nums"
@@ -657,14 +745,8 @@ function AppContent() {
           <HomeView
             state={state}
             totalUnits={totalUnits}
-            onOpenSubjectPath={(subId) => {
-              soundEngine.playSwimRipple();
-              runWaterTransition(state.species, () => {
-                setActiveSubjectId(subId);
-                setNavTab('patika');
-              });
-            }}
-            onNavigateTab={(tab) => setNavTab(tab)}
+            onOpenSubjectPath={openSubjectPath}
+            onNavigateTab={goToTab}
             onFeed={handleFeed}
             onSolveWord={handleSolveDailyWord}
             onSolveIdiom={handleSolveDailyIdiom}
@@ -676,7 +758,21 @@ function AppContent() {
           />
         )}
 
-        {navTab === 'patika' && (
+        {navTab === 'patika' && !activeSubject && (
+          <div className="workspace-grid">
+            <section className="surface-card depth-panel" aria-label="Dersler">
+              <header className="depth-head">
+                <h1 style={{ margin: 0, fontSize: 21 }}>Dersler</h1>
+                <span>Bir ders seç, kendi patikası açılsın</span>
+              </header>
+              <SubjectList completedUnits={state.completedUnits} onOpenSubject={openSubjectPath} />
+            </section>
+
+            <BuddyPanel state={state} totalUnits={totalUnits} onFeed={handleFeed} />
+          </div>
+        )}
+
+        {navTab === 'patika' && activeSubject && (
           <div className="workspace-grid">
             <section className="surface-card path-panel">
               <div
@@ -689,10 +785,57 @@ function AppContent() {
                   marginBottom: 14,
                 }}
               >
-                <div>
+                <div style={{ display: 'flex', alignItems: 'center', gap: 10, flexWrap: 'wrap' }}>
+                  <button
+                    type="button"
+                    className="subject-tab"
+                    onClick={() => setActiveSubjectId(null)}
+                    style={{
+                      display: 'inline-flex',
+                      alignItems: 'center',
+                      gap: 4,
+                      border: '1.5px solid var(--border-hairline)',
+                      background: '#FFFFFF',
+                      color: 'var(--ink-secondary)',
+                      borderRadius: 999,
+                      padding: '6px 12px 6px 8px',
+                      fontSize: 13,
+                      fontWeight: 800,
+                    }}
+                  >
+                    <ArrowLeft size={15} /> Dersler
+                  </button>
                   <h1 style={{ margin: 0, fontSize: 21, color: 'var(--ink-primary)' }}>
-                    5. Sınıf Ders Patikası
+                    {activeSubject.name} Patikası
                   </h1>
+                  {/* Deneme için: yalnızca geliştirme sunucusunda görünür, yayına çıkmaz. */}
+                  {import.meta.env.DEV && (
+                    <button
+                      type="button"
+                      title="Deneme: sıradaki üniteyi bitmiş say"
+                      onClick={() => {
+                        const next = CURRICULUM_UNITS[activeSubject.id].find(
+                          (u) => !state.completedUnits.includes(u.id)
+                        );
+                        if (!next) return;
+                        handleCompleteUnit(next, 0);
+                        // Durum güncellenince aksolotl sıradaki adaya yüzsün
+                        window.setTimeout(handleCloseLesson, 0);
+                      }}
+                      style={{
+                        padding: '5px 10px',
+                        borderRadius: 999,
+                        border: '1px dashed #C9A05A',
+                        background: 'transparent',
+                        color: '#996314',
+                        fontSize: 12.5,
+                        fontWeight: 800,
+                        cursor: 'pointer',
+                      }}
+                    >
+                      Ünite atla
+                    </button>
+                  )}
                 </div>
 
                 {/* Subject Switcher Pills */}
@@ -731,9 +874,9 @@ function AppContent() {
               {/* Animated Waterway River Path */}
               <WaterwayPath
                 subject={activeSubject}
-                units={subjectUnits}
+                units={CURRICULUM_UNITS[activeSubject.id]}
                 completedUnits={state.completedUnits}
-                currentNodeIndex={state.currentNodeBySubject[activeSubjectId] ?? 0}
+                currentNodeIndex={state.currentNodeBySubject[activeSubject.id] ?? 0}
                 species={state.species}
                 stage={stage}
                 equippedTraits={state.equippedTraits}
@@ -762,6 +905,15 @@ function AppContent() {
             onEquipAccessory={handleEquipAccessory}
             onClearAllAccessories={handleClearAllAccessories}
             onEquipAquarium={(id) => setState((p) => ({ ...p, equippedAquarium: id }))}
+            eggCount={state.eggs.length}
+            initialTab={hazineTab}
+            axolotlTab={
+              <AxolotlInventory
+                state={state}
+                onHatchEgg={handleHatchEgg}
+                onSelectAxolotl={handleSelectAxolotl}
+              />
+            }
           />
         )}
 
@@ -770,6 +922,12 @@ function AppContent() {
             studentName={state.studentName}
             progress={state}
             subjects={SUBJECTS.map((s) => s.id)}
+            onOpenUnit={(unitId) => {
+              const unit = Object.values(CURRICULUM_UNITS)
+                .flat()
+                .find((u) => u.id === unitId);
+              if (unit) setActiveUnitModal(unit);
+            }}
           />
         )}
       </main>
@@ -790,6 +948,47 @@ function AppContent() {
           onAnswer={handleAnswer}
           onCompleteUnit={handleCompleteUnit}
         />
+      )}
+
+      {/* Yeni yumurta: ders penceresi kapanınca kutlanır */}
+      {eggNotice > 0 && !activeUnitModal && !growthCelebration && (
+        <div className="egg-notice-backdrop" onClick={() => setEggNotice(0)}>
+          <div
+            className="surface-card animate-pop-in"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="egg-notice-title"
+            style={{ maxWidth: 400, width: '100%', padding: 28, textAlign: 'center' }}
+            onClick={(e) => e.stopPropagation()}
+          >
+            <div style={{ display: 'flex', justifyContent: 'center', marginBottom: 8 }}>
+              <EggVisual taps={0} wobbleKey={0} size={130} />
+            </div>
+            <h2 id="egg-notice-title" style={{ margin: '0 0 6px', fontSize: 23 }}>
+              {eggNotice > 1 ? `${eggNotice} yeni yumurta kazandın!` : 'Yeni yumurta kazandın!'}
+            </h2>
+            <p style={{ margin: '0 0 18px', fontSize: 14, color: 'var(--ink-secondary)' }}>
+              Bu derste 2 ünite bitirdin ve dersin yumurtasını kazandın. Çatlat, bakalım içinden hangi aksolotl çıkacak!
+            </p>
+            <div style={{ display: 'flex', gap: 8, justifyContent: 'center', flexWrap: 'wrap' }}>
+              <button
+                type="button"
+                className="btn-primary"
+                onClick={() => {
+                  setEggNotice(0);
+                  setHazineTab('axolotls');
+                  setNavTab('hazine');
+                  window.scrollTo(0, 0);
+                }}
+              >
+                Hemen çatlat
+              </button>
+              <button type="button" className="btn-soft" onClick={() => setEggNotice(0)}>
+                Sonra
+              </button>
+            </div>
+          </div>
+        </div>
       )}
 
       {/* Growth Stage Evolution Celebration Modal */}
