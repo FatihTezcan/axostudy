@@ -31,7 +31,8 @@ interface LessonModalProps {
   equippedAccessory: string | null;
   onClose: () => void;
   onAnswer: (unit: CurriculumUnit, questionId: string, correct: boolean) => void;
-  onCompleteUnit: (unit: CurriculumUnit, earnedTokens: number) => void;
+  /** İlk denemede doğru sayısı ve soru sayısını alır, verilen tokeni döndürür. */
+  onCompleteUnit: (unit: CurriculumUnit, firstTryCorrect: number, questionCount: number) => number;
 }
 
 export const LessonModal: React.FC<LessonModalProps> = ({
@@ -93,13 +94,9 @@ export const LessonModal: React.FC<LessonModalProps> = ({
       setShowHint(false);
       setMissedCurrent(false);
     } else {
-      // Ödül ilk denemede doğru bilinen sorulara göre: 3 soruluk testte en çok 45, 12 soruluk testte 51
-      const perQuestion = Math.round(30 / questions.length);
-      const reward = alreadyCompleted ? 10 : firstTryCount * perQuestion + 15;
       soundEngine.playHatchCelebration();
-      setEarnedReward(reward);
+      setEarnedReward(onCompleteUnit(unit, firstTryCount, questions.length));
       setStep('done');
-      onCompleteUnit(unit, reward);
     }
   };
 
@@ -417,7 +414,13 @@ export const LessonModal: React.FC<LessonModalProps> = ({
 
             <h3 style={{ margin: '0 0 6px', fontSize: 21 }}>Tebrikler, çok iyi iş çıkardın!</h3>
             <p style={{ margin: '0 auto 16px', maxWidth: 400, fontSize: 14, color: 'var(--ink-secondary)' }}>
-              <strong>+{earnedReward} Token</strong> hesabına eklendi.{' '}
+              {earnedReward > 0 ? (
+                <>
+                  <strong>+{earnedReward} Token</strong> hesabına eklendi.{' '}
+                </>
+              ) : alreadyCompleted ? (
+                <>Bu üniteyi daha önce bitirdiğin için bu sefer token verilmedi, ama tekrar etmek harika!{' '}</>
+              ) : null}
               {questions.length} sorunun {firstTryCount} tanesini ilk denemede bildin.
               {unit.fenIngredient && (
                 <>
