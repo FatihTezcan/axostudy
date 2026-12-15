@@ -16,10 +16,13 @@ import { CURRICULUM_UNITS, SUBJECTS } from './data/curriculum';
 import {
   SPECIES_MAP,
   STAGE_LABELS,
+  WARDROBE_ITEMS,
   getGrowthStage,
 } from './data/gameData';
 import type {
+  AccessorySlot,
   CurriculumUnit,
+  EquippedAccessories,
   FenTrait,
   GroupAssignment,
   GrowthStage,
@@ -92,6 +95,7 @@ const DEFAULT_STATE: PlayerState = {
   equippedTraits: [],
   unlockedWardrobe: ['aq-nilufer'],
   equippedAccessory: null,
+  equippedAccessories: {},
   equippedAquarium: 'aq-nilufer',
   studentId: createId(),
   answerLog: [],
@@ -115,6 +119,15 @@ function loadState(): PlayerState {
       },
     };
     merged.species = LEGACY_SPECIES[merged.species] ?? merged.species;
+    // Migrate legacy single equippedAccessory into multi-slot equippedAccessories
+    const slots: EquippedAccessories = { ...(parsed.equippedAccessories || {}) };
+    if (merged.equippedAccessory && Object.keys(slots).length === 0) {
+      const legacyItem = WARDROBE_ITEMS.find((w) => w.id === merged.equippedAccessory);
+      if (legacyItem?.slot) {
+        slots[legacyItem.slot] = legacyItem.id;
+      }
+    }
+    merged.equippedAccessories = slots;
     // Gentle daily streak update (never resets harshly on same day)
     const today = todayStr();
     if (merged.lastVisitDate !== today) {
@@ -421,14 +434,46 @@ function AppContent() {
 
   const handleUnlockWardrobe = (item: WardrobeItem) => {
     if (state.tokens < item.tokenCost) return;
+    setState((prev) => {
+      const nextAccessories: EquippedAccessories =
+        item.category === 'accessory' && item.slot
+          ? { ...prev.equippedAccessories, [item.slot]: item.id }
+          : prev.equippedAccessories;
+      return {
+        ...prev,
+        tokens: prev.tokens - item.tokenCost,
+        unlockedWardrobe: prev.unlockedWardrobe.includes(item.id)
+          ? prev.unlockedWardrobe
+          : [...prev.unlockedWardrobe, item.id],
+        equippedAccessory: item.category === 'accessory' ? item.id : prev.equippedAccessory,
+        equippedAccessories: nextAccessories,
+        equippedAquarium: item.category === 'aquarium' ? item.id : prev.equippedAquarium,
+      };
+    });
+  };
+
+  const handleEquipAccessory = (slot: AccessorySlot, id: string | null) => {
+    setState((prev) => {
+      const next: EquippedAccessories = { ...prev.equippedAccessories };
+      if (id) {
+        next[slot] = id;
+      } else {
+        delete next[slot];
+      }
+      const firstEquipped = Object.values(next).find(Boolean) ?? null;
+      return {
+        ...prev,
+        equippedAccessories: next,
+        equippedAccessory: firstEquipped,
+      };
+    });
+  };
+
+  const handleClearAllAccessories = () => {
     setState((prev) => ({
       ...prev,
-      tokens: prev.tokens - item.tokenCost,
-      unlockedWardrobe: prev.unlockedWardrobe.includes(item.id)
-        ? prev.unlockedWardrobe
-        : [...prev.unlockedWardrobe, item.id],
-      equippedAccessory: item.category === 'accessory' ? item.id : prev.equippedAccessory,
-      equippedAquarium: item.category === 'aquarium' ? item.id : prev.equippedAquarium,
+      equippedAccessories: {},
+      equippedAccessory: null,
     }));
   };
 
@@ -693,6 +738,7 @@ function AppContent() {
                 stage={stage}
                 equippedTraits={state.equippedTraits}
                 equippedAccessory={state.equippedAccessory}
+                equippedAccessories={state.equippedAccessories}
                 onArriveAndSelectUnit={handleArriveAndSelectUnit}
               />
             </section>
@@ -713,7 +759,8 @@ function AppContent() {
           <WardrobeView
             state={state}
             onUnlockWardrobe={handleUnlockWardrobe}
-            onEquipAccessory={(id) => setState((p) => ({ ...p, equippedAccessory: id }))}
+            onEquipAccessory={handleEquipAccessory}
+            onClearAllAccessories={handleClearAllAccessories}
             onEquipAquarium={(id) => setState((p) => ({ ...p, equippedAquarium: id }))}
           />
         )}
@@ -738,6 +785,7 @@ function AppContent() {
           stage={stage}
           equippedTraits={state.equippedTraits}
           equippedAccessory={state.equippedAccessory}
+          equippedAccessories={state.equippedAccessories}
           onClose={handleCloseLesson}
           onAnswer={handleAnswer}
           onCompleteUnit={handleCompleteUnit}
@@ -797,6 +845,7 @@ function AppContent() {
                 stage={growthCelebration}
                 equippedTraits={state.equippedTraits}
                 equippedAccessory={state.equippedAccessory}
+                equippedAccessories={state.equippedAccessories}
                 size={190}
                 idleAnimate
               />

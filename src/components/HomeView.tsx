@@ -161,6 +161,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                   stage={stage}
                   equippedTraits={state.equippedTraits}
                   equippedAccessory={state.equippedAccessory}
+                  equippedAccessories={state.equippedAccessories}
                   size={stage === 1 ? 190 : stage === 2 ? 210 : 226}
                   idleAnimate
                 />

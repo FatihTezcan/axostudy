@@ -140,6 +140,7 @@ export const BuddyPanel: React.FC<BuddyPanelProps> = ({ state, totalUnits, onFee
           stage={stage}
           equippedTraits={state.equippedTraits}
           equippedAccessory={state.equippedAccessory}
+          equippedAccessories={state.equippedAccessories}
           size={stage === 1 ? 156 : stage === 2 ? 174 : 188}
           idleAnimate
         />

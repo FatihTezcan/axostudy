@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { Award, CheckCircle2, FlaskConical, Lightbulb, X, ArrowRight } from 'lucide-react';
-import type { AnswerRecord, CurriculumUnit, GrowthStage, SpeciesId } from '../types';
+import type { AnswerRecord, CurriculumUnit, EquippedAccessories, GrowthStage, SpeciesId } from '../types';
 import { pickSourceTest } from '../data/sourceTests';
 import { Inline, RichText } from './RichText';
 import { AxolotlAvatar } from './AxolotlAvatar';
@@ -46,6 +46,7 @@ interface LessonModalProps {
   stage: GrowthStage;
   equippedTraits: string[];
   equippedAccessory: string | null;
+  equippedAccessories?: EquippedAccessories;
   onClose: () => void;
   onAnswer: (unit: CurriculumUnit, questionId: string, correct: boolean) => void;
   onCompleteUnit: (unit: CurriculumUnit, earnedTokens: number) => void;
@@ -60,6 +61,7 @@ export const LessonModal: React.FC<LessonModalProps> = ({
   stage,
   equippedTraits,
   equippedAccessory,
+  equippedAccessories,
   onClose,
   onAnswer,
   onCompleteUnit,
@@ -262,6 +264,7 @@ export const LessonModal: React.FC<LessonModalProps> = ({
                   stage={stage}
                   equippedTraits={equippedTraits}
                   equippedAccessory={equippedAccessory}
+                  equippedAccessories={equippedAccessories}
                   size={150}
                   idleAnimate
                 />
@@ -423,6 +426,7 @@ export const LessonModal: React.FC<LessonModalProps> = ({
                 stage={stage}
                 equippedTraits={equippedTraits}
                 equippedAccessory={equippedAccessory}
+                equippedAccessories={equippedAccessories}
                 size={132}
                 idleAnimate
               />

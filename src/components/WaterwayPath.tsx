@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Check, Sparkles, Waves } from 'lucide-react';
-import type { CurriculumUnit, GrowthStage, SpeciesId, SubjectMeta } from '../types';
+import type { CurriculumUnit, EquippedAccessories, GrowthStage, SpeciesId, SubjectMeta } from '../types';
 import { AxolotlAvatar } from './AxolotlAvatar';
 import { soundEngine } from '../utils/sound';
 
@@ -13,6 +13,7 @@ interface WaterwayPathProps {
   stage: GrowthStage;
   equippedTraits: string[];
   equippedAccessory: string | null;
+  equippedAccessories?: EquippedAccessories;
   onArriveAndSelectUnit: (unit: CurriculumUnit, index: number, openModal: boolean) => void;
 }
 
@@ -95,6 +96,7 @@ export const WaterwayPath: React.FC<WaterwayPathProps> = ({
   stage,
   equippedTraits,
   equippedAccessory,
+  equippedAccessories,
   onArriveAndSelectUnit,
 }) => {
   const layout = useMemo(() => buildLayout(units.length), [units.length]);
@@ -751,6 +753,7 @@ export const WaterwayPath: React.FC<WaterwayPathProps> = ({
                     mode="stand"
                     equippedTraits={equippedTraits}
                     equippedAccessory={equippedAccessory}
+                    equippedAccessories={equippedAccessories}
                     size={axoSize}
                     idleAnimate={phase === 'idle'}
                   />
@@ -773,6 +776,7 @@ export const WaterwayPath: React.FC<WaterwayPathProps> = ({
                     mode="swim"
                     equippedTraits={equippedTraits}
                     equippedAccessory={equippedAccessory}
+                    equippedAccessories={equippedAccessories}
                     size={axoSize}
                   />
                 </div>

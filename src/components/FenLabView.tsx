@@ -157,6 +157,7 @@ export const FenLabView: React.FC<FenLabViewProps> = ({
               stage={stage}
               equippedTraits={state.equippedTraits}
               equippedAccessory={state.equippedAccessory}
+              equippedAccessories={state.equippedAccessories}
               size={186}
               idleAnimate
             />
