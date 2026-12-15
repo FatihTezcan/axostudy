@@ -2839,7 +2839,7 @@ body::before {
 
 .water-fx-tint {
   position: absolute;
-  inset: 0;
+  inset: -45% 0;
   background: linear-gradient(
     to top,
     rgba(6, 70, 84, 0.95),
