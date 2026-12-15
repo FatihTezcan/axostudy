@@ -4,12 +4,13 @@ import turkceJson from '../../kaynaklar/turkce/turkce.json';
 import sosyalJson from '../../kaynaklar/sosyal/sosyal.json';
 import ingilizceJson from '../../kaynaklar/ingilizce/ingilizce.json';
 import dinJson from '../../kaynaklar/din/din.json';
+import bilisimJson from '../../kaynaklar/bilisim/bilisim.json';
 import type { AnswerRecord, CurriculumUnit, QuizQuestion } from '../types';
 
 /**
  * kaynaklar/ klasöründeki derlenmiş soru bankası (her konuda 4 test x 12 soru).
  * Dersteki "Hadi Teste!" bu sorulardan gelir; kaynağı olmayan üniteler
- * (Sosyal, İngilizce, Lab Güvenliği) eski mini testi kullanır. Din Kültürü de kaynaktan gelir.
+ * (Fen'deki Lab Güvenliği) eski mini testi kullanır.
  */
 
 interface SourceQuestion {
@@ -47,25 +48,61 @@ interface SourceSubject {
 
 export type LevelStatus = 'eksik' | 'tekrar' | 'tamam';
 
-/** Testleri uygulamaya bağlı dersler. Sosyal ve İngilizce testlerinde görsel var, onlar henüz bağlı değil. */
-const SOURCES = [fenJson, matematikJson, turkceJson, dinJson] as unknown as SourceSubject[];
+/** kaynaklar/<ders>/gorsel/*.svg → derlenmiş dosya adresi */
+const IMAGE_URLS = import.meta.glob('../../kaynaklar/*/gorsel/*.svg', {
+  query: '?url',
+  import: 'default',
+  eager: true,
+}) as Record<string, string>;
 
-/** Notlar ve PDF için bütün derslerin kaynağı. */
-const NOTE_SOURCES = [
-  ...SOURCES,
-  ...([sosyalJson, ingilizceJson] as unknown as SourceSubject[]),
-];
+/** Metindeki `![açıklama](gorsel/x.svg)` yollarını o dersin görsel adresine çevirir. */
+function resolveImages(text: string, ders: string): string {
+  return text.replace(/\]\((gorsel\/[^)\s]+)\)/g, (all, path: string) => {
+    const url = IMAGE_URLS[`../../kaynaklar/${ders}/${path}`];
+    return url ? `](${url})` : all;
+  });
+}
+
+function withImages<Q extends SourceQuestion>(q: Q, ders: string): Q {
+  return {
+    ...q,
+    s: resolveImages(q.s, ders),
+    c: q.c.map((c) => resolveImages(c, ders)),
+    a: resolveImages(q.a, ders),
+    x: resolveImages(q.x, ders),
+  };
+}
+
+/** Kaynağı bir kez dolaşıp soru, şık ve açıklamalardaki görsel yollarını çözer. */
+function prepare(raw: unknown): SourceSubject {
+  const subject = raw as SourceSubject;
+  const ders = subject.ders;
+  return {
+    ...subject,
+    konular: subject.konular.map((k) => ({
+      ...k,
+      not: resolveImages(k.not ?? '', ders),
+      testler: k.testler.map((t) => ({ ...t, sorular: t.sorular.map((q) => withImages(q, ders)) })),
+    })),
+    seviyeBelirleme: subject.seviyeBelirleme && {
+      ...subject.seviyeBelirleme,
+      sorular: subject.seviyeBelirleme.sorular.map((q) => withImages(q, ders)),
+    },
+  };
+}
+
+/** Testleri, notları ve seviye tespiti kaynaktan gelen dersler. */
+const SOURCES = [fenJson, matematikJson, turkceJson, sosyalJson, ingilizceJson, dinJson, bilisimJson].map(prepare);
 
 /** Bir testteki soru sayısı. Çok konulu Fen ünitelerinde de toplam bu kadar olur. */
 export const TEST_LENGTH = 12;
 
 const TOPICS_BY_SUBJECT = new Map(SOURCES.map((s) => [s.ders, s.konular]));
-const NOTE_TOPICS_BY_SUBJECT = new Map(NOTE_SOURCES.map((s) => [s.ders, s.konular]));
 const SUBJECT_BY_ID = new Map(SOURCES.map((s) => [s.ders, s]));
 
 /** Ünite → ona bağlı kaynak konuları. Kaynağı olmayan ünite için boş liste. */
-function topicsOfUnit(unit: CurriculumUnit, from = TOPICS_BY_SUBJECT): SourceTopic[] {
-  const topics = from.get(unit.subject);
+function topicsOfUnit(unit: CurriculumUnit): SourceTopic[] {
+  const topics = TOPICS_BY_SUBJECT.get(unit.subject);
   if (!topics) return [];
   if (unit.subject === 'fen') {
     // fen-3 ünitesi = kaynaktaki unite: 3 olan tüm konular
@@ -235,9 +272,16 @@ export function pickSourceTest(
   return questions.length > 0 ? questions : null;
 }
 
-/** Raporda tek satır: ilk paragraf, kalın işaretleri olmadan. */
+/** Raporda tek satır: görseller çıkarılmış ilk paragraf, kalın işaretleri olmadan. */
 function plainPrompt(text: string): string {
-  return text.split('\n')[0].replace(/\*\*/g, '').trim();
+  const firstLine = text
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, '')
+    .split('\n')
+    .map((l) => l.trim())
+    .find((l) => l.length > 0);
+  if (firstLine) return firstLine.replace(/\*\*/g, '');
+  const alt = /!\[([^\]]*)\]/.exec(text)?.[1];
+  return alt ? `Görsel: ${alt}` : '';
 }
 
 /** Kaynak sorularının metni (öğretmen raporunda "zorlanılan sorular" için). */
@@ -258,20 +302,45 @@ export function unitTestNumbers(unit: CurriculumUnit): number[] {
   return testNumbers(topicsOfUnit(unit));
 }
 
-/** Öğrencinin en az bir sorusunu cevapladığı test numaraları. */
-export function touchedTestNumbers(unit: CurriculumUnit, answerLog: AnswerRecord[]): Set<number> {
-  const out = new Set<number>();
+export interface TestScore {
+  /** Son denemede ilk seferde doğru bilinen soru sayısı */
+  correct: number;
+  /** Son denemede cevaplanan soru sayısı */
+  answered: number;
+  total: number;
+}
+
+/**
+ * Her testin son deneme puanı. Yanlıştan sonra doğru şık seçilince iki kayıt düşer;
+ * bir sorunun doğru kaydından sonraki ilk kaydı yeni bir denemedir. Puan, her sorunun
+ * son denemesindeki ilk cevabıdır (ilk seferde doğru mu).
+ */
+export function testScores(unit: CurriculumUnit, answerLog: AnswerRecord[]): Map<number, TestScore> {
+  const firstOfLast = new Map<string, boolean>();
+  const lastWasCorrect = new Map<string, boolean>();
   for (const a of answerLog) {
-    if (a.unitId !== unit.id) continue;
-    const m = /-t(\d+)-\d+$/.exec(a.questionId);
-    if (m) out.add(Number(m[1]));
+    if (a.unitId !== unit.id || !/-t\d+-\d+$/.test(a.questionId)) continue;
+    if (!firstOfLast.has(a.questionId) || lastWasCorrect.get(a.questionId)) firstOfLast.set(a.questionId, a.correct);
+    lastWasCorrect.set(a.questionId, a.correct);
+  }
+  const topics = topicsOfUnit(unit);
+  const out = new Map<number, TestScore>();
+  for (const no of testNumbers(topics)) {
+    const ids = buildTest(topics, no).map((q) => q.id);
+    const answered = ids.filter((id) => firstOfLast.has(id));
+    if (answered.length === 0) continue;
+    out.set(no, {
+      correct: answered.filter((id) => firstOfLast.get(id)).length,
+      answered: answered.length,
+      total: ids.length,
+    });
   }
   return out;
 }
 
 /** Ünitenin çalışma notları: her kaynak konusu için başlık ve markdown metni. */
 export function unitNotes(unit: CurriculumUnit): { title: string; text: string }[] {
-  return topicsOfUnit(unit, NOTE_TOPICS_BY_SUBJECT)
+  return topicsOfUnit(unit)
     .filter((t) => t.not)
     .map((t) => ({ title: t.ad, text: t.not as string }));
 }
@@ -291,7 +360,7 @@ export function unitLevelCheck(unit: CurriculumUnit): LevelCheck | null {
   if (!seviye || topics.length === 0) return null;
   const ids = new Set(topics.map((t) => t.id));
   const questions = seviye.sorular
-    .filter((q) => ids.has(q.konu) && !q.gorsel?.length)
+    .filter((q) => ids.has(q.konu))
     .map((q) => {
       // Seviye tespitinde açıklama sınav bitince, doğru cevapla birlikte gösterilir;
       // bu yüzden kaynaktaki açıklama (q.x) cevabı ele verse de olduğu gibi kullanılır.
@@ -311,7 +380,7 @@ export function unitLevelCheck(unit: CurriculumUnit): LevelCheck | null {
   };
 }
 
-const PDF_URLS = import.meta.glob('../../kaynaklar/{matematik,fen,turkce,sosyal,ingilizce,din}/pdf/*-soru-bankasi.pdf', {
+const PDF_URLS = import.meta.glob('../../kaynaklar/{matematik,fen,turkce,sosyal,ingilizce,din,bilisim}/pdf/*-soru-bankasi.pdf', {
   query: '?url',
   import: 'default',
   eager: true,

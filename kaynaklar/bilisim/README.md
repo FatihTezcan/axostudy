@@ -1,6 +1,6 @@
 # Bilişim Teknolojileri ve Yazılım 5. sınıf içeriği
 
-Türkiye Yüzyılı Maarif Modeli'ne göre hazırlanmış 288 test sorusu, 6 çalışma notu ve 18 soruluk seviye belirleme sınavı. 306 sorunun **156'sı resimlidir** (akış şeması, kod bloğu, robot ızgarası, ekran, ağ şeması, grafik). Düzeni [Sosyal Bilgiler içeriğiyle](../sosyal/README.md) aynıdır. Uygulamada bu ders henüz yok.
+Türkiye Yüzyılı Maarif Modeli'ne göre hazırlanmış 288 test sorusu, 6 çalışma notu ve 18 soruluk seviye belirleme sınavı. 306 sorunun **156'sı resimlidir** (akış şeması, kod bloğu, robot ızgarası, ekran, ağ şeması, grafik). Düzeni [Sosyal Bilgiler içeriğiyle](../sosyal/README.md) aynıdır.
 
 | Tema | Ad (dosya) | Programdaki ders saati | İçinde neler var? |
 |---|---|---|---|
@@ -37,8 +37,8 @@ Akış şeması `akis(...)`, kod `blok(...)`, robot ızgarası `izgara(...)` ile
 ## bilisim.json biçimi
 `sosyal.json` ile aynıdır. Bağlarken dikkat edilecekler:
 
-- Uygulamada `bilisim` adlı bir ders yok. Önce ders ve 6 konusu (`bil-1` … `bil-6`) eklenmeli.
-- Resmin yeri soru metninde `![açıklama](gorsel/ad.svg)` satırıyla gösterilir. **Uygulama bu satırları resim olarak göstermeli**, yoksa sorular çözülemez. Açıklama bazı sorularda cevabı söyleyebilir, ekrana yazılmamalı.
+- Uygulamada `bilisim` dersi ve 6 konusu (`bil-1` … `bil-6`) `src/data/curriculum.ts` içinde tanımlı.
+- Resmin yeri soru metninde `![açıklama](gorsel/ad.svg)` satırıyla gösterilir. Uygulama bu satırları resim olarak gösterir (`src/components/RichText.tsx`); açıklama yalnız `alt` metni olur. Açıklama bazı sorularda cevabı söyleyebilir, ekrana yazılmamalı.
 - Küçük simgeler emoji karakteridir. Her cihaz kendi emoji çizimini gösterir, PDF'teki görünüm Windows'a aittir.
 - `cikmisTarzi`, bu derste "sınav tarzı" anlamına gelir. Alan adı diğer derslerle aynı kalsın diye değiştirilmedi.
 - `haftalar` şimdilik `null`. Okulda işlendiği haftalar yıllık plandan eklenmeli.

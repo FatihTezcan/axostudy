@@ -97,6 +97,7 @@ const DEFAULT_STATE: PlayerState = {
     sosyal: 0,
     ingilizce: 0,
     din: 0,
+    bilisim: 0,
   },
   solvedDailyWordIds: [],
   solvedDailyIdiomIds: [],
