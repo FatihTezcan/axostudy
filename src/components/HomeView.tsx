@@ -1,6 +1,5 @@
 import React from 'react';
 import { ArrowRight, Waves } from 'lucide-react';
-import { CURRICULUM_UNITS, SUBJECTS } from '../data/curriculum';
 import {
   AXO_HOMES,
   SPECIES_MAP,
@@ -11,6 +10,7 @@ import type { CurriculumUnit, GroupAssignment, PlayerState, StudentGroup, Subjec
 import { DailySpotlight } from './DailySpotlight';
 import { HomeHabitatScene } from './HomeHabitatScene';
 import { StudentGroupsCard } from './StudentGroupsCard';
+import { SubjectList } from './SubjectList';
 
 interface HomeViewProps {
   state: PlayerState;
@@ -105,39 +105,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
           <h2>5. Sınıf Derslerin</h2>
           <span>2026–2027 MEB konu sırası</span>
         </header>
-        <ul className="depth-list">
-          {SUBJECTS.map((sub) => {
-            const units = CURRICULUM_UNITS[sub.id];
-            const doneCount = units.filter((u) => state.completedUnits.includes(u.id)).length;
-            const nextUnit = units.find((u) => !state.completedUnits.includes(u.id)) || units[0];
-            const pct = Math.round((doneCount / units.length) * 100);
-            return (
-              <li key={sub.id}>
-                <button
-                  type="button"
-                  className="depth-row"
-                  style={{ ['--sub' as string]: sub.accent }}
-                  onClick={() => onOpenSubjectPath(sub.id)}
-                >
-                  <span className="depth-name">
-                    <i className="depth-dot" />
-                    {sub.name}
-                  </span>
-                  <span className="depth-next">
-                    Sıradaki: <strong>{nextUnit.shortTitle}</strong>
-                  </span>
-                  <span className="depth-bar" aria-hidden="true">
-                    <i style={{ width: `${pct}%` }} />
-                  </span>
-                  <span className="depth-count tabular-nums">
-                    {doneCount}/{units.length}
-                  </span>
-                  <ArrowRight size={16} className="depth-go" aria-hidden="true" />
-                </button>
-              </li>
-            );
-          })}
-        </ul>
+        <SubjectList completedUnits={state.completedUnits} onOpenSubject={onOpenSubjectPath} />
       </section>
 
       {/* Günün kelimesi ve deyimi: tek panel, iki yarım */}

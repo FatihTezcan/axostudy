@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { BookMarked, Check, Home, Palette, Sparkles, X } from 'lucide-react';
+import { BookMarked, Check, Egg, Home, Palette, Sparkles, X } from 'lucide-react';
 import { CURRICULUM_UNITS } from '../data/curriculum';
 import {
   ACCESSORY_SLOT_LABELS,
@@ -30,7 +30,6 @@ import { soundEngine } from '../utils/sound';
 
 interface WardrobeViewProps {
   state: PlayerState;
-  initialTab?: 'wardrobe' | 'home' | 'journal' | 'species';
   onUnlockWardrobe: (item: WardrobeItem) => void;
   onEquipAccessory: (slot: AccessorySlot, id: string | null) => void;
   onClearAllAccessories: () => void;
@@ -40,6 +39,11 @@ interface WardrobeViewProps {
   onUnlockYardItem: (item: YardCatalogItem, side: 'left' | 'right', freeBySubject?: boolean) => void;
   onEquipYardSide: (side: 'left' | 'right', id: YardItemId | null) => void;
   onFeed: () => void;
+  /** "Aksolotllarım" sekmesinin içeriği (yumurtalar ve envanter) */
+  axolotlTab: React.ReactNode;
+  /** Kaç yumurta bekliyor; sekme etiketinde görünür */
+  eggCount: number;
+  initialTab?: 'axolotls' | 'wardrobe' | 'home' | 'journal' | 'species';
 }
 
 const AQUARIUM_BG: Record<string, string> = {
@@ -51,7 +55,6 @@ const AQUARIUM_BG: Record<string, string> = {
 
 export const WardrobeView: React.FC<WardrobeViewProps> = ({
   state,
-  initialTab = 'wardrobe',
   onUnlockWardrobe,
   onEquipAccessory,
   onClearAllAccessories,
@@ -61,9 +64,12 @@ export const WardrobeView: React.FC<WardrobeViewProps> = ({
   onUnlockYardItem,
   onEquipYardSide,
   onFeed,
+  axolotlTab,
+  eggCount,
+  initialTab = 'wardrobe',
 }) => {
   const baseUrl = import.meta.env.BASE_URL;
-  const [tab, setTab] = useState<'wardrobe' | 'home' | 'journal' | 'species'>(initialTab);
+  const [tab, setTab] = useState<'axolotls' | 'wardrobe' | 'home' | 'journal' | 'species'>(initialTab);
   const [slotFilter, setSlotFilter] = useState<'all' | AccessorySlot>('all');
   const [yardTargetSide, setYardTargetSide] = useState<'left' | 'right'>('left');
   const [yardFilter, setYardFilter] = useState<'all' | 'subject' | 'garden'>('all');
@@ -358,6 +364,11 @@ export const WardrobeView: React.FC<WardrobeViewProps> = ({
           }}
         >
           {[
+            {
+              id: 'axolotls',
+              label: eggCount > 0 ? `Aksolotllarım · ${eggCount} yumurta` : 'Aksolotllarım',
+              icon: Egg,
+            },
             { id: 'wardrobe', label: 'Aksesuar & Akvaryum', icon: Palette },
             { id: 'home', label: 'Yuvam & Bahçe', icon: Home },
             {
@@ -975,7 +986,9 @@ export const WardrobeView: React.FC<WardrobeViewProps> = ({
           </div>
         )}
 
-        {/* TAB 4: 10 Aksolotl Türü Atlas */}
+        {tab === 'axolotls' && axolotlTab}
+
+        {/* TAB 5: 10 Aksolotl Türü Atlas */}
         {tab === 'species' && (
           <div>
             <p style={{ margin: '0 0 14px', fontSize: 13.5, color: 'var(--ink-secondary)' }}>
