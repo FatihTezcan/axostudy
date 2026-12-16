@@ -17,11 +17,15 @@ import {
 } from '../utils/classroom';
 import { ReportCard } from './ReportCard';
 
+export type TeacherTab = 'anasayfa' | 'ogrenciler' | 'odevler';
+
 interface GroupDetailProps {
   group: StudentGroup;
   student: PlayerState;
   onChange: (group: StudentGroup) => void;
   onOpenHomework: () => void;
+  tab: TeacherTab;
+  onTab: (tab: TeacherTab) => void;
 }
 
 const QUESTION_PROMPTS = new Map([
@@ -43,7 +47,7 @@ const linkButtonStyle: React.CSSProperties = {
   textUnderlineOffset: 3,
 };
 
-export const GroupDetail: React.FC<GroupDetailProps> = ({ group, student, onChange, onOpenHomework }) => {
+export const GroupDetail: React.FC<GroupDetailProps> = ({ group, student, onChange, onOpenHomework, tab, onTab }) => {
   const today = localDay(new Date());
   const subjects = SUBJECTS.filter((s) => group.subjects.includes(s.id));
 
@@ -108,7 +112,7 @@ export const GroupDetail: React.FC<GroupDetailProps> = ({ group, student, onChan
     setMessageText('');
   };
 
-  if (reportRow?.progress) {
+  if (tab === 'ogrenciler' && reportRow?.progress) {
     return (
       <div style={{ display: 'flex', flexDirection: 'column', gap: 14, minWidth: 0 }}>
         <button
@@ -133,6 +137,7 @@ export const GroupDetail: React.FC<GroupDetailProps> = ({ group, student, onChan
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 18, minWidth: 0 }}>
       {/* Grup bilgisi ve katılım kodu */}
+      {tab === 'anasayfa' && (
       <section
         className="surface-card"
         style={{
@@ -187,8 +192,31 @@ export const GroupDetail: React.FC<GroupDetailProps> = ({ group, student, onChan
           </button>
         </div>
       </section>
+      )}
 
-      {!group.archived && (
+      {tab === 'anasayfa' && (
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 200px), 1fr))', gap: 12 }}>
+          {[
+            { to: 'ogrenciler' as const, value: rows.length, label: 'öğrenci' },
+            { to: 'odevler' as const, value: group.assignments.length, label: 'verilen ödev' },
+          ].map((card) => (
+            <button
+              key={card.to}
+              type="button"
+              className="surface-card"
+              onClick={() => onTab(card.to)}
+              style={{ ...cardStyle, border: 'none', textAlign: 'left', color: 'var(--ink-primary)' }}
+            >
+              <div className="font-display tabular-nums" style={{ fontSize: 30, fontWeight: 700, color: 'var(--brand-teal-dark)' }}>
+                {card.value}
+              </div>
+              <div style={mutedStyle}>{card.label} →</div>
+            </button>
+          ))}
+        </div>
+      )}
+
+      {tab === 'odevler' && !group.archived && (
         <button
           type="button"
           className="btn-primary"
@@ -201,6 +229,7 @@ export const GroupDetail: React.FC<GroupDetailProps> = ({ group, student, onChan
       )}
 
       {/* Öğrenci listesi */}
+      {tab === 'ogrenciler' && (
       <section className="surface-card" style={cardStyle}>
         <h3 style={headingStyle}>Öğrenciler ({rows.length})</h3>
         {rows.length === 0 ? (
@@ -379,8 +408,10 @@ export const GroupDetail: React.FC<GroupDetailProps> = ({ group, student, onChan
           </form>
         )}
       </section>
+      )}
 
       {/* Konu bazlı başarı */}
+      {tab === 'anasayfa' && (
       <section className="surface-card" style={cardStyle}>
         <h3 style={headingStyle}>Grubun Zorlandığı Konular</h3>
         {hardUnits.length === 0 ? (
@@ -432,9 +463,10 @@ export const GroupDetail: React.FC<GroupDetailProps> = ({ group, student, onChan
           </div>
         )}
       </section>
+      )}
 
-      <div className="teacher-pair-grid">
         {/* Görevler */}
+        {tab === 'odevler' && (
         <section className="surface-card" style={cardStyle}>
           <h3 style={headingStyle}>Görevler</h3>
           {group.assignments.length === 0 && <div style={mutedStyle}>Henüz görev vermedin.</div>}
@@ -478,8 +510,10 @@ export const GroupDetail: React.FC<GroupDetailProps> = ({ group, student, onChan
           ))}
 
         </section>
+        )}
 
         {/* Duyuru ve tebrik */}
+        {tab === 'anasayfa' && (
         <section className="surface-card" style={cardStyle}>
           <h3 style={headingStyle}>Duyurular</h3>
           {group.messages.length === 0 && <div style={mutedStyle}>Henüz mesaj göndermedin.</div>}
@@ -537,7 +571,7 @@ export const GroupDetail: React.FC<GroupDetailProps> = ({ group, student, onChan
             </form>
           )}
         </section>
-      </div>
+        )}
     </div>
   );
 };
