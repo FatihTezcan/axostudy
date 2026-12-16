@@ -6,6 +6,7 @@ import type { PlayerState, StudentGroup, SubjectId } from '../types';
 import { createGroupCode, createId } from '../utils/classroom';
 import { BrandMark } from './BrandMark';
 import { GroupDetail } from './GroupDetail';
+import { HomeworkView } from './HomeworkView';
 
 interface TeacherPanelProps {
   groups: StudentGroup[];
@@ -18,6 +19,7 @@ export const TeacherPanel: React.FC<TeacherPanelProps> = ({ groups, student, onC
   const [showArchived, setShowArchived] = useState(false);
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [creating, setCreating] = useState(false);
+  const [homework, setHomework] = useState(false);
   const [name, setName] = useState('');
   const [className, setClassName] = useState('');
   const [subjects, setSubjects] = useState<SubjectId[]>([]);
@@ -71,6 +73,26 @@ export const TeacherPanel: React.FC<TeacherPanelProps> = ({ groups, student, onC
         </div>
       </header>
 
+      {homework && selected ? (
+        <main className="main-canvas" style={{ alignContent: 'start' }}>
+          <HomeworkView
+            group={selected}
+            onBack={() => setHomework(false)}
+            onAssign={(assignment) =>
+              onChangeGroups(
+                groups.map((g) =>
+                  g.id === selected.id
+                    ? {
+                        ...g,
+                        assignments: [...g.assignments, { ...assignment, id: createId(), createdAt: new Date().toISOString() }],
+                      }
+                    : g
+                )
+              )
+            }
+          />
+        </main>
+      ) : (
       <main className="main-canvas teacher-grid" style={{ alignContent: 'start' }}>
         <section className="surface-card" style={{ padding: 18 }}>
           <h1 style={{ margin: '0 0 12px', fontSize: 21 }}>
@@ -215,6 +237,10 @@ export const TeacherPanel: React.FC<TeacherPanelProps> = ({ groups, student, onC
             group={selected}
             student={student}
             onChange={(next) => onChangeGroups(groups.map((g) => (g.id === next.id ? next : g)))}
+            onOpenHomework={() => {
+              setHomework(true);
+              window.scrollTo(0, 0);
+            }}
           />
         ) : (
           <section className="surface-card" style={{ padding: '36px 24px', textAlign: 'center' }}>
@@ -239,6 +265,7 @@ export const TeacherPanel: React.FC<TeacherPanelProps> = ({ groups, student, onC
           </section>
         )}
       </main>
+      )}
     </div>
   );
 };

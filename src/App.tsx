@@ -192,6 +192,8 @@ function AppContent() {
   const [activeUnitModal, setActiveUnitModal] = useState<CurriculumUnit | null>(null);
   /** Patikada açık olan konu sayfası (notlar, testler, seviye tespit, PDF) */
   const [hubUnit, setHubUnit] = useState<CurriculumUnit | null>(null);
+  /** Okuma ödevinden açılan ünite: konu sayfası notlarla başlar */
+  const [readingUnitId, setReadingUnitId] = useState<string | null>(null);
   /** Konu sayfasından seçilen test; null ise özetle başlayan eski akış */
   const [lessonTestNo, setLessonTestNo] = useState<number | undefined | null>(null);
   /** Yanlışlarım'dan açılan tekrar: bu sorular çözülür, ünite bitmiş sayılmaz */
@@ -271,6 +273,7 @@ function AppContent() {
   const goToTab = (tab: typeof navTab) => {
     if (tab === 'patika') setActiveSubjectId(null);
     setHubUnit(null);
+    setReadingUnitId(null);
     if (tab === 'hazine') setHazineTab(state.eggs.length > 0 ? 'axolotls' : 'wardrobe');
     setNavTab(tab);
   };
@@ -282,6 +285,13 @@ function AppContent() {
       setActiveSubjectId(subId);
       setNavTab('patika');
     });
+  };
+  const openAssignedNotes = (unit: CurriculumUnit) => {
+    setActiveSubjectId(unit.subject);
+    setHubUnit(unit);
+    setReadingUnitId(unit.id);
+    setNavTab('patika');
+    window.scrollTo(0, 0);
   };
   const stage = getGrowthStage(state.growthXp);
 
@@ -646,6 +656,7 @@ function AppContent() {
         studentId: state.studentId,
         answerLog: state.answerLog,
         claimedAssignmentIds: state.claimedAssignmentIds,
+        noteReads: state.noteReads,
       });
     }
   };
@@ -853,6 +864,7 @@ function AppContent() {
             onJoinGroup={handleJoinGroup}
             onLeaveGroup={handleLeaveGroup}
             onOpenUnit={startHubTest}
+            onReadNotes={openAssignedNotes}
             onClaimAssignment={handleClaimAssignment}
           />
         )}
@@ -975,7 +987,22 @@ function AppContent() {
                   unit={hubUnit}
                   completed={state.completedUnits.includes(hubUnit.id)}
                   answerLog={state.answerLog}
-                  onBack={() => setHubUnit(null)}
+                  onBack={() => {
+                    setHubUnit(null);
+                    setReadingUnitId(null);
+                  }}
+                  initialTab={readingUnitId === hubUnit.id ? 'notlar' : undefined}
+                  onMarkRead={
+                    readingUnitId === hubUnit.id
+                      ? () => {
+                          setState((prev) => ({
+                            ...prev,
+                            noteReads: [...(prev.noteReads ?? []), { unitId: hubUnit.id, at: new Date().toISOString() }],
+                          }));
+                          goToTab('anasayfa');
+                        }
+                      : undefined
+                  }
                   onStartTest={(no) => startHubTest(hubUnit, no)}
                   onStartReview={(qs) => startHubReview(hubUnit, qs)}
                 />

@@ -185,6 +185,8 @@ export interface PlayerState {
   studentId: string;
   answerLog: AnswerRecord[];
   claimedAssignmentIds: string[];
+  /** Okuma ödevinde "Okudum" denen konu anlatımları */
+  noteReads?: { unitId: string; at: string }[];
   /** Aksolotl envanteri; ilk çatlayan da burada */
   axolotls: OwnedAxolotl[];
   /** Şu an seçili aksolotl (species alanı onunla aynı tutulur) */
@@ -208,7 +210,7 @@ export interface AnswerRecord {
 /** Öğretmenin görebildiği tek veri: ders ilerlemesi. */
 export type StudentProgress = Pick<
   PlayerState,
-  'completedUnits' | 'currentNodeBySubject' | 'lastVisitDate' | 'answerLog'
+  'completedUnits' | 'currentNodeBySubject' | 'lastVisitDate' | 'answerLog' | 'noteReads'
 >;
 
 export interface GroupMember {
@@ -223,6 +225,8 @@ export interface GroupMember {
 export interface GroupAssignment {
   id: string;
   unitId: string;
+  /** 'not': konu anlatımını okuma ödevi; yoksa soru ödevi */
+  kind?: 'not';
   /** Öğretmen belirli bir test verdiyse; yoksa ünitenin her sorusu sayılır */
   testNo?: number;
   questionCount: number;

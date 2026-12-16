@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Archive, ArchiveRestore, ArrowLeft, CheckCircle2, Copy, Plus, Send } from 'lucide-react';
 import { CURRICULUM_UNITS, SUBJECTS } from '../data/curriculum';
 import { SOURCE_PROMPTS } from '../data/sourceTests';
-import type { GroupAssignment, GroupMember, GroupMessage, PlayerState, StudentGroup } from '../types';
+import type { GroupMember, GroupMessage, PlayerState, StudentGroup } from '../types';
 import {
   UNITS_BY_ID,
   answersInSubjects,
@@ -16,12 +16,12 @@ import {
   successBy,
 } from '../utils/classroom';
 import { ReportCard } from './ReportCard';
-import { AssignmentBuilder } from './AssignmentBuilder';
 
 interface GroupDetailProps {
   group: StudentGroup;
   student: PlayerState;
   onChange: (group: StudentGroup) => void;
+  onOpenHomework: () => void;
 }
 
 const QUESTION_PROMPTS = new Map([
@@ -43,7 +43,7 @@ const linkButtonStyle: React.CSSProperties = {
   textUnderlineOffset: 3,
 };
 
-export const GroupDetail: React.FC<GroupDetailProps> = ({ group, student, onChange }) => {
+export const GroupDetail: React.FC<GroupDetailProps> = ({ group, student, onChange, onOpenHomework }) => {
   const today = localDay(new Date());
   const subjects = SUBJECTS.filter((s) => group.subjects.includes(s.id));
 
@@ -94,13 +94,6 @@ export const GroupDetail: React.FC<GroupDetailProps> = ({ group, student, onChan
   const removeStudent = (member: GroupMember) => {
     if (!window.confirm(`${member.name} gruptan çıkarılsın mı?`)) return;
     onChange({ ...group, members: group.members.filter((m) => m.id !== member.id) });
-  };
-
-  const addAssignment = (assignment: Omit<GroupAssignment, 'id' | 'createdAt'>) => {
-    onChange({
-      ...group,
-      assignments: [...group.assignments, { ...assignment, id: createId(), createdAt: new Date().toISOString() }],
-    });
   };
 
   const sendMessage = (e: React.FormEvent) => {
@@ -194,6 +187,18 @@ export const GroupDetail: React.FC<GroupDetailProps> = ({ group, student, onChan
           </button>
         </div>
       </section>
+
+      {!group.archived && (
+        <button
+          type="button"
+          className="btn-primary"
+          onClick={onOpenHomework}
+          style={{ width: '100%', justifyContent: 'center', padding: '16px 20px', fontSize: 17 }}
+        >
+          <Plus size={18} />
+          Ödev Ver: ders, ünite, test ya da konu anlatımı seç
+        </button>
+      )}
 
       {/* Öğrenci listesi */}
       <section className="surface-card" style={cardStyle}>
@@ -428,13 +433,6 @@ export const GroupDetail: React.FC<GroupDetailProps> = ({ group, student, onChan
         )}
       </section>
 
-      {!group.archived && (
-        <section className="surface-card" style={cardStyle}>
-          <h3 style={headingStyle}>Ödev Ver</h3>
-          <AssignmentBuilder subjects={subjects} today={today} onAssign={addAssignment} />
-        </section>
-      )}
-
       <div className="teacher-pair-grid">
         {/* Görevler */}
         <section className="surface-card" style={cardStyle}>
@@ -454,7 +452,7 @@ export const GroupDetail: React.FC<GroupDetailProps> = ({ group, student, onChan
             >
               <div className="tabular-nums">
                 <div style={{ fontSize: 13.5, fontWeight: 800 }}>
-                  {UNITS_BY_ID.get(a.unitId)?.shortTitle}{a.testNo ? ` · Test ${a.testNo}` : ''}: {a.questionCount} soru
+                  {UNITS_BY_ID.get(a.unitId)?.shortTitle}{a.testNo ? ` · Test ${a.testNo}` : ''}: {a.kind === 'not' ? 'konu anlatımını oku' : `${a.questionCount} soru`}
                 </div>
                 <div style={mutedStyle}>
                   Son gün {formatDay(a.dueDate)} ·{' '}

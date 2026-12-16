@@ -46,7 +46,7 @@ const COVERS: Record<string, string> = Object.fromEntries(
 const COVER_ORDER = ['matematik', 'fen', 'turkce', 'sosyal', 'ingilizce', 'din', 'bilisim'];
 
 /** Öndeki kapak bu dersin, arkadakiler sıradaki iki dersin kitabı. */
-function coverTrio(subjectId: string): string[] | null {
+export function coverTrio(subjectId: string): string[] | null {
   if (!COVERS[subjectId]) return null;
   const i = COVER_ORDER.indexOf(subjectId);
   const others = [1, 2].map((k) => COVER_ORDER[(i + k) % COVER_ORDER.length]).filter((id) => COVERS[id]);
@@ -63,6 +63,10 @@ interface UnitHubProps {
   onStartTest: (testNo?: number) => void;
   /** Yanlışlarım: verilen soruları tekrar çöz */
   onStartReview: (questions: QuizQuestion[]) => void;
+  /** Okuma ödevinden gelindiyse notlar açık başlar */
+  initialTab?: HubTab;
+  /** Bekleyen okuma ödevi varsa: notların altındaki "Okudum" */
+  onMarkRead?: () => void;
 }
 
 /* ---------- Çalışma notu: kaynaktaki kısa markdown ---------- */
@@ -141,7 +145,7 @@ function parseNote(md: string): NoteBlock[] {
   return out;
 }
 
-const NoteBody: React.FC<{ md: string; accent: string }> = ({ md, accent }) => (
+export const NoteBody: React.FC<{ md: string; accent: string }> = ({ md, accent }) => (
   <div className="note-body">
     {parseNote(md).map((b, i) => {
       switch (b.kind) {
@@ -491,7 +495,7 @@ const TestScoreBadge: React.FC<{ score: TestScore }> = ({ score }) => {
   );
 };
 
-const TEST_LEVELS: Record<number, string> = {
+export const TEST_LEVELS: Record<number, string> = {
   1: 'Kolay',
   2: 'Orta',
   3: 'Zor',
@@ -499,7 +503,7 @@ const TEST_LEVELS: Record<number, string> = {
 };
 
 /** Kartın sağındaki yelpaze gibi açılmış küçük kitap kapakları */
-const CoverStack: React.FC<{
+export const CoverStack: React.FC<{
   subjectName: string;
   label: string;
   color: string;
@@ -543,7 +547,7 @@ const CoverStack: React.FC<{
   </div>
   );
 
-export const UnitHub: React.FC<UnitHubProps> = ({ subject, unit, completed, answerLog, onBack, onStartTest, onStartReview }) => {
+export const UnitHub: React.FC<UnitHubProps> = ({ subject, unit, completed, answerLog, onBack, onStartTest, onStartReview, initialTab, onMarkRead }) => {
   const notes = useMemo(() => unitNotes(unit), [unit]);
   const tests = useMemo(() => unitTestNumbers(unit), [unit]);
   const scores = useMemo(() => testScores(unit, answerLog), [unit, answerLog]);
@@ -551,7 +555,7 @@ export const UnitHub: React.FC<UnitHubProps> = ({ subject, unit, completed, answ
   const levelCount = useMemo(() => unitLevelCheck(unit)?.questions.length ?? 0, [unit]);
   const pdfUrl = subjectPdfUrl(unit.subject);
   // null: içerik kartları; biri seçilince yalnız o açılır
-  const [tab, setTab] = useState<HubTab | null>(null);
+  const [tab, setTab] = useState<HubTab | null>(initialTab ?? null);
   const [pdfOpen, setPdfOpen] = useState(false);
 
   const cards: {
@@ -702,6 +706,12 @@ export const UnitHub: React.FC<UnitHubProps> = ({ subject, unit, completed, answ
                 )}
               </div>
             ))}
+
+          {tab === 'notlar' && onMarkRead && (
+            <button type="button" className="btn-primary" style={{ marginTop: 16 }} onClick={onMarkRead}>
+              <Check size={15} /> Okudum, ödevi tamamla
+            </button>
+          )}
 
           {tab === 'testler' && (
             <div>
