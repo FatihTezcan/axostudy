@@ -11,6 +11,7 @@ import { AxolotlAvatar } from './AxolotlAvatar';
 import { DailySpotlight } from './DailySpotlight';
 import { StudentGroupsCard } from './StudentGroupsCard';
 import { SubjectList } from './SubjectList';
+import { PlacementPicker } from './PlacementTest';
 import { useBursts } from './useBursts';
 import { soundEngine } from '../utils/sound';
 
@@ -27,6 +28,7 @@ interface HomeViewProps {
   onLeaveGroup: (groupId: string) => void;
   onOpenUnit: (unit: CurriculumUnit) => void;
   onClaimAssignment: (assignment: GroupAssignment) => void;
+  onStartPlacement: (subject: SubjectId) => void;
 }
 
 const AQUARIUM_BG: Record<string, string> = {
@@ -49,6 +51,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
   onLeaveGroup,
   onOpenUnit,
   onClaimAssignment,
+  onStartPlacement,
 }) => {
   const stage = getGrowthStage(state.growthXp);
   const speciesInfo = SPECIES_MAP[state.species];
@@ -192,6 +195,17 @@ export const HomeView: React.FC<HomeViewProps> = ({
           )}
         </div>
       </section>
+
+      {/* Yumurta çatladıktan sonra: hiç seviye sınavı çözülmediyse önce nereden başlanacağını bulalım */}
+      {Object.keys(state.placement).length === 0 && (
+        <section className="surface-card depth-panel" aria-label="Seviye belirleme">
+          <header className="depth-head">
+            <h2>Nereden başlayalım?</h2>
+            <span>Kısa bir sınavla eksik konularını bulalım. Karnem'den de açabilirsin.</span>
+          </header>
+          <PlacementPicker placement={state.placement} onStart={onStartPlacement} />
+        </section>
+      )}
 
       {/* Dersler derinlik ölçeği gibi: satır satır, ne kadar daldığın görünür */}
       <section className="surface-card depth-panel" aria-label="Derslerin">

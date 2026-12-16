@@ -122,6 +122,16 @@ export interface PendingEgg {
   earnedAt: string;
 }
 
+/** Seviye belirleme sınavında bir ünitenin durumu. */
+export type PlacementLevel = 'eksik' | 'tekrar' | 'tamam';
+
+/** Bir dersin seviye belirleme sonucu. */
+export interface PlacementResult {
+  at: string; // ISO
+  /** Ünite → durum; konu testinde 12'de 9+ yapınca bir üst seviyeye çıkar */
+  units: Record<string, PlacementLevel>;
+}
+
 export interface PlayerState {
   hatched: boolean;
   studentName: string;
@@ -154,6 +164,8 @@ export interface PlayerState {
   eggs: PendingEgg[];
   /** Her derste şimdiye kadar verilen yumurta sayısı */
   eggsGivenBySubject: Partial<Record<SubjectId, number>>;
+  /** Seviye belirleme sonuçları (ders başına) */
+  placement: Partial<Record<SubjectId, PlacementResult>>;
 }
 
 /* ---- Öğretmen paneli / gruplar ---- */

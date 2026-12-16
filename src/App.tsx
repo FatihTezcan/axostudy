@@ -27,6 +27,7 @@ import type {
   FenTrait,
   GroupAssignment,
   GrowthStage,
+  PlacementResult,
   PlayerState,
   SpeciesId,
   StudentGroup,
@@ -53,6 +54,8 @@ import { TeacherPanel } from './components/TeacherPanel';
 import { soundEngine } from './utils/sound';
 import { awardEggs, ensureCollection, newAxolotl, pickEggSpecies } from './utils/eggs';
 import { AxolotlInventory } from './components/AxolotlInventory';
+import { PlacementTest } from './components/PlacementTest';
+import { levelAfterTest, placementMark, startTestFor } from './utils/placement';
 import {
   ASSIGNMENT_REWARD,
   GROUPS_STORAGE_KEY,
@@ -109,6 +112,7 @@ const DEFAULT_STATE: PlayerState = {
   activeAxolotlId: null,
   eggs: [],
   eggsGivenBySubject: {},
+  placement: {},
 };
 
 /** Kaldırılan türlerin eski kayıtları yeni türlere taşınır. */
@@ -161,6 +165,8 @@ function AppContent() {
   // Test bitince aksolotl hemen değil, pencere kapanıp patika görününce yüzsün
   const pendingSwimRef = useRef<{ subject: SubjectId; index: number } | null>(null);
   const [activeUnitModal, setActiveUnitModal] = useState<CurriculumUnit | null>(null);
+  /** Açık seviye belirleme sınavının dersi */
+  const [placementSubject, setPlacementSubject] = useState<SubjectId | null>(null);
   const [growthCelebration, setGrowthCelebration] = useState<GrowthStage | null>(null);
   /** Bu oturumda yeni düşen yumurta sayısı; ders penceresi kapanınca kutlanır */
   const [eggNotice, setEggNotice] = useState(0);
@@ -368,8 +374,22 @@ function AppContent() {
     );
   };
 
-  const handleCompleteUnit = (unit: CurriculumUnit, earnedTokens: number) => {
+  const handleFinishPlacement = (subject: SubjectId, result: PlacementResult) => {
+    setState((prev) => ({ ...prev, placement: { ...prev.placement, [subject]: result } }));
+  };
+
+  const handleCompleteUnit = (unit: CurriculumUnit, earnedTokens: number, firstTryCorrect = 0, total = 0) => {
     setState((prev) => {
+      // Konu testinde 12'de 9+: seviye sınavındaki durum bir üst seviyeye çıkar
+      const raised = levelAfterTest(prev.placement, unit, firstTryCorrect, total);
+      const subjectPlacement = prev.placement[unit.subject];
+      const placement =
+        raised && subjectPlacement
+          ? {
+              ...prev.placement,
+              [unit.subject]: { ...subjectPlacement, units: { ...subjectPlacement.units, [unit.id]: raised } },
+            }
+          : prev.placement;
       const alreadyDone = prev.completedUnits.includes(unit.id);
       const nextCompleted = alreadyDone ? prev.completedUnits : [...prev.completedUnits, unit.id];
       const nextIngredients =
@@ -387,6 +407,7 @@ function AppContent() {
       return awardEggs({
         ...prev,
         tokens: prev.tokens + earnedTokens,
+        placement,
         completedUnits: nextCompleted,
         collectedIngredients: nextIngredients,
       });
@@ -551,6 +572,7 @@ function AppContent() {
         studentId: state.studentId,
         answerLog: state.answerLog,
         claimedAssignmentIds: state.claimedAssignmentIds,
+        placement: state.placement,
       });
     }
   };
@@ -755,6 +777,7 @@ function AppContent() {
             onLeaveGroup={handleLeaveGroup}
             onOpenUnit={setActiveUnitModal}
             onClaimAssignment={handleClaimAssignment}
+            onStartPlacement={setPlacementSubject}
           />
         )}
 
@@ -883,6 +906,9 @@ function AppContent() {
                 equippedAccessory={state.equippedAccessory}
                 equippedAccessories={state.equippedAccessories}
                 onArriveAndSelectUnit={handleArriveAndSelectUnit}
+                placementMarks={Object.fromEntries(
+                  CURRICULUM_UNITS[activeSubject.id].map((u) => [u.id, placementMark(state.placement, u)])
+                )}
               />
             </section>
 
@@ -928,6 +954,8 @@ function AppContent() {
                 .find((u) => u.id === unitId);
               if (unit) setActiveUnitModal(unit);
             }}
+            placement={state.placement}
+            onStartPlacement={setPlacementSubject}
           />
         )}
       </main>
@@ -938,6 +966,7 @@ function AppContent() {
           unit={activeUnitModal}
           alreadyCompleted={state.completedUnits.includes(activeUnitModal.id)}
           answerLog={state.answerLog}
+          startTestNo={startTestFor(state.placement, activeUnitModal)}
           studentName={state.studentName}
           species={state.species}
           stage={stage}
@@ -947,6 +976,16 @@ function AppContent() {
           onClose={handleCloseLesson}
           onAnswer={handleAnswer}
           onCompleteUnit={handleCompleteUnit}
+        />
+      )}
+
+      {placementSubject && (
+        <PlacementTest
+          key={placementSubject}
+          subject={placementSubject}
+          placement={state.placement}
+          onClose={() => setPlacementSubject(null)}
+          onFinish={handleFinishPlacement}
         />
       )}
 

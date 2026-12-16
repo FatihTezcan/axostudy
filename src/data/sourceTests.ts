@@ -1,7 +1,7 @@
 import fenJson from '../../kaynaklar/fen/fen.json';
 import matematikJson from '../../kaynaklar/matematik/matematik.json';
 import turkceJson from '../../kaynaklar/turkce/turkce.json';
-import type { AnswerRecord, CurriculumUnit, QuizQuestion } from '../types';
+import type { AnswerRecord, CurriculumUnit, PlacementLevel, QuizQuestion, SubjectId } from '../types';
 
 /**
  * kaynaklar/ klasöründeki derlenmiş soru bankası (her konuda 4 test x 12 soru).
@@ -17,36 +17,53 @@ interface SourceQuestion {
   x: string; // açıklama
 }
 
-interface SourceTopic {
+export interface SourceTopic {
   id: string;
   unite: number;
+  /** Okulda işlendiği haftalar, ör. "2-3". Yalnızca Fen'de dolu. */
+  haftalar: string | null;
   testler: { no: number; sorular: SourceQuestion[] }[];
 }
 
-interface SourceSubject {
-  ders: string;
-  konular: SourceTopic[];
+/** Kaynaktaki seviye belirleme sınavı ve puanlama kuralları. */
+export interface SourcePlacement {
+  puanlama: {
+    /** Konudaki doğru sayısı → durum */
+    durumlar: Record<string, PlacementLevel>;
+    /** Duruma göre başlanacak test no */
+    baslangicTesti: Record<PlacementLevel, number>;
+    /** 12 soruluk testte bu kadar ilk denemede doğru: durum bir üst seviyeye çıkar */
+    seviyeAtlamaTestEsigi: number;
+  };
+  sorular: (SourceQuestion & { konu: string })[];
 }
 
-const SOURCES = [fenJson, matematikJson, turkceJson] as unknown as SourceSubject[];
+export interface SourceSubject {
+  ders: SubjectId;
+  konular: SourceTopic[];
+  seviyeBelirleme: SourcePlacement;
+}
+
+export const SOURCES = [fenJson, matematikJson, turkceJson] as unknown as SourceSubject[];
 
 /** Bir testteki soru sayısı. Çok konulu Fen ünitelerinde de toplam bu kadar olur. */
 export const TEST_LENGTH = 12;
 
 const TOPICS_BY_SUBJECT = new Map(SOURCES.map((s) => [s.ders, s.konular]));
 
-/** Ünite → ona bağlı kaynak konuları. Kaynağı olmayan ünite için boş liste. */
-function topicsOfUnit(unit: CurriculumUnit): SourceTopic[] {
-  const topics = TOPICS_BY_SUBJECT.get(unit.subject);
-  if (!topics) return [];
-  if (unit.subject === 'fen') {
-    // fen-3 ünitesi = kaynaktaki unite: 3 olan tüm konular
-    return topics.filter((t) => `fen-${t.unite}` === unit.id);
-  }
-  return topics.filter((t) => t.id === unit.id);
+/** Kaynak konusunun bağlı olduğu ünite: fen-3 ünitesi = kaynaktaki unite: 3 olan tüm konular. */
+export function unitIdOfTopic(subject: SubjectId, topic: SourceTopic): string {
+  return subject === 'fen' ? `fen-${topic.unite}` : topic.id;
 }
 
-function toQuizQuestion(q: SourceQuestion): QuizQuestion | null {
+/** Ünite → ona bağlı kaynak konuları. Kaynağı olmayan ünite için boş liste. */
+export function topicsOfUnit(unit: CurriculumUnit): SourceTopic[] {
+  const topics = TOPICS_BY_SUBJECT.get(unit.subject);
+  if (!topics) return [];
+  return topics.filter((t) => unitIdOfTopic(unit.subject, t) === unit.id);
+}
+
+export function toQuizQuestion(q: SourceQuestion): QuizQuestion | null {
   const correctIndex = q.c.indexOf(q.a);
   if (correctIndex < 0) return null; // bozuk kayıt: teste hiç koyma
   return { id: q.id, prompt: q.s, options: q.c, correctIndex, hint: q.x };
@@ -83,10 +100,12 @@ export function sourceTestSize(unit: CurriculumUnit): number | null {
 /**
  * Öğrenciye verilecek test. Daha önce hiç çözülmemiş en küçük numaralı testle başlar,
  * hepsi çözüldüyse en eski çözüleni tekrar verir; böylece her seferinde başka sorular gelir.
+ * Ünitede hiç test çözülmediyse ve seviye sınavı bir başlangıç testi önerdiyse (startTestNo) o verilir.
  */
 export function pickSourceTest(
   unit: CurriculumUnit,
-  answerLog: AnswerRecord[]
+  answerLog: AnswerRecord[],
+  startTestNo?: number
 ): QuizQuestion[] | null {
   const topics = topicsOfUnit(unit);
   const numbers = testNumbers(topics);
@@ -100,9 +119,11 @@ export function pickSourceTest(
     const no = Number(m[1]);
     if (lastUsed.has(no)) lastUsed.set(no, Math.max(lastUsed.get(no) ?? -1, Date.parse(a.at)));
   }
-  const testNo = [...numbers].sort(
-    (x, y) => (lastUsed.get(x) ?? -1) - (lastUsed.get(y) ?? -1) || x - y
-  )[0];
+  const untouched = [...lastUsed.values()].every((t) => t === -1);
+  const testNo =
+    untouched && startTestNo !== undefined && numbers.includes(startTestNo)
+      ? startTestNo
+      : [...numbers].sort((x, y) => (lastUsed.get(x) ?? -1) - (lastUsed.get(y) ?? -1) || x - y)[0];
 
   const questions = buildTest(topics, testNo);
   return questions.length > 0 ? questions : null;

@@ -3,6 +3,7 @@ import { Check, Sparkles, Waves } from 'lucide-react';
 import type { CurriculumUnit, EquippedAccessories, GrowthStage, SpeciesId, SubjectMeta } from '../types';
 import { AxolotlAvatar } from './AxolotlAvatar';
 import { soundEngine } from '../utils/sound';
+import type { PlacementMark } from '../utils/placement';
 
 interface WaterwayPathProps {
   subject: SubjectMeta;
@@ -15,6 +16,8 @@ interface WaterwayPathProps {
   equippedAccessory: string | null;
   equippedAccessories?: EquippedAccessories;
   onArriveAndSelectUnit: (unit: CurriculumUnit, index: number, openModal: boolean) => void;
+  /** Seviye sınavı sonucu: eksik ve tekrar konular işaretlenir, öneri halkası önce onlara gider */
+  placementMarks?: Record<string, PlacementMark | null>;
 }
 
 interface NodeCoord {
@@ -91,6 +94,7 @@ export const WaterwayPath: React.FC<WaterwayPathProps> = ({
   subject,
   units,
   completedUnits,
+  placementMarks = {},
   currentNodeIndex,
   species,
   stage,
@@ -405,9 +409,14 @@ export const WaterwayPath: React.FC<WaterwayPathProps> = ({
 
   // Next uncompleted node index for visual highlight
   const nextRecommendedIdx = useMemo(() => {
-    const idx = units.findIndex((u) => !completedUnits.includes(u.id));
-    return idx === -1 ? units.length - 1 : idx;
-  }, [units, completedUnits]);
+    const open = (u: CurriculumUnit) => !completedUnits.includes(u.id);
+    const idx = [
+      units.findIndex((u) => open(u) && placementMarks[u.id] === 'eksik'),
+      units.findIndex((u) => open(u) && placementMarks[u.id] === 'tekrar'),
+      units.findIndex(open),
+    ].find((i) => i !== -1);
+    return idx ?? units.length - 1;
+  }, [units, completedUnits, placementMarks]);
 
   const handleNodeClick = (unit: CurriculumUnit, idx: number) => {
     if (phase !== 'idle') return;
@@ -565,7 +574,13 @@ export const WaterwayPath: React.FC<WaterwayPathProps> = ({
                 style={{ cursor: phase === 'idle' ? 'pointer' : 'default' }}
                 role="button"
                 tabIndex={0}
-                aria-label={`${unit.shortTitle} konusuna git`}
+                aria-label={`${unit.shortTitle} konusuna git${
+                  !isDone && placementMarks[unit.id] === 'eksik'
+                    ? ' (önce buna bakalım)'
+                    : !isDone && placementMarks[unit.id] === 'tekrar'
+                      ? ' (tekrar edelim)'
+                      : ''
+                }`}
               >
                 {/* Gentle water ring around island */}
                 <ellipse
@@ -640,6 +655,32 @@ export const WaterwayPath: React.FC<WaterwayPathProps> = ({
                   <g transform={`translate(${pt.x - 38}, ${pt.y - 16})`}>
                     <circle cx="8" cy="8" r="9" fill="#FFFFFF" stroke="#D5DFDA" strokeWidth="1.2" />
                     <Sparkles size={10} x="3" y="3" color={unit.fenIngredient.color} />
+                  </g>
+                )}
+
+                {/* Seviye sınavı işareti: eksik ve tekrar konular */}
+                {!isDone && (placementMarks[unit.id] === 'eksik' || placementMarks[unit.id] === 'tekrar') && (
+                  <g transform={`translate(${pt.x - 30}, ${pt.y - 31})`} aria-hidden="true">
+                    <rect
+                      x="-30"
+                      y="-10"
+                      width="60"
+                      height="20"
+                      rx="10"
+                      fill={placementMarks[unit.id] === 'eksik' ? '#FFE3EA' : '#FFF0CC'}
+                      stroke={placementMarks[unit.id] === 'eksik' ? '#E8577A' : '#C98418'}
+                      strokeWidth="1.2"
+                    />
+                    <text
+                      x="0"
+                      y="4"
+                      textAnchor="middle"
+                      fontSize="11"
+                      fontWeight="800"
+                      fill={placementMarks[unit.id] === 'eksik' ? '#A3324F' : '#8A5A0C'}
+                    >
+                      {placementMarks[unit.id] === 'eksik' ? 'Önce bu' : 'Tekrar'}
+                    </text>
                   </g>
                 )}
 
