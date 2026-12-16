@@ -97,12 +97,11 @@ const QuestionList: React.FC<{ unit: CurriculumUnit; testNo?: number }> = ({ uni
  * Ders → ünite → konu anlatımı ya da test; ödev, içeriğin açıldığı yerden verilir.
  */
 export const HomeworkView: React.FC<HomeworkViewProps> = ({ group, onBack, onAssign }) => {
-  const subjects = SUBJECTS.filter((s) => group.subjects.includes(s.id));
-  const [subjectId, setSubjectId] = useState<SubjectId | null>(subjects.length === 1 ? subjects[0].id : null);
+  const [subjectId, setSubjectId] = useState<SubjectId | null>(null);
   const [unit, setUnit] = useState<CurriculumUnit | null>(null);
   const [panel, setPanel] = useState<'notlar' | 'testler' | null>(null);
   const [testNo, setTestNo] = useState<number | null>(null);
-  const subject = subjects.find((s) => s.id === subjectId) ?? null;
+  const subject = SUBJECTS.find((s) => s.id === subjectId) ?? null;
 
   const openSubject = (id: SubjectId | null) => {
     setSubjectId(id);
@@ -125,7 +124,7 @@ export const HomeworkView: React.FC<HomeworkViewProps> = ({ group, onBack, onAss
     if (testNo !== null) setTestNo(null);
     else if (panel) setPanel(null);
     else if (unit) openUnit(null);
-    else if (subject && subjects.length > 1) openSubject(null);
+    else if (subject) openSubject(null);
     else onBack();
   };
 
@@ -175,7 +174,7 @@ export const HomeworkView: React.FC<HomeworkViewProps> = ({ group, onBack, onAss
       {!subject && (
         <div className="surface-card depth-panel" style={{ width: '100%' }}>
           <ul className="depth-list">
-            {subjects.map((s) => (
+            {SUBJECTS.map((s) => (
               <li key={s.id}>
                 <button type="button" className="depth-row" style={{ ['--sub' as string]: s.accent }} onClick={() => openSubject(s.id)}>
                   <span className="depth-name">

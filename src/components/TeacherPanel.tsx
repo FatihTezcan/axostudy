@@ -3,7 +3,7 @@ import { Archive, ArrowLeft, Plus, Users } from 'lucide-react';
 import { SUBJECTS } from '../data/curriculum';
 import { createSampleGroup } from '../data/sampleGroup';
 import type { PlayerState, StudentGroup, SubjectId } from '../types';
-import { createGroupCode, createId } from '../utils/classroom';
+import { UNITS_BY_ID, createGroupCode, createId } from '../utils/classroom';
 import { BrandMark } from './BrandMark';
 import { GroupDetail } from './GroupDetail';
 import { HomeworkView } from './HomeworkView';
@@ -78,18 +78,21 @@ export const TeacherPanel: React.FC<TeacherPanelProps> = ({ groups, student, onC
           <HomeworkView
             group={selected}
             onBack={() => setHomework(false)}
-            onAssign={(assignment) =>
+            onAssign={(assignment) => {
+              // Gruba eklenmemiş dersten ödev verilirse ders gruba eklenir; karne ve takip o dersi de gösterir
+              const subjectId = UNITS_BY_ID.get(assignment.unitId)!.subject;
               onChangeGroups(
                 groups.map((g) =>
                   g.id === selected.id
                     ? {
                         ...g,
+                        subjects: g.subjects.includes(subjectId) ? g.subjects : [...g.subjects, subjectId],
                         assignments: [...g.assignments, { ...assignment, id: createId(), createdAt: new Date().toISOString() }],
                       }
                     : g
                 )
-              )
-            }
+              );
+            }}
           />
         </main>
       ) : (
