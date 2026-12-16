@@ -852,7 +852,7 @@ function AppContent() {
             groups={groups}
             onJoinGroup={handleJoinGroup}
             onLeaveGroup={handleLeaveGroup}
-            onOpenUnit={setActiveUnitModal}
+            onOpenUnit={startHubTest}
             onClaimAssignment={handleClaimAssignment}
           />
         )}

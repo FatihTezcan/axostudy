@@ -24,7 +24,7 @@ interface HomeViewProps {
   groups: StudentGroup[];
   onJoinGroup: (code: string, studentName: string) => string | null;
   onLeaveGroup: (groupId: string) => void;
-  onOpenUnit: (unit: CurriculumUnit) => void;
+  onOpenUnit: (unit: CurriculumUnit, testNo?: number) => void;
   onClaimAssignment: (assignment: GroupAssignment) => void;
 }
 

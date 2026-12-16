@@ -1,8 +1,8 @@
 import React, { useState } from 'react';
 import { Archive, ArchiveRestore, ArrowLeft, CheckCircle2, Copy, Plus, Send } from 'lucide-react';
 import { CURRICULUM_UNITS, SUBJECTS } from '../data/curriculum';
-import { SOURCE_PROMPTS, sourceTestSize } from '../data/sourceTests';
-import type { CurriculumUnit, GroupMember, GroupMessage, PlayerState, StudentGroup } from '../types';
+import { SOURCE_PROMPTS } from '../data/sourceTests';
+import type { GroupAssignment, GroupMember, GroupMessage, PlayerState, StudentGroup } from '../types';
 import {
   UNITS_BY_ID,
   answersInSubjects,
@@ -16,6 +16,7 @@ import {
   successBy,
 } from '../utils/classroom';
 import { ReportCard } from './ReportCard';
+import { AssignmentBuilder } from './AssignmentBuilder';
 
 interface GroupDetailProps {
   group: StudentGroup;
@@ -27,12 +28,6 @@ const QUESTION_PROMPTS = new Map([
   ...[...UNITS_BY_ID.values()].flatMap((u) => u.questions.map((q) => [q.id, q.prompt] as const)),
   ...SOURCE_PROMPTS,
 ]);
-
-/** Ödevde seçilebilecek en çok soru: kaynak testi varsa onun uzunluğu, yoksa mini test. */
-function maxQuestionsOf(unit: CurriculumUnit | undefined): number {
-  if (!unit) return 1;
-  return sourceTestSize(unit) ?? unit.questions.length;
-}
 
 const cardStyle: React.CSSProperties = { padding: '18px 20px', minWidth: 0 };
 const headingStyle: React.CSSProperties = { margin: '0 0 10px', fontSize: 17 };
@@ -51,15 +46,11 @@ const linkButtonStyle: React.CSSProperties = {
 export const GroupDetail: React.FC<GroupDetailProps> = ({ group, student, onChange }) => {
   const today = localDay(new Date());
   const subjects = SUBJECTS.filter((s) => group.subjects.includes(s.id));
-  const groupUnits = subjects.flatMap((s) => CURRICULUM_UNITS[s.id]);
 
   const [copied, setCopied] = useState(false);
   const [newStudent, setNewStudent] = useState('');
   const [openMemberId, setOpenMemberId] = useState<string | null>(null);
   const [reportMemberId, setReportMemberId] = useState<string | null>(null);
-  const [unitId, setUnitId] = useState(groupUnits[0].id);
-  const [questionCount, setQuestionCount] = useState(maxQuestionsOf(groupUnits[0]));
-  const [dueDate, setDueDate] = useState(today);
   const [messageKind, setMessageKind] = useState<GroupMessage['kind']>('duyuru');
   const [messageText, setMessageText] = useState('');
 
@@ -82,7 +73,6 @@ export const GroupDetail: React.FC<GroupDetailProps> = ({ group, student, onChan
   const groupAnswers = rows.flatMap((r) => r.answers);
   const hardUnits = successBy(groupAnswers, 'unitId').filter((r) => r.wrong > 0).slice(0, 4);
   const hardQuestions = successBy(groupAnswers, 'questionId').filter((r) => r.wrong > 0).slice(0, 3);
-  const selectedUnit = UNITS_BY_ID.get(unitId) ?? groupUnits[0];
 
   const copyCode = async () => {
     try {
@@ -106,14 +96,10 @@ export const GroupDetail: React.FC<GroupDetailProps> = ({ group, student, onChan
     onChange({ ...group, members: group.members.filter((m) => m.id !== member.id) });
   };
 
-  const addAssignment = (e: React.FormEvent) => {
-    e.preventDefault();
+  const addAssignment = (assignment: Omit<GroupAssignment, 'id' | 'createdAt'>) => {
     onChange({
       ...group,
-      assignments: [
-        ...group.assignments,
-        { id: createId(), unitId, questionCount, dueDate, createdAt: new Date().toISOString() },
-      ],
+      assignments: [...group.assignments, { ...assignment, id: createId(), createdAt: new Date().toISOString() }],
     });
   };
 
@@ -442,6 +428,13 @@ export const GroupDetail: React.FC<GroupDetailProps> = ({ group, student, onChan
         )}
       </section>
 
+      {!group.archived && (
+        <section className="surface-card" style={cardStyle}>
+          <h3 style={headingStyle}>Ödev Ver</h3>
+          <AssignmentBuilder subjects={subjects} today={today} onAssign={addAssignment} />
+        </section>
+      )}
+
       <div className="teacher-pair-grid">
         {/* Görevler */}
         <section className="surface-card" style={cardStyle}>
@@ -461,7 +454,7 @@ export const GroupDetail: React.FC<GroupDetailProps> = ({ group, student, onChan
             >
               <div className="tabular-nums">
                 <div style={{ fontSize: 13.5, fontWeight: 800 }}>
-                  {UNITS_BY_ID.get(a.unitId)?.shortTitle}: {a.questionCount} soru
+                  {UNITS_BY_ID.get(a.unitId)?.shortTitle}{a.testNo ? ` · Test ${a.testNo}` : ''}: {a.questionCount} soru
                 </div>
                 <div style={mutedStyle}>
                   Son gün {formatDay(a.dueDate)} ·{' '}
@@ -486,65 +479,6 @@ export const GroupDetail: React.FC<GroupDetailProps> = ({ group, student, onChan
             </div>
           ))}
 
-          {!group.archived && (
-            <form
-              onSubmit={addAssignment}
-              style={{ display: 'flex', flexDirection: 'column', gap: 12, marginTop: 14 }}
-            >
-              <label className="field-label">
-                Ünite
-                <select
-                  className="field-input"
-                  value={unitId}
-                  onChange={(e) => {
-                    setUnitId(e.target.value);
-                    setQuestionCount(maxQuestionsOf(UNITS_BY_ID.get(e.target.value)));
-                  }}
-                >
-                  {subjects.map((s) => (
-                    <optgroup key={s.id} label={s.name}>
-                      {CURRICULUM_UNITS[s.id].map((u) => (
-                        <option key={u.id} value={u.id}>
-                          {u.shortTitle}
-                        </option>
-                      ))}
-                    </optgroup>
-                  ))}
-                </select>
-              </label>
-              <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12 }}>
-                <label className="field-label" style={{ flex: '1 1 100px' }}>
-                  Soru sayısı
-                  <select
-                    className="field-input"
-                    value={questionCount}
-                    onChange={(e) => setQuestionCount(Number(e.target.value))}
-                  >
-                    {Array.from({ length: maxQuestionsOf(selectedUnit) }, (_, i) => (
-                      <option key={i} value={i + 1}>
-                        {i + 1}
-                      </option>
-                    ))}
-                  </select>
-                </label>
-                <label className="field-label" style={{ flex: '1 1 140px' }}>
-                  Son gün
-                  <input
-                    type="date"
-                    className="field-input"
-                    value={dueDate}
-                    min={today}
-                    onChange={(e) => setDueDate(e.target.value)}
-                    required
-                  />
-                </label>
-              </div>
-              <button type="submit" className="btn-primary" style={{ alignSelf: 'flex-start' }}>
-                <Plus size={14} />
-                Görev Ver
-              </button>
-            </form>
-          )}
         </section>
 
         {/* Duyuru ve tebrik */}

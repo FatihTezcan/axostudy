@@ -223,6 +223,8 @@ export interface GroupMember {
 export interface GroupAssignment {
   id: string;
   unitId: string;
+  /** Öğretmen belirli bir test verdiyse; yoksa ünitenin her sorusu sayılır */
+  testNo?: number;
   questionCount: number;
   dueDate: string; // YYYY-MM-DD
   createdAt: string; // ISO

@@ -15,7 +15,7 @@ interface StudentGroupsCardProps {
   groups: StudentGroup[];
   onJoinGroup: (code: string, studentName: string) => string | null;
   onLeaveGroup: (groupId: string) => void;
-  onOpenUnit: (unit: CurriculumUnit) => void;
+  onOpenUnit: (unit: CurriculumUnit, testNo?: number) => void;
   onClaimAssignment: (assignment: GroupAssignment) => void;
 }
 
@@ -209,7 +209,7 @@ export const StudentGroupsCard: React.FC<StudentGroupsCardProps> = ({
                   />
                   <div style={{ minWidth: 0, overflowWrap: 'anywhere' }}>
                     <div style={{ fontSize: 14, fontWeight: 800 }}>
-                      {unit.shortTitle}: {assignment.questionCount} soru çöz
+                      {unit.shortTitle}{assignment.testNo ? ` · Test ${assignment.testNo}` : ''}: {assignment.questionCount} soru çöz
                     </div>
                     <div className="tabular-nums" style={{ fontSize: 12.5, color: 'var(--ink-secondary)' }}>
                       {group.name} · {solved}/{assignment.questionCount} soru ·{' '}
@@ -245,7 +245,7 @@ export const StudentGroupsCard: React.FC<StudentGroupsCardProps> = ({
                     {ASSIGNMENT_REWARD} Token Al
                   </button>
                 ) : (
-                  <button type="button" className="btn-soft" onClick={() => onOpenUnit(unit)}>
+                  <button type="button" className="btn-soft" onClick={() => onOpenUnit(unit, assignment.testNo)}>
                     Göreve Başla
                     <ArrowRight size={14} />
                   </button>

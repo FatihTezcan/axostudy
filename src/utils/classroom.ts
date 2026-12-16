@@ -216,7 +216,13 @@ export function assignmentSolvedCount(assignment: GroupAssignment, progress: Stu
   const since = Date.parse(assignment.createdAt);
   const solved = new Set(
     progress.answerLog
-      .filter((a) => a.correct && a.unitId === assignment.unitId && Date.parse(a.at) >= since)
+      .filter(
+        (a) =>
+          a.correct &&
+          a.unitId === assignment.unitId &&
+          Date.parse(a.at) >= since &&
+          (assignment.testNo === undefined || a.questionId.includes(`-t${assignment.testNo}-`))
+      )
       .map((a) => a.questionId)
   );
   return Math.min(solved.size, assignment.questionCount);
