@@ -2292,28 +2292,6 @@ body::before {
 }
 
 /* Ana sayfada yumurta çatlatma */
-.egg-name {
-  width: 100%;
-  max-width: 320px;
-  margin-bottom: 18px;
-  padding: 11px 18px;
-  border: 1.5px solid rgba(234, 252, 248, 0.4);
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.08);
-  color: var(--ink-primary);
-  font: inherit;
-  font-size: 15px;
-}
-
-.egg-name::placeholder {
-  color: var(--ink-secondary);
-}
-
-.egg-name:focus-visible {
-  outline: 3px solid var(--glow);
-  outline-offset: 2px;
-}
-
 .egg-dots {
   display: flex;
   gap: 8px;
@@ -4380,4 +4358,24 @@ button .rich-img,
   margin: 0 0 10px;
   font-size: 13px;
   color: var(--ink-secondary);
+}
+
+/* Yumurtadan önce isim: yaz + onayla */
+.name-confirm { display: flex; align-items: center; gap: 8px; width: 100%; max-width: 340px; margin-bottom: 18px; }
+.name-confirm input {
+  flex: 1; min-width: 0; padding: 10px 16px; border-radius: 999px; font: inherit; font-size: 15px;
+}
+.name-confirm .btn-primary { flex-shrink: 0; padding: 10px 16px; }
+.name-confirm .btn-primary:disabled { opacity: 0.5; cursor: not-allowed; }
+.name-confirm input:focus-visible { outline: 3px solid var(--glow, var(--brand-teal)); outline-offset: 2px; }
+.name-confirm.is-dark input { border: 1.5px solid rgba(234, 252, 248, 0.4); background: rgba(255, 255, 255, 0.08); color: var(--ink-primary); }
+.name-confirm.is-dark input::placeholder { color: var(--ink-secondary); }
+.name-confirm.is-light { margin-bottom: 0; }
+.name-confirm.is-light input { border: 1px solid var(--border-strong); background: var(--bg-ground); color: var(--ink-primary); }
+.name-confirm.is-done { justify-content: flex-start; gap: 12px; flex-wrap: wrap; }
+.name-confirm.is-light.is-done { justify-content: center; }
+.name-confirm-hello { display: inline-flex; align-items: center; gap: 6px; font-size: 16px; color: var(--ink-primary); }
+.name-confirm-edit {
+  display: inline-flex; align-items: center; gap: 4px; padding: 4px 10px; border-radius: 999px;
+  border: 1px solid currentColor; background: transparent; color: var(--ink-secondary); font-size: 12.5px; font-weight: 700;
 }

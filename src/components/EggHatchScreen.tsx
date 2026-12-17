@@ -3,6 +3,7 @@ import { Sparkles, ArrowRight } from 'lucide-react';
 import { SPECIES_MAP } from '../data/gameData';
 import type { SpeciesId } from '../types';
 import { AxolotlAvatar } from './AxolotlAvatar';
+import { NameConfirm } from './NameConfirm';
 import { EggVisual } from './EggVisual';
 import { useEggHatch } from './useEggHatch';
 
@@ -67,31 +68,13 @@ export const EggHatchScreen: React.FC<EggHatchScreenProps> = ({
             <h1 style={{ fontSize: 28, margin: '0 0 8px', color: 'var(--ink-primary)' }}>
               Yol Arkadaşın Yumurtada!
             </h1>
-            <p style={{ margin: '0 auto 20px', maxWidth: 400, color: 'var(--ink-secondary)', fontSize: 14.5 }}>
-              Hangi aksolotl çıkacak? Yumurtaya{' '}
-              <strong>{Math.max(0, 3 - taps)} kez</strong> dokunup çatlat!
+            <p style={{ margin: '0 auto 16px', maxWidth: 400, color: 'var(--ink-secondary)', fontSize: 14.5 }}>
+              Adını yazıp onayla, sonra yumurtaya <strong>{Math.max(0, 3 - taps)} kez</strong> dokunarak yol
+              arkadaşını çıkar.
             </p>
 
-            {/* Optional Name Input */}
-            <div style={{ maxWidth: 300, margin: '0 auto 22px' }}>
-              <input
-                type="text"
-                value={name}
-                onChange={(e) => setName(e.target.value.slice(0, 24))}
-                placeholder="Adın nedir? (isteğe bağlı)"
-                aria-label="Öğrenci adı"
-                style={{
-                  width: '100%',
-                  padding: '10px 16px',
-                  borderRadius: 999,
-                  border: '1px solid var(--border-strong)',
-                  background: 'var(--bg-ground)',
-                  fontSize: 14,
-                  fontFamily: 'var(--font-body)',
-                  textAlign: 'center',
-                  color: 'var(--ink-primary)',
-                }}
-              />
+            <div style={{ margin: '0 auto 22px', display: 'flex', justifyContent: 'center' }}>
+              <NameConfirm name={name} setName={setName} tone="light" />
             </div>
 
             {/* Interactive Egg Pond */}

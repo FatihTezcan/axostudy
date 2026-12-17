@@ -6,6 +6,7 @@ import type { SpeciesId } from '../types';
 import { AxolotlAvatar } from './AxolotlAvatar';
 import { BrandMark } from './BrandMark';
 import { EggVisual } from './EggVisual';
+import { NameConfirm } from './NameConfirm';
 import { useEggHatch } from './useEggHatch';
 
 interface EggHomeProps {
@@ -58,17 +59,10 @@ export const EggHome: React.FC<EggHomeProps> = ({ initialName = '', onComplete }
                 <h1>Yol arkadaşın yumurtada!</h1>
                 <p className="egg-luck font-display">Şansını dene!</p>
                 <p className="tank-hero-lead">
-                  Yumurtaya <strong>{Math.max(0, 3 - taps)} kez</strong> dokunup çatlat, kimin çıktığını
-                  gör. İstersen önce adını yaz.
+                  Adını yazıp onayla, sonra yumurtaya <strong>{Math.max(0, 3 - taps)} kez</strong> dokunarak yol
+                  arkadaşını çıkar.
                 </p>
-                <input
-                  type="text"
-                  className="egg-name"
-                  value={name}
-                  onChange={(e) => setName(e.target.value.slice(0, 24))}
-                  placeholder="Adın nedir? (isteğe bağlı)"
-                  aria-label="Öğrenci adı"
-                />
+                <NameConfirm name={name} setName={setName} tone="dark" />
                 <div className="egg-dots" aria-hidden="true">
                   {[1, 2, 3].map((step) => (
                     <span key={step} className={taps >= step ? 'is-on' : ''} />
