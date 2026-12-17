@@ -272,6 +272,16 @@ export function pickSourceTest(
   return questions.length > 0 ? questions : null;
 }
 
+/** Öğretmenin göreceği hali: öğrenciye gidecek sorular, kaynaktaki açıklamalarıyla. */
+export function teacherTestQuestions(unit: CurriculumUnit, testNo?: number): (QuizQuestion & { explanation?: string })[] {
+  if (testNo === undefined) return unit.questions;
+  const topics = topicsOfUnit(unit);
+  const explanations = new Map(
+    topics.flatMap((t) => t.testler.flatMap((x) => x.sorular.map((q) => [q.id, q.x] as const)))
+  );
+  return buildTest(topics, testNo).map((q) => ({ ...q, explanation: explanations.get(q.id) }));
+}
+
 /** Raporda tek satır: görseller çıkarılmış ilk paragraf, kalın işaretleri olmadan. */
 function plainPrompt(text: string): string {
   const firstLine = text

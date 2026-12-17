@@ -214,9 +214,18 @@ export function buildReport(progress: StudentProgress, subjects: SubjectId[]): S
 /** Görev verildikten sonra o üniteden doğru çözülen farklı soru sayısı. */
 export function assignmentSolvedCount(assignment: GroupAssignment, progress: StudentProgress): number {
   const since = Date.parse(assignment.createdAt);
+  if (assignment.kind === 'not') {
+    return progress.noteReads?.some((r) => r.unitId === assignment.unitId && Date.parse(r.at) >= since) ? 1 : 0;
+  }
   const solved = new Set(
     progress.answerLog
-      .filter((a) => a.correct && a.unitId === assignment.unitId && Date.parse(a.at) >= since)
+      .filter(
+        (a) =>
+          a.correct &&
+          a.unitId === assignment.unitId &&
+          Date.parse(a.at) >= since &&
+          (assignment.testNo === undefined || a.questionId.includes(`-t${assignment.testNo}-`))
+      )
       .map((a) => a.questionId)
   );
   return Math.min(solved.size, assignment.questionCount);

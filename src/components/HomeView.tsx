@@ -24,7 +24,8 @@ interface HomeViewProps {
   groups: StudentGroup[];
   onJoinGroup: (code: string, studentName: string) => string | null;
   onLeaveGroup: (groupId: string) => void;
-  onOpenUnit: (unit: CurriculumUnit) => void;
+  onOpenUnit: (unit: CurriculumUnit, testNo?: number) => void;
+  onReadNotes: (unit: CurriculumUnit) => void;
   onClaimAssignment: (assignment: GroupAssignment) => void;
 }
 
@@ -41,6 +42,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
   onJoinGroup,
   onLeaveGroup,
   onOpenUnit,
+  onReadNotes,
   onClaimAssignment,
 }) => {
   const stage = getGrowthStage(state.growthXp);
@@ -123,6 +125,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
         onJoinGroup={onJoinGroup}
         onLeaveGroup={onLeaveGroup}
         onOpenUnit={onOpenUnit}
+        onReadNotes={onReadNotes}
         onClaimAssignment={onClaimAssignment}
       />
 

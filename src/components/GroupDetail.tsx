@@ -1,8 +1,8 @@
 import React, { useState } from 'react';
 import { Archive, ArchiveRestore, ArrowLeft, CheckCircle2, Copy, Plus, Send } from 'lucide-react';
 import { CURRICULUM_UNITS, SUBJECTS } from '../data/curriculum';
-import { SOURCE_PROMPTS, sourceTestSize } from '../data/sourceTests';
-import type { CurriculumUnit, GroupMember, GroupMessage, PlayerState, StudentGroup } from '../types';
+import { SOURCE_PROMPTS } from '../data/sourceTests';
+import type { GroupMember, GroupMessage, PlayerState, StudentGroup } from '../types';
 import {
   UNITS_BY_ID,
   answersInSubjects,
@@ -17,22 +17,21 @@ import {
 } from '../utils/classroom';
 import { ReportCard } from './ReportCard';
 
+export type TeacherTab = 'anasayfa' | 'ogrenciler' | 'odevler';
+
 interface GroupDetailProps {
   group: StudentGroup;
   student: PlayerState;
   onChange: (group: StudentGroup) => void;
+  onOpenHomework: () => void;
+  tab: TeacherTab;
+  onTab: (tab: TeacherTab) => void;
 }
 
 const QUESTION_PROMPTS = new Map([
   ...[...UNITS_BY_ID.values()].flatMap((u) => u.questions.map((q) => [q.id, q.prompt] as const)),
   ...SOURCE_PROMPTS,
 ]);
-
-/** Ödevde seçilebilecek en çok soru: kaynak testi varsa onun uzunluğu, yoksa mini test. */
-function maxQuestionsOf(unit: CurriculumUnit | undefined): number {
-  if (!unit) return 1;
-  return sourceTestSize(unit) ?? unit.questions.length;
-}
 
 const cardStyle: React.CSSProperties = { padding: '18px 20px', minWidth: 0 };
 const headingStyle: React.CSSProperties = { margin: '0 0 10px', fontSize: 17 };
@@ -48,18 +47,14 @@ const linkButtonStyle: React.CSSProperties = {
   textUnderlineOffset: 3,
 };
 
-export const GroupDetail: React.FC<GroupDetailProps> = ({ group, student, onChange }) => {
+export const GroupDetail: React.FC<GroupDetailProps> = ({ group, student, onChange, onOpenHomework, tab, onTab }) => {
   const today = localDay(new Date());
   const subjects = SUBJECTS.filter((s) => group.subjects.includes(s.id));
-  const groupUnits = subjects.flatMap((s) => CURRICULUM_UNITS[s.id]);
 
   const [copied, setCopied] = useState(false);
   const [newStudent, setNewStudent] = useState('');
   const [openMemberId, setOpenMemberId] = useState<string | null>(null);
   const [reportMemberId, setReportMemberId] = useState<string | null>(null);
-  const [unitId, setUnitId] = useState(groupUnits[0].id);
-  const [questionCount, setQuestionCount] = useState(maxQuestionsOf(groupUnits[0]));
-  const [dueDate, setDueDate] = useState(today);
   const [messageKind, setMessageKind] = useState<GroupMessage['kind']>('duyuru');
   const [messageText, setMessageText] = useState('');
 
@@ -82,7 +77,6 @@ export const GroupDetail: React.FC<GroupDetailProps> = ({ group, student, onChan
   const groupAnswers = rows.flatMap((r) => r.answers);
   const hardUnits = successBy(groupAnswers, 'unitId').filter((r) => r.wrong > 0).slice(0, 4);
   const hardQuestions = successBy(groupAnswers, 'questionId').filter((r) => r.wrong > 0).slice(0, 3);
-  const selectedUnit = UNITS_BY_ID.get(unitId) ?? groupUnits[0];
 
   const copyCode = async () => {
     try {
@@ -106,17 +100,6 @@ export const GroupDetail: React.FC<GroupDetailProps> = ({ group, student, onChan
     onChange({ ...group, members: group.members.filter((m) => m.id !== member.id) });
   };
 
-  const addAssignment = (e: React.FormEvent) => {
-    e.preventDefault();
-    onChange({
-      ...group,
-      assignments: [
-        ...group.assignments,
-        { id: createId(), unitId, questionCount, dueDate, createdAt: new Date().toISOString() },
-      ],
-    });
-  };
-
   const sendMessage = (e: React.FormEvent) => {
     e.preventDefault();
     onChange({
@@ -129,7 +112,7 @@ export const GroupDetail: React.FC<GroupDetailProps> = ({ group, student, onChan
     setMessageText('');
   };
 
-  if (reportRow?.progress) {
+  if (tab === 'ogrenciler' && reportRow?.progress) {
     return (
       <div style={{ display: 'flex', flexDirection: 'column', gap: 14, minWidth: 0 }}>
         <button
@@ -154,6 +137,7 @@ export const GroupDetail: React.FC<GroupDetailProps> = ({ group, student, onChan
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 18, minWidth: 0 }}>
       {/* Grup bilgisi ve katılım kodu */}
+      {tab === 'anasayfa' && (
       <section
         className="surface-card"
         style={{
@@ -208,8 +192,44 @@ export const GroupDetail: React.FC<GroupDetailProps> = ({ group, student, onChan
           </button>
         </div>
       </section>
+      )}
+
+      {tab === 'anasayfa' && (
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 200px), 1fr))', gap: 12 }}>
+          {[
+            { to: 'ogrenciler' as const, value: rows.length, label: 'öğrenci' },
+            { to: 'odevler' as const, value: group.assignments.length, label: 'verilen ödev' },
+          ].map((card) => (
+            <button
+              key={card.to}
+              type="button"
+              className="surface-card"
+              onClick={() => onTab(card.to)}
+              style={{ ...cardStyle, border: 'none', textAlign: 'left', color: 'var(--ink-primary)' }}
+            >
+              <div className="font-display tabular-nums" style={{ fontSize: 30, fontWeight: 700, color: 'var(--brand-teal-dark)' }}>
+                {card.value}
+              </div>
+              <div style={mutedStyle}>{card.label} →</div>
+            </button>
+          ))}
+        </div>
+      )}
+
+      {tab === 'odevler' && !group.archived && (
+        <button
+          type="button"
+          className="btn-primary"
+          onClick={onOpenHomework}
+          style={{ width: '100%', justifyContent: 'center', padding: '16px 20px', fontSize: 17 }}
+        >
+          <Plus size={18} />
+          Ödev Ver: ders, ünite, test ya da konu anlatımı seç
+        </button>
+      )}
 
       {/* Öğrenci listesi */}
+      {tab === 'ogrenciler' && (
       <section className="surface-card" style={cardStyle}>
         <h3 style={headingStyle}>Öğrenciler ({rows.length})</h3>
         {rows.length === 0 ? (
@@ -388,8 +408,10 @@ export const GroupDetail: React.FC<GroupDetailProps> = ({ group, student, onChan
           </form>
         )}
       </section>
+      )}
 
       {/* Konu bazlı başarı */}
+      {tab === 'anasayfa' && (
       <section className="surface-card" style={cardStyle}>
         <h3 style={headingStyle}>Grubun Zorlandığı Konular</h3>
         {hardUnits.length === 0 ? (
@@ -441,9 +463,10 @@ export const GroupDetail: React.FC<GroupDetailProps> = ({ group, student, onChan
           </div>
         )}
       </section>
+      )}
 
-      <div className="teacher-pair-grid">
         {/* Görevler */}
+        {tab === 'odevler' && (
         <section className="surface-card" style={cardStyle}>
           <h3 style={headingStyle}>Görevler</h3>
           {group.assignments.length === 0 && <div style={mutedStyle}>Henüz görev vermedin.</div>}
@@ -461,7 +484,7 @@ export const GroupDetail: React.FC<GroupDetailProps> = ({ group, student, onChan
             >
               <div className="tabular-nums">
                 <div style={{ fontSize: 13.5, fontWeight: 800 }}>
-                  {UNITS_BY_ID.get(a.unitId)?.shortTitle}: {a.questionCount} soru
+                  {UNITS_BY_ID.get(a.unitId)?.shortTitle}{a.testNo ? ` · Test ${a.testNo}` : ''}: {a.kind === 'not' ? 'konu anlatımını oku' : `${a.questionCount} soru`}
                 </div>
                 <div style={mutedStyle}>
                   Son gün {formatDay(a.dueDate)} ·{' '}
@@ -486,68 +509,11 @@ export const GroupDetail: React.FC<GroupDetailProps> = ({ group, student, onChan
             </div>
           ))}
 
-          {!group.archived && (
-            <form
-              onSubmit={addAssignment}
-              style={{ display: 'flex', flexDirection: 'column', gap: 12, marginTop: 14 }}
-            >
-              <label className="field-label">
-                Ünite
-                <select
-                  className="field-input"
-                  value={unitId}
-                  onChange={(e) => {
-                    setUnitId(e.target.value);
-                    setQuestionCount(maxQuestionsOf(UNITS_BY_ID.get(e.target.value)));
-                  }}
-                >
-                  {subjects.map((s) => (
-                    <optgroup key={s.id} label={s.name}>
-                      {CURRICULUM_UNITS[s.id].map((u) => (
-                        <option key={u.id} value={u.id}>
-                          {u.shortTitle}
-                        </option>
-                      ))}
-                    </optgroup>
-                  ))}
-                </select>
-              </label>
-              <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12 }}>
-                <label className="field-label" style={{ flex: '1 1 100px' }}>
-                  Soru sayısı
-                  <select
-                    className="field-input"
-                    value={questionCount}
-                    onChange={(e) => setQuestionCount(Number(e.target.value))}
-                  >
-                    {Array.from({ length: maxQuestionsOf(selectedUnit) }, (_, i) => (
-                      <option key={i} value={i + 1}>
-                        {i + 1}
-                      </option>
-                    ))}
-                  </select>
-                </label>
-                <label className="field-label" style={{ flex: '1 1 140px' }}>
-                  Son gün
-                  <input
-                    type="date"
-                    className="field-input"
-                    value={dueDate}
-                    min={today}
-                    onChange={(e) => setDueDate(e.target.value)}
-                    required
-                  />
-                </label>
-              </div>
-              <button type="submit" className="btn-primary" style={{ alignSelf: 'flex-start' }}>
-                <Plus size={14} />
-                Görev Ver
-              </button>
-            </form>
-          )}
         </section>
+        )}
 
         {/* Duyuru ve tebrik */}
+        {tab === 'anasayfa' && (
         <section className="surface-card" style={cardStyle}>
           <h3 style={headingStyle}>Duyurular</h3>
           {group.messages.length === 0 && <div style={mutedStyle}>Henüz mesaj göndermedin.</div>}
@@ -605,7 +571,7 @@ export const GroupDetail: React.FC<GroupDetailProps> = ({ group, student, onChan
             </form>
           )}
         </section>
-      </div>
+        )}
     </div>
   );
 };
