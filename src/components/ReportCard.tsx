@@ -1,8 +1,11 @@
 import React, { useState } from 'react';
 import { ArrowRight, Check, ChevronDown, Play, RotateCcw, Star } from 'lucide-react';
-import type { StudentProgress, SubjectId } from '../types';
-import { buildReport, formatDay } from '../utils/classroom';
+import type { PlayerState, StudentProgress, SubjectId } from '../types';
+import { UNITS_BY_ID, buildReport, formatDay } from '../utils/classroom';
 import type { SubjectReport, UnitReport } from '../utils/classroom';
+import { PLACEMENT_LABEL, placementMark } from '../utils/placement';
+import type { PlacementMark } from '../utils/placement';
+import { PlacementPicker } from './PlacementTest';
 
 interface ReportCardProps {
   studentName: string;
@@ -13,6 +16,9 @@ interface ReportCardProps {
   forTeacher?: boolean;
   /** Öğrenci ekranı: karneden konuyu doğrudan açar. */
   onOpenUnit?: (unitId: string) => void;
+  /** Öğrenci ekranı: seviye belirleme sonuçları ve sınavı açma */
+  placement?: PlayerState['placement'];
+  onStartPlacement?: (subject: SubjectId) => void;
 }
 
 /** Doğru oranı → 0–3 yıldız. Çocuk yüzde yerine yıldız görür. */
@@ -31,8 +37,16 @@ const Stars: React.FC<{ count: number; size?: number }> = ({ count, size = 16 })
   </span>
 );
 
-/** Öğrenciye tek öneri: önce tekrar, sonra yarım kalan, sonra yeni konu. */
-function nextStep(report: SubjectReport[]): { unit: UnitReport; subjectName: string; text: string } | null {
+type MarkOf = (unitId: string) => PlacementMark | null;
+
+/**
+ * Öğrenciye tek öneri: önce tekrar, sonra seviye sınavında eksik ve tekrar çıkan (okulda işlenmiş)
+ * konular, sonra yarım kalan, sonra yeni konu.
+ */
+function nextStep(
+  report: SubjectReport[],
+  markOf: MarkOf
+): { unit: UnitReport; subjectName: string; text: string } | null {
   const find = (test: (u: UnitReport) => boolean) => {
     for (const r of report) {
       const unit = r.units.find(test);
@@ -42,6 +56,10 @@ function nextStep(report: SubjectReport[]): { unit: UnitReport; subjectName: str
   };
   const review = find((u) => u.needsReview);
   if (review) return { ...review, text: 'Biraz zorlanmışsın, bir kez daha bakalım.' };
+  const missing = find((u) => u.status !== 'bitti' && markOf(u.id) === 'eksik');
+  if (missing) return { ...missing, text: 'Seviye sınavında eksik çıktı, önce buna bakalım.' };
+  const repeat = find((u) => u.status !== 'bitti' && markOf(u.id) === 'tekrar');
+  if (repeat) return { ...repeat, text: 'Seviye sınavına göre bir tekrar iyi gelir.' };
   const half = find((u) => u.status === 'yarim');
   if (half) return { ...half, text: 'Bitirmene az kaldı!' };
   const fresh = find((u) => u.status === 'baslamadi');
@@ -50,9 +68,16 @@ function nextStep(report: SubjectReport[]): { unit: UnitReport; subjectName: str
 }
 
 /** Bir konunun tek durumu: tekrar, bitti, yarım ya da başlamadı. Öğretmene üçüncü şahısla yazılır. */
-function unitLook(u: UnitReport, forTeacher: boolean): { cls: string; label: string; action: string | null } {
+function unitLook(
+  u: UnitReport,
+  forTeacher: boolean,
+  mark: PlacementMark | null
+): { cls: string; label: string; action: string | null } {
   if (u.needsReview) return { cls: 'is-review', label: forTeacher ? 'Tekrar etmeli' : 'Tekrar et', action: 'Tekrar et' };
   if (u.status === 'bitti') return { cls: 'is-done', label: 'Bitti', action: null };
+  if (mark === 'eksik' || mark === 'tekrar')
+    return { cls: 'is-review', label: PLACEMENT_LABEL[mark], action: mark === 'eksik' ? 'Başla' : 'Tekrar et' };
+  if (mark === 'yakinda' && u.status === 'baslamadi') return { cls: 'is-new', label: PLACEMENT_LABEL.yakinda, action: 'Başla' };
   if (u.status === 'yarim') return { cls: 'is-half', label: 'Yarım kaldı', action: 'Devam et' };
   return { cls: 'is-new', label: forTeacher ? 'Başlamadı' : 'Başlamadın', action: 'Başla' };
 }
@@ -71,7 +96,8 @@ const SubjectCard: React.FC<{
   onToggle: () => void;
   forTeacher: boolean;
   onOpenUnit?: (unitId: string) => void;
-}> = ({ r, open, onToggle, forTeacher, onOpenUnit }) => {
+  markOf: MarkOf;
+}> = ({ r, open, onToggle, forTeacher, onOpenUnit, markOf }) => {
   const done = r.units.filter((u) => u.status === 'bitti').length;
   const review = r.units.filter((u) => u.needsReview).length;
   const pct = Math.round((done / r.units.length) * 100);
@@ -112,7 +138,7 @@ const SubjectCard: React.FC<{
       {open && (
         <ul className="report-units">
           {r.units.map((u) => {
-            const look = unitLook(u, forTeacher);
+            const look = unitLook(u, forTeacher, markOf(u.id));
             return (
               <li key={u.id} className="report-unit">
                 <UnitIcon cls={look.cls} />
@@ -147,12 +173,18 @@ export const ReportCard: React.FC<ReportCardProps> = ({
   subjects,
   forTeacher = false,
   onOpenUnit,
+  placement,
+  onStartPlacement,
 }) => {
   const report = buildReport(progress, subjects);
+  const markOf: MarkOf = (unitId) => {
+    const unit = UNITS_BY_ID.get(unitId);
+    return placement && unit ? placementMark(placement, unit) : null;
+  };
   const allUnits = report.flatMap((r) => r.units);
   const doneCount = allUnits.filter((u) => u.status === 'bitti').length;
   const overall = allUnits.length ? Math.round((doneCount / allUnits.length) * 100) : 0;
-  const suggestion = forTeacher ? null : nextStep(report);
+  const suggestion = forTeacher ? null : nextStep(report, markOf);
   // Öğrenci bir dersi açar, öğretmen hepsini açık görür
   const [openId, setOpenId] = useState<SubjectId | null>(null);
 
@@ -191,6 +223,14 @@ export const ReportCard: React.FC<ReportCardProps> = ({
             )}
           </div>
         )}
+
+        {placement && onStartPlacement && (
+          <div className="report-placement">
+            <h2>Seviye belirleme</h2>
+            <p>Kısa bir sınavla eksik konularını bulalım; patikada önce onlar işaretlenir.</p>
+            <PlacementPicker placement={placement} onStart={onStartPlacement} />
+          </div>
+        )}
       </section>
 
       <section className="surface-card report-subjects" aria-label="Derslerim">
@@ -204,6 +244,7 @@ export const ReportCard: React.FC<ReportCardProps> = ({
             onToggle={() => setOpenId((cur) => (cur === r.subject.id ? null : r.subject.id))}
             forTeacher={forTeacher}
             onOpenUnit={onOpenUnit}
+            markOf={markOf}
           />
         ))}
         {!forTeacher && (

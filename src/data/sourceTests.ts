@@ -5,7 +5,7 @@ import sosyalJson from '../../kaynaklar/sosyal/sosyal.json';
 import ingilizceJson from '../../kaynaklar/ingilizce/ingilizce.json';
 import dinJson from '../../kaynaklar/din/din.json';
 import bilisimJson from '../../kaynaklar/bilisim/bilisim.json';
-import type { AnswerRecord, CurriculumUnit, QuizQuestion } from '../types';
+import type { AnswerRecord, CurriculumUnit, PlacementLevel, QuizQuestion, SubjectId } from '../types';
 
 /**
  * kaynaklar/ klasöründeki derlenmiş soru bankası (her konuda 4 test x 12 soru).
@@ -21,11 +21,13 @@ interface SourceQuestion {
   x: string; // açıklama
 }
 
-interface SourceTopic {
+export interface SourceTopic {
   id: string;
   ad: string; // konu adı
   not: string; // konu notu (başlıklı bölümler)
   unite: number;
+  /** Okulda işlendiği haftalar, ör. "2-3". Yalnızca Fen'de dolu. */
+  haftalar: string | null;
   testler: { no: number; sorular: SourceQuestion[] }[];
 }
 
@@ -34,19 +36,27 @@ interface LevelQuestion extends SourceQuestion {
   gorsel?: string[];
 }
 
-interface SourceSubject {
-  ders: string;
-  konular: SourceTopic[];
-  seviyeBelirleme?: {
-    puanlama: {
-      durumlar: Record<string, LevelStatus>;
-      baslangicTesti: Record<LevelStatus, number>;
-    };
-    sorular: LevelQuestion[];
+/** Kaynaktaki seviye belirleme sınavı ve puanlama kuralları. */
+export interface SourcePlacement {
+  puanlama: {
+    /** Konudaki doğru sayısı → durum */
+    durumlar: Record<string, PlacementLevel>;
+    /** Duruma göre başlanacak test no */
+    baslangicTesti: Record<PlacementLevel, number>;
+    /** 12 soruluk testte bu kadar ilk denemede doğru: durum bir üst seviyeye çıkar */
+    seviyeAtlamaTestEsigi: number;
   };
+  sorular: LevelQuestion[];
 }
 
-export type LevelStatus = 'eksik' | 'tekrar' | 'tamam';
+export interface SourceSubject {
+  ders: SubjectId;
+  konular: SourceTopic[];
+  seviyeBelirleme?: SourcePlacement;
+}
+
+/** Konu sayfasındaki seviye tespiti ile seviye belirleme sınavı aynı durumları kullanır. */
+export type LevelStatus = PlacementLevel;
 
 /** kaynaklar/<ders>/gorsel/*.svg → derlenmiş dosya adresi */
 const IMAGE_URLS = import.meta.glob('../../kaynaklar/*/gorsel/*.svg', {
@@ -92,7 +102,7 @@ function prepare(raw: unknown): SourceSubject {
 }
 
 /** Testleri, notları ve seviye tespiti kaynaktan gelen dersler. */
-const SOURCES = [fenJson, matematikJson, turkceJson, sosyalJson, ingilizceJson, dinJson, bilisimJson].map(prepare);
+export const SOURCES = [fenJson, matematikJson, turkceJson, sosyalJson, ingilizceJson, dinJson, bilisimJson].map(prepare);
 
 /** Bir testteki soru sayısı. Çok konulu Fen ünitelerinde de toplam bu kadar olur. */
 export const TEST_LENGTH = 12;
@@ -100,16 +110,18 @@ export const TEST_LENGTH = 12;
 const TOPICS_BY_SUBJECT = new Map(SOURCES.map((s) => [s.ders, s.konular]));
 const SUBJECT_BY_ID = new Map(SOURCES.map((s) => [s.ders, s]));
 
+/** Kaynak konusunun bağlı olduğu ünite: fen-3 ünitesi = kaynaktaki unite: 3 olan tüm konular. */
+export function unitIdOfTopic(subject: SubjectId, topic: SourceTopic): string {
+  return subject === 'fen' ? `fen-${topic.unite}` : topic.id;
+}
+
 /** Ünite → ona bağlı kaynak konuları. Kaynağı olmayan ünite için boş liste. */
-function topicsOfUnit(unit: CurriculumUnit): SourceTopic[] {
+export function topicsOfUnit(unit: CurriculumUnit): SourceTopic[] {
   const topics = TOPICS_BY_SUBJECT.get(unit.subject);
   if (!topics) return [];
-  if (unit.subject === 'fen') {
-    // fen-3 ünitesi = kaynaktaki unite: 3 olan tüm konular
-    return topics.filter((t) => `fen-${t.unite}` === unit.id);
-  }
-  return topics.filter((t) => t.id === unit.id);
+  return topics.filter((t) => unitIdOfTopic(unit.subject, t) === unit.id);
 }
+
 
 /** Eşleştirme için: küçük harf, noktalama yok, boşlukları sadeleştirilmiş metin. */
 const norm = (s: string) =>
@@ -204,7 +216,7 @@ function routeHint(q: SourceQuestion, topic: SourceTopic): string {
     : `Önce konunun ana fikirlerini hatırla. ${finish}`;
 }
 
-function toQuizQuestion(q: SourceQuestion, topic: SourceTopic): QuizQuestion | null {
+export function toQuizQuestion(q: SourceQuestion, topic: SourceTopic): QuizQuestion | null {
   const correctIndex = q.c.indexOf(q.a);
   if (correctIndex < 0) return null; // bozuk kayıt: teste hiç koyma
   return { id: q.id, prompt: q.s, options: q.c, correctIndex, hint: routeHint(q, topic) };
@@ -241,12 +253,15 @@ export function sourceTestSize(unit: CurriculumUnit): number | null {
 /**
  * Öğrenciye verilecek test. Daha önce hiç çözülmemiş en küçük numaralı testle başlar,
  * hepsi çözüldüyse en eski çözüleni tekrar verir; böylece her seferinde başka sorular gelir.
+ * Ünitede hiç test çözülmediyse ve seviye sınavı bir başlangıç testi önerdiyse (startTestNo) o verilir.
  */
 export function pickSourceTest(
   unit: CurriculumUnit,
   answerLog: AnswerRecord[],
   /** Öğrenci konu sayfasından belli bir testi seçtiyse o test gelir. */
-  chosenTestNo?: number
+  chosenTestNo?: number,
+  /** Ünitede hiç test çözülmediyse seviye sınavının önerdiği başlangıç testi. */
+  startTestNo?: number
 ): QuizQuestion[] | null {
   const topics = topicsOfUnit(unit);
   const numbers = testNumbers(topics);
@@ -264,9 +279,11 @@ export function pickSourceTest(
     const no = Number(m[1]);
     if (lastUsed.has(no)) lastUsed.set(no, Math.max(lastUsed.get(no) ?? -1, Date.parse(a.at)));
   }
-  const testNo = [...numbers].sort(
-    (x, y) => (lastUsed.get(x) ?? -1) - (lastUsed.get(y) ?? -1) || x - y
-  )[0];
+  const untouched = [...lastUsed.values()].every((t) => t === -1);
+  const testNo =
+    untouched && startTestNo !== undefined && numbers.includes(startTestNo)
+      ? startTestNo
+      : [...numbers].sort((x, y) => (lastUsed.get(x) ?? -1) - (lastUsed.get(y) ?? -1) || x - y)[0];
 
   const questions = buildTest(topics, testNo);
   return questions.length > 0 ? questions : null;

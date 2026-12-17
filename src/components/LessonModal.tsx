@@ -5,20 +5,7 @@ import { pickSourceTest } from '../data/sourceTests';
 import { Inline, RichText } from './RichText';
 import { AxolotlAvatar } from './AxolotlAvatar';
 import { soundEngine } from '../utils/sound';
-
-/** Şıkları karıştırır, doğru cevabın yeni yerini correctIndex'e yazar. */
-function shuffleQuestion(q: CurriculumUnit['questions'][number]) {
-  const order = q.options.map((_, i) => i);
-  for (let i = order.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [order[i], order[j]] = [order[j], order[i]];
-  }
-  return {
-    ...q,
-    options: order.map((i) => q.options[i]),
-    correctIndex: order.indexOf(q.correctIndex),
-  };
-}
+import { shuffleQuestion } from '../utils/quiz';
 
 const STAR_BURST = [
   { x: 8, dx: -26, dy: -34 },
@@ -41,6 +28,8 @@ interface LessonModalProps {
   unit: CurriculumUnit;
   alreadyCompleted: boolean;
   answerLog: AnswerRecord[];
+  /** Seviye sınavının önerdiği ilk test (ünitede hiç test çözülmediyse) */
+  startTestNo?: number;
   studentName: string;
   species: SpeciesId;
   stage: GrowthStage;
@@ -49,7 +38,7 @@ interface LessonModalProps {
   equippedAccessories?: EquippedAccessories;
   onClose: () => void;
   onAnswer: (unit: CurriculumUnit, questionId: string, correct: boolean, skipped?: boolean) => void;
-  onCompleteUnit: (unit: CurriculumUnit, earnedTokens: number) => void;
+  onCompleteUnit: (unit: CurriculumUnit, earnedTokens: number, firstTryCorrect: number, total: number) => void;
   /** Konu sayfasından seçilen test numarası */
   testNo?: number;
   /** Konu sayfasından gelince özet atlanır, doğrudan teste hazırlık açılır */
@@ -62,6 +51,7 @@ export const LessonModal: React.FC<LessonModalProps> = ({
   unit,
   alreadyCompleted,
   answerLog,
+  startTestNo,
   studentName,
   species,
   stage,
@@ -89,7 +79,7 @@ export const LessonModal: React.FC<LessonModalProps> = ({
   const [tooManySkipped, setTooManySkipped] = useState(false);
   // Kaynaktaki (kaynaklar/) test; ünitenin kaynağı yoksa eski mini test
   const [questions] = useState(() =>
-    (reviewQuestions ?? pickSourceTest(unit, answerLog, testNo) ?? unit.questions).map(shuffleQuestion)
+    (reviewQuestions ?? pickSourceTest(unit, answerLog, testNo, startTestNo) ?? unit.questions).map(shuffleQuestion)
   );
 
   // Test sürerken yanlışlıkla kapanıp ilerleme kaybolmasın: önce sor
@@ -161,7 +151,7 @@ export const LessonModal: React.FC<LessonModalProps> = ({
       soundEngine.playHatchCelebration();
       setEarnedReward(reward);
       setStep('done');
-      onCompleteUnit(unit, reward);
+      onCompleteUnit(unit, reward, firstTryCount, questions.length);
     }
   };
 
