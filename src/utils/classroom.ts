@@ -129,6 +129,7 @@ export interface SuccessRate {
 export function successBy(answers: AnswerRecord[], key: 'unitId' | 'questionId'): SuccessRate[] {
   const totals = new Map<string, { correct: number; wrong: number }>();
   for (const a of answers) {
+    if (a.skipped) continue; // boş bırakılan yanlış sayılmaz
     const t = totals.get(a[key]) ?? { correct: 0, wrong: 0 };
     if (a.correct) t.correct += 1;
     else t.wrong += 1;
@@ -173,7 +174,7 @@ function buildUnitReport(unit: CurriculumUnit, progress: StudentProgress): UnitR
   const solved = new Set(answers.filter((a) => a.correct).map((a) => a.questionId));
   const missed = new Set(answers.filter((a) => !a.correct).map((a) => a.questionId));
   const correct = answers.filter((a) => a.correct).length;
-  const wrong = answers.length - correct;
+  const wrong = answers.filter((a) => !a.correct && !a.skipped).length;
   const pct = successPct(correct, wrong);
   // Yeni yumurta completedUnits'i sıfırlar; tüm soruları çözülmüş konu yine de bitmiştir
   const done =
