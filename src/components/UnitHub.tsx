@@ -67,6 +67,9 @@ interface UnitHubProps {
   initialTab?: HubTab;
   /** Bekleyen okuma ödevi varsa: notların altındaki "Okudum" */
   onMarkRead?: () => void;
+  /** Ortak seviye kaydında bu ünitenin sonucu (ders sınavı ya da bu sayfadaki tespit) */
+  placement: SavedLevel;
+  onSavePlacement: (level: LevelStatus, correct: number, total: number) => void;
 }
 
 /* ---------- Çalışma notu: kaynaktaki kısa markdown ---------- */
@@ -196,23 +199,8 @@ export const NoteBody: React.FC<{ md: string; accent: string }> = ({ md, accent 
 
 /* ---------- Seviye tespiti ---------- */
 
-const LEVEL_KEY = 'axostudy-seviye-v1';
-
-interface LevelResult {
-  correct: number;
-  total: number;
-  status: LevelStatus;
-  startTest: number;
-  at: string;
-}
-
-function readLevels(): Record<string, LevelResult> {
-  try {
-    return JSON.parse(localStorage.getItem(LEVEL_KEY) ?? '{}');
-  } catch {
-    return {};
-  }
-}
+/** Ortak seviye kaydındaki sonuç: ders sınavından ya da bu sayfadaki tespitten. */
+type SavedLevel = { level: LevelStatus; score?: { correct: number; total: number } } | null;
 
 const STATUS_LABEL: Record<LevelStatus, { text: string; bg: string; fg: string; tip: string }> = {
   eksik: {
@@ -334,9 +322,10 @@ const LevelCheckPanel: React.FC<{
   hasTests: boolean;
   onStartTest: (testNo?: number) => void;
   onReadNotes: () => void;
-}> = ({ unit, accent, hasTests, onStartTest, onReadNotes }) => {
+  saved: SavedLevel;
+  onSave: (level: LevelStatus, correct: number, total: number) => void;
+}> = ({ unit, accent, hasTests, onStartTest, onReadNotes, saved, onSave }) => {
   const check = useMemo(() => unitLevelCheck(unit), [unit]);
-  const [saved, setSaved] = useState<LevelResult | undefined>(() => readLevels()[unit.id]);
   const [phase, setPhase] = useState<'intro' | 'quiz' | 'result'>('intro');
   const [idx, setIdx] = useState(0);
   const [answers, setAnswers] = useState<(number | null)[]>([]);
@@ -363,15 +352,7 @@ const LevelCheckPanel: React.FC<{
       .filter((t) => t.total > 0)
       .map((t) => check.statusOf(t.correct))
       .sort((a, b) => order.indexOf(a) - order.indexOf(b))[0] ?? 'eksik';
-    const result: LevelResult = {
-      correct: perTopic.reduce((s, t) => s + t.correct, 0),
-      total: check.questions.length,
-      status: worst,
-      startTest: check.startTestOf(worst),
-      at: new Date().toISOString(),
-    };
-    localStorage.setItem(LEVEL_KEY, JSON.stringify({ ...readLevels(), [unit.id]: result }));
-    setSaved(result);
+    onSave(worst, perTopic.reduce((s, t) => s + t.correct, 0), check.questions.length);
     setPhase('result');
     soundEngine.playCorrect();
   };
@@ -426,13 +407,15 @@ const LevelCheckPanel: React.FC<{
     return (
       <div>
         <div style={{ textAlign: 'center', marginBottom: 14 }}>
-          <div style={{ fontSize: 34, fontWeight: 900, color: 'var(--ink-primary)' }}>
-            {saved.correct}/{saved.total}
-          </div>
+          {saved.score && (
+            <div style={{ fontSize: 34, fontWeight: 900, color: 'var(--ink-primary)' }}>
+              {saved.score.correct}/{saved.score.total}
+            </div>
+          )}
           <div style={{ margin: '6px 0' }}>
-            <StatusChip status={saved.status} />
+            <StatusChip status={saved.level} />
           </div>
-          <p style={{ margin: 0, color: 'var(--ink-secondary)', fontSize: 14 }}>{STATUS_LABEL[saved.status].tip}</p>
+          <p style={{ margin: 0, color: 'var(--ink-secondary)', fontSize: 14 }}>{STATUS_LABEL[saved.level].tip}</p>
         </div>
         <div style={{ display: 'flex', flexDirection: 'column', gap: 10, marginBottom: 16 }}>
           {check.questions.map((qq, i) => {
@@ -466,14 +449,14 @@ const LevelCheckPanel: React.FC<{
           })}
         </div>
         <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap', justifyContent: 'center' }}>
-          {saved.status !== 'tamam' && (
+          {saved.level !== 'tamam' && (
             <button type="button" className="btn-soft" onClick={onReadNotes}>
               <BookOpen size={15} /> Notları oku
             </button>
           )}
           {hasTests && (
-            <button type="button" className="btn-primary" onClick={() => onStartTest(saved.startTest)}>
-              Test {saved.startTest} ile başla <ArrowRight size={15} />
+            <button type="button" className="btn-primary" onClick={() => onStartTest(check.startTestOf(saved.level))}>
+              Test {check.startTestOf(saved.level)} ile başla <ArrowRight size={15} />
             </button>
           )}
         </div>
@@ -491,7 +474,13 @@ const LevelCheckPanel: React.FC<{
       </p>
       {saved && (
         <p style={{ margin: '0 0 14px', fontSize: 13.5, color: 'var(--ink-secondary)' }}>
-          Son sonucun: <strong>{saved.correct}/{saved.total}</strong> <StatusChip status={saved.status} />
+          Son sonucun:{saved.score && <strong> {saved.score.correct}/{saved.score.total}</strong>}{' '}
+          <StatusChip status={saved.level} />
+        </p>
+      )}
+      {saved && hasTests && (
+        <p style={{ margin: '-6px 0 14px', fontSize: 13, color: 'var(--ink-muted)' }}>
+          Önerilen başlangıç: Test {check.startTestOf(saved.level)}
         </p>
       )}
       <button type="button" className="btn-primary" onClick={start}>
@@ -579,7 +568,7 @@ export const CoverStack: React.FC<{
   </div>
   );
 
-export const UnitHub: React.FC<UnitHubProps> = ({ subject, unit, completed, answerLog, onBack, onStartTest, onStartReview, initialTab, onMarkRead }) => {
+export const UnitHub: React.FC<UnitHubProps> = ({ subject, unit, completed, answerLog, onBack, onStartTest, onStartReview, initialTab, onMarkRead, placement, onSavePlacement }) => {
   const notes = useMemo(() => unitNotes(unit), [unit]);
   const tests = useMemo(() => unitTestNumbers(unit), [unit]);
   const scores = useMemo(() => testScores(unit, answerLog), [unit, answerLog]);
@@ -623,7 +612,9 @@ export const UnitHub: React.FC<UnitHubProps> = ({ subject, unit, completed, answ
     {
       id: 'seviye',
       title: 'Seviye Tespit Sınavı',
-      meta: `${levelCount} soru · sonuçlar sonda`,
+      meta: placement
+        ? `Durumun: ${STATUS_LABEL[placement.level].text} · tekrar çözebilirsin`
+        : `${levelCount} soru · sonuçlar sonda`,
       cover: 'SEVİYE TESPİT',
       icon: <Gauge size={20} />,
       bg: '#3A2552',
@@ -839,6 +830,8 @@ export const UnitHub: React.FC<UnitHubProps> = ({ subject, unit, completed, answ
               hasTests={tests.length > 0}
               onStartTest={onStartTest}
               onReadNotes={() => setTab('notlar')}
+              saved={placement}
+              onSave={onSavePlacement}
             />
           )}
 

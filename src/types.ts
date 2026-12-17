@@ -130,6 +130,8 @@ export interface PlacementResult {
   at: string; // ISO
   /** Ünite → durum; konu testinde 12'de 9+ yapınca bir üst seviyeye çıkar */
   units: Record<string, PlacementLevel>;
+  /** Ünite → seviye sorularındaki doğru sayısı (ders sınavı ya da konu sayfasındaki tespit) */
+  scores?: Record<string, { correct: number; total: number }>;
 }
 
 export type HomeId = 'shell' | 'lotus' | 'mushroom' | 'dome' | 'teapot';

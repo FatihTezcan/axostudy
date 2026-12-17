@@ -60,7 +60,7 @@ import { soundEngine } from './utils/sound';
 import { awardEggs, ensureCollection, newAxolotl, pickEggSpecies } from './utils/eggs';
 import { AxolotlInventory } from './components/AxolotlInventory';
 import { PlacementTest } from './components/PlacementTest';
-import { levelAfterTest, placementMark, startTestFor } from './utils/placement';
+import { levelAfterTest, migrateLegacyLevels, placementMark, startTestFor, unitPlacement, withUnitResult } from './utils/placement';
 import {
   ASSIGNMENT_REWARD,
   GROUPS_STORAGE_KEY,
@@ -69,6 +69,7 @@ import {
   joinGroup,
   loadGroups,
   localDay,
+  UNITS_BY_ID,
 } from './utils/classroom';
 
 const STORAGE_KEY = 'axostudy_state_v1';
@@ -170,6 +171,8 @@ function loadState(): PlayerState {
       }
     }
     merged.equippedAccessories = slots;
+    // Konu sayfasının eski seviye tespit kaydı ortak seviye kaydına taşınır
+    merged.placement = migrateLegacyLevels(merged.placement ?? {}, (id) => UNITS_BY_ID.get(id));
     // Gentle daily streak update (never resets harshly on same day)
     const today = todayStr();
     if (merged.lastVisitDate !== today) {
@@ -446,7 +449,14 @@ function AppContent() {
         raised && subjectPlacement
           ? {
               ...prev.placement,
-              [unit.subject]: { ...subjectPlacement, units: { ...subjectPlacement.units, [unit.id]: raised } },
+              [unit.subject]: {
+                ...subjectPlacement,
+                units: { ...subjectPlacement.units, [unit.id]: raised },
+                // Seviye testle yükseldi: eski seviye sorusu puanı artık bu durumu anlatmaz
+                scores: Object.fromEntries(
+                  Object.entries(subjectPlacement.scores ?? {}).filter(([id]) => id !== unit.id)
+                ),
+              },
             }
           : prev.placement;
       const alreadyDone = prev.completedUnits.includes(unit.id);
@@ -1028,6 +1038,10 @@ function AppContent() {
                   }
                   onStartTest={(no) => startHubTest(hubUnit, no)}
                   onStartReview={(qs) => startHubReview(hubUnit, qs)}
+                  placement={unitPlacement(state.placement, hubUnit)}
+                  onSavePlacement={(level, correct, total) =>
+                    setState((prev) => ({ ...prev, placement: withUnitResult(prev.placement, hubUnit, level, correct, total) }))
+                  }
                 />
               ) : (
               /* Animated Waterway River Path */

@@ -56,12 +56,77 @@ export function scorePlacement(subject: SubjectId, correctIds: Set<string>): Pla
     correctByTopic.set(q.topicId, (correctByTopic.get(q.topicId) ?? 0) + (correctIds.has(q.quiz.id) ? 1 : 0));
   }
   const units: Record<string, PlacementLevel> = {};
+  const scores: Record<string, { correct: number; total: number }> = {};
   for (const q of questions) {
     const level = source?.puanlama.durumlar[String(correctByTopic.get(q.topicId) ?? 0)] ?? 'eksik';
     const prev = units[q.unitId];
     if (!prev || RANK[level] < RANK[prev]) units[q.unitId] = level;
+    const score = scores[q.unitId] ?? { correct: 0, total: 0 };
+    scores[q.unitId] = { correct: score.correct + (correctIds.has(q.quiz.id) ? 1 : 0), total: score.total + 1 };
   }
-  return { at: new Date().toISOString(), units };
+  return { at: new Date().toISOString(), units, scores };
+}
+
+/**
+ * Konu sayfasındaki seviye tespitinin sonucu: ders sınavıyla aynı kayda yazılır,
+ * böylece patika, karne ve başlangıç testi ikisinden de haberdar olur.
+ */
+export function withUnitResult(
+  placement: PlayerState['placement'],
+  unit: CurriculumUnit,
+  level: PlacementLevel,
+  correct: number,
+  total: number
+): PlayerState['placement'] {
+  const prev = placement[unit.subject];
+  return {
+    ...placement,
+    [unit.subject]: {
+      at: new Date().toISOString(),
+      units: { ...prev?.units, [unit.id]: level },
+      scores: { ...prev?.scores, [unit.id]: { correct, total } },
+    },
+  };
+}
+
+/** Bir ünitenin kayıtlı seviyesi ve puanı (ders sınavından ya da konu sayfasından). */
+export function unitPlacement(
+  placement: PlayerState['placement'],
+  unit: CurriculumUnit
+): { level: PlacementLevel; score?: { correct: number; total: number } } | null {
+  const result = placement[unit.subject];
+  const level = result?.units[unit.id];
+  return level ? { level, score: result?.scores?.[unit.id] } : null;
+}
+
+/** Konu sayfasının eski, ayrı kaydı (PR #47). İlk açılışta ortak kayda taşınır. */
+const LEGACY_LEVEL_KEY = 'axostudy-seviye-v1';
+
+export function migrateLegacyLevels(
+  placement: PlayerState['placement'],
+  unitById: (id: string) => CurriculumUnit | undefined
+): PlayerState['placement'] {
+  let raw: string | null = null;
+  try {
+    raw = localStorage.getItem(LEGACY_LEVEL_KEY);
+  } catch {
+    return placement;
+  }
+  if (!raw) return placement;
+  let next = placement;
+  try {
+    const old = JSON.parse(raw) as Record<string, { correct: number; total: number; status: PlacementLevel }>;
+    for (const [unitId, r] of Object.entries(old)) {
+      const unit = unitById(unitId);
+      // Ders sınavının sonucu varsa o kalır
+      if (!unit || !RANK.hasOwnProperty(r.status) || next[unit.subject]?.units[unitId]) continue;
+      next = withUnitResult(next, unit, r.status, r.correct, r.total);
+    }
+  } catch {
+    // bozuk eski kayıt: yok say
+  }
+  localStorage.removeItem(LEGACY_LEVEL_KEY);
+  return next;
 }
 
 /* ---- Okul haftası (MEB 2026-2027 çalışma takvimi) ---- */
