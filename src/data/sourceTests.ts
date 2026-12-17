@@ -325,19 +325,25 @@ const NEW_ATTEMPT_GAP_MS = 10 * 60 * 1000;
 
 /**
  * Her kaynak sorusunun son denemesindeki ilk cevabı (ilk seferde doğru mu). Yanlıştan sonra
- * doğru şık seçilince iki kayıt düşer; doğru kayıttan ya da uzun aradan sonraki ilk kayıt yeni denemedir.
+ * doğru şık seçilince iki kayıt düşer; doğru ya da boş bırakılan kayıttan, ya da uzun aradan
+ * sonraki ilk kayıt yeni denemedir.
  */
-function firstTryOfLatest(unit: CurriculumUnit, answerLog: AnswerRecord[]): Map<string, boolean> {
-  const firstOfLast = new Map<string, boolean>();
-  const last = new Map<string, { correct: boolean; at: number }>();
+function latestAttempts(unit: CurriculumUnit, answerLog: AnswerRecord[]): Map<string, AnswerRecord> {
+  const firstOfLast = new Map<string, AnswerRecord>();
+  const last = new Map<string, AnswerRecord>();
   for (const a of answerLog) {
     if (a.unitId !== unit.id || !/-t\d+-\d+$/.test(a.questionId)) continue;
-    const at = Date.parse(a.at);
     const prev = last.get(a.questionId);
-    if (!prev || prev.correct || at - prev.at > NEW_ATTEMPT_GAP_MS) firstOfLast.set(a.questionId, a.correct);
-    last.set(a.questionId, { correct: a.correct, at });
+    if (!prev || prev.correct || prev.skipped || Date.parse(a.at) - Date.parse(prev.at) > NEW_ATTEMPT_GAP_MS) {
+      firstOfLast.set(a.questionId, a);
+    }
+    last.set(a.questionId, a);
   }
   return firstOfLast;
+}
+
+function firstTryOfLatest(unit: CurriculumUnit, answerLog: AnswerRecord[]): Map<string, boolean> {
+  return new Map([...latestAttempts(unit, answerLog)].map(([id, a]) => [id, a.correct]));
 }
 
 /** Her testin son deneme puanı: her sorunun son denemesindeki ilk cevabı sayılır. */
@@ -363,21 +369,24 @@ export interface WrongQuestion {
   testNo: number;
   /** Listede gösterilecek tek satır */
   preview: string;
+  /** Son denemede boş bırakıldı (yanlış şık seçilmedi) */
+  skipped: boolean;
 }
 
 /**
- * "Yanlışlarım": son denemesinde ilk seferde bilinemeyen sorular, test sırasıyla.
+ * "Yanlışlarım": son denemesinde ilk seferde bilinemeyen ya da boş bırakılan sorular, test sırasıyla.
  * Tekrar çözülüp ilk seferde bilinince listeden çıkar.
  */
 export function wrongQuestions(unit: CurriculumUnit, answerLog: AnswerRecord[]): WrongQuestion[] {
-  const firstOfLast = firstTryOfLatest(unit, answerLog);
+  const latest = latestAttempts(unit, answerLog);
   const out: WrongQuestion[] = [];
   for (const topic of topicsOfUnit(unit)) {
     for (const test of topic.testler) {
       for (const q of test.sorular) {
-        if (firstOfLast.get(q.id) !== false) continue;
+        const attempt = latest.get(q.id);
+        if (!attempt || attempt.correct) continue;
         const quiz = toQuizQuestion(q, topic);
-        if (quiz) out.push({ question: quiz, testNo: test.no, preview: plainPrompt(q.s) });
+        if (quiz) out.push({ question: quiz, testNo: test.no, preview: plainPrompt(q.s), skipped: attempt.skipped === true });
       }
     }
   }

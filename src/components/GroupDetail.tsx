@@ -329,7 +329,9 @@ export const GroupDetail: React.FC<GroupDetailProps> = ({ group, student, onChan
             <h4 style={{ margin: '0 0 2px', fontSize: 16 }}>{openRow.member.name}</h4>
             <div className="tabular-nums" style={{ ...mutedStyle, marginBottom: 12 }}>
               Toplam {openRow.answers.filter((a) => a.correct).length} doğru,{' '}
-              {openRow.answers.filter((a) => !a.correct).length} yanlış cevap
+              {openRow.answers.filter((a) => !a.correct && !a.skipped).length} yanlış cevap
+              {openRow.answers.some((a) => a.skipped) &&
+                `, ${openRow.answers.filter((a) => a.skipped).length} boş bırakılan`}
             </div>
             <div
               style={{

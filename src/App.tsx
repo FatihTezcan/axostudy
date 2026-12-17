@@ -387,12 +387,12 @@ function AppContent() {
     setActiveUnitModal(unit);
   };
 
-  const handleAnswer = (unit: CurriculumUnit, questionId: string, correct: boolean) => {
+  const handleAnswer = (unit: CurriculumUnit, questionId: string, correct: boolean, skipped = false) => {
     setState((prev) => ({
       ...prev,
       answerLog: [
         ...prev.answerLog,
-        { unitId: unit.id, questionId, correct, at: new Date().toISOString() },
+        { unitId: unit.id, questionId, correct, at: new Date().toISOString(), ...(skipped ? { skipped: true } : {}) },
       ],
     }));
   };

@@ -252,18 +252,22 @@ const StatusChip: React.FC<{ status: LevelStatus }> = ({ status }) => (
 
 /* ---------- Yanlışlarım ---------- */
 
+type WrongFilter = 'hepsi' | 'yanlis' | 'bos';
+
 const WrongPanel: React.FC<{
   wrong: ReturnType<typeof wrongQuestions>;
   accent: string;
-  onStart: () => void;
+  onStart: (questions: QuizQuestion[]) => void;
   onOpenTests: () => void;
 }> = ({ wrong, accent, onStart, onOpenTests }) => {
+  const [filter, setFilter] = useState<WrongFilter>('hepsi');
   if (wrong.length === 0) {
     return (
       <div style={{ textAlign: 'center', padding: '18px 8px' }}>
         <h3 style={{ margin: '0 0 6px', fontSize: 18 }}>Henüz yanlışın yok</h3>
         <p style={{ margin: '0 auto 14px', maxWidth: 380, fontSize: 14, color: 'var(--ink-secondary)' }}>
-          Testlerde ilk seferde bilemediğin sorular burada toplanır. Tekrar çözüp ilk seferde bilince listeden çıkar.
+          Testlerde ilk seferde bilemediğin ve boş bıraktığın sorular burada toplanır. Tekrar çözüp ilk seferde bilince
+          listeden çıkar.
         </p>
         <button type="button" className="btn-soft" onClick={onOpenTests}>
           <ClipboardList size={15} /> Testlere git
@@ -271,24 +275,52 @@ const WrongPanel: React.FC<{
       </div>
     );
   }
-  const batch = Math.min(wrong.length, REVIEW_SIZE);
+  const blankCount = wrong.filter((w) => w.skipped).length;
+  const wrongCount = wrong.length - blankCount;
+  // Seçili grup boşaldıysa (hepsi düzeltildi) tüm listeye dön
+  const active: WrongFilter =
+    (filter === 'bos' && blankCount === 0) || (filter === 'yanlis' && wrongCount === 0) ? 'hepsi' : filter;
+  const shown = wrong.filter((w) => active === 'hepsi' || (active === 'bos') === w.skipped);
+  const batch = Math.min(shown.length, REVIEW_SIZE);
+  const filters: { id: WrongFilter; label: string; count: number }[] = [
+    { id: 'hepsi', label: 'Hepsi', count: wrong.length },
+    { id: 'yanlis', label: 'Yanlışlar', count: wrongCount },
+    { id: 'bos', label: 'Boş bıraktıklarım', count: blankCount },
+  ];
   return (
     <div>
       <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 12, flexWrap: 'wrap', marginBottom: 12 }}>
         <p style={{ margin: 0, fontSize: 14, color: 'var(--ink-secondary)', maxWidth: 420 }}>
-          İlk seferde bilemediğin <strong>{wrong.length}</strong> soru. Tekrar çözüp ilk seferde bildiklerin listeden çıkar.
+          İlk seferde bilemediğin <strong>{wrongCount}</strong>, boş bıraktığın <strong>{blankCount}</strong> soru. Tekrar
+          çözüp ilk seferde bildiklerin listeden çıkar.
         </p>
-        <button type="button" className="btn-primary" onClick={onStart}>
-          <RotateCcw size={15} /> {wrong.length > batch ? `İlk ${batch} soruyu çöz` : 'Hepsini tekrar çöz'}
+        <button type="button" className="btn-primary" onClick={() => onStart(shown.slice(0, REVIEW_SIZE).map((w) => w.question))}>
+          <RotateCcw size={15} /> {shown.length > batch ? `İlk ${batch} soruyu çöz` : 'Hepsini tekrar çöz'}
         </button>
       </div>
+      {blankCount > 0 && wrongCount > 0 && (
+        <div className="wrong-filters" role="group" aria-label="Listeyi süz">
+          {filters.map((f) => (
+            <button
+              key={f.id}
+              type="button"
+              aria-pressed={active === f.id}
+              className={active === f.id ? 'is-active' : undefined}
+              onClick={() => setFilter(f.id)}
+            >
+              {f.label} <span>{f.count}</span>
+            </button>
+          ))}
+        </div>
+      )}
       <ol className="wrong-list">
-        {wrong.map((w) => (
+        {shown.map((w) => (
           <li key={w.question.id}>
             <span className="wrong-test" style={{ color: accent }}>
               Test {w.testNo}
             </span>
             <span className="wrong-text">{w.preview}</span>
+            {w.skipped && <span className="wrong-blank">Boş</span>}
           </li>
         ))}
       </ol>
@@ -601,7 +633,7 @@ export const UnitHub: React.FC<UnitHubProps> = ({ subject, unit, completed, answ
     {
       id: 'yanlislar',
       title: 'Yanlışlarım',
-      meta: wrong.length > 0 ? `${wrong.length} soru tekrar bekliyor` : 'Henüz yanlış yok',
+      meta: wrong.length > 0 ? `${wrong.length} soru tekrar bekliyor` : 'Henüz yanlış ya da boş yok',
       cover: 'YANLIŞLARIM',
       icon: <XCircle size={20} />,
       bg: '#4A2A26',
@@ -794,7 +826,7 @@ export const UnitHub: React.FC<UnitHubProps> = ({ subject, unit, completed, answ
             <WrongPanel
               wrong={wrong}
               accent={subject.accent}
-              onStart={() => onStartReview(wrong.slice(0, REVIEW_SIZE).map((w) => w.question))}
+              onStart={onStartReview}
               onOpenTests={() => setTab('testler')}
             />
           )}

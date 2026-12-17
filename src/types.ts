@@ -205,6 +205,8 @@ export interface AnswerRecord {
   questionId: string;
   correct: boolean;
   at: string; // ISO
+  /** "Boş bırak" ile geçildi (correct: false). Öğretmen istatistiğinde yanlış sayılmaz. */
+  skipped?: boolean;
 }
 
 /** Öğretmenin görebildiği tek veri: ders ilerlemesi. */

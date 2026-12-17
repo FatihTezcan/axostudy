@@ -4186,6 +4186,11 @@ button .rich-img,
 .wrong-list li { display: flex; gap: 10px; align-items: baseline; padding: 9px 12px; background: #fff; border: 1px solid var(--border-hairline); border-radius: 10px; font-size: 13.5px; }
 .wrong-test { flex-shrink: 0; font-size: 12px; font-weight: 800; }
 .wrong-text { color: var(--ink-primary); overflow: hidden; text-overflow: ellipsis; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+.wrong-blank { flex-shrink: 0; margin-left: auto; padding: 2px 8px; border-radius: 999px; background: #FFF3D9; color: #996314; font-size: 11.5px; font-weight: 800; }
+.wrong-filters { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+.wrong-filters button { padding: 6px 12px; border-radius: 999px; border: 1px solid var(--border-hairline); background: #fff; color: var(--ink-secondary); font-size: 13px; font-weight: 700; }
+.wrong-filters button span { margin-left: 4px; opacity: 0.7; }
+.wrong-filters button.is-active { background: var(--ink-primary); border-color: var(--ink-primary); color: #fff; }
 
 /* Öğretmen menüsünde 3 sekme: telefondaki alt çubuk 3 sütun */
 .top-nav.teacher-nav {
