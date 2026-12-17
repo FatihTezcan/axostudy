@@ -3,7 +3,7 @@ import { Archive, ArrowLeft, ClipboardList, Home, Plus, Users } from 'lucide-rea
 import { SUBJECTS } from '../data/curriculum';
 import { createSampleGroup } from '../data/sampleGroup';
 import type { PlayerState, StudentGroup, SubjectId } from '../types';
-import { UNITS_BY_ID, createGroupCode, createId } from '../utils/classroom';
+import { createGroupCode, createId } from '../utils/classroom';
 import { BrandMark } from './BrandMark';
 import { GroupDetail, type TeacherTab } from './GroupDetail';
 import { HomeworkView } from './HomeworkView';
@@ -117,14 +117,13 @@ export const TeacherPanel: React.FC<TeacherPanelProps> = ({ groups, student, onC
             group={selected}
             onBack={() => setHomework(false)}
             onAssign={(assignment) => {
-              // Gruba eklenmemiş dersten ödev verilirse ders gruba eklenir; karne ve takip o dersi de gösterir
-              const subjectId = UNITS_BY_ID.get(assignment.unitId)!.subject;
+              // Ders gruba eklenmez: öğrenci yalnızca grubun derslerindeki ilerlemesinin görünmesine onay verdi (#53).
+              // Grupta olmayan dersten verilen ödevde hoca yalnızca ödevi kimin bitirdiğini görür.
               onChangeGroups(
                 groups.map((g) =>
                   g.id === selected.id
                     ? {
                         ...g,
-                        subjects: g.subjects.includes(subjectId) ? g.subjects : [...g.subjects, subjectId],
                         assignments: [...g.assignments, { ...assignment, id: createId(), createdAt: new Date().toISOString() }],
                       }
                     : g
