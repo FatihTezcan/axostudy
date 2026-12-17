@@ -56,7 +56,8 @@ Ay'ın her zaman yarısı Güneş tarafından aydınlatılır. Ay, Dünya etraf�
    - Dünya'dan ışık aldığı için
    - Yüzeyi yandığı için
    > Ay'ın kendi ışığı yoktur; Güneş ışığını yansıtır.
-3. [FB.5.1.2] Ay'ın yüzeyinde göktaşı çarpmalarıyla oluşmuş çukurlara ne ad verilir?
+3. [FB.5.1.2] Görselde Ay'ın yüzeyinde ok ile gösterilen, göktaşı çarpmalarıyla oluşmuş çukurlara ne ad verilir?
+   ![Ay'ın yüzeyi; çukurlardan biri okla gösterilmiş, yanında soru işareti var](gorsel/ay-krater.svg)
    + Krater
    - Leke
    - Evre
@@ -80,12 +81,12 @@ Ay'ın her zaman yarısı Güneş tarafından aydınlatılır. Ay, Dünya etraf�
    - Krater
    - Dolanma
    > Ay'ın görünen aydınlık kısmının değişmesine Ay'ın evreleri denir.
-7. [FB.5.1.3] Ay'ın tamamının aydınlık göründüğü evre hangisidir?
-   + Dolunay
-   - Yeni Ay
-   - İlk Dördün
-   - Son Dördün
-   > Dolunayda Ay'ın Güneş'ten aydınlanan yarısının tamamı Dünya'dan görünür.
+7. [FB.5.1.3] Ay'ın tamamının aydınlık göründüğü Dolunay evresinde Ay, Dünya'dan nasıl görünür?
+   + ![Dünya'dan görünen Ay: tamamı aydınlık](gorsel/evre-4.svg)
+   - ![Dünya'dan görünen Ay: hiç aydınlık kısım görünmüyor](gorsel/evre-0.svg)
+   - ![Dünya'dan görünen Ay: sağ yarısı aydınlık](gorsel/evre-2.svg)
+   - ![Dünya'dan görünen Ay: sol yarısı aydınlık](gorsel/evre-6.svg)
+   > Dolunayda Ay'ın Dünya'ya bakan yüzünün tamamı aydınlıktır; Yeni Ay'da hiç görünmez, dördün evrelerinde yarısı aydınlık görünür.
 8. [FB.5.1.3] Ay'ın Dünya'dan hiç görünmediği evre hangisidir?
    + Yeni Ay
    - Dolunay
@@ -104,12 +105,13 @@ Ay'ın her zaman yarısı Güneş tarafından aydınlatılır. Ay, Dünya etraf�
    - Ay'ın yüzeyinde kraterler vardır.
    - Ay, Dünya'dan küçüktür.
    > Ay'da Dünya'daki gibi bir hava tabakası (atmosfer) yoktur.
-11. [FB.5.1.3] İlk Dördün evresinde Ay nasıl görünür?
-   + Sağ yarısı aydınlık
-   - Sol yarısı aydınlık
-   - Tamamı aydınlık
-   - Hiç görünmez
-   > İlk Dördünde Ay'ın sağ yarısı aydınlık görünür (Türkiye'den bakınca).
+11. [FB.5.1.3] Görseldeki gibi sağ yarısı aydınlık görünen Ay evresinin adı nedir?
+   ![Dünya'dan görünen Ay: sağ yarısı aydınlık](gorsel/evre-2.svg)
+   + İlk Dördün
+   - Son Dördün
+   - Dolunay
+   - Yeni Ay
+   > İlk Dördün'de Ay'ın sağ yarısı, Son Dördün'de sol yarısı aydınlık görünür.
 12. [FB.5.1.3] Ay'ın ana evreleri arasında yaklaşık ne kadar süre vardır?
    + 1 hafta
    - 1 gün
@@ -142,7 +144,8 @@ Ay'ın her zaman yarısı Güneş tarafından aydınlatılır. Ay, Dünya etraf�
    - Dolanma süresi çok daha kısadır.
    - Ay dönme hareketi yapmaz.
    > İki süre de yaklaşık 27 gündür.
-5. [FB.5.1.3] Bir gece Ay'ın sol yarısını aydınlık gören bir öğrenci, Ay'ın hangi evresini görmüştür?
+5. [FB.5.1.3] Bir gece Ay'ı görseldeki gibi sol yarısı aydınlık gören bir öğrenci, Ay'ın hangi evresini görmüştür?
+   ![Dünya'dan görünen Ay: sol yarısı aydınlık](gorsel/evre-6.svg)
    + Son Dördün
    - İlk Dördün
    - Dolunay
@@ -166,13 +169,15 @@ Ay'ın her zaman yarısı Güneş tarafından aydınlatılır. Ay, Dünya etraf�
    - Son Dördün'den Yeni Ay'a kadar
    - Hiçbir dönemde büyümez
    > Yeni Ay'dan Dolunay'a doğru aydınlık kısım büyür.
-9. [FB.5.1.2] Ay ile Dünya'yı karşılaştıran ifadelerden hangisi doğrudur?
+9. [FB.5.1.2] Görselde Dünya ile Ay aynı ölçekte çizilmiştir. Buna göre Ay ile Dünya'yı karşılaştıran ifadelerden hangisi doğrudur?
+   ![Aynı ölçekte çizilmiş Dünya ve Ay: Ay'ın çapı Dünya'nınkinin yaklaşık dörtte biri kadar](gorsel/dunya-ay-olcek.svg)
    + Dünya, Ay'dan yaklaşık 4 kat büyüktür.
    - Ay, Dünya'dan büyüktür.
    - Ay ve Dünya eşit büyüklüktedir.
    - Ay, Güneş'ten büyüktür.
    > Ay'ın çapı Dünya'nın çapının yaklaşık dörtte biri kadardır.
-10. [FB.5.1.3] Ay'ın evrelerini modellemek için lamba, top ve öğrencinin başı kullanılıyor. Lamba neyi temsil eder?
+10. [FB.5.1.3] Ay'ın evrelerini modellemek için görseldeki gibi lamba, top ve öğrencinin başı kullanılıyor. Lamba neyi temsil eder?
+   ![Ay evreleri modeli: masada yanan lamba, elinde top tutan öğrenci](gorsel/ay-model-lamba.svg)
    + Güneş'i
    - Ay'ı
    - Dünya'yı
@@ -204,13 +209,15 @@ Ay'ın her zaman yarısı Güneş tarafından aydınlatılır. Ay, Dünya etraf�
    - Yeni bilgiyi yok saymalıdır.
    - Gözlem yapmayı bırakmalıdır.
    > Bilimsel modeller yeni kanıtlara göre yenilenir. Yeni Ay'da Dünya'nın gölgesi Ay'a düşmez.
-3. [FB.5.1.3] Bir öğrencinin gözlem tablosu: 1. gün Yeni Ay, 8. gün İlk Dördün, 15. gün Dolunay. Öğrenci 22. gün hangi evreyi görmeyi tahmin etmelidir?
+3. [FB.5.1.3] Bir öğrencinin Ay gözlem tablosu görselde verilmiştir. Öğrenci 22. gün hangi evreyi görmeyi tahmin etmelidir?
+   ![Ay gözlem tablosu: 1. gün Yeni Ay, 8. gün İlk Dördün, 15. gün Dolunay, 22. gün soru işareti](gorsel/ay-gunluk-tablo.svg)
    + Son Dördün
    - Yeni Ay
    - İlk Dördün
    - Dolunay
    > Ana evreler yaklaşık 7 gün arayla gelir; Dolunaydan sonra Son Dördün gelir.
-4. [FB.5.1.3] Lamba-top modelinde öğrenci topu lamba ile kendi başı arasına getiriyor. Öğrenci topun hangi görünümünü görür?
+4. [FB.5.1.3] Lamba-top modelinde öğrenci topu görseldeki gibi lamba ile kendi başı arasına getiriyor. Öğrenci topun hangi görünümünü görür?
+   ![Modelin üstten görünüşü: solda lamba, ortada top, sağda topa bakan öğrencinin başı](gorsel/ay-model-yeniay.svg)
    + Topun karanlık yüzünü (Yeni Ay)
    - Topun tamamen aydınlık yüzünü (Dolunay)
    - Topun sağ yarısını aydınlık (İlk Dördün)
@@ -228,7 +235,8 @@ Ay'ın her zaman yarısı Güneş tarafından aydınlatılır. Ay, Dünya etraf�
    - Ay'ın ışık üretmesi
    - Ay'ın çok hızlı dönmesi
    > Ay'da hava tabakası olmadığı için rüzgâr, yağmur gibi olaylar olmaz.
-7. [FB.5.1.3] Bir öğrenci 10 gün boyunca Ay'ın aydınlık kısmının her gece büyüdüğünü kaydediyor. Öğrenci hangi dönemde gözlem yapmıştır?
+7. [FB.5.1.3] Bir öğrenci 10 gün boyunca Ay'ı gözlemleyip görseldeki çizimleri yapıyor. Öğrenci hangi dönemde gözlem yapmıştır?
+   ![On günlük Ay çizimleri: 2. gün ince hilal, 6. gün yarısı aydınlık, 10. gün yarısından fazlası aydınlık](gorsel/ay-10gun.svg)
    + Yeni Ay'dan Dolunay'a giden dönemde
    - Dolunay'dan Yeni Ay'a giden dönemde
    - Yalnızca Dolunay gecesinde
@@ -302,7 +310,8 @@ Ay'ın her zaman yarısı Güneş tarafından aydınlatılır. Ay, Dünya etraf�
    - Ay o gece ışık üretmeye başlar.
    - Ay o gece Dünya'nın gölgesinden çıkar.
    > "Süper Ay" ifadesi Ay'ın büyüdüğü yanılgısına yol açabilir; büyüklük değişmez.
-7. [FB.5.1.3] Bir öğrencinin gözlem defterinde 5 gün arayla çizilmiş Ay şekilleri: ince hilal → yarım (sağ taraf aydınlık) → yarıdan fazla → tam yuvarlak. Bu gözlemler hangi dönemde yapılmıştır?
+7. [FB.5.1.3] Bir öğrencinin gözlem defterinde 5 gün arayla çizilmiş Ay şekilleri görseldeki gibidir. Bu gözlemler hangi dönemde yapılmıştır?
+   ![Gözlem defterindeki Ay çizimleri: ince hilal, sağ yarısı aydınlık, yarısından fazlası aydınlık, tam yuvarlak; aralarında 5 gün](gorsel/ay-defter.svg)
    + Yeni Ay'dan Dolunay'a giderken
    - Dolunay'dan Yeni Ay'a giderken
    - Son Dördün'den Yeni Ay'a giderken
@@ -314,7 +323,8 @@ Ay'ın her zaman yarısı Güneş tarafından aydınlatılır. Ay, Dünya etraf�
    - Ay'da nehirlerin toprağı aşındırması
    - Ay'ın ışık üretmesi
    > Dünya'da göktaşlarının çoğu havada yanar; Ay'da hava olmadığı için yüzeye çarpar.
-9. [FB.5.1.3] Ay'ın evreleri ile ilgili bir modelde öğrenciler topu sırasıyla 4 farklı konuma getiriyor. Topun Güneş'i temsil eden lambadan en uzak konumda olduğu ve tamamen aydınlık göründüğü evre hangisidir?
+9. [FB.5.1.3] Görseldeki modelde öğrenci, başının çevresinde topu sırasıyla 1, 2, 3 ve 4 konumlarına getiriyor. Top 3 konumundayken, yani lambadan en uzak konumdayken öğrenci topu tamamen aydınlık görüyor. Bu konum hangi evreyi temsil eder?
+   ![Modelin üstten görünüşü: solda lamba, ortada öğrencinin başı; top başın çevresinde 1 (lambaya doğru), 2, 3 (lambanın tersi), 4 konumlarında](gorsel/ay-model-4konum.svg)
    + Dolunay
    - Yeni Ay
    - İlk Dördün
@@ -326,7 +336,8 @@ Ay'ın her zaman yarısı Güneş tarafından aydınlatılır. Ay, Dünya etraf�
    - Hava tabakası yoktur.
    - Kutuplarında buz vardır.
    > Dolanma bir harekettir; diğerleri Ay'ın yapısal özellikleridir.
-11. [FB.5.1.3] İlk Dördün evresinden yaklaşık 2 hafta sonra hangi evre gözlenir?
+11. [FB.5.1.3] Bir öğrenci bu akşam Ay'ı görseldeki gibi görüyor. Yaklaşık 2 hafta sonra hangi evreyi gözler?
+   ![Bu akşam görülen Ay: sağ yarısı aydınlık; yaklaşık 2 hafta sonra görülecek evre soru işareti](gorsel/ay-iki-hafta.svg)
    + Son Dördün
    - Yeni Ay
    - Dolunay

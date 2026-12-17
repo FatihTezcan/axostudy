@@ -217,3 +217,12 @@ u { text-decoration: underline; text-decoration-thickness: .35mm; text-underline
 .test-alt b { color: var(--u); }
 .isaret { font-size: 1pt; color: transparent; position: absolute; }
 .ic-satir .sayfa-no { display: inline; }
+
+/* Resimli sorular (gorsel/*.svg) */
+.kok p { margin: 0; }
+.gorsel { text-align: center; margin: .8mm 0 2mm; }
+.gorsel svg { max-width: 100%; height: auto; vertical-align: top; }
+.tsutun .gorsel svg, .sorular .gorsel svg { max-height: 40mm; width: auto; }
+.siklar.resimli { display: grid; grid-template-columns: 1fr 1fr; gap: 2mm 3mm; }
+.siklar.resimli li { display: flex; align-items: flex-start; gap: 1mm; padding: 0; text-indent: 0; }
+.siklar.resimli svg { flex: 0 1 auto; min-width: 0; max-width: 31mm; height: auto; }

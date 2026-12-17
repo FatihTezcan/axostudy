@@ -1,48 +1,42 @@
-import React, { useEffect, useState } from 'react';
-import { ArrowRight, Heart, Waves } from 'lucide-react';
+import React from 'react';
+import { ArrowRight, Waves } from 'lucide-react';
 import {
-  GROWTH_THRESHOLDS,
+  AXO_HOMES,
   SPECIES_MAP,
   STAGE_LABELS,
   getGrowthStage,
 } from '../data/gameData';
 import type { CurriculumUnit, GroupAssignment, PlayerState, StudentGroup, SubjectId } from '../types';
-import { AxolotlAvatar } from './AxolotlAvatar';
 import { DailySpotlight } from './DailySpotlight';
+import { HomeHabitatScene } from './HomeHabitatScene';
 import { StudentGroupsCard } from './StudentGroupsCard';
 import { SubjectList } from './SubjectList';
 import { PlacementPicker } from './PlacementTest';
-import { useBursts } from './useBursts';
-import { soundEngine } from '../utils/sound';
 
 interface HomeViewProps {
   state: PlayerState;
   totalUnits: number;
   onOpenSubjectPath: (subjectId: SubjectId) => void;
   onNavigateTab: (tab: 'patika' | 'lab' | 'hazine') => void;
+  onOpenHomeCustomizer: () => void;
   onFeed: () => void;
   onSolveWord: (id: string) => void;
   onSolveIdiom: (id: string) => void;
   groups: StudentGroup[];
   onJoinGroup: (code: string, studentName: string) => string | null;
   onLeaveGroup: (groupId: string) => void;
-  onOpenUnit: (unit: CurriculumUnit) => void;
+  onOpenUnit: (unit: CurriculumUnit, testNo?: number) => void;
+  onReadNotes: (unit: CurriculumUnit) => void;
   onClaimAssignment: (assignment: GroupAssignment) => void;
   onStartPlacement: (subject: SubjectId) => void;
 }
-
-const AQUARIUM_BG: Record<string, string> = {
-  'aq-nilufer': 'radial-gradient(circle at 50% 35%, #EFF9F8 0%, #D9EEEC 100%)',
-  'aq-mercan': 'radial-gradient(circle at 50% 35%, #FDF2F5 0%, #F3DDE4 100%)',
-  'aq-gece': 'radial-gradient(circle at 50% 35%, #E7ECFA 0%, #CED8F0 100%)',
-  'aq-sonbahar': 'radial-gradient(circle at 50% 35%, #FAF4E6 0%, #EFE3CC 100%)',
-};
 
 export const HomeView: React.FC<HomeViewProps> = ({
   state,
   totalUnits,
   onOpenSubjectPath,
   onNavigateTab,
+  onOpenHomeCustomizer,
   onFeed,
   onSolveWord,
   onSolveIdiom,
@@ -50,61 +44,13 @@ export const HomeView: React.FC<HomeViewProps> = ({
   onJoinGroup,
   onLeaveGroup,
   onOpenUnit,
+  onReadNotes,
   onClaimAssignment,
   onStartPlacement,
 }) => {
   const stage = getGrowthStage(state.growthXp);
   const speciesInfo = SPECIES_MAP[state.species];
   const stageInfo = STAGE_LABELS[stage];
-  const canFeed = state.tokens >= 15;
-  const [hop, setHop] = useState(0);
-  const [saying, setSaying] = useState<{ key: number; text: string } | null>(null);
-  const tapBursts = useBursts();
-  const feedBursts = useBursts();
-
-  useEffect(() => {
-    if (!saying) return;
-    const t = window.setTimeout(() => setSaying(null), 2600);
-    return () => window.clearTimeout(t);
-  }, [saying]);
-
-  const sayings = [
-    state.studentName ? `Merhaba ${state.studentName}!` : 'Merhaba!',
-    'Bugün hangi dersi çözelim?',
-    'Karnım zil çalıyor, beni besler misin?',
-    'Test çözdükçe büyüyorum!',
-    'Blup blup!',
-    'Seninle yüzmeyi çok seviyorum!',
-  ];
-
-  const tapAxolotl = () => {
-    setHop((h) => h + 1);
-    tapBursts.fire(6);
-    soundEngine.playBubbles();
-    setSaying((prev) => {
-      let text = sayings[Math.floor(Math.random() * sayings.length)];
-      if (prev && text === prev.text) text = sayings[(sayings.indexOf(text) + 1) % sayings.length];
-      return { key: (prev?.key ?? 0) + 1, text };
-    });
-  };
-
-  const feed = () => {
-    if (canFeed) feedBursts.fire(7);
-    onFeed();
-  };
-
-  const nextThreshold =
-    stage === 1
-      ? GROWTH_THRESHOLDS.stage2
-      : stage === 2
-      ? GROWTH_THRESHOLDS.stage3
-      : GROWTH_THRESHOLDS.stage3;
-  const prevThreshold = stage === 1 ? 0 : stage === 2 ? GROWTH_THRESHOLDS.stage2 : GROWTH_THRESHOLDS.stage3;
-  const progressPct =
-    stage === 3
-      ? 100
-      : Math.min(100, Math.round(((state.growthXp - prevThreshold) / (nextThreshold - prevThreshold)) * 100));
-
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
       {/* Akvaryum: aksolotl denizcamında, selam ve ana eylemler suyun içinde */}
@@ -119,80 +65,42 @@ export const HomeView: React.FC<HomeViewProps> = ({
             günün kelimesiyle hızlıca token kazan.
           </p>
 
-          <div className="tank-growth">
-            <div className="tank-growth-label">
-              <span>Büyüme</span>
-              <span className="tabular-nums">
-                {stage === 3 ? 'Final evre' : `${state.growthXp} / ${nextThreshold} puan`}
-              </span>
-            </div>
-            <div className="tank-growth-track" role="progressbar" aria-valuenow={progressPct} aria-valuemin={0} aria-valuemax={100} aria-label="Büyüme ilerlemesi">
-              <div className="tank-growth-fill" style={{ width: `${progressPct}%` }} />
-            </div>
-          </div>
-
           <div className="tank-hero-actions">
             <button type="button" className="btn-primary" onClick={() => onNavigateTab('patika')}>
               <Waves size={16} />
               Ders Patikasına Dal
               <ArrowRight size={15} />
             </button>
-            <button type="button" className="btn-ghost-light" onClick={feed} disabled={!canFeed}>
-              <Heart size={15} />
-              Besle (15 Token)
-            </button>
           </div>
         </div>
 
-        <div className="tank-porthole-wrap">
-          <i className="bubble b1" />
-          <i className="bubble b2" />
-          <i className="bubble b3" />
-          <div
-            className="tank-porthole"
-            style={{ background: AQUARIUM_BG[state.equippedAquarium] || AQUARIUM_BG['aq-nilufer'] }}
-          >
-            <button
-              type="button"
-              className="home-tap"
-              onClick={tapAxolotl}
-              aria-label="Aksolotluna dokun, sana bir şey söyleyecek"
-            >
-              <span key={hop} className={hop ? 'landing-hop' : ''} style={{ display: 'grid' }}>
-                <AxolotlAvatar
-                  species={state.species}
-                  stage={stage}
-                  equippedTraits={state.equippedTraits}
-                  equippedAccessory={state.equippedAccessory}
-                  equippedAccessories={state.equippedAccessories}
-                  size={stage === 1 ? 190 : stage === 2 ? 210 : 226}
-                  idleAnimate
-                />
-              </span>
+        <div className="tank-scene" id="aksolotl-yuvam">
+          <div className="tank-scene-head">
+            <h2>{AXO_HOMES.find((h) => h.id === state.equippedHome)?.name || 'Aksolotl Yuvam'}</h2>
+            <button type="button" className="btn-ghost-light" onClick={onOpenHomeCustomizer}>
+              Yuvamı Süsle
+              <ArrowRight size={14} />
             </button>
-            {tapBursts.bursts.map((bu) => (
-              <i
-                key={bu.id}
-                className="burst-bubble"
-                style={{ left: `${bu.x}%`, ['--s' as string]: `${bu.size}px`, ['--dur' as string]: `${bu.dur}ms` }}
-              />
-            ))}
-            {feedBursts.bursts.map((bu) => (
-              <Heart
-                key={bu.id}
-                className="burst-heart"
-                size={bu.size + 8}
-                fill="#ff7a93"
-                color="#ff7a93"
-                style={{ left: `${bu.x}%`, ['--dur' as string]: `${bu.dur}ms` }}
-              />
-            ))}
           </div>
-          {saying && (
-            <span key={saying.key} className="landing-say home-say" role="status">
-              {saying.text}
-            </span>
-          )}
+          <div className="tank-scene-body">
+            <HomeHabitatScene
+              species={state.species}
+              stage={stage}
+              homeId={state.equippedHome}
+              yardLeft={state.equippedYardLeft}
+              yardRight={state.equippedYardRight}
+              aquariumId={state.equippedAquarium}
+              equippedTraits={state.equippedTraits}
+              equippedAccessories={state.equippedAccessories}
+              height={250}
+              compact
+              showFeedBar
+              onHouseClick={onOpenHomeCustomizer}
+              tokens={state.tokens}
+              growthXp={state.growthXp}
+              onFeed={onFeed}
+            />
+          </div>
         </div>
       </section>
 
@@ -231,6 +139,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
         onJoinGroup={onJoinGroup}
         onLeaveGroup={onLeaveGroup}
         onOpenUnit={onOpenUnit}
+        onReadNotes={onReadNotes}
         onClaimAssignment={onClaimAssignment}
       />
 

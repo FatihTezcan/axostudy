@@ -15,7 +15,8 @@ interface StudentGroupsCardProps {
   groups: StudentGroup[];
   onJoinGroup: (code: string, studentName: string) => string | null;
   onLeaveGroup: (groupId: string) => void;
-  onOpenUnit: (unit: CurriculumUnit) => void;
+  onOpenUnit: (unit: CurriculumUnit, testNo?: number) => void;
+  onReadNotes: (unit: CurriculumUnit) => void;
   onClaimAssignment: (assignment: GroupAssignment) => void;
 }
 
@@ -36,6 +37,7 @@ export const StudentGroupsCard: React.FC<StudentGroupsCardProps> = ({
   onJoinGroup,
   onLeaveGroup,
   onOpenUnit,
+  onReadNotes,
   onClaimAssignment,
 }) => {
   const [formOpen, setFormOpen] = useState(false);
@@ -209,10 +211,11 @@ export const StudentGroupsCard: React.FC<StudentGroupsCardProps> = ({
                   />
                   <div style={{ minWidth: 0, overflowWrap: 'anywhere' }}>
                     <div style={{ fontSize: 14, fontWeight: 800 }}>
-                      {unit.shortTitle}: {assignment.questionCount} soru çöz
+                      {unit.shortTitle}{assignment.testNo ? ` · Test ${assignment.testNo}` : ''}:{' '}
+                      {assignment.kind === 'not' ? 'konu anlatımını oku' : `${assignment.questionCount} soru çöz`}
                     </div>
                     <div className="tabular-nums" style={{ fontSize: 12.5, color: 'var(--ink-secondary)' }}>
-                      {group.name} · {solved}/{assignment.questionCount} soru ·{' '}
+                      {group.name} · {assignment.kind === 'not' ? '' : `${solved}/${assignment.questionCount} soru · `}
                       {late && !claimed
                         ? 'Son gün geçti ama yine de bitirebilirsin'
                         : `Son gün ${formatDay(assignment.dueDate)}`}
@@ -245,7 +248,7 @@ export const StudentGroupsCard: React.FC<StudentGroupsCardProps> = ({
                     {ASSIGNMENT_REWARD} Token Al
                   </button>
                 ) : (
-                  <button type="button" className="btn-soft" onClick={() => onOpenUnit(unit)}>
+                  <button type="button" className="btn-soft" onClick={() => (assignment.kind === 'not' ? onReadNotes(unit) : onOpenUnit(unit, assignment.testNo))}>
                     Göreve Başla
                     <ArrowRight size={14} />
                   </button>

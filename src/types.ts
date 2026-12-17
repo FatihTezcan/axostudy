@@ -12,7 +12,7 @@ export type SpeciesId =
 
 export type GrowthStage = 1 | 2 | 3;
 
-export type SubjectId = 'matematik' | 'fen' | 'turkce' | 'sosyal' | 'ingilizce';
+export type SubjectId = 'matematik' | 'fen' | 'turkce' | 'sosyal' | 'ingilizce' | 'din' | 'bilisim';
 
 export interface SpeciesInfo {
   id: SpeciesId;
@@ -132,6 +132,40 @@ export interface PlacementResult {
   units: Record<string, PlacementLevel>;
 }
 
+export type HomeId = 'shell' | 'lotus' | 'mushroom' | 'dome' | 'teapot';
+
+export type YardItemId =
+  | 'lantern'
+  | 'mailbox'
+  | 'bench'
+  | 'flowers'
+  | 'fountain'
+  | 'chest'
+  | 'telescope'
+  | 'signpost'
+  | 'math'
+  | 'science'
+  | 'turkish'
+  | 'social'
+  | 'english';
+
+export interface HomeCatalogItem {
+  id: HomeId;
+  name: string;
+  description: string;
+  tokenCost: number;
+}
+
+export interface YardCatalogItem {
+  id: YardItemId;
+  name: string;
+  description: string;
+  tokenCost: number;
+  subjectId?: SubjectId;
+  subjectLabel?: string;
+  subjectAccent?: string;
+}
+
 export interface PlayerState {
   hatched: boolean;
   studentName: string;
@@ -153,9 +187,16 @@ export interface PlayerState {
   equippedAccessory: string | null;
   equippedAccessories: EquippedAccessories;
   equippedAquarium: string;
+  unlockedHomes: HomeId[];
+  equippedHome: HomeId;
+  unlockedYardItems: YardItemId[];
+  equippedYardLeft: YardItemId | null;
+  equippedYardRight: YardItemId | null;
   studentId: string;
   answerLog: AnswerRecord[];
   claimedAssignmentIds: string[];
+  /** Okuma ödevinde "Okudum" denen konu anlatımları */
+  noteReads?: { unitId: string; at: string }[];
   /** Aksolotl envanteri; ilk çatlayan da burada */
   axolotls: OwnedAxolotl[];
   /** Şu an seçili aksolotl (species alanı onunla aynı tutulur) */
@@ -176,12 +217,14 @@ export interface AnswerRecord {
   questionId: string;
   correct: boolean;
   at: string; // ISO
+  /** "Boş bırak" ile geçildi (correct: false). Öğretmen istatistiğinde yanlış sayılmaz. */
+  skipped?: boolean;
 }
 
 /** Öğretmenin görebildiği tek veri: ders ilerlemesi. */
 export type StudentProgress = Pick<
   PlayerState,
-  'completedUnits' | 'currentNodeBySubject' | 'lastVisitDate' | 'answerLog'
+  'completedUnits' | 'currentNodeBySubject' | 'lastVisitDate' | 'answerLog' | 'noteReads'
 >;
 
 export interface GroupMember {
@@ -196,6 +239,10 @@ export interface GroupMember {
 export interface GroupAssignment {
   id: string;
   unitId: string;
+  /** 'not': konu anlatımını okuma ödevi; yoksa soru ödevi */
+  kind?: 'not';
+  /** Öğretmen belirli bir test verdiyse; yoksa ünitenin her sorusu sayılır */
+  testNo?: number;
   questionCount: number;
   dueDate: string; // YYYY-MM-DD
   createdAt: string; // ISO

@@ -9,13 +9,13 @@ import { dayNumber } from './classroom';
  */
 
 const PLACEMENT_BY_SUBJECT = new Map<SubjectId, SourcePlacement>(
-  SOURCES.map((s) => [s.ders, s.seviyeBelirleme])
+  SOURCES.flatMap((s) => (s.seviyeBelirleme ? [[s.ders, s.seviyeBelirleme] as const] : []))
 );
 
 const TOPICS_BY_ID = new Map(SOURCES.flatMap((s) => s.konular.map((t) => [t.id, { subject: s.ders, topic: t }])));
 
-/** Seviye sınavı olan dersler (soru bankası uygulamaya bağlı olanlar). */
-export const PLACEMENT_SUBJECTS: SubjectId[] = SOURCES.map((s) => s.ders);
+/** Seviye sınavı olan dersler (kaynağında seviyeBelirleme bulunanlar). */
+export const PLACEMENT_SUBJECTS: SubjectId[] = [...PLACEMENT_BY_SUBJECT.keys()];
 
 export interface PlacementQuestion {
   unitId: string;
@@ -28,8 +28,8 @@ export function placementQuestions(subject: SubjectId): PlacementQuestion[] {
   const source = PLACEMENT_BY_SUBJECT.get(subject);
   if (!source) return [];
   return source.sorular.flatMap((q) => {
-    const quiz = toQuizQuestion(q);
     const entry = TOPICS_BY_ID.get(q.konu);
+    const quiz = entry && toQuizQuestion(q, entry.topic);
     if (!quiz || !entry) return [];
     return [
       {

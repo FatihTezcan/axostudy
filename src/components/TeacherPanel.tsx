@@ -1,11 +1,12 @@
 import React, { useState } from 'react';
-import { Archive, ArrowLeft, Plus, Users } from 'lucide-react';
+import { Archive, ArrowLeft, ClipboardList, Home, Plus, Users } from 'lucide-react';
 import { SUBJECTS } from '../data/curriculum';
 import { createSampleGroup } from '../data/sampleGroup';
 import type { PlayerState, StudentGroup, SubjectId } from '../types';
-import { createGroupCode, createId } from '../utils/classroom';
+import { UNITS_BY_ID, createGroupCode, createId } from '../utils/classroom';
 import { BrandMark } from './BrandMark';
-import { GroupDetail } from './GroupDetail';
+import { GroupDetail, type TeacherTab } from './GroupDetail';
+import { HomeworkView } from './HomeworkView';
 
 interface TeacherPanelProps {
   groups: StudentGroup[];
@@ -18,6 +19,8 @@ export const TeacherPanel: React.FC<TeacherPanelProps> = ({ groups, student, onC
   const [showArchived, setShowArchived] = useState(false);
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [creating, setCreating] = useState(false);
+  const [homework, setHomework] = useState(false);
+  const [tab, setTab] = useState<TeacherTab>('anasayfa');
   const [name, setName] = useState('');
   const [className, setClassName] = useState('');
   const [subjects, setSubjects] = useState<SubjectId[]>([]);
@@ -64,6 +67,43 @@ export const TeacherPanel: React.FC<TeacherPanelProps> = ({ groups, student, onC
               Öğretmen Paneli
             </div>
           </div>
+          <nav aria-label="Öğretmen menüsü" className="top-nav teacher-nav">
+            {[
+              { id: 'anasayfa' as const, label: 'Anasayfa', icon: Home },
+              { id: 'ogrenciler' as const, label: 'Öğrenciler', icon: Users },
+              { id: 'odevler' as const, label: 'Ödevler', icon: ClipboardList },
+            ].map(({ id, label, icon: Icon }) => {
+              const active = tab === id && !creating;
+              return (
+                <button
+                  key={id}
+                  type="button"
+                  className="top-nav-btn"
+                  aria-current={active ? 'page' : undefined}
+                  onClick={() => {
+                    setTab(id);
+                    setHomework(false);
+                    setCreating(false);
+                    window.scrollTo(0, 0);
+                  }}
+                  style={{
+                    border: '1px solid transparent',
+                    background: 'transparent',
+                    color: 'var(--ink-secondary)',
+                    borderRadius: 999,
+                    fontSize: 13.5,
+                    fontWeight: 700,
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    gap: 6,
+                  }}
+                >
+                  <Icon size={15} />
+                  {label}
+                </button>
+              );
+            })}
+          </nav>
           <a href="#" className="btn-soft" style={{ textDecoration: 'none' }}>
             <ArrowLeft size={15} />
             Öğrenci Ekranı
@@ -71,6 +111,29 @@ export const TeacherPanel: React.FC<TeacherPanelProps> = ({ groups, student, onC
         </div>
       </header>
 
+      {homework && selected ? (
+        <main className="main-canvas" style={{ alignContent: 'start' }}>
+          <HomeworkView
+            group={selected}
+            onBack={() => setHomework(false)}
+            onAssign={(assignment) => {
+              // Gruba eklenmemiş dersten ödev verilirse ders gruba eklenir; karne ve takip o dersi de gösterir
+              const subjectId = UNITS_BY_ID.get(assignment.unitId)!.subject;
+              onChangeGroups(
+                groups.map((g) =>
+                  g.id === selected.id
+                    ? {
+                        ...g,
+                        subjects: g.subjects.includes(subjectId) ? g.subjects : [...g.subjects, subjectId],
+                        assignments: [...g.assignments, { ...assignment, id: createId(), createdAt: new Date().toISOString() }],
+                      }
+                    : g
+                )
+              );
+            }}
+          />
+        </main>
+      ) : (
       <main className="main-canvas teacher-grid" style={{ alignContent: 'start' }}>
         <section className="surface-card" style={{ padding: 18 }}>
           <h1 style={{ margin: '0 0 12px', fontSize: 21 }}>
@@ -215,6 +278,12 @@ export const TeacherPanel: React.FC<TeacherPanelProps> = ({ groups, student, onC
             group={selected}
             student={student}
             onChange={(next) => onChangeGroups(groups.map((g) => (g.id === next.id ? next : g)))}
+            tab={tab}
+            onTab={setTab}
+            onOpenHomework={() => {
+              setHomework(true);
+              window.scrollTo(0, 0);
+            }}
           />
         ) : (
           <section className="surface-card" style={{ padding: '36px 24px', textAlign: 'center' }}>
@@ -239,6 +308,7 @@ export const TeacherPanel: React.FC<TeacherPanelProps> = ({ groups, student, onC
           </section>
         )}
       </main>
+      )}
     </div>
   );
 };

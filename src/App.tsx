@@ -27,12 +27,17 @@ import type {
   FenTrait,
   GroupAssignment,
   GrowthStage,
+  HomeCatalogItem,
+  HomeId,
   PlacementResult,
   PlayerState,
+  QuizQuestion,
   SpeciesId,
   StudentGroup,
   SubjectId,
   WardrobeItem,
+  YardCatalogItem,
+  YardItemId,
 } from './types';
 import { EggHatchScreen } from './components/EggHatchScreen';
 import { EggHome } from './components/EggHome';
@@ -43,9 +48,9 @@ import { LandingPage } from './components/LandingPage';
 import { WelcomeScreen } from './components/WelcomeScreen';
 import { HomeView } from './components/HomeView';
 import { WaterwayPath } from './components/WaterwayPath';
-import { BuddyPanel } from './components/BuddyPanel';
 import { SubjectList } from './components/SubjectList';
 import { LessonModal } from './components/LessonModal';
+import { UnitHub } from './components/UnitHub';
 import { FenLabView } from './components/FenLabView';
 import { WardrobeView } from './components/WardrobeView';
 import { AxolotlAvatar } from './components/AxolotlAvatar';
@@ -95,6 +100,8 @@ const DEFAULT_STATE: PlayerState = {
     turkce: 0,
     sosyal: 0,
     ingilizce: 0,
+    din: 0,
+    bilisim: 0,
   },
   solvedDailyWordIds: [],
   solvedDailyIdiomIds: [],
@@ -105,6 +112,11 @@ const DEFAULT_STATE: PlayerState = {
   equippedAccessory: null,
   equippedAccessories: {},
   equippedAquarium: 'aq-nilufer',
+  unlockedHomes: ['shell'],
+  equippedHome: 'shell',
+  unlockedYardItems: ['lantern'],
+  equippedYardLeft: 'lantern',
+  equippedYardRight: null,
   studentId: createId(),
   answerLog: [],
   claimedAssignmentIds: [],
@@ -117,6 +129,20 @@ const DEFAULT_STATE: PlayerState = {
 
 /** Kaldırılan türlerin eski kayıtları yeni türlere taşınır. */
 const LEGACY_SPECIES: Record<string, SpeciesId> = { vahsi: 'galaksi', bakir: 'gokmavisi' };
+
+/** Yuva numaraları değiştiyse eski kayıtlar yeni numaralara taşınır; bilinmeyen yuva kırık resim vermesin. */
+const LEGACY_HOMES: Record<string, HomeId> = {
+  'yuva-kabuk': 'shell',
+  'yuva-nilufer': 'lotus',
+  'yuva-mantar': 'mushroom',
+  'yuva-caydanlik': 'teapot',
+  'yuva-fanus': 'dome',
+};
+const VALID_HOMES: HomeId[] = ['shell', 'lotus', 'mushroom', 'dome', 'teapot'];
+const toHomeId = (id: string): HomeId | null => {
+  const mapped = LEGACY_HOMES[id] ?? id;
+  return VALID_HOMES.includes(mapped as HomeId) ? (mapped as HomeId) : null;
+};
 
 function loadState(): PlayerState {
   try {
@@ -132,6 +158,9 @@ function loadState(): PlayerState {
       },
     };
     merged.species = LEGACY_SPECIES[merged.species] ?? merged.species;
+    const homes = (merged.unlockedHomes ?? []).map(toHomeId).filter((h): h is HomeId => h !== null);
+    merged.equippedHome = toHomeId(merged.equippedHome) ?? 'shell';
+    merged.unlockedHomes = Array.from(new Set<HomeId>(['shell', merged.equippedHome, ...homes]));
     // Migrate legacy single equippedAccessory into multi-slot equippedAccessories
     const slots: EquippedAccessories = { ...(parsed.equippedAccessories || {}) };
     if (merged.equippedAccessory && Object.keys(slots).length === 0) {
@@ -167,11 +196,19 @@ function AppContent() {
   const [activeUnitModal, setActiveUnitModal] = useState<CurriculumUnit | null>(null);
   /** Açık seviye belirleme sınavının dersi */
   const [placementSubject, setPlacementSubject] = useState<SubjectId | null>(null);
+  /** Patikada açık olan konu sayfası (notlar, testler, seviye tespit, PDF) */
+  const [hubUnit, setHubUnit] = useState<CurriculumUnit | null>(null);
+  /** Okuma ödevinden açılan ünite: konu sayfası notlarla başlar */
+  const [readingUnitId, setReadingUnitId] = useState<string | null>(null);
+  /** Konu sayfasından seçilen test; null ise özetle başlayan eski akış */
+  const [lessonTestNo, setLessonTestNo] = useState<number | undefined | null>(null);
+  /** Yanlışlarım'dan açılan tekrar: bu sorular çözülür, ünite bitmiş sayılmaz */
+  const [reviewQuestions, setReviewQuestions] = useState<QuizQuestion[] | null>(null);
   const [growthCelebration, setGrowthCelebration] = useState<GrowthStage | null>(null);
   /** Bu oturumda yeni düşen yumurta sayısı; ders penceresi kapanınca kutlanır */
   const [eggNotice, setEggNotice] = useState(0);
   /** Hazine Köşesi hangi sekmeyle açılsın (yumurta bildiriminden gelince envanter) */
-  const [hazineTab, setHazineTab] = useState<'axolotls' | 'wardrobe'>('wardrobe');
+  const [hazineTab, setHazineTab] = useState<'axolotls' | 'wardrobe' | 'home'>('wardrobe');
   const eggCountRef = useRef(state.eggs.length);
   useEffect(() => {
     const gained = state.eggs.length - eggCountRef.current;
@@ -241,6 +278,8 @@ function AppContent() {
   /** Menüden Su Patikası'na her girişte ders listesi gelir. */
   const goToTab = (tab: typeof navTab) => {
     if (tab === 'patika') setActiveSubjectId(null);
+    setHubUnit(null);
+    setReadingUnitId(null);
     if (tab === 'hazine') setHazineTab(state.eggs.length > 0 ? 'axolotls' : 'wardrobe');
     setNavTab(tab);
   };
@@ -252,6 +291,13 @@ function AppContent() {
       setActiveSubjectId(subId);
       setNavTab('patika');
     });
+  };
+  const openAssignedNotes = (unit: CurriculumUnit) => {
+    setActiveSubjectId(unit.subject);
+    setHubUnit(unit);
+    setReadingUnitId(unit.id);
+    setNavTab('patika');
+    window.scrollTo(0, 0);
   };
   const stage = getGrowthStage(state.growthXp);
 
@@ -330,16 +376,29 @@ function AppContent() {
       },
     }));
     if (openModal) {
-      setActiveUnitModal(unit);
+      setHubUnit(unit);
     }
   };
 
-  const handleAnswer = (unit: CurriculumUnit, questionId: string, correct: boolean) => {
+  /** Konu sayfasından bir test başlat (testNo yoksa ünitenin mini testi). */
+  const startHubTest = (unit: CurriculumUnit, testNo?: number) => {
+    setLessonTestNo(testNo);
+    setReviewQuestions(null);
+    setActiveUnitModal(unit);
+  };
+
+  const startHubReview = (unit: CurriculumUnit, questions: QuizQuestion[]) => {
+    setLessonTestNo(undefined);
+    setReviewQuestions(questions);
+    setActiveUnitModal(unit);
+  };
+
+  const handleAnswer = (unit: CurriculumUnit, questionId: string, correct: boolean, skipped = false) => {
     setState((prev) => ({
       ...prev,
       answerLog: [
         ...prev.answerLog,
-        { unitId: unit.id, questionId, correct, at: new Date().toISOString() },
+        { unitId: unit.id, questionId, correct, at: new Date().toISOString(), ...(skipped ? { skipped: true } : {}) },
       ],
     }));
   };
@@ -437,9 +496,13 @@ function AppContent() {
   /** Ders penceresi kapanınca patikaya geç, kısa bir bekleyişten sonra aksolotl sıradaki adaya yüzsün. */
   const handleCloseLesson = () => {
     setActiveUnitModal(null);
+    setLessonTestNo(null);
+    setReviewQuestions(null);
     const pending = pendingSwimRef.current;
     if (!pending) return;
     pendingSwimRef.current = null;
+    // Ünite bitti: konu sayfasından patikaya dön, aksolotl sıradaki adaya yüzsün
+    setHubUnit(null);
     setActiveSubjectId(pending.subject);
     setNavTab('patika');
     window.scrollTo(0, 0);
@@ -451,7 +514,7 @@ function AppContent() {
     }, 650);
   };
 
-  const handleFeed = () => {
+  const handleFeed = (inHabitat = false) => {
     const cost = 15;
     if (state.tokens < cost) return;
     const prevStage = getGrowthStage(state.growthXp);
@@ -465,7 +528,8 @@ function AppContent() {
       feedCount: prev.feedCount + 1,
     }));
 
-    if (nextStage > prevStage) {
+    // Yuvada beslerken evin içine girip çıkma evrim animasyonu oynar; modal üstünü kapatmasın
+    if (nextStage > prevStage && !inHabitat) {
       setTimeout(() => {
         soundEngine.playHatchCelebration();
         setGrowthCelebration(nextStage);
@@ -560,6 +624,47 @@ function AppContent() {
     }));
   };
 
+  const handleUnlockHome = (home: HomeCatalogItem) => {
+    if (state.tokens < home.tokenCost) return;
+    setState((prev) => ({
+      ...prev,
+      tokens: prev.tokens - home.tokenCost,
+      unlockedHomes: prev.unlockedHomes.includes(home.id)
+        ? prev.unlockedHomes
+        : [...prev.unlockedHomes, home.id],
+      equippedHome: home.id,
+    }));
+  };
+
+  const handleEquipHome = (id: HomeId) => {
+    setState((prev) => ({ ...prev, equippedHome: id }));
+  };
+
+  const handleUnlockYardItem = (
+    item: YardCatalogItem,
+    targetSide: 'left' | 'right',
+    freeBySubject = false
+  ) => {
+    if (!freeBySubject && state.tokens < item.tokenCost) return;
+    setState((prev) => ({
+      ...prev,
+      tokens: freeBySubject ? prev.tokens : prev.tokens - item.tokenCost,
+      unlockedYardItems: prev.unlockedYardItems.includes(item.id)
+        ? prev.unlockedYardItems
+        : [...prev.unlockedYardItems, item.id],
+      equippedYardLeft: targetSide === 'left' ? item.id : prev.equippedYardLeft,
+      equippedYardRight: targetSide === 'right' ? item.id : prev.equippedYardRight,
+    }));
+  };
+
+  const handleEquipYardSide = (side: 'left' | 'right', id: YardItemId | null) => {
+    setState((prev) => ({
+      ...prev,
+      equippedYardLeft: side === 'left' ? id : prev.equippedYardLeft,
+      equippedYardRight: side === 'right' ? id : prev.equippedYardRight,
+    }));
+  };
+
   const handleNewEgg = () => {
     if (window.confirm(
         'Yeni yumurta çatlatırsan şunlar SİLİNİR: tokenların, bitirdiğin üniteler, ilerlemen, kazandığın malzemeler, kıyafetler, özellikler, aksolotl koleksiyonun ve yumurtaların. Sadece adın, sesin, karne kayıtların ve grup görevlerin kalır. Bu işlem geri alınamaz. Devam etmek istiyor musun?'
@@ -573,6 +678,7 @@ function AppContent() {
         answerLog: state.answerLog,
         claimedAssignmentIds: state.claimedAssignmentIds,
         placement: state.placement,
+        noteReads: state.noteReads,
       });
     }
   };
@@ -769,20 +875,25 @@ function AppContent() {
             totalUnits={totalUnits}
             onOpenSubjectPath={openSubjectPath}
             onNavigateTab={goToTab}
-            onFeed={handleFeed}
+            onOpenHomeCustomizer={() => {
+              setHazineTab('home');
+              setNavTab('hazine');
+            }}
+            onFeed={() => handleFeed(true)}
             onSolveWord={handleSolveDailyWord}
             onSolveIdiom={handleSolveDailyIdiom}
             groups={groups}
             onJoinGroup={handleJoinGroup}
             onLeaveGroup={handleLeaveGroup}
-            onOpenUnit={setActiveUnitModal}
+            onOpenUnit={startHubTest}
+            onReadNotes={openAssignedNotes}
             onClaimAssignment={handleClaimAssignment}
             onStartPlacement={setPlacementSubject}
           />
         )}
 
         {navTab === 'patika' && !activeSubject && (
-          <div className="workspace-grid">
+          <div className="workspace-single">
             <section className="surface-card depth-panel" aria-label="Dersler">
               <header className="depth-head">
                 <h1 style={{ margin: 0, fontSize: 21 }}>Dersler</h1>
@@ -790,13 +901,11 @@ function AppContent() {
               </header>
               <SubjectList completedUnits={state.completedUnits} onOpenSubject={openSubjectPath} />
             </section>
-
-            <BuddyPanel state={state} totalUnits={totalUnits} onFeed={handleFeed} />
           </div>
         )}
 
         {navTab === 'patika' && activeSubject && (
-          <div className="workspace-grid">
+          <div className="workspace-single">
             <section className="surface-card path-panel">
               <div
                 style={{
@@ -894,7 +1003,34 @@ function AppContent() {
                 </div>
               </div>
 
-              {/* Animated Waterway River Path */}
+              {hubUnit && hubUnit.subject === activeSubject.id ? (
+                <UnitHub
+                  key={hubUnit.id}
+                  subject={activeSubject}
+                  unit={hubUnit}
+                  completed={state.completedUnits.includes(hubUnit.id)}
+                  answerLog={state.answerLog}
+                  onBack={() => {
+                    setHubUnit(null);
+                    setReadingUnitId(null);
+                  }}
+                  initialTab={readingUnitId === hubUnit.id ? 'notlar' : undefined}
+                  onMarkRead={
+                    readingUnitId === hubUnit.id
+                      ? () => {
+                          setState((prev) => ({
+                            ...prev,
+                            noteReads: [...(prev.noteReads ?? []), { unitId: hubUnit.id, at: new Date().toISOString() }],
+                          }));
+                          goToTab('anasayfa');
+                        }
+                      : undefined
+                  }
+                  onStartTest={(no) => startHubTest(hubUnit, no)}
+                  onStartReview={(qs) => startHubReview(hubUnit, qs)}
+                />
+              ) : (
+              /* Animated Waterway River Path */
               <WaterwayPath
                 subject={activeSubject}
                 units={CURRICULUM_UNITS[activeSubject.id]}
@@ -910,9 +1046,8 @@ function AppContent() {
                   CURRICULUM_UNITS[activeSubject.id].map((u) => [u.id, placementMark(state.placement, u)])
                 )}
               />
+              )}
             </section>
-
-            <BuddyPanel state={state} totalUnits={totalUnits} onFeed={handleFeed} />
           </div>
         )}
 
@@ -931,6 +1066,10 @@ function AppContent() {
             onEquipAccessory={handleEquipAccessory}
             onClearAllAccessories={handleClearAllAccessories}
             onEquipAquarium={(id) => setState((p) => ({ ...p, equippedAquarium: id }))}
+            onUnlockHome={handleUnlockHome}
+            onEquipHome={handleEquipHome}
+            onUnlockYardItem={handleUnlockYardItem}
+            onEquipYardSide={handleEquipYardSide}
             eggCount={state.eggs.length}
             initialTab={hazineTab}
             axolotlTab={
@@ -940,6 +1079,7 @@ function AppContent() {
                 onSelectAxolotl={handleSelectAxolotl}
               />
             }
+            onFeed={() => handleFeed(true)}
           />
         )}
 
@@ -976,6 +1116,9 @@ function AppContent() {
           onClose={handleCloseLesson}
           onAnswer={handleAnswer}
           onCompleteUnit={handleCompleteUnit}
+          testNo={lessonTestNo ?? undefined}
+          skipSummary={lessonTestNo !== null}
+          reviewQuestions={reviewQuestions ?? undefined}
         />
       )}
 

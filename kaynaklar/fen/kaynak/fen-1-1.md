@@ -62,7 +62,8 @@ haftalar: 2-3
    - Dürbünle Güneş'e bakmak
    - Güneş gözlüğüyle uzun süre Güneş'e bakmak
    > Güneş ışınları gözde kalıcı hasar yapabilir. Yalnızca özel güneş filtreli araçlarla gözlem yapılır.
-6. [FB.5.1.1] Güneş'in yüzeyinde görülen ve çevresine göre daha koyu olan bölgelere ne denir?
+6. [FB.5.1.1] Görselde Güneş'in yüzeyinde ok ile gösterilen, çevresine göre daha koyu olan bölgelere ne denir?
+   ![Güneş'in yüzeyinde koyu lekeler; lekelerden biri okla gösterilmiş, yanında soru işareti var](gorsel/gunes-leke.svg)
    + Güneş lekesi
    - Krater
    - Ay evresi
@@ -80,7 +81,8 @@ haftalar: 2-3
    - Isı kaynağı olması
    - Bitkilerin besin üretmesini sağlaması
    > Güneş ışık ve ısı verir, bitkilerin besin üretimini sağlar; su sağlamaz.
-9. [FB.5.1.1] Güneş ile Dünya'yı büyüklük bakımından karşılaştırdığımızda hangisi doğrudur?
+9. [FB.5.1.1] Görselde Güneş ile Dünya aynı ölçekte çizilmiştir. Buna göre Güneş ile Dünya'yı büyüklük bakımından karşılaştırdığımızda hangisi doğrudur?
+   ![Aynı ölçekte çizilmiş Güneş ve Dünya: Güneş'in yalnız bir kısmı sayfaya sığıyor, Dünya küçük bir nokta kadar](gorsel/gunes-dunya-olcek.svg)
    + Güneş, Dünya'dan çok daha büyüktür.
    - Dünya, Güneş'ten büyüktür.
    - İkisi yaklaşık aynı büyüklüktedir.
@@ -92,7 +94,8 @@ haftalar: 2-3
    - Uydular
    - Göktaşları
    > Kendi ışığını üreten gök cisimleri yıldızdır. Gezegen ve uydular ışık üretmez.
-11. [FB.5.1.1] Güneş'in yapısında içe doğru gidildikçe sıcaklık nasıl değişir?
+11. [FB.5.1.1] Görselde Güneş'in katmanları sadeleştirilerek çizilmiştir. 1'den 3'e doğru, yani içe doğru gidildikçe sıcaklık nasıl değişir?
+   ![Güneş'in iç içe katmanları: dıştan içe 1, 2 ve 3 numaralı katmanlar; içe doğru ok](gorsel/gunes-katman.svg)
    + Artar
    - Azalır
    - Değişmez
@@ -112,7 +115,8 @@ haftalar: 2-3
    - Güneş kendi ekseni etrafında döner.
    - Güneş ısı ve ışık kaynağıdır.
    > Güneş çok sıcak gazlardan oluşur, üzerinde durulabilecek katı bir yüzeyi yoktur.
-2. [FB.5.1.1] Bilim insanları Güneş lekelerinin birkaç gün içinde hep aynı yöne kaydığını gözlemlemiştir. Bu gözlem neyi gösterir?
+2. [FB.5.1.1] Bilim insanları bir Güneş lekesinin yerini birkaç gün boyunca görseldeki gibi kaydetmiştir. Bu gözlem neyi gösterir?
+   ![Güneş'in yüzeyinde aynı lekenin 1., 3. ve 5. günlerdeki yerleri; leke hep aynı yöne kaymış](gorsel/gunes-leke-yol.svg)
    + Güneş'in kendi ekseni etrafında döndüğünü
    - Güneş'in giderek küçüldüğünü
    - Güneş'in Dünya etrafında dolandığını
@@ -124,7 +128,8 @@ haftalar: 2-3
    - Ay'ın gölgesi oldukları için
    - Güneş'teki sular oldukları için
    > Güneş lekeleri de çok sıcaktır, ama çevrelerinden daha soğuk oldukları için daha koyu görünür.
-4. [FB.5.1.1] Uzaktan geçen büyük bir yolcu uçağı gökyüzünde çok küçük görünür. Bu durum Güneş ile ilgili hangi bilgiyi anlamamıza yardım eder?
+4. [FB.5.1.1] Görselde aynı büyüklükteki iki uçaktan uzakta olanı çok küçük görünüyor. Bu durum Güneş ile ilgili hangi bilgiyi anlamamıza yardım eder?
+   ![Gökyüzünde aynı büyüklükte iki uçak: yakındaki büyük, uzaktaki çok küçük görünüyor; aşağıda bakan bir çocuk](gorsel/ucak-uzak.svg)
    + Güneş'in çok büyük olmasına rağmen uzak olduğu için küçük göründüğünü
    - Güneş'in uçaklardan küçük olduğunu
    - Güneş'in gökyüzünde hızla hareket ettiğini
@@ -136,7 +141,8 @@ haftalar: 2-3
    - Güneş dışında yıldız yoktur.
    - Yıldızlar ışık üretmez.
    > Güneş en yakın yıldız olduğuna göre diğer bütün yıldızlar ondan daha uzaktadır.
-6. [FB.5.1.1] Güneş ve Dünya ile ilgili hangisi ikisinin ortak özelliğidir?
+6. [FB.5.1.1] Görselde Güneş ve Dünya'nın birer hareketi oklarla gösterilmiştir. Gösterilen hareket ikisinin hangi ortak özelliğidir?
+   ![Güneş ve Dünya; ikisinin önünde de kendi çevresinde dönmeyi gösteren eğri oklar](gorsel/gunes-dunya-donme.svg)
    + Kendi ekseni etrafında dönmeleri
    - Kendi ışığını üretmeleri
    - Çok sıcak gazlardan oluşmaları
@@ -180,7 +186,8 @@ haftalar: 2-3
    > Güneş'in güçlü ışınları göze kalıcı zarar verebilir.
 
 ## Test 3
-1. [FB.5.1.1] Bir öğrenci 3 gün boyunca, özel filtreli bir teleskopla Güneş'in fotoğraflarını çekiyor. 1. gün solda olan bir leke 2. gün ortaya, 3. gün sağa doğru kaymıştır. Öğrenci bu gözlemden hangi sonuca ulaşmalıdır?
+1. [FB.5.1.1] Bir öğrenci 3 gün boyunca, özel filtreli bir teleskopla Güneş'in fotoğraflarını çekiyor. Fotoğraflardaki lekenin yeri görseldeki gibidir. Öğrenci bu gözlemden hangi sonuca ulaşmalıdır?
+   ![Üç günde çekilen Güneş fotoğrafları: leke 1. gün solda, 2. gün ortada, 3. gün sağda](gorsel/gunes-leke-3gun.svg)
    + Güneş kendi ekseni etrafında dönmektedir.
    - Leke Güneş'ten kopup uzaklaşmaktadır.
    - Güneş, Dünya'nın etrafında dolanmaktadır.
@@ -204,7 +211,8 @@ haftalar: 2-3
    - Güneş hem yıldız hem gezegendir.
    - Hiçbir bilgiyi kaydetmemelidir.
    > Güvenilir kaynakların doğruladığı bilgi kaydedilir; kaynağı belirsiz bilgi kullanılmaz.
-5. [FB.5.1.1] Ayşe, aynı büyüklükteki iki topu biri yakına, biri uzağa koyup uzaktaki topun daha küçük göründüğünü gözlemliyor. Bu etkinlik hangi soruyu cevaplamak için yapılmış olabilir?
+5. [FB.5.1.1] Ayşe, görseldeki gibi aynı büyüklükteki iki topu biri yakına, biri uzağa koyup uzaktaki topun daha küçük göründüğünü gözlemliyor. Bu etkinlik hangi soruyu cevaplamak için yapılmış olabilir?
+   ![Göz, yakındaki ve uzaktaki aynı büyüklükte iki top; gözden toplara çizilen çizgiler uzaktaki top için daha dar açı yapıyor](gorsel/top-uzaklik.svg)
    + Güneş çok büyük olduğu hâlde neden küçük görünür?
    - Güneş neden sıcaktır?
    - Güneş lekeleri neden koyudur?
@@ -246,7 +254,8 @@ haftalar: 2-3
    - Evet, Güneş lekelerinin üzerine inilebilir.
    - Hayır, çünkü Güneş çok küçüktür.
    > Güneş gazlardan oluşur, üzerinde durulabilecek bir yüzeyi yoktur ve çok sıcaktır.
-12. [FB.5.1.1] Bir öğrenci Güneş lekelerini her gün aynı saatte gözlemleyip tabloya işliyor. Tablo tutmasının amacı nedir?
+12. [FB.5.1.1] Bir öğrenci Güneş lekelerini her gün aynı saatte gözlemleyip görseldeki tabloya işliyor. Tablo tutmasının amacı nedir?
+   ![Güneş lekesi gözlem tablosu: gün, saat, leke sayısı ve lekenin yeri](gorsel/leke-tablo.svg)
    + Gözlem verilerini kaydedip karşılaştırabilmek
    - Güneş'i daha parlak göstermek
    - Lekeleri yok etmek
@@ -266,7 +275,8 @@ haftalar: 2-3
    - Dünya
    - Mars
    > Üç özelliği birlikte taşıyan gök cismi bir yıldızdır, yani Güneş.
-3. [FB.5.1.1] Ali: "Güneş lekeleri Güneş'teki deliklerdir." Ece: "Güneş lekeleri çevresinden daha az sıcak bölgelerdir." Kerem: "Güneş lekeleri Ay'ın Güneş'e düşen gölgesidir." Hangi öğrencinin açıklaması doğrudur?
+3. [FB.5.1.1] Üç öğrenci Güneş lekelerini görseldeki gibi açıklıyor. Hangi öğrencinin açıklaması doğrudur?
+   ![Ali, Ece ve Kerem Güneş lekeleri hakkında konuşma balonlarında açıklama yapıyor](gorsel/leke-tartisma.svg)
    + Yalnız Ece
    - Yalnız Ali
    - Yalnız Kerem
@@ -278,7 +288,8 @@ haftalar: 2-3
    - Haberi doğru kabul edip defterine yazmalıdır.
    - Haberin başlığı ilginç olduğu için doğru saymalıdır.
    > Bilgi toplarken bulunan bilgi güvenilir kaynaklarla doğrulanır.
-5. [FB.5.1.1] Güneş lekeleri bir gün Güneş'in sağ kenarında kaybolup yaklaşık iki hafta sonra sol kenarda yeniden görünüyor. Bu gözlem hangi düşünceyi destekler?
+5. [FB.5.1.1] Görselde Güneş'in üstten görünüşü çizilmiştir. Güneş lekeleri bir gün Güneş'in sağ kenarında kaybolup yaklaşık iki hafta sonra sol kenarda yeniden görünüyor. Bu gözlem hangi düşünceyi destekler?
+   ![Güneş'in üstten görünüşü: dönme yönünü gösteren ok, Dünya'ya bakan yüzde bir leke ve aşağıda Dünya yönü](gorsel/gunes-ustten.svg)
    + Güneş döndüğü için lekeler arka tarafa geçip tekrar ön tarafa gelir.
    - Lekeler her iki haftada bir yeniden oluşur.
    - Güneş iki haftada bir söner.
@@ -308,11 +319,12 @@ haftalar: 2-3
    - Ela: "Güneş öğlen daha çok ısıtıyor."
    - Arda: "Güneş akşam kızıl görünüyor."
    > Can, Ela ve Arda'nın söyledikleri Dünya'nın hareketleriyle ilgilidir; Güneş'in dönmesini lekeler gösterir.
-10. [FB.5.1.1] Bir öğrenci, Güneş hakkında topladığı bilgileri "bilgi kartı" hâline getiriyor. Kartlardan hangisinde bilimsel bir hata vardır?
-   + "Güneş, Dünya'nın etrafında dolanır."
-   - "Güneş, Güneş Sistemi'nin merkezindedir."
-   - "Güneş ışık ve ısı kaynağıdır."
-   - "Güneş kendi ekseni etrafında döner."
+10. [FB.5.1.1] Bir öğrenci, Güneş hakkında topladığı bilgileri görseldeki "bilgi kartları" hâline getiriyor. Hangi kartta bilimsel bir hata vardır?
+   ![Güneş hakkında dört bilgi kartı: 1 Güneş, Güneş Sistemi'nin merkezindedir; 2 Güneş ışık ve ısı kaynağıdır; 3 Güneş, Dünya'nın etrafında dolanır; 4 Güneş kendi ekseni etrafında döner](gorsel/bilgi-kartlari-gunes.svg)
+   + 3. kart
+   - 1. kart
+   - 2. kart
+   - 4. kart
    > Dünya, Güneş'in etrafında dolanır; Güneş, Dünya'nın etrafında dolanmaz.
 11. [FB.5.1.1] Güneş'in ısısı olmasaydı Dünya'da ne olurdu?
    + Dünya çok soğuk olur, canlılar yaşayamazdı.
