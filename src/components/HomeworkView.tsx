@@ -169,6 +169,12 @@ export const HomeworkView: React.FC<HomeworkViewProps> = ({ group, onBack, onAss
             {unit ? unit.title : subject ? `${subject.name}: hangi ünite?` : 'Hangi dersten ödev vereceksin?'}
           </h2>
         </div>
+        {subject && !group.subjects.includes(subject.id) && (
+          <p style={{ margin: '8px 0 0', fontSize: 13, color: 'var(--ink-secondary)' }}>
+            {subject.name} bu grubun dersleri arasında yok. Ödev verebilirsin; ama öğrenciler yalnızca grubun derslerini
+            paylaşmaya onay verdiği için bu dersten sadece ödevi kimin bitirdiğini görürsün.
+          </p>
+        )}
       </div>
 
       {!subject && (
