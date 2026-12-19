@@ -49,7 +49,7 @@ interface LessonModalProps {
 
 export const LessonModal: React.FC<LessonModalProps> = ({
   unit,
-  alreadyCompleted,
+  alreadyCompleted: completedNow,
   answerLog,
   startTestNo,
   studentName,
@@ -66,6 +66,8 @@ export const LessonModal: React.FC<LessonModalProps> = ({
   reviewQuestions,
 }) => {
   const isReview = reviewQuestions !== undefined;
+  // Pencere açıldığı andaki durum: test bitince ünite bitmiş sayılır, bitiş ekranı yine ilk bitiriş gibi konuşmalı
+  const [alreadyCompleted] = useState(completedNow);
   const [step, setStep] = useState<'summary' | 'ready' | 'quiz' | 'done'>(skipSummary || isReview ? 'ready' : 'summary');
   const [qIndex, setQIndex] = useState(0);
   const [selectedIdx, setSelectedIdx] = useState<number | null>(null);
