@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { BookOpen, CheckCircle2, ChevronRight, Sparkles } from 'lucide-react';
 import { DAILY_IDIOMS, DAILY_WORDS } from '../data/gameData';
 import { soundEngine } from '../utils/sound';
-import { dayNumber } from '../utils/classroom';
+import { DAILY_REWARD, dailyIndex } from '../utils/classroom';
 
 interface DailySpotlightProps {
   solvedWordIds: string[];
@@ -17,8 +17,8 @@ export const DailySpotlight: React.FC<DailySpotlightProps> = ({
   onSolveWord,
   onSolveIdiom,
 }) => {
-  const [wordIdx, setWordIdx] = useState(() => dayNumber() % DAILY_WORDS.length);
-  const [idiomIdx, setIdiomIdx] = useState(() => dayNumber() % DAILY_IDIOMS.length);
+  const [wordIdx, setWordIdx] = useState(() => dailyIndex(DAILY_WORDS.length));
+  const [idiomIdx, setIdiomIdx] = useState(() => dailyIndex(DAILY_IDIOMS.length));
 
   const [wordQuizOpen, setWordQuizOpen] = useState(false);
   const [wordFeedback, setWordFeedback] = useState<'none' | 'correct' | 'retry'>('none');
@@ -28,6 +28,10 @@ export const DailySpotlight: React.FC<DailySpotlightProps> = ({
 
   const currentWord = DAILY_WORDS[wordIdx % DAILY_WORDS.length];
   const currentIdiom = DAILY_IDIOMS[idiomIdx % DAILY_IDIOMS.length];
+
+  // Token yalnızca bugünün kelimesi ve deyimi için; ötekiler yalnızca deftere eklenir
+  const wordReward = wordIdx === dailyIndex(DAILY_WORDS.length) ? ` (+${DAILY_REWARD} Token)` : '';
+  const idiomReward = idiomIdx === dailyIndex(DAILY_IDIOMS.length) ? ` (+${DAILY_REWARD} Token)` : '';
 
   const wordSolved = solvedWordIds.includes(currentWord.id);
   const idiomSolved = solvedIdiomIds.includes(currentIdiom.id);
@@ -180,7 +184,7 @@ export const DailySpotlight: React.FC<DailySpotlightProps> = ({
                 }}
               >
                 <CheckCircle2 size={15} />
-                Deftere eklendi (+15 Token)
+                Deftere eklendi{wordReward}
               </span>
             ) : (
               <button
@@ -190,7 +194,7 @@ export const DailySpotlight: React.FC<DailySpotlightProps> = ({
                 style={{ padding: '6px 13px', fontSize: 12.5, background: '#EAF2FC', borderColor: '#CFE0F7', color: '#29558F' }}
               >
                 <Sparkles size={13} />
-                Mini Soru (+15 Token)
+                Mini Soru{wordReward}
               </button>
             )}
 
@@ -324,7 +328,7 @@ export const DailySpotlight: React.FC<DailySpotlightProps> = ({
                 }}
               >
                 <CheckCircle2 size={15} />
-                Deftere eklendi (+15 Token)
+                Deftere eklendi{idiomReward}
               </span>
             ) : (
               <button
@@ -340,7 +344,7 @@ export const DailySpotlight: React.FC<DailySpotlightProps> = ({
                 }}
               >
                 <Sparkles size={13} />
-                Mini Soru (+15 Token)
+                Mini Soru{idiomReward}
               </button>
             )}
 
