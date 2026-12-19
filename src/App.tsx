@@ -77,6 +77,8 @@ import {
 } from './utils/classroom';
 
 const STORAGE_KEY = 'axostudy_state_v1';
+/** Okunamayan kaydın yedeği (üzerine varsayılan durum yazılmadan önce) */
+const BROKEN_BACKUP_KEY = 'axostudy_state_v1_okunamayan';
 const TEACHER_HASH = '#ogretmen';
 const INTRO_HASH = '#tanitim';
 const INTRO_SEEN_KEY = 'axostudy_intro_seen';
@@ -189,6 +191,13 @@ function loadState(): PlayerState {
     // Eski kayıt: çatlamış aksolotl envantere girer, hak edilen yumurtalar verilir
     return awardEggs(ensureCollection(merged));
   } catch {
+    // Boş durum birazdan kaydın üzerine yazılacak: okunamayan kayıt kurtarılabilsin diye önce yedeklenir
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (raw) localStorage.setItem(BROKEN_BACKUP_KEY, raw);
+    } catch {
+      // depolama yoksa yedek de alınamaz
+    }
     return DEFAULT_STATE;
   }
 }
