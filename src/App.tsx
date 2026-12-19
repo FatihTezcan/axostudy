@@ -15,6 +15,8 @@ import {
 } from 'lucide-react';
 import { CURRICULUM_UNITS, SUBJECTS } from './data/curriculum';
 import {
+  DAILY_IDIOMS,
+  DAILY_WORDS,
   SPECIES_MAP,
   STAGE_LABELS,
   WARDROBE_ITEMS,
@@ -63,9 +65,11 @@ import { PlacementTest } from './components/PlacementTest';
 import { levelAfterTest, migrateLegacyLevels, placementMark, startTestFor, unitPlacement, withUnitResult } from './utils/placement';
 import {
   ASSIGNMENT_REWARD,
+  DAILY_REWARD,
   GROUPS_STORAGE_KEY,
   assignmentSolvedCount,
   createId,
+  dailyIndex,
   joinGroup,
   loadGroups,
   localDay,
@@ -547,25 +551,20 @@ function AppContent() {
     }
   };
 
-  const handleSolveDailyWord = (id: string) => {
-    setState((prev) => ({
-      ...prev,
-      tokens: prev.tokens + 15,
-      solvedDailyWordIds: prev.solvedDailyWordIds.includes(id)
-        ? prev.solvedDailyWordIds
-        : [...prev.solvedDailyWordIds, id],
-    }));
+  /** Kelime/deyim deftere eklenir; token yalnızca bugünün kelimesi/deyimi ilk kez çözülünce verilir. */
+  const solveDaily = (key: 'solvedDailyWordIds' | 'solvedDailyIdiomIds', list: { id: string }[], id: string) => {
+    setState((prev) => {
+      if (prev[key].includes(id)) return prev;
+      const isToday = list[dailyIndex(list.length)].id === id;
+      return {
+        ...prev,
+        tokens: prev.tokens + (isToday ? DAILY_REWARD : 0),
+        [key]: [...prev[key], id],
+      };
+    });
   };
-
-  const handleSolveDailyIdiom = (id: string) => {
-    setState((prev) => ({
-      ...prev,
-      tokens: prev.tokens + 15,
-      solvedDailyIdiomIds: prev.solvedDailyIdiomIds.includes(id)
-        ? prev.solvedDailyIdiomIds
-        : [...prev.solvedDailyIdiomIds, id],
-    }));
-  };
+  const handleSolveDailyWord = (id: string) => solveDaily('solvedDailyWordIds', DAILY_WORDS, id);
+  const handleSolveDailyIdiom = (id: string) => solveDaily('solvedDailyIdiomIds', DAILY_IDIOMS, id);
 
   const handleUnlockTrait = (trait: FenTrait, usedIngredient: boolean) => {
     setState((prev) => ({
