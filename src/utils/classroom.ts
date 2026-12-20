@@ -1,5 +1,5 @@
 import { CURRICULUM_UNITS, SUBJECTS } from '../data/curriculum';
-import { SOURCE_PROMPTS, sourceTestIds } from '../data/sourceTests';
+import { SOURCE_PROMPTS, attemptStarts, sourceTestIds } from '../data/sourceTests';
 import type {
   AnswerRecord,
   CurriculumUnit,
@@ -219,14 +219,17 @@ export function buildReport(progress: StudentProgress, subjects: SubjectId[]): S
   });
 }
 
-/** Görev verildikten sonra o üniteden doğru çözülen farklı soru sayısı. */
+/**
+ * Görev verildikten sonra o üniteden ilk denemede doğru çözülen farklı soru sayısı.
+ * Yanlıştan sonra bulunan doğru sayılmaz; yoksa şıklara sırayla basarak ödev biter.
+ */
 export function assignmentSolvedCount(assignment: GroupAssignment, progress: StudentProgress): number {
   const since = Date.parse(assignment.createdAt);
   if (assignment.kind === 'not') {
     return progress.noteReads?.some((r) => r.unitId === assignment.unitId && Date.parse(r.at) >= since) ? 1 : 0;
   }
   const solved = new Set(
-    progress.answerLog
+    attemptStarts(progress.answerLog)
       .filter(
         (a) =>
           a.correct &&
