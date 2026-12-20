@@ -122,7 +122,7 @@ export const WardrobeView: React.FC<WardrobeViewProps> = ({
   return (
     <div className="wardrobe-grid">
       {/* Left: Cozy Preview Shelf (Sticky on desktop so live hover preview stays visible while scrolling!) */}
-      <aside className="surface-card" style={{ padding: 20, position: 'sticky', top: 82 }}>
+      <aside className="surface-card wardrobe-preview" style={{ padding: 20 }}>
         <div style={{ fontSize: 12, fontWeight: 800, color: 'var(--brand-teal)' }}>
           {tab === 'home' ? 'Su Altı Yuvam' : 'Kişisel Köşen'}
         </div>

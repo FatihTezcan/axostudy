@@ -770,7 +770,7 @@ function AppContent() {
           </nav>
 
           {/* Quiet Status Cluster */}
-          <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+          <div className="status-cluster" style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
             <div
               className="tabular-nums"
               title="Kazanılan tokenlar"

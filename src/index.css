@@ -561,6 +561,18 @@ a:focus-visible {
   align-items: start;
 }
 
+/* Önizleme yalnızca iki sütunlu masaüstünde yapışkan; tek sütunda ekranı kaplayıp listeyi örter */
+.wardrobe-preview {
+  position: sticky;
+  top: 82px;
+}
+
+@media (max-width: 1024px) {
+  .wardrobe-preview {
+    position: static;
+  }
+}
+
 .report-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
@@ -1372,6 +1384,26 @@ body::before {
   }
   .main-canvas {
     padding-bottom: 96px;
+  }
+  /* 4 haneli token ve seri sayısı dar telefonda üst çubuğu taşırmasın */
+  .top-bar-inner {
+    gap: 8px;
+  }
+  .top-bar-inner > button:first-child {
+    min-width: 0;
+    flex: 0 1 auto;
+  }
+  .status-cluster {
+    gap: 5px !important;
+    flex-shrink: 0;
+  }
+  .status-cluster > div {
+    padding-left: 8px !important;
+    padding-right: 8px !important;
+  }
+  .status-cluster > button {
+    width: 30px !important;
+    height: 30px !important;
   }
 }
 
