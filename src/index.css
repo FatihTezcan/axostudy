@@ -675,6 +675,13 @@ a:focus-visible {
   }
 }
 
+/* Fen Laboratuvarı tek sütunda 360px telefonda 7px taşıyordu (1fr = min-content) */
+@media (max-width: 1024px) {
+  .lab-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
 @media (max-width: 760px) {
   .top-bar-inner {
     padding: 0 14px;
@@ -1775,12 +1782,6 @@ body::before {
   left: -4px;
 }
 
-.chip-b {
-  top: 96px;
-  right: 0;
-  animation-delay: -1.5s;
-}
-
 .chip-c {
   bottom: 48px;
   left: 14px;
@@ -2129,9 +2130,6 @@ body::before {
   }
   .chip-a {
     left: 0;
-  }
-  .chip-b {
-    right: -4px;
   }
 }
 
