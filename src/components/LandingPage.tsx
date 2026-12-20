@@ -202,9 +202,6 @@ export const LandingPage: React.FC<LandingPageProps> = ({ returning, onStart }) 
             <span className="landing-chip chip-a" aria-hidden="true">
               <Check size={14} /> Geometrik Şekiller tamam
             </span>
-            <span className="landing-chip chip-b" aria-hidden="true">
-              +45 Token
-            </span>
             <span className="landing-chip chip-c" aria-hidden="true">
               Evre 2 · Genç
             </span>
