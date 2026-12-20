@@ -5,6 +5,7 @@ import { CURRICULUM_UNITS, SUBJECTS } from '../data/curriculum';
 import { PLACEMENT_LABEL, PLACEMENT_SUBJECTS, placementMark, placementQuestions, scorePlacement } from '../utils/placement';
 import { shuffleQuestion } from '../utils/quiz';
 import { Inline, RichText } from './RichText';
+import { useScrollLock } from './useScrollLock';
 
 interface PlacementTestProps {
   subject: SubjectId;
@@ -29,6 +30,8 @@ export const PlacementTest: React.FC<PlacementTestProps> = ({ subject, placement
     if (step === 'quiz' && !window.confirm('Sınavdan çıkarsan cevapların kaybolur. Çıkmak istiyor musun?')) return;
     onClose();
   }, [onClose, step]);
+
+  useScrollLock();
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {

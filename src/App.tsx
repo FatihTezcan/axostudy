@@ -44,6 +44,7 @@ import type {
 import { EggHatchScreen } from './components/EggHatchScreen';
 import { EggHome } from './components/EggHome';
 import { EggVisual } from './components/EggVisual';
+import { useScrollLock } from './components/useScrollLock';
 import { BrandMark } from './components/BrandMark';
 import { WaterHost, runWaterTransition } from './components/WaterTransition';
 import { LandingPage } from './components/LandingPage';
@@ -316,6 +317,9 @@ function AppContent() {
     window.scrollTo(0, 0);
   };
   const stage = getGrowthStage(state.growthXp);
+
+  // Yumurta ve evre kutlaması açıkken arka sayfa kaymasın
+  useScrollLock((eggNotice > 0 && !activeUnitModal) || growthCelebration !== null);
 
   if (teacherMode) {
     return <TeacherPanel groups={groups} student={state} onChangeGroups={setGroups} />;

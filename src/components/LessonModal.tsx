@@ -6,6 +6,7 @@ import { Inline, RichText } from './RichText';
 import { AxolotlAvatar } from './AxolotlAvatar';
 import { soundEngine } from '../utils/sound';
 import { shuffleQuestion } from '../utils/quiz';
+import { useScrollLock } from './useScrollLock';
 
 const STAR_BURST = [
   { x: 8, dx: -26, dy: -34 },
@@ -94,6 +95,8 @@ export const LessonModal: React.FC<LessonModalProps> = ({
     }
     onClose();
   }, [onClose, step]);
+
+  useScrollLock();
 
   // Esc ile kapat
   useEffect(() => {
