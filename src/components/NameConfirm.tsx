@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { Check, Pencil } from 'lucide-react';
 
 interface NameConfirmProps {
@@ -6,12 +6,12 @@ interface NameConfirmProps {
   setName: (name: string) => void;
   /** Koyu akvaryum (geniş ekran) ya da açık kart (telefon) */
   tone: 'dark' | 'light';
-  onConfirm?: () => void;
+  confirmed: boolean;
+  setConfirmed: (confirmed: boolean) => void;
 }
 
 /** Yumurtadan önce isim: yaz, onayla; onaylanınca selam ve "Değiştir" görünür. */
-export const NameConfirm: React.FC<NameConfirmProps> = ({ name, setName, tone, onConfirm }) => {
-  const [confirmed, setConfirmed] = useState(() => name.trim().length > 0);
+export const NameConfirm: React.FC<NameConfirmProps> = ({ name, setName, tone, confirmed, setConfirmed }) => {
   const trimmed = name.trim();
 
   if (confirmed && trimmed) {
@@ -38,7 +38,6 @@ export const NameConfirm: React.FC<NameConfirmProps> = ({ name, setName, tone, o
         if (!trimmed) return;
         setName(trimmed);
         setConfirmed(true);
-        onConfirm?.();
       }}
     >
       <input

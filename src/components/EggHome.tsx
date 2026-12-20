@@ -16,7 +16,8 @@ interface EggHomeProps {
 
 /** Geniş ekranda yumurta, ana sayfanın kendi akvaryumunda çatlar; altında patika önizlemesi durur. */
 export const EggHome: React.FC<EggHomeProps> = ({ initialName = '', onComplete }) => {
-  const { name, setName, taps, wobbleKey, hatchedSpecies, handleEggTap } = useEggHatch(initialName);
+  const { name, setName, nameConfirmed, setNameConfirmed, taps, wobbleKey, hatchedSpecies, handleEggTap } =
+    useEggHatch(initialName);
   const speciesInfo = hatchedSpecies ? SPECIES_MAP[hatchedSpecies] : null;
 
   return (
@@ -62,7 +63,13 @@ export const EggHome: React.FC<EggHomeProps> = ({ initialName = '', onComplete }
                   Adını yazıp onayla, sonra yumurtaya <strong>{Math.max(0, 3 - taps)} kez</strong> dokunarak yol
                   arkadaşını çıkar.
                 </p>
-                <NameConfirm name={name} setName={setName} tone="dark" />
+                <NameConfirm
+                  name={name}
+                  setName={setName}
+                  tone="dark"
+                  confirmed={nameConfirmed}
+                  setConfirmed={setNameConfirmed}
+                />
                 <div className="egg-dots" aria-hidden="true">
                   {[1, 2, 3].map((step) => (
                     <span key={step} className={taps >= step ? 'is-on' : ''} />
@@ -84,7 +91,8 @@ export const EggHome: React.FC<EggHomeProps> = ({ initialName = '', onComplete }
                   type="button"
                   className="egg-tap"
                   onClick={handleEggTap}
-                  aria-label="Yumurtaya dokun"
+                  disabled={!nameConfirmed}
+                  aria-label={nameConfirmed ? 'Yumurtaya dokun' : 'Yumurtaya dokunmadan önce adını onayla'}
                 >
                   <EggVisual taps={taps} wobbleKey={wobbleKey} size={175} />
                 </button>

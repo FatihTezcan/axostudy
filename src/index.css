@@ -2326,6 +2326,13 @@ body::before {
   outline-offset: -6px;
 }
 
+/* İsim onaylanmadan yumurta dokunuşa kapalı */
+.egg-tap:disabled,
+.egg-tap-pond:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
 .egg-preview {
   opacity: 0.78;
 }

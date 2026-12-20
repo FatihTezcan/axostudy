@@ -16,7 +16,8 @@ export const EggHatchScreen: React.FC<EggHatchScreenProps> = ({
   initialName = '',
   onComplete,
 }) => {
-  const { name, setName, taps, wobbleKey, hatchedSpecies, handleEggTap } = useEggHatch(initialName);
+  const { name, setName, nameConfirmed, setNameConfirmed, taps, wobbleKey, hatchedSpecies, handleEggTap } =
+    useEggHatch(initialName);
 
   const speciesInfo = hatchedSpecies ? SPECIES_MAP[hatchedSpecies] : null;
 
@@ -74,14 +75,22 @@ export const EggHatchScreen: React.FC<EggHatchScreenProps> = ({
             </p>
 
             <div style={{ margin: '0 auto 22px', display: 'flex', justifyContent: 'center' }}>
-              <NameConfirm name={name} setName={setName} tone="light" />
+              <NameConfirm
+                name={name}
+                setName={setName}
+                tone="light"
+                confirmed={nameConfirmed}
+                setConfirmed={setNameConfirmed}
+              />
             </div>
 
             {/* Interactive Egg Pond */}
             <button
               type="button"
+              className="egg-tap-pond"
               onClick={handleEggTap}
-              aria-label="Yumurtaya dokun"
+              disabled={!nameConfirmed}
+              aria-label={nameConfirmed ? 'Yumurtaya dokun' : 'Yumurtaya dokunmadan önce adını onayla'}
               style={{
                 background: 'radial-gradient(circle at 50% 60%, #E7F5F4 0%, #F7F4EC 72%)',
                 border: '1px solid var(--border-hairline)',
