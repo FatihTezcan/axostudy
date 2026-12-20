@@ -2422,6 +2422,24 @@ body::before {
   }
 }
 
+/* 320px telefonda üst çubuk sığsın: logo yazısı kalkar, aksolotl kalır */
+@media (max-width: 360px) {
+  .top-bar .brand-mark-bubble {
+    display: none;
+  }
+}
+
+/* Tanıtım çubuğu: "Uygulamaya dön" tek satırda kalsın, dar ekranda logo yazısı yer açsın */
+.landing-nav-inner .btn-primary {
+  white-space: nowrap;
+}
+
+@media (max-width: 400px) {
+  .landing-nav .brand-mark-bubble {
+    display: none;
+  }
+}
+
 .brand-link {
   display: inline-flex;
   border-radius: 16px;
