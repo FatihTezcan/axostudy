@@ -16,6 +16,20 @@ npm install
 npm run dev
 ```
 
+## Docker ile Çalıştırma
+Bilgisayarda yalnızca [Docker Desktop](https://www.docker.com/products/docker-desktop/) olması yeterli; Node kurmaya gerek yok.
+
+```bash
+docker compose up --build
+```
+
+Ardından tarayıcıda `http://localhost:8080` adresini aç. Durdurmak için `Ctrl+C` ya da `docker compose down`.
+
+Site iki aşamada derlenir (`Dockerfile`): önce Node ile `npm run build`, sonra çıkan `dist/` klasörü nginx ile yayınlanır.
+
+> Proje klasörünün yolunda Türkçe karakter (ör. `CODİNG`) varsa `docker compose` "additional privileges requested" hatası verebilir. Bu durumda klasörü yeniden adlandır ya da komutu şöyle çalıştır:
+> `BUILDX_BAKE_ENTITLEMENTS_FS=0 docker compose up --build`
+
 ## Canlı Yayın (Deploy)
 - **GitHub Pages:** `.github/workflows/deploy-pages.yml` hazırdır. Repo sahibi `Settings → Pages → Source: GitHub Actions` açtığında her `main` push'unda otomatik yayınlanır.
 - **Netlify / Vercel / Cloudflare Pages:** Private repodan doğrudan bağlayıp Build Command `npm run build`, Output Directory `dist` seçerek ücretsiz canlı link alınabilir.
