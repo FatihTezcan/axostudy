@@ -561,6 +561,18 @@ a:focus-visible {
   align-items: start;
 }
 
+/* Önizleme yalnızca iki sütunlu masaüstünde yapışkan; tek sütunda ekranı kaplayıp listeyi örter */
+.wardrobe-preview {
+  position: sticky;
+  top: 82px;
+}
+
+@media (max-width: 1024px) {
+  .wardrobe-preview {
+    position: static;
+  }
+}
+
 .report-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
@@ -660,6 +672,13 @@ a:focus-visible {
   .wardrobe-grid,
   .home-hero-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+/* Fen Laboratuvarı tek sütunda 360px telefonda 7px taşıyordu (1fr = min-content) */
+@media (max-width: 1024px) {
+  .lab-grid {
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
@@ -1373,6 +1392,26 @@ body::before {
   .main-canvas {
     padding-bottom: 96px;
   }
+  /* 4 haneli token ve seri sayısı dar telefonda üst çubuğu taşırmasın */
+  .top-bar-inner {
+    gap: 8px;
+  }
+  .top-bar-inner > button:first-child {
+    min-width: 0;
+    flex: 0 1 auto;
+  }
+  .status-cluster {
+    gap: 5px !important;
+    flex-shrink: 0;
+  }
+  .status-cluster > div {
+    padding-left: 8px !important;
+    padding-right: 8px !important;
+  }
+  .status-cluster > button {
+    width: 30px !important;
+    height: 30px !important;
+  }
 }
 
 /* ===== Patika: yol paneli de koyu su ===== */
@@ -1743,12 +1782,6 @@ body::before {
   left: -4px;
 }
 
-.chip-b {
-  top: 96px;
-  right: 0;
-  animation-delay: -1.5s;
-}
-
 .chip-c {
   bottom: 48px;
   left: 14px;
@@ -2097,9 +2130,6 @@ body::before {
   }
   .chip-a {
     left: 0;
-  }
-  .chip-b {
-    right: -4px;
   }
 }
 
