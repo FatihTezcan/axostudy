@@ -341,20 +341,27 @@ export interface TestScore {
 const NEW_ATTEMPT_GAP_MS = 10 * 60 * 1000;
 
 /**
- * Her kaynak sorusunun son denemesindeki ilk cevabı (ilk seferde doğru mu). Yanlıştan sonra
- * doğru şık seçilince iki kayıt düşer; doğru ya da boş bırakılan kayıttan, ya da uzun aradan
- * sonraki ilk kayıt yeni denemedir.
+ * Her denemenin ilk cevabı, kayıt sırasıyla. Yanlıştan sonra doğru şık seçilince iki kayıt düşer;
+ * doğru ya da boş bırakılan kayıttan, ya da uzun aradan sonraki ilk kayıt yeni denemedir.
  */
-function latestAttempts(unit: CurriculumUnit, answerLog: AnswerRecord[]): Map<string, AnswerRecord> {
-  const firstOfLast = new Map<string, AnswerRecord>();
+export function attemptStarts(answerLog: AnswerRecord[]): AnswerRecord[] {
+  const starts: AnswerRecord[] = [];
   const last = new Map<string, AnswerRecord>();
   for (const a of answerLog) {
-    if (a.unitId !== unit.id || !/-t\d+-\d+$/.test(a.questionId)) continue;
     const prev = last.get(a.questionId);
     if (!prev || prev.correct || prev.skipped || Date.parse(a.at) - Date.parse(prev.at) > NEW_ATTEMPT_GAP_MS) {
-      firstOfLast.set(a.questionId, a);
+      starts.push(a);
     }
     last.set(a.questionId, a);
+  }
+  return starts;
+}
+
+/** Her kaynak sorusunun son denemesindeki ilk cevabı (ilk seferde doğru mu). */
+function latestAttempts(unit: CurriculumUnit, answerLog: AnswerRecord[]): Map<string, AnswerRecord> {
+  const firstOfLast = new Map<string, AnswerRecord>();
+  for (const a of attemptStarts(answerLog)) {
+    if (a.unitId === unit.id && /-t\d+-\d+$/.test(a.questionId)) firstOfLast.set(a.questionId, a);
   }
   return firstOfLast;
 }

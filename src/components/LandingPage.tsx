@@ -238,7 +238,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ returning, onStart }) 
 
           <div className="landing-row reveal">
             <div className="landing-row-copy">
-              <h3 className="font-display">Beş ders, tek yol</h3>
+              <h3 className="font-display">Yedi ders, tek yol</h3>
               <p>
                 Dersler MEB 2026–2027 yıllık planının sırasıyla dizilidir. Okulda hangi konudaysan
                 patikada da orayı bulursun.

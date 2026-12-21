@@ -6,6 +6,7 @@ import { Inline, RichText } from './RichText';
 import { AxolotlAvatar } from './AxolotlAvatar';
 import { soundEngine } from '../utils/sound';
 import { shuffleQuestion } from '../utils/quiz';
+import { useScrollLock } from './useScrollLock';
 
 const STAR_BURST = [
   { x: 8, dx: -26, dy: -34 },
@@ -49,7 +50,7 @@ interface LessonModalProps {
 
 export const LessonModal: React.FC<LessonModalProps> = ({
   unit,
-  alreadyCompleted,
+  alreadyCompleted: completedNow,
   answerLog,
   startTestNo,
   studentName,
@@ -66,6 +67,8 @@ export const LessonModal: React.FC<LessonModalProps> = ({
   reviewQuestions,
 }) => {
   const isReview = reviewQuestions !== undefined;
+  // Pencere açıldığı andaki durum: test bitince ünite bitmiş sayılır, bitiş ekranı yine ilk bitiriş gibi konuşmalı
+  const [alreadyCompleted] = useState(completedNow);
   const [step, setStep] = useState<'summary' | 'ready' | 'quiz' | 'done'>(skipSummary || isReview ? 'ready' : 'summary');
   const [qIndex, setQIndex] = useState(0);
   const [selectedIdx, setSelectedIdx] = useState<number | null>(null);
@@ -92,6 +95,8 @@ export const LessonModal: React.FC<LessonModalProps> = ({
     }
     onClose();
   }, [onClose, step]);
+
+  useScrollLock();
 
   // Esc ile kapat
   useEffect(() => {

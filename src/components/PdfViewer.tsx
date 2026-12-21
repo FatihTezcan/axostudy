@@ -1,6 +1,7 @@
 import React, { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { ChevronLeft, ChevronRight, Download, Loader2, Minus, Plus, X } from 'lucide-react';
 import type { PDFDocumentProxy } from 'pdfjs-dist';
+import { useScrollLock } from './useScrollLock';
 
 /**
  * Site içinde PDF görüntüleyici. Tarayıcının kendi PDF görüntüleyicisi telefonlarda
@@ -179,17 +180,13 @@ export const PdfViewer: React.FC<PdfViewerProps> = ({ url, title, downloadName, 
   }, [scrollEl]);
 
   // Esc ile kapat, arkadaki sayfa kaymasın
+  useScrollLock();
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') onClose();
     };
     window.addEventListener('keydown', onKey);
-    const prev = document.body.style.overflow;
-    document.body.style.overflow = 'hidden';
-    return () => {
-      window.removeEventListener('keydown', onKey);
-      document.body.style.overflow = prev;
-    };
+    return () => window.removeEventListener('keydown', onKey);
   }, [onClose]);
 
   const pageWidth = Math.max(0, Math.min(boxWidth - 24, 860) * ZOOMS[zoom]);
