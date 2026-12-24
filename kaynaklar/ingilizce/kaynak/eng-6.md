@@ -2,6 +2,7 @@
 id: eng-6
 unite: 6 | Life in the World
 kodlar: ENG.5.6.R3, ENG.5.6.V1, ENG.5.6.G1
+haftalar: 25-28
 
 ## Çalışma notu
 ### 1. Yiyecekler

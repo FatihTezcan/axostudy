@@ -9,6 +9,7 @@ Her konu dosyası şu biçimde yazılır:
     id: mat-1
     unite: 1 | Tema adı
     kodlar: MAT.5.3.1, MAT.5.3.2
+    haftalar: 1-8
 
     ## Çalışma notu
     (markdown)
@@ -138,7 +139,7 @@ def konu_oku(yol):
         elif ':' in s:
             k, v = s.split(':', 1)
             meta[k.strip()] = v.strip()
-    for k in ('id', 'unite', 'kodlar'):
+    for k in ('id', 'unite', 'kodlar', 'haftalar'):
         if k not in meta:
             hata(dosya, f'başlıkta "{k}" yok')
     un_no, _, un_ad = meta.get('unite', '0 | ?').partition('|')

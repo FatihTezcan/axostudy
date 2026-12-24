@@ -2,6 +2,7 @@
 id: din-3
 unite: 3 | Kur'an-ı Kerim
 kodlar: DKAB.5.3.1, DKAB.5.3.2, DKAB.5.3.3, DKAB.5.3.4
+haftalar: 17-24
 
 ## Çalışma notu
 ### 1. Kur'an-ı Kerim'in iç düzeni

@@ -41,7 +41,7 @@ Akış şeması `akis(...)`, kod `blok(...)`, robot ızgarası `izgara(...)` ile
 - Resmin yeri soru metninde `![açıklama](gorsel/ad.svg)` satırıyla gösterilir. Uygulama bu satırları resim olarak gösterir (`src/components/RichText.tsx`); açıklama yalnız `alt` metni olur. Açıklama bazı sorularda cevabı söyleyebilir, ekrana yazılmamalı.
 - Küçük simgeler emoji karakteridir. Her cihaz kendi emoji çizimini gösterir, PDF'teki görünüm Windows'a aittir.
 - `cikmisTarzi`, bu derste "sınav tarzı" anlamına gelir. Alan adı diğer derslerle aynı kalsın diye değiştirilmedi.
-- `haftalar` şimdilik `null`. Okulda işlendiği haftalar yıllık plandan eklenmeli.
+- `haftalar` alanı temanın okulda işlendiği haftaları verir (ör. `14-18`). MEB'in 2026-2027 taslak çerçeve yıllık planından alındı. İki tema aynı haftayı paylaşabilir.
 
 ## Nasıl hazırlandı?
 

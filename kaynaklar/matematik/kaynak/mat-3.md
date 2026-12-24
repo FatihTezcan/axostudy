@@ -2,6 +2,7 @@
 id: mat-3
 unite: 3 | Geometrik Nicelikler
 kodlar: MAT.5.4.1, MAT.5.4.2, MAT.5.4.3, MAT.5.4.4
+haftalar: 14-18
 
 ## Çalışma notu
 ### 1. Çevre uzunluğu

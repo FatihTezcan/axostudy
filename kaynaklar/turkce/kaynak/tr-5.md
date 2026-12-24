@@ -2,6 +2,7 @@
 id: tr-5
 unite: 5 | İletişim ve Sosyal İlişkiler
 kodlar: T.O.5.1, T.O.5.5, T.O.5.6, T.O.5.8, T.O.5.9, T.O.5.12, T.O.5.20, T.Y.5.13, T.Y.5.15, T.Y.5.16, DYS.KY.5.9
+haftalar: 25-30
 
 ## Çalışma notu
 ### 1. Açık ve örtük anlatım

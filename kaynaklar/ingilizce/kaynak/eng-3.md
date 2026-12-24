@@ -2,6 +2,7 @@
 id: eng-3
 unite: 3 | Personal Life
 kodlar: ENG.5.3.R3, ENG.5.3.V1, ENG.5.3.G1
+haftalar: 13-16
 
 ## Çalışma notu
 ### 1. Vücut ve dış görünüş

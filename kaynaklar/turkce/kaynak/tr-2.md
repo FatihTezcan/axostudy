@@ -2,6 +2,7 @@
 id: tr-2
 unite: 2 | Atatürk'ü Tanımak
 kodlar: T.O.5.1, T.O.5.5, T.O.5.6, T.O.5.17, T.O.5.19, T.O.5.20, T.Y.5.15, T.Y.5.16, DYS.DO.5.3, DYS.DO.5.4
+haftalar: 6-12
 
 ## Çalışma notu
 ### 1. Şiirin biçimi

@@ -2,6 +2,7 @@
 id: mat-7
 unite: 7 | Veriden Olasılığa
 kodlar: MAT.5.6.1, MAT.5.6.2
+haftalar: 35-36
 
 ## Çalışma notu
 ### 1. Olasılık nedir?

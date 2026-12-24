@@ -2,6 +2,7 @@
 id: eng-8
 unite: 8 | Life in the Universe & Future
 kodlar: ENG.5.8.R3, ENG.5.8.V1, ENG.5.8.G1
+haftalar: 33-36
 
 ## Çalışma notu
 ### 1. Gezegenimiz Dünya

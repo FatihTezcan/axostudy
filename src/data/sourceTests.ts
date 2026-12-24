@@ -26,7 +26,7 @@ export interface SourceTopic {
   ad: string; // konu adı
   not: string; // konu notu (başlıklı bölümler)
   unite: number;
-  /** Okulda işlendiği haftalar, ör. "2-3". Yalnızca Fen'de dolu. */
+  /** Okulda işlendiği haftalar, ör. "2-3" (MEB çerçeve yıllık planı). */
   haftalar: string | null;
   testler: { no: number; sorular: SourceQuestion[] }[];
 }

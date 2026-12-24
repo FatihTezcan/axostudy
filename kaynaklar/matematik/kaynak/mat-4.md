@@ -2,6 +2,7 @@
 id: mat-4
 unite: 4 | Sayılar ve Nicelikler (2): Kesirler
 kodlar: MAT.5.1.3, MAT.5.1.4
+haftalar: 19-25
 
 ## Çalışma notu
 ### 1. Kesrin farklı yazılışları

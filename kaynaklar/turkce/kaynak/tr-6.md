@@ -2,6 +2,7 @@
 id: tr-6
 unite: 6 | Sağlıklı Yaşıyorum
 kodlar: T.O.5.5, T.O.5.6, T.O.5.9, T.O.5.14, T.O.5.19, T.O.5.20, T.Y.5.11, T.Y.5.15, T.Y.5.16, DYS.DO.5.1, DYS.DO.5.2, DYS.DO.5.3, DYS.DO.5.4, DYS.DO.5.5, DYS.DO.5.6, DYS.DO.5.7, DYS.DO.5.8, DYS.KY.5.9
+haftalar: 31-36
 
 ## Çalışma notu
 ### 1. Sıralı anlatımı tanımak

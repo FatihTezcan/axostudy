@@ -2,6 +2,7 @@
 id: bil-4
 unite: 4 | Bilişim Etiği ve Siber Güvenlik
 kodlar: BTY.5.4.1, BTY.5.4.2
+haftalar: 18-19
 
 ## Çalışma notu
 ### 1. Bilişim etiği

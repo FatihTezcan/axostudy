@@ -2,6 +2,7 @@
 id: mat-1
 unite: 1 | Geometrik Şekiller
 kodlar: MAT.5.3.1, MAT.5.3.2, MAT.5.3.3, MAT.5.3.4, MAT.5.3.5, MAT.5.3.6, MAT.5.3.7
+haftalar: 1-8
 
 ## Çalışma notu
 ### 1. Temel çizimler

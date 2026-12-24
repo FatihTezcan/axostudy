@@ -2,6 +2,7 @@
 id: mat-2
 unite: 2 | Sayılar ve Nicelikler (1)
 kodlar: MAT.5.1.1, MAT.5.1.2
+haftalar: 9-14
 
 ## Çalışma notu
 ### 1. Çok basamaklı sayıları okuma ve yazma

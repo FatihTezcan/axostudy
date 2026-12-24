@@ -142,7 +142,7 @@ export function schoolWeek(date: Date = new Date()): number {
   return weeks - BREAK_WEEKS.filter((w) => w <= date).length;
 }
 
-/** Ünite okulda işlendi mi? Hafta bilgisi olmayan derslerde (Matematik, Türkçe) işlenmiş sayılır. */
+/** Ünite okulda işlendi mi? Hafta bilgisi yoksa işlenmiş sayılır. */
 export function isTaught(unit: CurriculumUnit, date: Date = new Date()): boolean {
   const starts = topicsOfUnit(unit)
     .map((t) => (t.haftalar ? parseInt(t.haftalar, 10) : NaN))

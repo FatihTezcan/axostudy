@@ -45,7 +45,7 @@ Soruya resim eklemek için ayrı satıra `![açıklama](gorsel/ad.svg)` yazılı
 - Resimlerin açıklaması (alt metin) bazı sorularda cevabı söyler. Ekrana yazılmamalı.
 - Küçük simgeler emoji karakteridir. Her cihaz kendi emoji çizimini gösterir, PDF'teki görünüm Windows'a aittir.
 - `cikmisTarzi`, bu derste "sınav tarzı" anlamına gelir (aşağıya bak). Alan adı diğer derslerle aynı kalsın diye değiştirilmedi.
-- `haftalar` şimdilik `null`. Okulda işlendiği haftalar yıllık plandan eklenmeli.
+- `haftalar` alanı temanın okulda işlendiği haftaları verir (ör. `14-18`). MEB'in 2026-2027 taslak çerçeve yıllık planından alındı. İki tema aynı haftayı paylaşabilir.
 
 ## Nasıl hazırlandı?
 

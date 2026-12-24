@@ -2,6 +2,7 @@
 id: din-5
 unite: 5 | Mimarimizde Dinî Motifler
 kodlar: DKAB.5.5.1, DKAB.5.5.2, DKAB.5.5.3
+haftalar: 31-35
 
 ## Çalışma notu
 ### 1. Dinin mimarimize etkisi

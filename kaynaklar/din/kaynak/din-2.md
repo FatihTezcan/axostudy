@@ -2,6 +2,7 @@
 id: din-2
 unite: 2 | Namaz
 kodlar: DKAB.5.2.1, DKAB.5.2.2, DKAB.5.2.3, DKAB.5.2.4
+haftalar: 8-16
 
 ## Çalışma notu
 ### 1. Allah'ın huzurunda olmak: Namaz

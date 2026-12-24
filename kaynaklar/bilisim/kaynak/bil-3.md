@@ -2,6 +2,7 @@
 id: bil-3
 unite: 3 | Bilgisayar Ağları ve İletişim
 kodlar: BTY.5.3.1, BTY.5.3.2, BTY.5.3.3
+haftalar: 14-17
 
 ## Çalışma notu
 ### 1. Bilgisayar ağı nedir?

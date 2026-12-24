@@ -2,6 +2,7 @@
 id: eng-7
 unite: 7 | Life in Nature
 kodlar: ENG.5.7.R3, ENG.5.7.V1, ENG.5.7.G1
+haftalar: 29-32
 
 ## Çalışma notu
 ### 1. Hayvan türleri

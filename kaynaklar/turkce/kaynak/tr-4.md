@@ -2,6 +2,7 @@
 id: tr-4
 unite: 4 | Geleneklerimiz
 kodlar: T.O.5.5, T.O.5.8, T.O.5.9, T.O.5.10, T.O.5.20, T.O.5.21, T.Y.5.13, T.Y.5.16, DYS.DO.5.5, DYS.DO.5.6, DYS.KY.5.6
+haftalar: 19-25
 
 ## Çalışma notu
 ### 1. Derin anlam: satır aralarını okumak

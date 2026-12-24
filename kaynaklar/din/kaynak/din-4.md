@@ -2,6 +2,7 @@
 id: din-4
 unite: 4 | Peygamber Kıssaları
 kodlar: DKAB.5.4.1, DKAB.5.4.2, DKAB.5.4.3
+haftalar: 25-30
 
 ## Çalışma notu
 ### 1. Peygamberlik

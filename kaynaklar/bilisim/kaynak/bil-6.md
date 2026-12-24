@@ -2,6 +2,7 @@
 id: bil-6
 unite: 6 | Yazılım Tasarımı ve Programlama
 kodlar: BTY.5.6.1, BTY.5.6.2, BTY.5.6.3, BTY.5.6.4
+haftalar: 24-36
 
 ## Çalışma notu
 ### 1. Algoritma

@@ -31,7 +31,7 @@ python3 kaynaklar/din/pdf/kitap.py    # din.json → PDF (Chrome ve "pip install
 Derleyici her ünitede 4×12 soru, her soruda 1 doğru ve 3 yanlış şık, açıklama ve geçerli öğrenme çıktısı olduğunu kontrol eder. Hata varsa json yazılmaz. Betikler Python 3.9 ile de çalışacak şekilde ayarlandı.
 
 ## din.json biçimi
-`sosyal.json` ile aynı: `s`, `c`, `a`, `x`, `id`, `kod`, `zorluk`. `gorsel` ve `cikmisTarzi` alanları bu derste yoktur. `haftalar` şimdilik `null`.
+`sosyal.json` ile aynı: `s`, `c`, `a`, `x`, `id`, `kod`, `zorluk`. `gorsel` ve `cikmisTarzi` alanları bu derste yoktur. `haftalar` alanı temanın okulda işlendiği haftaları verir (ör. `14-18`). MEB'in 2026-2027 taslak çerçeve yıllık planından alındı. İki tema aynı haftayı paylaşabilir.
 
 ## Nasıl hazırlandı?
 

@@ -2,6 +2,7 @@
 id: din-1
 unite: 1 | Allah İnancı
 kodlar: DKAB.5.1.1, DKAB.5.1.2, DKAB.5.1.3, DKAB.5.1.4
+haftalar: 1-7
 
 ## Çalışma notu
 ### 1. Evrendeki mükemmel düzen
