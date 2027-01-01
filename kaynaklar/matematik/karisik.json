@@ -1,0 +1,483 @@
+[
+ {
+  "id": "mat-1-k-01",
+  "konu": "mat-1",
+  "tur": "dy",
+  "s": "İki farklı noktadan yalnız bir doğru geçer.",
+  "a": "Doğru",
+  "x": "Tek noktadan sonsuz doğru geçer, iki farklı noktadan ise yalnız bir tane."
+ },
+ {
+  "id": "mat-1-k-02",
+  "konu": "mat-1",
+  "tur": "dy",
+  "s": "Çember, iç bölgesiyle birlikte düşünülen şekildir.",
+  "a": "Yanlış",
+  "x": "Çember yalnızca çizgidir. İç bölgesiyle birlikte olan şekil dairedir."
+ },
+ {
+  "id": "mat-1-k-03",
+  "konu": "mat-1",
+  "tur": "dy",
+  "s": "Bir üçgende iki dik açı olamaz.",
+  "a": "Doğru",
+  "x": "İki dik açı 180° eder, üçüncü açıya ölçü kalmaz."
+ },
+ {
+  "id": "mat-1-k-04",
+  "konu": "mat-1",
+  "tur": "bosluk",
+  "s": "Yarıçapı 6 cm olan çemberin çapı ___ cm'dir.",
+  "a": [
+   "12"
+  ],
+  "x": "Çap, yarıçapın 2 katıdır: 2 × 6 = 12."
+ },
+ {
+  "id": "mat-1-k-05",
+  "konu": "mat-1",
+  "tur": "bosluk",
+  "s": "Bir üçgenin iki açısı 50° ve 70° ise üçüncü açısı ___ derecedir.",
+  "a": [
+   "60"
+  ],
+  "x": "Üçgenin iç açıları toplamı 180°'dir: 180 − 120 = 60."
+ },
+ {
+  "id": "mat-1-k-06",
+  "konu": "mat-1",
+  "tur": "eslestirme",
+  "s": "Her açıyı ölçüsüyle eşleştir.",
+  "c": [
+   [
+    "Dar açı",
+    "35°"
+   ],
+   [
+    "Dik açı",
+    "90°"
+   ],
+   [
+    "Geniş açı",
+    "120°"
+   ],
+   [
+    "Doğru açı",
+    "180°"
+   ]
+  ]
+ },
+ {
+  "id": "mat-2-k-01",
+  "konu": "mat-2",
+  "tur": "dy",
+  "s": "72 458 130 sayısında 5 rakamının basamak değeri 50 000'dir.",
+  "a": "Doğru",
+  "x": "5, on binler basamağındadır: 5 × 10 000 = 50 000."
+ },
+ {
+  "id": "mat-2-k-02",
+  "konu": "mat-2",
+  "tur": "dy",
+  "s": "\"Altı milyon kırk bir\" sayısı 6 041 biçiminde yazılır.",
+  "a": "Yanlış",
+  "x": "Binler bölüğü okunmasa da üç sıfırla yazılır: 6 000 041."
+ },
+ {
+  "id": "mat-2-k-03",
+  "konu": "mat-2",
+  "tur": "dy",
+  "s": "1 236 ÷ 12 işleminin sonucu 13'tür.",
+  "a": "Yanlış",
+  "x": "Bölümde 0 unutulmuş: 12 × 103 = 1 236, sonuç 103'tür."
+ },
+ {
+  "id": "mat-2-k-04",
+  "konu": "mat-2",
+  "tur": "bosluk",
+  "s": "250 kişi 45 kişilik otobüslerle taşınacaksa en az ___ otobüs gerekir.",
+  "a": [
+   "6",
+   "altı"
+  ],
+  "x": "250 ÷ 45 işleminde bölüm 5, kalan 25. Kalanlar için bir otobüs daha gerekir."
+ },
+ {
+  "id": "mat-2-k-05",
+  "konu": "mat-2",
+  "tur": "bosluk",
+  "s": "3 saat ___ dakikadır.",
+  "a": [
+   "180"
+  ],
+  "x": "1 saat 60 dakikadır: 3 × 60 = 180."
+ },
+ {
+  "id": "mat-2-k-06",
+  "konu": "mat-2",
+  "tur": "eslestirme",
+  "s": "Problemdeki ipucunu genellikle kullanılan işlemle eşleştir.",
+  "c": [
+   [
+    "Hepsi birlikte kaç eder?",
+    "Toplama"
+   ],
+   [
+    "Geriye kaç kaldı?",
+    "Çıkarma"
+   ],
+   [
+    "Tanesi 5 lira, 8 tane",
+    "Çarpma"
+   ],
+   [
+    "Eşit paylaştırma",
+    "Bölme"
+   ]
+  ]
+ },
+ {
+  "id": "mat-3-k-01",
+  "konu": "mat-3",
+  "tur": "dy",
+  "s": "Çevreleri eşit olan iki dikdörtgenin alanları farklı olabilir.",
+  "a": "Doğru",
+  "x": "Kenarları 1 ve 6 ile 3 ve 4 olan dikdörtgenlerin çevresi 14, alanları 6 ve 12'dir."
+ },
+ {
+  "id": "mat-3-k-02",
+  "konu": "mat-3",
+  "tur": "dy",
+  "s": "Çevresi büyük olan dikdörtgenin alanı da her zaman büyüktür.",
+  "a": "Yanlış",
+  "x": "Kenarları 1 ve 12 olanın çevresi 26, alanı 12'dir. Kenarları 5 ve 5 olanın çevresi 20, alanı 25'tir."
+ },
+ {
+  "id": "mat-3-k-03",
+  "konu": "mat-3",
+  "tur": "dy",
+  "s": "Bir odaya halı döşemek için alan hesabı yapılır.",
+  "a": "Doğru",
+  "x": "Kaplamak, boyamak ve döşemek alanla ilgilidir."
+ },
+ {
+  "id": "mat-3-k-04",
+  "konu": "mat-3",
+  "tur": "bosluk",
+  "s": "Kenarları 8 cm ve 5 cm olan dikdörtgenin çevresi ___ cm'dir.",
+  "a": [
+   "26"
+  ],
+  "x": "2 × (8 + 5) = 26."
+ },
+ {
+  "id": "mat-3-k-05",
+  "konu": "mat-3",
+  "tur": "bosluk",
+  "s": "Bir kenarı 9 m olan karenin alanı ___ m²'dir.",
+  "a": [
+   "81"
+  ],
+  "x": "9 × 9 = 81."
+ },
+ {
+  "id": "mat-3-k-06",
+  "konu": "mat-3",
+  "tur": "eslestirme",
+  "s": "Karenin kenar uzunluğunu çevresiyle eşleştir.",
+  "c": [
+   [
+    "3 cm",
+    "12 cm"
+   ],
+   [
+    "5 cm",
+    "20 cm"
+   ],
+   [
+    "7 cm",
+    "28 cm"
+   ],
+   [
+    "10 cm",
+    "40 cm"
+   ]
+  ]
+ },
+ {
+  "id": "mat-4-k-01",
+  "konu": "mat-4",
+  "tur": "dy",
+  "s": "0,45 sayısı 0,5'ten büyüktür.",
+  "a": "Yanlış",
+  "x": "0,5 = 0,50'dir ve 50 yüzde birlik, 45 yüzde birlikten fazladır."
+ },
+ {
+  "id": "mat-4-k-02",
+  "konu": "mat-4",
+  "tur": "dy",
+  "s": "2,3 ile 2,30 birbirine eşittir.",
+  "a": "Doğru",
+  "x": "3/10 = 30/100 olduğu için değer değişmez."
+ },
+ {
+  "id": "mat-4-k-03",
+  "konu": "mat-4",
+  "tur": "dy",
+  "s": "3/7 kesri 3/10 kesrinden büyüktür.",
+  "a": "Doğru",
+  "x": "Paylar eşitse paydası küçük olan büyüktür, çünkü parçaları daha büyüktür."
+ },
+ {
+  "id": "mat-4-k-04",
+  "konu": "mat-4",
+  "tur": "bosluk",
+  "s": "7/4 kesri, 1 tam ___/4 biçiminde yazılır.",
+  "a": [
+   "3",
+   "üç"
+  ],
+  "x": "7 ÷ 4 işleminde bölüm 1, kalan 3'tür."
+ },
+ {
+  "id": "mat-4-k-05",
+  "konu": "mat-4",
+  "tur": "bosluk",
+  "s": "3/5 kesri yüzde olarak %___ biçiminde yazılır.",
+  "a": [
+   "60"
+  ],
+  "x": "3/5 = 60/100 = %60."
+ },
+ {
+  "id": "mat-4-k-06",
+  "konu": "mat-4",
+  "tur": "eslestirme",
+  "s": "Kesri, ona eşit olan gösterimle eşleştir.",
+  "c": [
+   [
+    "1/2",
+    "%50"
+   ],
+   [
+    "1/4",
+    "0,25"
+   ],
+   [
+    "1/10",
+    "%10"
+   ],
+   [
+    "3/4",
+    "0,75"
+   ]
+  ]
+ },
+ {
+  "id": "mat-5-k-01",
+  "konu": "mat-5",
+  "tur": "dy",
+  "s": "Göz rengi kategorik bir veridir.",
+  "a": "Doğru",
+  "x": "Cevabı sayı değil gruptur: kahverengi, yeşil, mavi gibi."
+ },
+ {
+  "id": "mat-5-k-02",
+  "konu": "mat-5",
+  "tur": "dy",
+  "s": "\"Bir hafta kaç gündür?\" iyi bir araştırma sorusudur.",
+  "a": "Yanlış",
+  "x": "Tek cevabı vardır. Araştırma sorusu farklı kişilerden farklı cevaplar alır."
+ },
+ {
+  "id": "mat-5-k-03",
+  "konu": "mat-5",
+  "tur": "dy",
+  "s": "10 kişiye sorarak bulduğumuz sonucu bütün ülkeye genelleyebiliriz.",
+  "a": "Yanlış",
+  "x": "Küçük bir grup bütün ülkeyi temsil etmez."
+ },
+ {
+  "id": "mat-5-k-04",
+  "konu": "mat-5",
+  "tur": "bosluk",
+  "s": "Bir kategorinin veride kaç kez görüldüğüne ___ denir.",
+  "a": [
+   "sıklık"
+  ],
+  "x": "Sıklık tablosunda her kategorinin kaç kez görüldüğü yazar."
+ },
+ {
+  "id": "mat-5-k-05",
+  "konu": "mat-5",
+  "tur": "bosluk",
+  "s": "40 kişilik grupta daire grafiğinin yarısı çay ise ___ kişi çayı seçmiştir.",
+  "a": [
+   "20",
+   "yirmi"
+  ],
+  "x": "40'ın yarısı 20'dir."
+ },
+ {
+  "id": "mat-5-k-06",
+  "konu": "mat-5",
+  "tur": "eslestirme",
+  "s": "Aracı, en kullanışlı olduğu işle eşleştir.",
+  "c": [
+   [
+    "Sütun grafiği",
+    "Kategorileri karşılaştırmak"
+   ],
+   [
+    "Daire grafiği",
+    "Parçanın bütündeki yerini görmek"
+   ],
+   [
+    "Sıklık tablosu",
+    "Sayıları düzenli yazmak"
+   ],
+   [
+    "Anket",
+    "Veri toplamak"
+   ]
+  ]
+ },
+ {
+  "id": "mat-6-k-01",
+  "konu": "mat-6",
+  "tur": "dy",
+  "s": "5² işleminin sonucu 10'dur.",
+  "a": "Yanlış",
+  "x": "5² = 5 × 5 = 25'tir."
+ },
+ {
+  "id": "mat-6-k-02",
+  "konu": "mat-6",
+  "tur": "dy",
+  "s": "8 × 103 işlemi, 8 × 100 + 8 × 3 biçiminde yapılabilir.",
+  "a": "Doğru",
+  "x": "Çarpma, toplama üzerine dağılır: 800 + 24 = 824."
+ },
+ {
+  "id": "mat-6-k-03",
+  "konu": "mat-6",
+  "tur": "dy",
+  "s": "Çıkarma işleminde değişme özelliği vardır.",
+  "a": "Yanlış",
+  "x": "10 − 4 ile 4 − 10 aynı değildir."
+ },
+ {
+  "id": "mat-6-k-04",
+  "konu": "mat-6",
+  "tur": "bosluk",
+  "s": "4 + 6 × 5 işleminin sonucu ___ olur.",
+  "a": [
+   "34"
+  ],
+  "x": "Önce çarpma yapılır: 6 × 5 = 30, 30 + 4 = 34."
+ },
+ {
+  "id": "mat-6-k-05",
+  "konu": "mat-6",
+  "tur": "bosluk",
+  "s": "4, 7, 10, 13, … örüntüsünde sıradaki sayı ___ olur.",
+  "a": [
+   "16",
+   "on altı"
+  ],
+  "x": "Örüntü 3'er artar."
+ },
+ {
+  "id": "mat-6-k-06",
+  "konu": "mat-6",
+  "tur": "eslestirme",
+  "s": "İşlemi sonucuyla eşleştir.",
+  "c": [
+   [
+    "2³",
+    "8"
+   ],
+   [
+    "3²",
+    "9"
+   ],
+   [
+    "(2 + 3) × 2",
+    "10"
+   ],
+   [
+    "20 − 2 × 4",
+    "12"
+   ]
+  ]
+ },
+ {
+  "id": "mat-7-k-01",
+  "konu": "mat-7",
+  "tur": "dy",
+  "s": "Sıradan bir zarda 7 gelmesi imkânsızdır.",
+  "a": "Doğru",
+  "x": "Zarın yüzlerinde 1'den 6'ya kadar sayılar vardır."
+ },
+ {
+  "id": "mat-7-k-02",
+  "konu": "mat-7",
+  "tur": "dy",
+  "s": "Bir olayın olasılığı %120 olabilir.",
+  "a": "Yanlış",
+  "x": "Olasılık en az %0, en çok %100 olur."
+ },
+ {
+  "id": "mat-7-k-03",
+  "konu": "mat-7",
+  "tur": "dy",
+  "s": "Para üç kez yazı geldiyse dördüncüde kesin tura gelir.",
+  "a": "Yanlış",
+  "x": "Para önceki atışları hatırlamaz, her atışta iki sonuç da mümkündür."
+ },
+ {
+  "id": "mat-7-k-04",
+  "konu": "mat-7",
+  "tur": "bosluk",
+  "s": "Kesin gerçekleşecek bir olayın olasılığı sayıyla ___ olur.",
+  "a": [
+   "1",
+   "bir"
+  ],
+  "x": "Kesin olay 1, imkânsız olay 0 ile gösterilir."
+ },
+ {
+  "id": "mat-7-k-05",
+  "konu": "mat-7",
+  "tur": "bosluk",
+  "s": "Herkesin kazanma olasılığı eşitse oyun ___ bir oyundur.",
+  "a": [
+   "adil"
+  ],
+  "x": "Adil oyunda kimse baştan avantajlı değildir."
+ },
+ {
+  "id": "mat-7-k-06",
+  "konu": "mat-7",
+  "tur": "eslestirme",
+  "s": "Olayı olasılığıyla eşleştir.",
+  "c": [
+   [
+    "Pazartesiden sonra salı gelmesi",
+    "Kesin"
+   ],
+   [
+    "Zarda 9 gelmesi",
+    "İmkânsız"
+   ],
+   [
+    "Havaya atılan paranın tura gelmesi",
+    "Yarı yarıya"
+   ],
+   [
+    "Temmuzda Antalya'da kar yağması",
+    "Az olasılıklı"
+   ]
+  ]
+ }
+]

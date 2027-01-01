@@ -1,0 +1,407 @@
+[
+ {
+  "id": "sos-1-k-01",
+  "konu": "sos-1",
+  "tur": "dy",
+  "s": "Durakta otobüs bekleyen yabancılar bir grup oluşturur.",
+  "a": "Yanlış",
+  "x": "Aralarında ortak amaç ve ilişki yoktur, bu bir kalabalıktır."
+ },
+ {
+  "id": "sos-1-k-02",
+  "konu": "sos-1",
+  "tur": "dy",
+  "s": "Bir kişi aynı gün içinde farklı gruplarda farklı roller üstlenebilir.",
+  "a": "Doğru",
+  "x": "Evde kardeş, okulda öğrenci, takımda kaptan olabilir."
+ },
+ {
+  "id": "sos-1-k-03",
+  "konu": "sos-1",
+  "tur": "dy",
+  "s": "AFAD bir sivil toplum kuruluşudur.",
+  "a": "Yanlış",
+  "x": "AFAD bir devlet kurumudur. Türk Kızılay ve TEMA sivil toplum kuruluşudur."
+ },
+ {
+  "id": "sos-1-k-04",
+  "konu": "sos-1",
+  "tur": "bosluk",
+  "s": "Köyde ve mahallede işlerin el birliğiyle yapılmasına ___ denir.",
+  "a": [
+   "imece"
+  ],
+  "x": "İmece, dayanışmanın güzel bir örneğidir."
+ },
+ {
+  "id": "sos-1-k-05",
+  "konu": "sos-1",
+  "tur": "bosluk",
+  "s": "Kuzey Kıbrıs Türk Cumhuriyeti'nin başkenti ___.",
+  "a": [
+   "Lefkoşa",
+   "Lefkoşa'dır"
+  ],
+  "x": "KKTC ile dilimiz ve bayramlarımız ortaktır."
+ },
+ {
+  "id": "sos-1-k-06",
+  "konu": "sos-1",
+  "tur": "eslestirme",
+  "s": "Rolü bir sorumluluğuyla eşleştir.",
+  "c": [
+   [
+    "Öğrenci",
+    "Derslere hazırlanmak"
+   ],
+   [
+    "Takım oyuncusu",
+    "Antrenmana katılmak"
+   ],
+   [
+    "Evdeki çocuk",
+    "Ev işlerine yardım etmek"
+   ]
+  ]
+ },
+ {
+  "id": "sos-2-k-01",
+  "konu": "sos-2",
+  "tur": "dy",
+  "s": "Baraj, doğal çevrenin bir parçasıdır.",
+  "a": "Yanlış",
+  "x": "Barajı insanlar yapar, beşerî çevreye girer."
+ },
+ {
+  "id": "sos-2-k-02",
+  "konu": "sos-2",
+  "tur": "dy",
+  "s": "Deprem sırasında hemen asansöre binilmelidir.",
+  "a": "Yanlış",
+  "x": "Sarsıntı bitene kadar Çök, Kapan, Tutun hareketi yapılır."
+ },
+ {
+  "id": "sos-2-k-03",
+  "konu": "sos-2",
+  "tur": "dy",
+  "s": "Nahçıvan sayesinde Azerbaycan ile kara sınırımız vardır.",
+  "a": "Doğru",
+  "x": "Azerbaycan doğu komşularımızdan biridir."
+ },
+ {
+  "id": "sos-2-k-04",
+  "konu": "sos-2",
+  "tur": "bosluk",
+  "s": "Haritada aksi belirtilmedikçe üst taraf ___ yönünü gösterir.",
+  "a": [
+   "kuzey"
+  ],
+  "x": "Alt güney, sağ doğu, sol batıdır."
+ },
+ {
+  "id": "sos-2-k-05",
+  "konu": "sos-2",
+  "tur": "bosluk",
+  "s": "Acil bir durumda ___ numaralı telefon aranır.",
+  "a": [
+   "112"
+  ],
+  "x": "Ambulans, itfaiye ve polis için tek numara 112'dir."
+ },
+ {
+  "id": "sos-2-k-06",
+  "konu": "sos-2",
+  "tur": "eslestirme",
+  "s": "Komşu ülkeyi başkentiyle eşleştir.",
+  "c": [
+   [
+    "Yunanistan",
+    "Atina"
+   ],
+   [
+    "Bulgaristan",
+    "Sofya"
+   ],
+   [
+    "Gürcistan",
+    "Tiflis"
+   ],
+   [
+    "İran",
+    "Tahran"
+   ]
+  ]
+ },
+ {
+  "id": "sos-3-k-01",
+  "konu": "sos-3",
+  "tur": "dy",
+  "s": "MÖ 600, MÖ 3000'den daha eskidir.",
+  "a": "Yanlış",
+  "x": "Milattan önce sayı büyüdükçe daha eskiye gidilir."
+ },
+ {
+  "id": "sos-3-k-02",
+  "konu": "sos-3",
+  "tur": "dy",
+  "s": "Karagöz, somut olmayan ortak mirasımızdandır.",
+  "a": "Doğru",
+  "x": "Elle tutulmaz, yaşatılarak aktarılır."
+ },
+ {
+  "id": "sos-3-k-03",
+  "konu": "sos-3",
+  "tur": "dy",
+  "s": "İlk madenî parayı Sümerler kullanmıştır.",
+  "a": "Yanlış",
+  "x": "Parayı Lidyalılar, yazıyı Sümerler bulmuştur."
+ },
+ {
+  "id": "sos-3-k-04",
+  "konu": "sos-3",
+  "tur": "bosluk",
+  "s": "Yüz yıllık süreye ___ denir.",
+  "a": [
+   "yüzyıl",
+   "asır"
+  ],
+  "x": "21. yüzyıl 2001'de başladı."
+ },
+ {
+  "id": "sos-3-k-05",
+  "konu": "sos-3",
+  "tur": "bosluk",
+  "s": "T biçimli dikili taşlarıyla ünlü Göbeklitepe'nin bulunduğu il ___.",
+  "a": [
+   "Şanlıurfa",
+   "Urfa",
+   "Şanlıurfa'dır"
+  ],
+  "x": "Bilinen en eski inanç merkezlerindendir."
+ },
+ {
+  "id": "sos-3-k-06",
+  "konu": "sos-3",
+  "tur": "eslestirme",
+  "s": "Medeniyeti katkısıyla eşleştir.",
+  "c": [
+   [
+    "Sümer",
+    "Çivi yazısı"
+   ],
+   [
+    "Lidya",
+    "Madenî para"
+   ],
+   [
+    "Hitit",
+    "Kadeş Antlaşması"
+   ],
+   [
+    "Babil",
+    "Hammurabi Kanunları"
+   ]
+  ]
+ },
+ {
+  "id": "sos-4-k-01",
+  "konu": "sos-4",
+  "tur": "dy",
+  "s": "Hukukun üstünlüğü, kanunların yönetenleri de bağlaması demektir.",
+  "a": "Doğru",
+  "x": "Herkes kanun önünde eşittir."
+ },
+ {
+  "id": "sos-4-k-02",
+  "konu": "sos-4",
+  "tur": "dy",
+  "s": "Demokraside yalnızca çoğunluğun görüşü dinlenir.",
+  "a": "Yanlış",
+  "x": "Farklı görüşler ve azınlıkta kalanlar da dinlenir."
+ },
+ {
+  "id": "sos-4-k-03",
+  "konu": "sos-4",
+  "tur": "dy",
+  "s": "Sokak lambası bozulunca 112 aranır.",
+  "a": "Yanlış",
+  "x": "112 yalnızca acil durumlar içindir."
+ },
+ {
+  "id": "sos-4-k-04",
+  "konu": "sos-4",
+  "tur": "bosluk",
+  "s": "Yöneticilerin belirli bir süre için seçimle belirlendiği yönetim biçimine ___ denir.",
+  "a": [
+   "cumhuriyet"
+  ],
+  "x": "Yönetim babadan oğula geçmez."
+ },
+ {
+  "id": "sos-4-k-05",
+  "konu": "sos-4",
+  "tur": "bosluk",
+  "s": "Bir kuruma istek ya da şikâyet bildirmek için yazılan yazıya ___ denir.",
+  "a": [
+   "dilekçe"
+  ],
+  "x": "Dilekçede ad soyad, tarih, imza ve adres bulunur."
+ },
+ {
+  "id": "sos-4-k-06",
+  "konu": "sos-4",
+  "tur": "eslestirme",
+  "s": "İhtiyacı başvurulacak yerle eşleştir.",
+  "c": [
+   [
+    "Parktaki kırık salıncak",
+    "Belediye"
+   ],
+   [
+    "Mahalleyle ilgili istek",
+    "Muhtarlık"
+   ],
+   [
+    "Yangın",
+    "112 Acil Çağrı"
+   ]
+  ]
+ },
+ {
+  "id": "sos-5-k-01",
+  "konu": "sos-5",
+  "tur": "dy",
+  "s": "Tasarruf, gerektiği kadar kullanmaktır.",
+  "a": "Doğru",
+  "x": "Tasarruf cimrilik değildir, israfın tersidir."
+ },
+ {
+  "id": "sos-5-k-02",
+  "konu": "sos-5",
+  "tur": "dy",
+  "s": "Çok istediğimiz her şey bir ihtiyaçtır.",
+  "a": "Yanlış",
+  "x": "İhtiyaç olmadan yaşamak zordur. İstek ise olmasa da olur."
+ },
+ {
+  "id": "sos-5-k-03",
+  "konu": "sos-5",
+  "tur": "dy",
+  "s": "Salça üretmek tarım faaliyetidir.",
+  "a": "Yanlış",
+  "x": "Domates yetiştirmek tarım, domatesten salça yapmak sanayidir."
+ },
+ {
+  "id": "sos-5-k-04",
+  "konu": "sos-5",
+  "tur": "bosluk",
+  "s": "Harçlığı 200 ₺, gideri 150 ₺ olan Ece en çok ___ ₺ biriktirebilir.",
+  "a": [
+   "50",
+   "elli"
+  ],
+  "x": "200 − 150 = 50."
+ },
+ {
+  "id": "sos-5-k-05",
+  "konu": "sos-5",
+  "tur": "bosluk",
+  "s": "Belirli bir süredeki gelir ve giderlerin planına ___ denir.",
+  "a": [
+   "bütçe"
+  ],
+  "x": "Bütçe yapan kişi parasını daha kolay yönetir."
+ },
+ {
+  "id": "sos-5-k-06",
+  "konu": "sos-5",
+  "tur": "eslestirme",
+  "s": "Örneği ekonomik faaliyetle eşleştir.",
+  "c": [
+   [
+    "Rize'de çay yetiştirmek",
+    "Tarım"
+   ],
+   [
+    "Zonguldak'ta taş kömürü çıkarmak",
+    "Madencilik"
+   ],
+   [
+    "Antalya'da otel işletmek",
+    "Turizm"
+   ],
+   [
+    "Arıcılık",
+    "Hayvancılık"
+   ]
+  ]
+ },
+ {
+  "id": "sos-6-k-01",
+  "konu": "sos-6",
+  "tur": "dy",
+  "s": "Tekerlek bir teknoloji ürünü değildir.",
+  "a": "Yanlış",
+  "x": "İnsanın işini kolaylaştırmak için geliştirdiği her araç teknolojidir."
+ },
+ {
+  "id": "sos-6-k-02",
+  "konu": "sos-6",
+  "tur": "dy",
+  "s": "İnternetten sildiğimiz paylaşım her zaman tamamen yok olur.",
+  "a": "Yanlış",
+  "x": "Başkası kaydetmiş ya da kopyalamış olabilir."
+ },
+ {
+  "id": "sos-6-k-03",
+  "konu": "sos-6",
+  "tur": "dy",
+  "s": "Bir bilgiyi en az iki güvenilir kaynaktan doğrulamak gerekir.",
+  "a": "Doğru",
+  "x": "Tek kaynak yanılabilir."
+ },
+ {
+  "id": "sos-6-k-04",
+  "konu": "sos-6",
+  "tur": "bosluk",
+  "s": "İnternette bıraktığımız bütün izlere dijital ayak ___ denir.",
+  "a": [
+   "izi"
+  ],
+  "x": "Paylaşımlar, aramalar ve yorumlar bu izi oluşturur."
+ },
+ {
+  "id": "sos-6-k-05",
+  "konu": "sos-6",
+  "tur": "bosluk",
+  "s": "İnternet üzerinden yapılan alışverişe e-___ denir.",
+  "a": [
+   "ticaret"
+  ],
+  "x": "Satıcının adresine ve iade koşullarına bakılmalıdır."
+ },
+ {
+  "id": "sos-6-k-06",
+  "konu": "sos-6",
+  "tur": "eslestirme",
+  "s": "Teknolojinin etkisini alanıyla eşleştir.",
+  "c": [
+   [
+    "Erken tanı",
+    "Sağlık"
+   ],
+   [
+    "Uzaktan ders",
+    "Eğitim"
+   ],
+   [
+    "Sanal müze",
+    "Kültür"
+   ],
+   [
+    "Hızlı tren",
+    "Ulaşım"
+   ]
+  ]
+ }
+]

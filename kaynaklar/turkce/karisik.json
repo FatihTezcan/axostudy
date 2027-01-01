@@ -1,0 +1,423 @@
+[
+ {
+  "id": "tr-1-k-01",
+  "konu": "tr-1",
+  "tur": "dy",
+  "s": "\"Gelmek\" kelimesinin zıt anlamlısı \"gelmemek\"tir.",
+  "a": "Yanlış",
+  "x": "\"Gelmemek\" olumsuzudur. Zıt anlamlısı \"gitmek\"tir."
+ },
+ {
+  "id": "tr-1-k-02",
+  "konu": "tr-1",
+  "tur": "dy",
+  "s": "Her hecede bir ünlü harf bulunur.",
+  "a": "Doğru",
+  "x": "O-yun-cak: üç hece, üç ünlü."
+ },
+ {
+  "id": "tr-1-k-03",
+  "konu": "tr-1",
+  "tur": "dy",
+  "s": "\"Oyuncak\" kelimesi satır sonunda \"o-yuncak\" diye bölünebilir.",
+  "a": "Yanlış",
+  "x": "Satır sonunda tek harf bırakılmaz. \"Oyun-cak\" diye bölünür."
+ },
+ {
+  "id": "tr-1-k-04",
+  "konu": "tr-1",
+  "tur": "bosluk",
+  "s": "\"Koşmak, oynamak, büyümek\" gibi iş, oluş ya da hareket bildiren kelimelere ___ denir.",
+  "a": [
+   "fiil",
+   "eylem"
+  ],
+  "x": "Sonuna -mak, -mek getirilebilir."
+ },
+ {
+  "id": "tr-1-k-05",
+  "konu": "tr-1",
+  "tur": "bosluk",
+  "s": "\"Cevap\" kelimesinin eş anlamlısı ___ kelimesidir.",
+  "a": [
+   "yanıt"
+  ],
+  "x": "Cevap ve yanıt aynı anlama gelir."
+ },
+ {
+  "id": "tr-1-k-06",
+  "konu": "tr-1",
+  "tur": "eslestirme",
+  "s": "Kelime çiftini aralarındaki ilişkiyle eşleştir.",
+  "c": [
+   [
+    "öğrenci – talebe",
+    "Eş anlamlı"
+   ],
+   [
+    "uzun – kısa",
+    "Zıt anlamlı"
+   ],
+   [
+    "yüz (sayı) – yüz (surat)",
+    "Eş sesli"
+   ],
+   [
+    "dargın – kırgın",
+    "Yakın anlamlı"
+   ]
+  ]
+ },
+ {
+  "id": "tr-2-k-01",
+  "konu": "tr-2",
+  "tur": "dy",
+  "s": "Şiirin her bir satırına mısra denir.",
+  "a": "Doğru",
+  "x": "Dört mısradan oluşan bölüme dörtlük denir."
+ },
+ {
+  "id": "tr-2-k-02",
+  "konu": "tr-2",
+  "tur": "dy",
+  "s": "\"Dediğim gibi yaptı.\" cümlesinde benzetme vardır.",
+  "a": "Yanlış",
+  "x": "\"Gibi\" her zaman benzetme yapmaz. Burada iki varlık birbirine benzetilmemiştir."
+ },
+ {
+  "id": "tr-2-k-03",
+  "konu": "tr-2",
+  "tur": "dy",
+  "s": "İkilemelerin arasına virgül konur.",
+  "a": "Yanlış",
+  "x": "\"Yavaş yavaş\" örneğindeki gibi araya işaret konmaz."
+ },
+ {
+  "id": "tr-2-k-04",
+  "konu": "tr-2",
+  "tur": "bosluk",
+  "s": "\"Dağlar gülümsüyordu.\" cümlesindeki söz sanatı ___.",
+  "a": [
+   "kişileştirme",
+   "kişileştirmedir"
+  ],
+  "x": "Gülümsemek insana ait bir özelliktir, dağlara verilmiştir."
+ },
+ {
+  "id": "tr-2-k-05",
+  "konu": "tr-2",
+  "tur": "bosluk",
+  "s": "\"Gözleri deniz gibi maviydi.\" cümlesindeki söz sanatı ___.",
+  "a": [
+   "benzetme",
+   "benzetmedir"
+  ],
+  "x": "Gözler, mavi olduğu için denize benzetilmiştir."
+ },
+ {
+  "id": "tr-2-k-06",
+  "konu": "tr-2",
+  "tur": "eslestirme",
+  "s": "Örneği adıyla eşleştir.",
+  "c": [
+   [
+    "güle oynaya",
+    "İkileme"
+   ],
+   [
+    "bembeyaz",
+    "Pekiştirme"
+   ],
+   [
+    "üstelik",
+    "Ekleme bildiren söz"
+   ],
+   [
+    "çalışkan (öğrenci)",
+    "Niteleyen kelime"
+   ]
+  ]
+ },
+ {
+  "id": "tr-3-k-01",
+  "konu": "tr-3",
+  "tur": "dy",
+  "s": "\"Damlaya damlaya göl olur.\" bir atasözüdür.",
+  "a": "Doğru",
+  "x": "Öğüt verir ve yargı bildirir."
+ },
+ {
+  "id": "tr-3-k-02",
+  "konu": "tr-3",
+  "tur": "dy",
+  "s": "\"Aile\" kelimesi çoğul bir isimdir.",
+  "a": "Yanlış",
+  "x": "Çoğul eki almadan çokluk bildirir, topluluk ismidir."
+ },
+ {
+  "id": "tr-3-k-03",
+  "konu": "tr-3",
+  "tur": "dy",
+  "s": "\"Sevgi\" soyut bir isimdir.",
+  "a": "Doğru",
+  "x": "Beş duyuyla algılanamaz."
+ },
+ {
+  "id": "tr-3-k-04",
+  "konu": "tr-3",
+  "tur": "bosluk",
+  "s": "Hikâyede sorunun ortaya çıktığı ve merakın arttığı bölüme ___ denir.",
+  "a": [
+   "düğüm"
+  ],
+  "x": "Hikâye serim, düğüm ve çözümden oluşur."
+ },
+ {
+  "id": "tr-3-k-05",
+  "konu": "tr-3",
+  "tur": "bosluk",
+  "s": "\"Annesini sevindirmek için geldi.\" cümlesi ___ bildirir.",
+  "a": [
+   "amaç",
+   "amacını"
+  ],
+  "x": "\"İçin\" yerine \"amacıyla\" konabilir: sevindirmek amacıyla."
+ },
+ {
+  "id": "tr-3-k-06",
+  "konu": "tr-3",
+  "tur": "eslestirme",
+  "s": "Deyimi anlamıyla eşleştir.",
+  "c": [
+   [
+    "Etekleri zil çalmak",
+    "Çok sevinmek"
+   ],
+   [
+    "Küplere binmek",
+    "Çok kızmak"
+   ],
+   [
+    "Yüreği ağzına gelmek",
+    "Çok korkmak"
+   ],
+   [
+    "Yüzü kızarmak",
+    "Utanmak"
+   ]
+  ]
+ },
+ {
+  "id": "tr-4-k-01",
+  "konu": "tr-4",
+  "tur": "dy",
+  "s": "Özet yazarken kendi yorumumuzu da ekleriz.",
+  "a": "Yanlış",
+  "x": "Özete yorum ve metinde olmayan bilgi eklenmez."
+ },
+ {
+  "id": "tr-4-k-02",
+  "konu": "tr-4",
+  "tur": "dy",
+  "s": "\"Kulağıma alçak sesle fısıldadı.\" cümlesinde gereksiz sözcük vardır.",
+  "a": "Doğru",
+  "x": "Fısıldamak zaten alçak sesle olur."
+ },
+ {
+  "id": "tr-4-k-03",
+  "konu": "tr-4",
+  "tur": "dy",
+  "s": "Çıkarım, metindeki bir ipucuna dayanır.",
+  "a": "Doğru",
+  "x": "Dayanağı olmayan düşünce çıkarım değil, tahmindir."
+ },
+ {
+  "id": "tr-4-k-04",
+  "konu": "tr-4",
+  "tur": "bosluk",
+  "s": "\"Yazar bu metinle ne demek istiyor?\" sorusunun cevabı metnin ana ___ olur.",
+  "a": [
+   "fikri",
+   "fikir",
+   "düşüncesi"
+  ],
+  "x": "Konu ise \"Metin neyi anlatıyor?\" sorusunun cevabıdır."
+ },
+ {
+  "id": "tr-4-k-05",
+  "konu": "tr-4",
+  "tur": "bosluk",
+  "s": "\"Dedem bakır ustasıydı. O, dükkânını erken açardı.\" İkinci cümledeki \"o\", ___ kelimesinin yerine kullanılmıştır.",
+  "a": [
+   "dedem",
+   "dede"
+  ],
+  "x": "\"O\" burada ismin yerini tutar."
+ },
+ {
+  "id": "tr-4-k-06",
+  "konu": "tr-4",
+  "tur": "eslestirme",
+  "s": "Bağlantı sözünü bildirdiği anlamla eşleştir.",
+  "c": [
+   [
+    "kısacası",
+    "Özet"
+   ],
+   [
+    "tıpkı",
+    "Benzerlik"
+   ],
+   [
+    "-den farklı olarak",
+    "Farklılık"
+   ],
+   [
+    "daha",
+    "Karşılaştırma"
+   ]
+  ]
+ },
+ {
+  "id": "tr-5-k-01",
+  "konu": "tr-5",
+  "tur": "dy",
+  "s": "\"Burası biraz serin oldu sanki.\" sözü, pencerenin kapatılmasını istemek için söylenebilir.",
+  "a": "Doğru",
+  "x": "Düşünce doğrudan söylenmez, sezdirilir. Buna örtük ifade denir."
+ },
+ {
+  "id": "tr-5-k-02",
+  "konu": "tr-5",
+  "tur": "dy",
+  "s": "\"Kesinlikle gelecek sanırım.\" cümlesi doğrudur.",
+  "a": "Yanlış",
+  "x": "Kesinlik ile tahmin aynı yargıda olmaz. Birinin çıkarılması gerekir."
+ },
+ {
+  "id": "tr-5-k-03",
+  "konu": "tr-5",
+  "tur": "dy",
+  "s": "\"Her Pazartesi buluşuruz.\" cümlesinde gün adı doğru yazılmıştır.",
+  "a": "Yanlış",
+  "x": "Belirli bir tarih yoksa gün adı küçük yazılır: her pazartesi."
+ },
+ {
+  "id": "tr-5-k-04",
+  "konu": "tr-5",
+  "tur": "bosluk",
+  "s": "Başkasının sözü aynen aktarılırken ___ işareti kullanılır.",
+  "a": [
+   "tırnak"
+  ],
+  "x": "Öğretmen \"Yarın geziye gidiyoruz.\" dedi."
+ },
+ {
+  "id": "tr-5-k-05",
+  "konu": "tr-5",
+  "tur": "bosluk",
+  "s": "\"Çıkmadan önce ışığı söndürdü.\" Burada ilk yapılan iş ışığı ___.",
+  "a": [
+   "söndürmek",
+   "söndürmektir"
+  ],
+  "x": "\"Önce\" sözü sırayı gösterir."
+ },
+ {
+  "id": "tr-5-k-06",
+  "konu": "tr-5",
+  "tur": "eslestirme",
+  "s": "Cümleyi yazarın amacıyla eşleştir.",
+  "c": [
+   [
+    "\"Yerler ıslak, dikkatli ol!\"",
+    "Uyarmak"
+   ],
+   [
+    "\"Kitabın için sağ ol.\"",
+    "Teşekkür etmek"
+   ],
+   [
+    "\"Bal arıları dans ederek haberleşir.\"",
+    "Bilgi vermek"
+   ],
+   [
+    "\"Haydi, sen de bir fidan dik!\"",
+    "Özendirmek"
+   ]
+  ]
+ },
+ {
+  "id": "tr-6-k-01",
+  "konu": "tr-6",
+  "tur": "dy",
+  "s": "Yemek tarifi, sıralı anlatımın kullanıldığı bir metindir.",
+  "a": "Doğru",
+  "x": "Adımların yeri değişirse anlam bozulur."
+ },
+ {
+  "id": "tr-6-k-02",
+  "konu": "tr-6",
+  "tur": "dy",
+  "s": "Metindeki bir örnek, metnin ana fikridir.",
+  "a": "Yanlış",
+  "x": "Örnek, ana fikri destekler ama ana fikir değildir."
+ },
+ {
+  "id": "tr-6-k-03",
+  "konu": "tr-6",
+  "tur": "dy",
+  "s": "\"Bence öyle.\" demek sağlam bir gerekçedir.",
+  "a": "Yanlış",
+  "x": "Gerekçe nedeni söyler: \"çünkü\" ile devam etmek gerekir."
+ },
+ {
+  "id": "tr-6-k-04",
+  "konu": "tr-6",
+  "tur": "bosluk",
+  "s": "\"Lifli besinler yiyin, ___ elma ve mercimek.\" cümlesinde boşluğa örnek bildiren bir söz gelir.",
+  "a": [
+   "örneğin",
+   "mesela",
+   "söz gelimi"
+  ],
+  "x": "Bu sözler bir düşünceyi örneklendirir."
+ },
+ {
+  "id": "tr-6-k-05",
+  "konu": "tr-6",
+  "tur": "bosluk",
+  "s": "Uykunun yararlarını anlatan bir metnin konusu ___.",
+  "a": [
+   "uyku",
+   "uykudur",
+   "uykunun yararları",
+   "uykunun yararlarıdır"
+  ],
+  "x": "Konu, \"Ne anlatılıyor?\" sorusunun cevabıdır."
+ },
+ {
+  "id": "tr-6-k-06",
+  "konu": "tr-6",
+  "tur": "eslestirme",
+  "s": "Noktalama işaretini kullanıldığı yerle eşleştir.",
+  "c": [
+   [
+    "Nokta",
+    "Tamamlanmış cümlenin sonu"
+   ],
+   [
+    "Üç nokta",
+    "Tamamlanmamış cümlenin sonu"
+   ],
+   [
+    "Kesme işareti",
+    "Özel ada gelen ek"
+   ],
+   [
+    "Soru işareti",
+    "Soru bildiren cümlenin sonu"
+   ]
+  ]
+ }
+]
