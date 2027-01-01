@@ -339,7 +339,7 @@ Kur'an, hayatı bütün yönleriyle ele alır. Ana konuları beş başlıkta top
    - "Yalan sözden kaçının."
    - "İnsanlara güzel söz söyleyin."
    - "Sabredin, Allah sabredenlerle beraberdir."
-   > İlk ayet ibadetle, diğerleri ahlakla ilgilidir.
+   > Namaz ve zekât ayeti ibadetle, diğerleri ahlakla ilgilidir.
 8. [DKAB.5.3.4 | çok zor] "Asıl soyu kesik olan, sana kin besleyendir." Kevser suresindeki bu ayetten çıkarılabilecek sonuç hangisidir?
    + Allah, Peygamberini kötüleyenlere karşı onu teselli etmiştir
    - Peygamberimizin hiç düşmanı olmamıştır

@@ -1,5 +1,5 @@
 import React, { useCallback, useEffect, useState } from 'react';
-import { Award, CheckCircle2, FlaskConical, Lightbulb, X, ArrowRight, SkipForward } from 'lucide-react';
+import { Award, BookOpenCheck, CheckCircle2, FlaskConical, Lightbulb, X, ArrowRight, SkipForward } from 'lucide-react';
 import type { AnswerRecord, CurriculumUnit, EquippedAccessories, GrowthStage, QuizQuestion, SpeciesId } from '../types';
 import { pickSourceTest } from '../data/sourceTests';
 import { Inline, RichText } from './RichText';
@@ -446,6 +446,33 @@ export const LessonModal: React.FC<LessonModalProps> = ({
                 </span>
               </div>
             )}
+
+            {/* Açıklama cevabı söyler: yalnızca doğru şık bulununca */}
+            <div aria-live="polite">
+              {selectedIdx === currentQ.correctIndex && currentQ.explanation && (
+                <div
+                  className="animate-pop-in"
+                  style={{
+                    display: 'flex',
+                    alignItems: 'flex-start',
+                    gap: 8,
+                    background: 'var(--accent-sage-soft)',
+                    border: '1px solid #BFE3CF',
+                    borderRadius: 12,
+                    padding: '10px 13px',
+                    fontSize: 14,
+                    lineHeight: 1.5,
+                    color: '#1F5B40',
+                    marginBottom: 14,
+                  }}
+                >
+                  <BookOpenCheck size={17} style={{ flexShrink: 0, marginTop: 2 }} aria-hidden="true" />
+                  <span>
+                    <strong>Açıklama:</strong> <Inline text={currentQ.explanation} />
+                  </span>
+                </div>
+              )}
+            </div>
 
             {selectedIdx !== currentQ.correctIndex && (
               <div style={{ display: 'flex', justifyContent: 'flex-end' }}>

@@ -65,7 +65,7 @@
      "Adını tahtaya yaz."
     ],
     "a": "Adını tahtaya yaz.",
-    "x": "İlk cümlede yazma işi, diğerlerinde mevsim anlatılır. Kelime eş seslidir.",
+    "x": "\"Adını tahtaya yaz.\" cümlesinde yazma işi, diğerlerinde mevsim anlatılır. Kelime eş seslidir.",
     "zorluk": "zor",
     "id": "seviye-03",
     "konu": "tr-1",
@@ -1418,7 +1418,7 @@
         "Samsun'a ne zaman çıktılar"
        ],
        "a": "Hangi kitabı seçerse seçsin okur",
-       "x": "İlk cümlede \"hangi\" sözü vardır ama cümle soru sormaz.",
+       "x": "\"Hangi kitabı seçerse seçsin okur\" cümlesinde \"hangi\" sözü vardır ama cümle soru sormaz.",
        "zorluk": "zor",
        "id": "tr-2-t3-02",
        "kod": "T.Y.5.16"
@@ -1561,7 +1561,7 @@
         "Sesi gök gürültüsü gibi yankılandı."
        ],
        "a": "Dediğiniz gibi törene erken geldik.",
-       "x": "İlk cümlede \"söylediğiniz şekilde\" anlamı vardır, bir varlık başka varlığa benzetilmemiştir.",
+       "x": "\"Dediğiniz gibi\" sözünde \"söylediğiniz şekilde\" anlamı vardır, bir varlık başka varlığa benzetilmemiştir.",
        "zorluk": "zor",
        "id": "tr-2-t3-12",
        "kod": "T.O.5.19",
@@ -2754,7 +2754,7 @@
         "O, bana masal anlatırdı."
        ],
        "a": "O, bana masal anlatırdı.",
-       "x": "İlk cümlede \"o\" bir kişinin yerini tutar. Diğerlerinde masalı, akşamı ve evi belirtir.",
+       "x": "\"O, bana masal anlatırdı.\" cümlesinde \"o\" bir kişinin yerini tutar. Diğerlerinde masalı, akşamı ve evi belirtir.",
        "zorluk": "orta",
        "id": "tr-4-t2-06",
        "kod": "DYS.DO.5.5"
@@ -2928,7 +2928,7 @@
         "Kazanlar doğuramaz ve ölemez, bu yüzden Hoca yalan söylemektedir."
        ],
        "a": "Hoca, işine gelince kazanın doğurduğuna inanan komşusuna öldüğüne de inanması gerektiğini söyler.",
-       "x": "İlk seçenek fıkranın başını, sonunu ve verdiği dersi kapsar. Diğerleri yalnız bir bölümü ya da yorumu içerir.",
+       "x": "Doğru seçenek fıkranın başını, sonunu ve verdiği dersi kapsar. Diğerleri yalnız bir bölümü ya da yorumu içerir.",
        "zorluk": "zor",
        "id": "tr-4-t3-06",
        "kod": "T.O.5.21",
@@ -2986,7 +2986,7 @@
         "Kaç yaşındasın..."
        ],
        "a": "Kapıyı bir açtım ki...",
-       "x": "İlk cümle tamamlanmadan bırakılmıştır. Üç nokta bu durumu gösterir.",
+       "x": "\"Kapıyı bir açtım ki...\" cümlesi tamamlanmadan bırakılmıştır. Üç nokta bu durumu gösterir.",
        "zorluk": "zor",
        "id": "tr-4-t3-10",
        "kod": "T.Y.5.16"
@@ -3079,7 +3079,7 @@
         "Bu kilimi ninem dokudu."
        ],
        "a": "Bu, ninemden kalan bir kilimdir.",
-       "x": "İlk cümlede \"bu\" kilimin yerini tutar. Diğerlerinde kilimi, deseni ve odayı belirtir.",
+       "x": "\"Bu, ninemden kalan bir kilimdir.\" cümlesinde \"bu\" kilimin yerini tutar. Diğerlerinde kilimi, deseni ve odayı belirtir.",
        "zorluk": "çok zor",
        "id": "tr-4-t4-04",
        "kod": "DYS.DO.5.5"
@@ -3467,7 +3467,7 @@
         "Öğretmen yarın geziye gideceğimizi söyledi."
        ],
        "a": "Öğretmen yarın geziye gideceğimizi söyledi.",
-       "x": "İlk cümlede söz değiştirilerek aktarılmıştır. Diğerlerinde söylenenler aynen verilmiştir.",
+       "x": "Doğru seçenekte söz değiştirilerek aktarılmıştır. Diğerlerinde söylenenler aynen verilmiştir.",
        "zorluk": "orta",
        "id": "tr-5-t2-05",
        "kod": "T.Y.5.16"

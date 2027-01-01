@@ -167,7 +167,7 @@ Aynı anda olanlar için: bu sırada, o esnada, aynı anda, bir yandan ... bir y
    - Öğretmen, Yarın geziye gidiyoruz. dedi.
    - Babam, Kapıyı kapat. diye seslendi.
    - Ela, Ben de gelirim. dedi.
-   > İlk cümlede söz değiştirilerek aktarılmıştır. Diğerlerinde söylenenler aynen verilmiştir.
+   > Doğru seçenekte söz değiştirilerek aktarılmıştır. Diğerlerinde söylenenler aynen verilmiştir.
 6. [T.O.5.6 | orta] **Ada:** Doğum günün için ne istersin?
    **Can:** Sürpriz olsun.
    **Ada:** Peki, kitap mı oyun mu?

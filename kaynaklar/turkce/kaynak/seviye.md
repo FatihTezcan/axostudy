@@ -35,7 +35,7 @@ Testlerde 12 sorudan 9 veya daha fazlasını doğru yapan öğrencinin o temadak
    - Bu yaz denize gittik.
    - Yaz gelince okullar kapanır.
    - Geçen yaz çok sıcaktı.
-   > İlk cümlede yazma işi, diğerlerinde mevsim anlatılır. Kelime eş seslidir.
+   > "Adını tahtaya yaz." cümlesinde yazma işi, diğerlerinde mevsim anlatılır. Kelime eş seslidir.
 4. [tr-2 | T.O.5.19 | kolay] "Yıldızlar gece boyunca bize **göz kırptı**." cümlesinde hangi söz sanatı vardır?
    + Kişileştirme
    - Benzetme

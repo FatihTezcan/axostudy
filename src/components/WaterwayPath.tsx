@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { Check, Sparkles, Waves } from 'lucide-react';
+import { Check, Lock, Sparkles, Waves } from 'lucide-react';
 import type { CurriculumUnit, EquippedAccessories, GrowthStage, SpeciesId, SubjectMeta } from '../types';
 import { AxolotlAvatar } from './AxolotlAvatar';
 import { soundEngine } from '../utils/sound';
@@ -18,6 +18,9 @@ interface WaterwayPathProps {
   onArriveAndSelectUnit: (unit: CurriculumUnit, index: number, openModal: boolean) => void;
   /** Seviye sınavı sonucu: eksik ve tekrar konular işaretlenir, öneri halkası önce onlara gider */
   placementMarks?: Record<string, PlacementMark | null>;
+  /** Sırası gelmemiş üniteler: adaya gidilmez, nasıl açılacağı söylenir */
+  lockedIds: Set<string>;
+  onStartPlacement: () => void;
 }
 
 interface NodeCoord {
@@ -95,6 +98,8 @@ export const WaterwayPath: React.FC<WaterwayPathProps> = ({
   units,
   completedUnits,
   placementMarks = {},
+  lockedIds,
+  onStartPlacement,
   currentNodeIndex,
   species,
   stage,
@@ -111,6 +116,11 @@ export const WaterwayPath: React.FC<WaterwayPathProps> = ({
   const safeIdx = Math.min(Math.max(0, currentNodeIndex), Math.max(0, units.length - 1));
   const [renderedIndex, setRenderedIndex] = useState(safeIdx);
   const [phase, setPhase] = useState<SwimPhase>('idle');
+  /** Son dokunulan kilitli ünite (başka derse geçince ya da açılınca kendiliğinden düşer) */
+  const [lockedTapId, setLockedTapId] = useState<string | null>(null);
+  const lockedTapIdx = units.findIndex((u) => u.id === lockedTapId && lockedIds.has(u.id));
+  // Kilidi açacak ünite: geriye doğru ilk açık ada
+  const gateUnit = units.slice(0, Math.max(0, lockedTapIdx)).reverse().find((u) => !lockedIds.has(u.id));
 
   // Animated actor transform in SVG coordinates
   const [actor, setActor] = useState({
@@ -420,6 +430,12 @@ export const WaterwayPath: React.FC<WaterwayPathProps> = ({
 
   const handleNodeClick = (unit: CurriculumUnit, idx: number) => {
     if (phase !== 'idle') return;
+    if (lockedIds.has(unit.id)) {
+      soundEngine.playGentleHint();
+      setLockedTapId(unit.id);
+      return;
+    }
+    setLockedTapId(null);
     if (idx === renderedIndex) {
       onArriveAndSelectUnit(unit, idx, true);
     } else {
@@ -427,10 +443,14 @@ export const WaterwayPath: React.FC<WaterwayPathProps> = ({
     }
   };
 
+  // Sıradaki açık ada; sondan başa döner
+  const nextOpenIdx = units
+    .map((_, i) => (renderedIndex + 1 + i) % units.length)
+    .find((i) => i !== renderedIndex && !lockedIds.has(units[i].id));
+
   const handleSwimDemo = () => {
-    if (phase !== 'idle' || units.length < 2) return;
-    const target = renderedIndex < units.length - 1 ? renderedIndex + 1 : 0;
-    startSwimJourney(renderedIndex, target, false);
+    if (phase !== 'idle' || nextOpenIdx === undefined) return;
+    startSwimJourney(renderedIndex, nextOpenIdx, false);
   };
 
   const axoSize = stage === 1 ? 82 : stage === 2 ? 96 : 108;
@@ -475,13 +495,32 @@ export const WaterwayPath: React.FC<WaterwayPathProps> = ({
           type="button"
           className="btn-soft"
           onClick={handleSwimDemo}
-          disabled={phase !== 'idle'}
+          disabled={phase !== 'idle' || nextOpenIdx === undefined}
           style={{ padding: '6px 13px', fontSize: 12.5, background: '#ffffff' }}
-          title="Aksolotlunu sıradaki adaya yüzdür"
+          title="Aksolotlunu sıradaki açık adaya yüzdür"
         >
           <Waves size={14} color={subject.accent} />
           {phase === 'idle' ? 'Sonraki Adaya Yüz' : 'Yüzüyor...'}
         </button>
+      </div>
+
+      {/* Kilitli adaya dokununca: neden kapalı, nasıl açılır */}
+      <div aria-live="polite">
+        {lockedTapIdx !== -1 && gateUnit && (
+          <div className="path-locked-note">
+            <Lock size={16} aria-hidden="true" />
+            <span>
+              <strong>{units[lockedTapIdx].shortTitle}</strong> henüz kilitli. Önce{' '}
+              <strong>{gateUnit.shortTitle}</strong> ünitesini bitir.
+              {units.some((u) => !placementMarks[u.id]) && ' Bu konuları biliyorsan seviye sınavıyla da ilerleyebilirsin.'}
+            </span>
+            {units.some((u) => !placementMarks[u.id]) && (
+              <button type="button" className="btn-soft" onClick={onStartPlacement}>
+                Seviye sınavını çöz
+              </button>
+            )}
+          </div>
+        )}
       </div>
 
       {/* Interactive SVG Waterway Canvas */}
@@ -559,6 +598,7 @@ export const WaterwayPath: React.FC<WaterwayPathProps> = ({
             const isDone = completedUnits.includes(unit.id);
             const isHere = idx === renderedIndex && phase === 'idle';
             const isNext = idx === nextRecommendedIdx && !isDone;
+            const isLocked = lockedIds.has(unit.id);
 
             return (
               <g
@@ -574,7 +614,7 @@ export const WaterwayPath: React.FC<WaterwayPathProps> = ({
                 style={{ cursor: phase === 'idle' ? 'pointer' : 'default' }}
                 role="button"
                 tabIndex={0}
-                aria-label={`${unit.shortTitle} konusuna git${
+                aria-label={isLocked ? `${unit.shortTitle} (kilitli)` : `${unit.shortTitle} konusuna git${
                   !isDone && placementMarks[unit.id] === 'eksik'
                     ? ' (önce buna bakalım)'
                     : !isDone && placementMarks[unit.id] === 'tekrar'
@@ -612,15 +652,15 @@ export const WaterwayPath: React.FC<WaterwayPathProps> = ({
                   cy={pt.y + 6}
                   rx="44"
                   ry="20"
-                  fill={isDone ? '#CDE8D7' : '#E7DEC9'}
+                  fill={isDone ? '#CDE8D7' : isLocked ? '#CBD3D6' : '#E7DEC9'}
                 />
                 <ellipse
                   cx={pt.x}
                   cy={pt.y}
                   rx="44"
                   ry="19"
-                  fill={isDone ? '#F0FAF4' : isHere ? '#FFFDF8' : '#FCF9F2'}
-                  stroke={isDone ? '#388E64' : isHere ? subject.accent : '#C8BCA6'}
+                  fill={isDone ? '#F0FAF4' : isLocked ? '#E6EBED' : isHere ? '#FFFDF8' : '#FCF9F2'}
+                  stroke={isDone ? '#388E64' : isLocked ? '#A9B5BA' : isHere ? subject.accent : '#C8BCA6'}
                   strokeWidth={isHere || isNext ? 2.5 : 1.6}
                 />
 
@@ -636,6 +676,10 @@ export const WaterwayPath: React.FC<WaterwayPathProps> = ({
                 {isDone ? (
                   <g transform={`translate(${pt.x + 26}, ${pt.y - 16})`}>
                     <Check size={12} color="#FFFFFF" strokeWidth={3} />
+                  </g>
+                ) : isLocked ? (
+                  <g transform={`translate(${pt.x + 26}, ${pt.y - 16})`}>
+                    <Lock size={12} color="#56666F" strokeWidth={2.6} />
                   </g>
                 ) : (
                   <text
@@ -702,7 +746,7 @@ export const WaterwayPath: React.FC<WaterwayPathProps> = ({
                     textAnchor="middle"
                     className="path-label"
                     fontWeight="700"
-                    fill="#243138"
+                    fill={isLocked ? '#56666F' : '#243138'}
                   >
                     {unit.shortTitle.length > 21
                       ? unit.shortTitle.slice(0, 20) + '…'
@@ -842,7 +886,7 @@ export const WaterwayPath: React.FC<WaterwayPathProps> = ({
           gap: 8,
         }}
       >
-        <span>Herhangi bir konu adasına tıkla — aksolotlun suya dalıp yüzerek oraya gelsin!</span>
+        <span>Açık bir adaya tıkla, aksolotlun yüzerek oraya gelsin! Bir üniteyi bitirince sıradaki açılır.</span>
         <span style={{ color: 'var(--ink-muted)' }}>MEB 2026–2027 Konu Sırası</span>
       </div>
     </div>
