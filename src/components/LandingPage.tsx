@@ -167,7 +167,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ returning, onStart }) 
                 Nasıl çalışır?
               </button>
             </div>
-            <p className="landing-fine">Üyelik ve şifre yok. İlerlemen bu cihazda saklanır.</p>
+            <p className="landing-fine">Ücretsiz. Hesap açmadan da başlayabilirsin.</p>
           </div>
 
           <div className="landing-hero-art">

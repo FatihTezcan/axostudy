@@ -1,0 +1,403 @@
+[
+ {
+  "id": "bil-1-k-01",
+  "konu": "bil-1",
+  "tur": "dy",
+  "s": "Klavye bir çıkış birimidir.",
+  "a": "Yanlış",
+  "x": "Klavyeyle bilgisayara bilgi gireriz, giriş birimidir."
+ },
+ {
+  "id": "bil-1-k-02",
+  "konu": "bil-1",
+  "tur": "dy",
+  "s": "Yapay zekâ yanlış cevap verebilir.",
+  "a": "Doğru",
+  "x": "Bu yüzden cevaplar başka kaynaktan kontrol edilir."
+ },
+ {
+  "id": "bil-1-k-03",
+  "konu": "bil-1",
+  "tur": "dy",
+  "s": "\"Kes\" ile taşınan dosya eski yerinde de kalır.",
+  "a": "Yanlış",
+  "x": "Eski yerinde kalması için \"kopyala\" kullanılır."
+ },
+ {
+  "id": "bil-1-k-04",
+  "konu": "bil-1",
+  "tur": "bosluk",
+  "s": "Bilgisayarı yöneten ana yazılıma ___ sistemi denir.",
+  "a": [
+   "işletim"
+  ],
+  "x": "Diğer programlar işletim sistemi üzerinde çalışır."
+ },
+ {
+  "id": "bil-1-k-05",
+  "konu": "bil-1",
+  "tur": "bosluk",
+  "s": "Dosyaları düzenli tutmaya yarayan bölüme ___ denir.",
+  "a": [
+   "klasör"
+  ],
+  "x": "Klasörlerin içinde başka klasörler de olabilir."
+ },
+ {
+  "id": "bil-1-k-06",
+  "konu": "bil-1",
+  "tur": "eslestirme",
+  "s": "Dosya uzantısını türüyle eşleştir.",
+  "c": [
+   [
+    ".jpg",
+    "Resim"
+   ],
+   [
+    ".mp3",
+    "Ses"
+   ],
+   [
+    ".mp4",
+    "Video"
+   ],
+   [
+    ".docx",
+    "Belge"
+   ]
+  ]
+ },
+ {
+  "id": "bil-2-k-01",
+  "konu": "bil-2",
+  "tur": "dy",
+  "s": "Küçük bir fotoğraf büyütülünce daha net olur.",
+  "a": "Yanlış",
+  "x": "Piksel sayısı artmaz, kareler görünmeye başlar."
+ },
+ {
+  "id": "bil-2-k-02",
+  "konu": "bil-2",
+  "tur": "dy",
+  "s": "Vektörel görsel büyütülünce bozulmaz.",
+  "a": "Doğru",
+  "x": "Çizgi ve şekillerden oluşur, logolar için uygundur."
+ },
+ {
+  "id": "bil-2-k-03",
+  "konu": "bil-2",
+  "tur": "dy",
+  "s": "Slayta anlatacağımız bütün metni yazmalıyız.",
+  "a": "Yanlış",
+  "x": "Slaytta az yazı ve uygun görsel olur."
+ },
+ {
+  "id": "bil-2-k-04",
+  "konu": "bil-2",
+  "tur": "bosluk",
+  "s": "Dijital görüntüyü oluşturan en küçük kareye ___ denir.",
+  "a": [
+   "piksel"
+  ],
+  "x": "Piksel sayısı arttıkça görüntü netleşir."
+ },
+ {
+  "id": "bil-2-k-05",
+  "konu": "bil-2",
+  "tur": "bosluk",
+  "s": "Görselin istenmeyen kenarlarını kesmeye ___ denir.",
+  "a": [
+   "kırpma",
+   "kırpmak"
+  ],
+  "x": "Kırpınca görselin yalnızca gereken kısmı kalır."
+ },
+ {
+  "id": "bil-2-k-06",
+  "konu": "bil-2",
+  "tur": "eslestirme",
+  "s": "İşi uygun programla eşleştir.",
+  "c": [
+   [
+    "Yazılı rapor hazırlamak",
+    "Kelime işlemci"
+   ],
+   [
+    "Sınıfa slaytla anlatmak",
+    "Sunum programı"
+   ],
+   [
+    "Afiş tasarlamak",
+    "Görsel düzenleme programı"
+   ]
+  ]
+ },
+ {
+  "id": "bil-3-k-01",
+  "konu": "bil-3",
+  "tur": "dy",
+  "s": "Wi-Fi ile internet aynı şeydir.",
+  "a": "Yanlış",
+  "x": "Wi-Fi cihazı modeme bağlar. Modemin interneti kesikse sayfa açılmaz."
+ },
+ {
+  "id": "bil-3-k-02",
+  "konu": "bil-3",
+  "tur": "dy",
+  "s": "Arama sonuçlarında ilk sıradaki sonuç reklam olabilir.",
+  "a": "Doğru",
+  "x": "İlk çıkan her sonuç doğru ya da en iyi değildir."
+ },
+ {
+  "id": "bil-3-k-03",
+  "konu": "bil-3",
+  "tur": "dy",
+  "s": "Web tarayıcı ile arama motoru aynı şeydir.",
+  "a": "Yanlış",
+  "x": "Tarayıcı siteleri açan programdır, arama motoru bilgi aramaya yarayan sitedir."
+ },
+ {
+  "id": "bil-3-k-04",
+  "konu": "bil-3",
+  "tur": "bosluk",
+  "s": "Bilgiyi saklayan ve isteyene gönderen güçlü bilgisayara ___ denir.",
+  "a": [
+   "sunucu"
+  ],
+  "x": "Bilgiyi isteyen cihaz ise istemcidir."
+ },
+ {
+  "id": "bil-3-k-05",
+  "konu": "bil-3",
+  "tur": "bosluk",
+  "s": "Okulun içindeki gibi küçük alandaki ağa kısaca ___ denir.",
+  "a": [
+   "LAN"
+  ],
+  "x": "Yerel alan ağı. İnternet ise WAN'ın en büyük örneğidir."
+ },
+ {
+  "id": "bil-3-k-06",
+  "konu": "bil-3",
+  "tur": "eslestirme",
+  "s": "Ağ bileşenini göreviyle eşleştir.",
+  "c": [
+   [
+    "Modem",
+    "Evi internete bağlar"
+   ],
+   [
+    "Yönlendirici",
+    "Veriyi doğru yoldan gönderir"
+   ],
+   [
+    "Erişim noktası",
+    "Wi-Fi yayar"
+   ],
+   [
+    "Anahtar (switch)",
+    "Aynı yerdeki cihazları kabloyla bağlar"
+   ]
+  ]
+ },
+ {
+  "id": "bil-4-k-01",
+  "konu": "bil-4",
+  "tur": "dy",
+  "s": "Siber zorbalık mesajı hemen silinmelidir.",
+  "a": "Yanlış",
+  "x": "Mesaj kanıttır. Ekran görüntüsü alınır ve saklanır."
+ },
+ {
+  "id": "bil-4-k-02",
+  "konu": "bil-4",
+  "tur": "dy",
+  "s": "Doğum tarihi iyi bir paroladır.",
+  "a": "Yanlış",
+  "x": "Kolay tahmin edilir. Güçlü parolada harf, rakam ve işaret karışık olur."
+ },
+ {
+  "id": "bil-4-k-03",
+  "konu": "bil-4",
+  "tur": "dy",
+  "s": "Başkasının fotoğrafını izinsiz paylaşmak bilişim etiğine uymaz.",
+  "a": "Doğru",
+  "x": "Fotoğraf kişisel veridir."
+ },
+ {
+  "id": "bil-4-k-04",
+  "konu": "bil-4",
+  "tur": "bosluk",
+  "s": "Bir eserin sahibine ait olan hakka ___ hakkı denir.",
+  "a": [
+   "telif"
+  ],
+  "x": "© işaretiyle gösterilir."
+ },
+ {
+  "id": "bil-4-k-05",
+  "konu": "bil-4",
+  "tur": "bosluk",
+  "s": "Hesabı korumak için parolaya ek olarak iki ___ doğrulama kullanılır.",
+  "a": [
+   "adımlı",
+   "aşamalı"
+  ],
+  "x": "Parolayı bilen biri bile ikinci adımı geçemez."
+ },
+ {
+  "id": "bil-4-k-06",
+  "konu": "bil-4",
+  "tur": "eslestirme",
+  "s": "Örneği bozulan güvenlik bileşeniyle eşleştir.",
+  "c": [
+   [
+    "Günlüğünün izinsiz okunması",
+    "Gizlilik"
+   ],
+   [
+    "Notlarının izinsiz değiştirilmesi",
+    "Bütünlük"
+   ],
+   [
+    "Sistemin çöküp açılmaması",
+    "Erişilebilirlik"
+   ]
+  ]
+ },
+ {
+  "id": "bil-5-k-01",
+  "konu": "bil-5",
+  "tur": "dy",
+  "s": "Yapay zekâ insan gibi hisseder.",
+  "a": "Yanlış",
+  "x": "Verilerdeki örüntülere göre tahmin yapar, hissetmez."
+ },
+ {
+  "id": "bil-5-k-02",
+  "konu": "bil-5",
+  "tur": "dy",
+  "s": "Öğrenme verisi azsa yapay zekânın tahminleri yanlış olabilir.",
+  "a": "Doğru",
+  "x": "Yalnız kırmızı elma gören model yeşil elmayı tanımayabilir."
+ },
+ {
+  "id": "bil-5-k-03",
+  "konu": "bil-5",
+  "tur": "dy",
+  "s": "Yapay zekâya ev adresimizi yazmak sakıncasızdır.",
+  "a": "Yanlış",
+  "x": "Ad, adres, okul ve parola gibi kişisel veriler yazılmaz."
+ },
+ {
+  "id": "bil-5-k-04",
+  "konu": "bil-5",
+  "tur": "bosluk",
+  "s": "Her fotoğrafa \"elma\", \"muz\" gibi ad verme işine ___ denir.",
+  "a": [
+   "etiketleme"
+  ],
+  "x": "Model bu etiketlerden öğrenir."
+ },
+ {
+  "id": "bil-5-k-05",
+  "konu": "bil-5",
+  "tur": "bosluk",
+  "s": "Kişisel Verilerin Korunması Kanunu'nun kısaltması ___.",
+  "a": [
+   "KVKK",
+   "KVKK'dir",
+   "KVKK'dır"
+  ],
+  "x": "Bilgilerimizin izinsiz kullanılmasını önler."
+ },
+ {
+  "id": "bil-5-k-06",
+  "konu": "bil-5",
+  "tur": "eslestirme",
+  "s": "Yapay zekâ dalını örneğiyle eşleştir.",
+  "c": [
+   [
+    "Görüntü işleme",
+    "Fotoğraftaki çiçeği tanımak"
+   ],
+   [
+    "Doğal dil işleme",
+    "Yazıyı başka dile çevirmek"
+   ],
+   [
+    "Robotik",
+    "Depoda kutu taşıyan makineyi yönetmek"
+   ]
+  ]
+ },
+ {
+  "id": "bil-6-k-01",
+  "konu": "bil-6",
+  "tur": "dy",
+  "s": "Yemek tarifi bir algoritma örneğidir.",
+  "a": "Doğru",
+  "x": "Sıralı ve açık adımlardan oluşur."
+ },
+ {
+  "id": "bil-6-k-02",
+  "konu": "bil-6",
+  "tur": "dy",
+  "s": "\"Dön\" bloğu robotu ilerletir.",
+  "a": "Yanlış",
+  "x": "Yalnızca yönünü değiştirir. İlerlemesi için \"git\" gerekir."
+ },
+ {
+  "id": "bil-6-k-03",
+  "konu": "bil-6",
+  "tur": "dy",
+  "s": "\"Ve\" operatöründe koşullardan birinin doğru olması yeterlidir.",
+  "a": "Yanlış",
+  "x": "\"Ve\" için ikisi de doğru olmalı. Biri yeterliyse \"veya\" kullanılır."
+ },
+ {
+  "id": "bil-6-k-04",
+  "konu": "bil-6",
+  "tur": "bosluk",
+  "s": "puan = 0 iken \"puanı 2 artır\" 3 kez çalışırsa puan ___ olur.",
+  "a": [
+   "6",
+   "altı"
+  ],
+  "x": "2 + 2 + 2 = 6."
+ },
+ {
+  "id": "bil-6-k-05",
+  "konu": "bil-6",
+  "tur": "bosluk",
+  "s": "Aynı adımların tekrarlanmasını sağlayan yapıya ___ denir.",
+  "a": [
+   "döngü"
+  ],
+  "x": "Döngü kodu kısaltır."
+ },
+ {
+  "id": "bil-6-k-06",
+  "konu": "bil-6",
+  "tur": "eslestirme",
+  "s": "Akış şeması şeklini anlamıyla eşleştir.",
+  "c": [
+   [
+    "Oval",
+    "Başla ve bitir"
+   ],
+   [
+    "Dikdörtgen",
+    "İşlem"
+   ],
+   [
+    "Eşkenar dörtgen",
+    "Karar"
+   ],
+   [
+    "Paralelkenar",
+    "Bilgi alma ve yazma"
+   ]
+  ]
+ }
+]

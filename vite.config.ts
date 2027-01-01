@@ -6,4 +6,6 @@ import react from '@vitejs/plugin-react';
 export default defineConfig({
   base: './',
   plugins: [react()],
+  // Geliştirmede sunucu (server/) ayrı çalışır
+  server: { proxy: { '/api': 'http://127.0.0.1:3001' } },
 });

@@ -1,0 +1,564 @@
+[
+ {
+  "id": "eng-1-k-01",
+  "konu": "eng-1",
+  "tur": "dy",
+  "s": "\"He like chess.\" cümlesi doğrudur.",
+  "a": "Yanlış",
+  "x": "he, she, it ile fiil -s alır: He likes chess."
+ },
+ {
+  "id": "eng-1-k-02",
+  "konu": "eng-1",
+  "tur": "dy",
+  "s": "\"You mustn't run.\" bir yasak bildirir.",
+  "a": "Doğru",
+  "x": "Mustn't yasak anlatır: Koşmamalısın."
+ },
+ {
+  "id": "eng-1-k-03",
+  "konu": "eng-1",
+  "tur": "bosluk",
+  "s": "I want to read books, so I go to the ___. (kütüphane)",
+  "a": [
+   "library"
+  ],
+  "x": "Library kütüphane demektir."
+ },
+ {
+  "id": "eng-1-k-04",
+  "konu": "eng-1",
+  "tur": "bosluk",
+  "s": "Ali and I ___ in the chess club. (am / is / are)",
+  "a": [
+   "are"
+  ],
+  "x": "\"Ali and I\" biz (we) demektir, we ile are kullanılır."
+ },
+ {
+  "id": "eng-1-k-05",
+  "konu": "eng-1",
+  "tur": "bosluk",
+  "s": "She is ___ art club member. (a / an)",
+  "a": [
+   "an"
+  ],
+  "x": "\"Art\" ünlü sesle başlar, an gelir."
+ },
+ {
+  "id": "eng-1-k-06",
+  "konu": "eng-1",
+  "tur": "eslestirme",
+  "s": "Kelimeyi anlamıyla eşleştir.",
+  "c": [
+   [
+    "canteen",
+    "kantin"
+   ],
+   [
+    "coach",
+    "antrenör"
+   ],
+   [
+    "notice board",
+    "ilan panosu"
+   ],
+   [
+    "noise",
+    "gürültü"
+   ]
+  ]
+ },
+ {
+  "id": "eng-2-k-01",
+  "konu": "eng-2",
+  "tur": "dy",
+  "s": "\"Half past eight\" saat 07.30 demektir.",
+  "a": "Yanlış",
+  "x": "8'i yarım geçiyor: 08.30."
+ },
+ {
+  "id": "eng-2-k-02",
+  "konu": "eng-2",
+  "tur": "dy",
+  "s": "\"There are three books.\" cümlesi doğrudur.",
+  "a": "Doğru",
+  "x": "Birden çok varlıkta There are kullanılır."
+ },
+ {
+  "id": "eng-2-k-03",
+  "konu": "eng-2",
+  "tur": "bosluk",
+  "s": "It is 10.45. It is quarter ___ eleven. (past / to)",
+  "a": [
+   "to"
+  ],
+  "x": "11'e çeyrek var: to, \"var\" anlamı verir."
+ },
+ {
+  "id": "eng-2-k-04",
+  "konu": "eng-2",
+  "tur": "bosluk",
+  "s": "Can I ___ your pen? (ödünç almak)",
+  "a": [
+   "borrow"
+  ],
+  "x": "Borrow ödünç almak, lend ödünç vermektir."
+ },
+ {
+  "id": "eng-2-k-05",
+  "konu": "eng-2",
+  "tur": "bosluk",
+  "s": "The day after Monday is ___.",
+  "a": [
+   "Tuesday"
+  ],
+  "x": "Pazartesiden sonra salı gelir."
+ },
+ {
+  "id": "eng-2-k-06",
+  "konu": "eng-2",
+  "tur": "eslestirme",
+  "s": "Saati okunuşuyla eşleştir.",
+  "c": [
+   [
+    "07.00",
+    "seven o'clock"
+   ],
+   [
+    "09.15",
+    "quarter past nine"
+   ],
+   [
+    "12.20",
+    "twenty past twelve"
+   ],
+   [
+    "08.45",
+    "quarter to nine"
+   ]
+  ]
+ },
+ {
+  "id": "eng-3-k-01",
+  "konu": "eng-3",
+  "tur": "dy",
+  "s": "\"She don't like tea.\" cümlesi doğrudur.",
+  "a": "Yanlış",
+  "x": "he, she, it ile doesn't gelir: She doesn't like tea."
+ },
+ {
+  "id": "eng-3-k-02",
+  "konu": "eng-3",
+  "tur": "dy",
+  "s": "\"He is never late.\" cümlesi doğrudur.",
+  "a": "Doğru",
+  "x": "Never, be fiilinden sonra gelir."
+ },
+ {
+  "id": "eng-3-k-03",
+  "konu": "eng-3",
+  "tur": "bosluk",
+  "s": "She reads a book, ___ she? (doesn't / don't)",
+  "a": [
+   "doesn't",
+   "doesnt",
+   "does not"
+  ],
+  "x": "Olumlu cümlenin soru eki olumsuz olur."
+ },
+ {
+  "id": "eng-3-k-04",
+  "konu": "eng-3",
+  "tur": "bosluk",
+  "s": "This is Ali's bag. It is ___ bag. (his / her)",
+  "a": [
+   "his"
+  ],
+  "x": "Sahibi erkek olduğu için his kullanılır."
+ },
+ {
+  "id": "eng-3-k-05",
+  "konu": "eng-3",
+  "tur": "bosluk",
+  "s": "Her gün yaptığın bir iş için: I ___ read before bed. (her zaman)",
+  "a": [
+   "always"
+  ],
+  "x": "Always her zaman demektir ve fiilden önce gelir."
+ },
+ {
+  "id": "eng-3-k-06",
+  "konu": "eng-3",
+  "tur": "eslestirme",
+  "s": "Kıyafeti anlamıyla eşleştir.",
+  "c": [
+   [
+    "gloves",
+    "eldiven"
+   ],
+   [
+    "scarf",
+    "atkı"
+   ],
+   [
+    "skirt",
+    "etek"
+   ],
+   [
+    "raincoat",
+    "yağmurluk"
+   ]
+  ]
+ },
+ {
+  "id": "eng-4-k-01",
+  "konu": "eng-4",
+  "tur": "dy",
+  "s": "\"She is brushing her teeth now.\" şu an yapılan bir işi anlatır.",
+  "a": "Doğru",
+  "x": "am / is / are + fiil-ing şimdiki zamandır."
+ },
+ {
+  "id": "eng-4-k-02",
+  "konu": "eng-4",
+  "tur": "dy",
+  "s": "\"It is my.\" cümlesi doğrudur.",
+  "a": "Yanlış",
+  "x": "İsim yoksa mine kullanılır: It is mine."
+ },
+ {
+  "id": "eng-4-k-03",
+  "konu": "eng-4",
+  "tur": "bosluk",
+  "s": "Look! They ___ playing football. (am / is / are)",
+  "a": [
+   "are"
+  ],
+  "x": "They ile are kullanılır."
+ },
+ {
+  "id": "eng-4-k-04",
+  "konu": "eng-4",
+  "tur": "bosluk",
+  "s": "swim → ___ (-ing ekle)",
+  "a": [
+   "swimming"
+  ],
+  "x": "Son harf tekrar edilir."
+ },
+ {
+  "id": "eng-4-k-05",
+  "konu": "eng-4",
+  "tur": "bosluk",
+  "s": "My mother's sister is my ___.",
+  "a": [
+   "aunt"
+  ],
+  "x": "Annenin kız kardeşi teyzedir: aunt."
+ },
+ {
+  "id": "eng-4-k-06",
+  "konu": "eng-4",
+  "tur": "eslestirme",
+  "s": "Hobiyi anlamıyla eşleştir.",
+  "c": [
+   [
+    "cycling",
+    "bisiklete binme"
+   ],
+   [
+    "fishing",
+    "balık tutma"
+   ],
+   [
+    "camping",
+    "kamp yapma"
+   ],
+   [
+    "cooking",
+    "yemek pişirme"
+   ]
+  ]
+ },
+ {
+  "id": "eng-5-k-01",
+  "konu": "eng-5",
+  "tur": "dy",
+  "s": "\"The house is more bigger than the flat.\" cümlesi doğrudur.",
+  "a": "Yanlış",
+  "x": "Kısa sıfat yalnızca -er alır: bigger than."
+ },
+ {
+  "id": "eng-5-k-02",
+  "konu": "eng-5",
+  "tur": "dy",
+  "s": "\"Anna's bicycle\" Anna'nın bisikleti demektir.",
+  "a": "Doğru",
+  "x": "'s burada sahiplik bildirir."
+ },
+ {
+  "id": "eng-5-k-03",
+  "konu": "eng-5",
+  "tur": "bosluk",
+  "s": "This flat is ___ than that one. (good)",
+  "a": [
+   "better"
+  ],
+  "x": "Good düzensizdir: good, better."
+ },
+ {
+  "id": "eng-5-k-04",
+  "konu": "eng-5",
+  "tur": "bosluk",
+  "s": "There ___ two museums in the city. (is / are)",
+  "a": [
+   "are"
+  ],
+  "x": "Birden çok müze olduğu için are kullanılır."
+ },
+ {
+  "id": "eng-5-k-05",
+  "konu": "eng-5",
+  "tur": "bosluk",
+  "s": "The bank is ___ the school and the park. (arasında)",
+  "a": [
+   "between"
+  ],
+  "x": "Between arasında demektir."
+ },
+ {
+  "id": "eng-5-k-06",
+  "konu": "eng-5",
+  "tur": "eslestirme",
+  "s": "Eşyayı bulunduğu yerle eşleştir.",
+  "c": [
+   [
+    "oven",
+    "kitchen"
+   ],
+   [
+    "wardrobe",
+    "bedroom"
+   ],
+   [
+    "sofa",
+    "sitting room"
+   ],
+   [
+    "car",
+    "garage"
+   ]
+  ]
+ },
+ {
+  "id": "eng-6-k-01",
+  "konu": "eng-6",
+  "tur": "dy",
+  "s": "\"How much eggs?\" sorusu doğrudur.",
+  "a": "Yanlış",
+  "x": "Yumurta sayılır: How many eggs?"
+ },
+ {
+  "id": "eng-6-k-02",
+  "konu": "eng-6",
+  "tur": "dy",
+  "s": "\"Can I pay in cash?\" izin istemek için kullanılır.",
+  "a": "Doğru",
+  "x": "Can I ... ? izin sorar."
+ },
+ {
+  "id": "eng-6-k-03",
+  "konu": "eng-6",
+  "tur": "bosluk",
+  "s": "How ___ milk do you want? (many / much)",
+  "a": [
+   "much"
+  ],
+  "x": "Süt tek tek sayılamaz, much kullanılır."
+ },
+ {
+  "id": "eng-6-k-04",
+  "konu": "eng-6",
+  "tur": "bosluk",
+  "s": "She ___ got a recipe. (have / has)",
+  "a": [
+   "has"
+  ],
+  "x": "he, she, it ile has got kullanılır."
+ },
+ {
+  "id": "eng-6-k-05",
+  "konu": "eng-6",
+  "tur": "bosluk",
+  "s": "I'd like ___ soup, please. (some / any)",
+  "a": [
+   "some"
+  ],
+  "x": "Olumlu cümlede some kullanılır."
+ },
+ {
+  "id": "eng-6-k-06",
+  "konu": "eng-6",
+  "tur": "eslestirme",
+  "s": "Tarif fiilini anlamıyla eşleştir.",
+  "c": [
+   [
+    "cut",
+    "kesmek"
+   ],
+   [
+    "mix",
+    "karıştırmak"
+   ],
+   [
+    "boil",
+    "kaynatmak"
+   ],
+   [
+    "taste",
+    "tadına bakmak"
+   ]
+  ]
+ },
+ {
+  "id": "eng-7-k-01",
+  "konu": "eng-7",
+  "tur": "dy",
+  "s": "A whale is a fish.",
+  "a": "Yanlış",
+  "x": "Balina memelidir: A whale is a mammal."
+ },
+ {
+  "id": "eng-7-k-02",
+  "konu": "eng-7",
+  "tur": "dy",
+  "s": "Penguins can't fly, but they can swim.",
+  "a": "Doğru",
+  "x": "Penguenler kuştur ama uçamaz, iyi yüzer."
+ },
+ {
+  "id": "eng-7-k-03",
+  "konu": "eng-7",
+  "tur": "bosluk",
+  "s": "The lion is faster ___ the zebra.",
+  "a": [
+   "than"
+  ],
+  "x": "İki varlık karşılaştırılırken than kullanılır."
+ },
+ {
+  "id": "eng-7-k-04",
+  "konu": "eng-7",
+  "tur": "bosluk",
+  "s": "The cheetah is the ___ animal on land. (fast)",
+  "a": [
+   "fastest"
+  ],
+  "x": "Üç ve daha çok varlık içinde \"en\" için the -est kullanılır."
+ },
+ {
+  "id": "eng-7-k-05",
+  "konu": "eng-7",
+  "tur": "bosluk",
+  "s": "You ___ feed the animals. It's forbidden. (must / mustn't)",
+  "a": [
+   "mustn't",
+   "mustnt",
+   "must not"
+  ],
+  "x": "Yasak mustn't ile anlatılır."
+ },
+ {
+  "id": "eng-7-k-06",
+  "konu": "eng-7",
+  "tur": "eslestirme",
+  "s": "Hayvanı türüyle eşleştir.",
+  "c": [
+   [
+    "eagle",
+    "bird"
+   ],
+   [
+    "snake",
+    "reptile"
+   ],
+   [
+    "bee",
+    "insect"
+   ],
+   [
+    "bear",
+    "mammal"
+   ]
+  ]
+ },
+ {
+  "id": "eng-8-k-01",
+  "konu": "eng-8",
+  "tur": "dy",
+  "s": "\"I am going to visit Van.\" bir planı anlatır.",
+  "a": "Doğru",
+  "x": "Be going to, önceden yapılmış planları anlatır."
+ },
+ {
+  "id": "eng-8-k-02",
+  "konu": "eng-8",
+  "tur": "dy",
+  "s": "\"Dessert\" çöl demektir.",
+  "a": "Yanlış",
+  "x": "Çöl desert, tatlı ise dessert diye yazılır."
+ },
+ {
+  "id": "eng-8-k-03",
+  "konu": "eng-8",
+  "tur": "dy",
+  "s": "\"She is going to visits her aunt.\" cümlesi doğrudur.",
+  "a": "Yanlış",
+  "x": "going to'dan sonra fiil yalın gelir: visit."
+ },
+ {
+  "id": "eng-8-k-04",
+  "konu": "eng-8",
+  "tur": "bosluk",
+  "s": "We ___ going to travel by train. (am / is / are)",
+  "a": [
+   "are"
+  ],
+  "x": "We ile are kullanılır."
+ },
+ {
+  "id": "eng-8-k-05",
+  "konu": "eng-8",
+  "tur": "bosluk",
+  "s": "The season after winter is ___.",
+  "a": [
+   "spring"
+  ],
+  "x": "Kıştan sonra ilkbahar gelir."
+ },
+ {
+  "id": "eng-8-k-06",
+  "konu": "eng-8",
+  "tur": "eslestirme",
+  "s": "Yeryüzü şeklini anlamıyla eşleştir.",
+  "c": [
+   [
+    "island",
+    "ada"
+   ],
+   [
+    "lake",
+    "göl"
+   ],
+   [
+    "valley",
+    "vadi"
+   ],
+   [
+    "desert",
+    "çöl"
+   ]
+  ]
+ }
+]

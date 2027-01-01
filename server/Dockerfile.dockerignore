@@ -1,0 +1,6 @@
+**
+!server/package.json
+!server/package-lock.json
+!server/migrations
+!server/src
+!kaynaklar/*/*.json

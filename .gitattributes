@@ -1,0 +1,5 @@
+# "Download ZIP" ve git archive ile alınan teslim paketine girmeyen dosyalar (repoda dururlar)
+.claude export-ignore
+IS_BOLUMU.md export-ignore
+NOTLAR.md export-ignore
+.gitattributes export-ignore

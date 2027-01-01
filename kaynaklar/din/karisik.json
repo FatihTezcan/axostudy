@@ -1,0 +1,347 @@
+[
+ {
+  "id": "din-1-k-01",
+  "konu": "din-1",
+  "tur": "dy",
+  "s": "Tevhit, Allah'ın bir olduğuna, eşi ve benzeri olmadığına inanmaktır.",
+  "a": "Doğru",
+  "x": "Tevhit, İslam'ın temelidir."
+ },
+ {
+  "id": "din-1-k-02",
+  "konu": "din-1",
+  "tur": "dy",
+  "s": "İhlas suresi 3 ayettir.",
+  "a": "Yanlış",
+  "x": "İhlas 4 ayettir. 3 ayet olan sure Kevser'dir."
+ },
+ {
+  "id": "din-1-k-03",
+  "konu": "din-1",
+  "tur": "dy",
+  "s": "Mevsimlerin aynı sırayla tekrar etmesi evrendeki düzene örnektir.",
+  "a": "Doğru",
+  "x": "Düzende ölçü, uyum ve süreklilik vardır."
+ },
+ {
+  "id": "din-1-k-04",
+  "konu": "din-1",
+  "tur": "bosluk",
+  "s": "Allah'ın güzel isimlerine Esmaül ___ denir.",
+  "a": [
+   "Hüsna"
+  ],
+  "x": "\"En güzel isimler Allah'ındır.\" (A'râf suresi, 180)"
+ },
+ {
+  "id": "din-1-k-05",
+  "konu": "din-1",
+  "tur": "bosluk",
+  "s": "İhlas kelimesi samimiyet ve ___ demektir.",
+  "a": [
+   "içtenlik"
+  ],
+  "x": "Sure, Allah'a samimi bir kalple inanmayı öğretir."
+ },
+ {
+  "id": "din-1-k-06",
+  "konu": "din-1",
+  "tur": "eslestirme",
+  "s": "Allah'ın ismini anlamıyla eşleştir.",
+  "c": [
+   [
+    "Hâlık",
+    "Yaratan, yoktan var eden"
+   ],
+   [
+    "Rezzâk",
+    "Bütün canlılara rızık veren"
+   ],
+   [
+    "Alîm",
+    "Her şeyi bilen"
+   ],
+   [
+    "Semî",
+    "Her şeyi işiten"
+   ]
+  ]
+ },
+ {
+  "id": "din-2-k-01",
+  "konu": "din-2",
+  "tur": "dy",
+  "s": "Vitir namazı farzdır.",
+  "a": "Yanlış",
+  "x": "Vitir namazı vaciptir."
+ },
+ {
+  "id": "din-2-k-02",
+  "konu": "din-2",
+  "tur": "dy",
+  "s": "Kıbleye yönelmek namazın hazırlık şartlarındandır.",
+  "a": "Doğru",
+  "x": "Buna istikbal-i kıble denir."
+ },
+ {
+  "id": "din-2-k-03",
+  "konu": "din-2",
+  "tur": "dy",
+  "s": "Ezan ile kamet aynı zamanda okunur.",
+  "a": "Yanlış",
+  "x": "Ezan vaktin girdiğini haber verir, kamet farz namaza başlarken okunur."
+ },
+ {
+  "id": "din-2-k-04",
+  "konu": "din-2",
+  "tur": "bosluk",
+  "s": "Sabah namazının farzı ___ rekâttır.",
+  "a": [
+   "2",
+   "iki"
+  ],
+  "x": "Sabah namazında 2 sünnet, 2 farz vardır."
+ },
+ {
+  "id": "din-2-k-05",
+  "konu": "din-2",
+  "tur": "bosluk",
+  "s": "Ayakta durma, rükû ve iki secdeden oluşan namaz bölümüne ___ denir.",
+  "a": [
+   "rekât",
+   "rekat"
+  ],
+  "x": "Farzların toplamı günde 17 rekâttır."
+ },
+ {
+  "id": "din-2-k-06",
+  "konu": "din-2",
+  "tur": "eslestirme",
+  "s": "Kavramı anlamıyla eşleştir.",
+  "c": [
+   [
+    "Kıyam",
+    "Ayakta durmak"
+   ],
+   [
+    "Kıraat",
+    "Kur'an'dan bir bölüm okumak"
+   ],
+   [
+    "Rükû",
+    "Öne eğilmek"
+   ],
+   [
+    "Niyet",
+    "Hangi namazı kılacağını kalben belirlemek"
+   ]
+  ]
+ },
+ {
+  "id": "din-3-k-01",
+  "konu": "din-3",
+  "tur": "dy",
+  "s": "Meal, Kur'an'ın aslıdır.",
+  "a": "Yanlış",
+  "x": "Meal bir çeviridir. Kur'an'ın aslı Arapçadır."
+ },
+ {
+  "id": "din-3-k-02",
+  "konu": "din-3",
+  "tur": "dy",
+  "s": "Kur'an yaklaşık 23 yılda parça parça indirilmiştir.",
+  "a": "Doğru",
+  "x": "Olaylara ve ihtiyaçlara göre indirilmiştir."
+ },
+ {
+  "id": "din-3-k-03",
+  "konu": "din-3",
+  "tur": "dy",
+  "s": "Kur'an'ın en kısa suresi İhlas'tır.",
+  "a": "Yanlış",
+  "x": "En kısa sure 3 ayetlik Kevser suresidir."
+ },
+ {
+  "id": "din-3-k-04",
+  "konu": "din-3",
+  "tur": "bosluk",
+  "s": "Kur'an-ı Kerim'de ___ sure vardır.",
+  "a": [
+   "114"
+  ],
+  "x": "İlki Fatiha, sonuncusu Nas suresidir."
+ },
+ {
+  "id": "din-3-k-05",
+  "konu": "din-3",
+  "tur": "bosluk",
+  "s": "Kur'an'ın en küçük bölümüne ___ denir.",
+  "a": [
+   "ayet"
+  ],
+  "x": "Ayetler sureleri oluşturur."
+ },
+ {
+  "id": "din-3-k-06",
+  "konu": "din-3",
+  "tur": "eslestirme",
+  "s": "Kavramı anlamıyla eşleştir.",
+  "c": [
+   [
+    "Tefsir",
+    "Ayetleri açıklayan eser"
+   ],
+   [
+    "Hafız",
+    "Kur'an'ın tamamını ezberleyen kişi"
+   ],
+   [
+    "Vahiy",
+    "Allah'ın mesajını peygamberlerine iletmesi"
+   ],
+   [
+    "Cüz",
+    "Yaklaşık 20 sayfalık bölüm"
+   ]
+  ]
+ },
+ {
+  "id": "din-4-k-01",
+  "konu": "din-4",
+  "tur": "dy",
+  "s": "Peygamberler melektir.",
+  "a": "Yanlış",
+  "x": "Peygamberler insandır. Onlara vahyi melek getirir."
+ },
+ {
+  "id": "din-4-k-02",
+  "konu": "din-4",
+  "tur": "dy",
+  "s": "Son peygamber Hz. Muhammed'dir.",
+  "a": "Doğru",
+  "x": "Ona bu anlamda Hâtemü'l-enbiya denir."
+ },
+ {
+  "id": "din-4-k-03",
+  "konu": "din-4",
+  "tur": "dy",
+  "s": "Kureyş bir şehrin adıdır.",
+  "a": "Yanlış",
+  "x": "Kureyş, Mekke'de yaşayan bir kabilenin adıdır."
+ },
+ {
+  "id": "din-4-k-04",
+  "konu": "din-4",
+  "tur": "bosluk",
+  "s": "Balığın karnında kalınca dua edip tövbe eden peygamber Hz. ___.",
+  "a": [
+   "Yunus",
+   "Yunus'tur"
+  ],
+  "x": "Bu kıssa umudu kaybetmemeyi öğretir."
+ },
+ {
+  "id": "din-4-k-05",
+  "konu": "din-4",
+  "tur": "bosluk",
+  "s": "Kur'an'da adı geçen ___ peygamber vardır.",
+  "a": [
+   "25",
+   "yirmi beş"
+  ],
+  "x": "İlk peygamber Hz. Âdem'dir."
+ },
+ {
+  "id": "din-4-k-06",
+  "konu": "din-4",
+  "tur": "eslestirme",
+  "s": "Kitabı gönderildiği peygamberle eşleştir.",
+  "c": [
+   [
+    "Tevrat",
+    "Hz. Musa"
+   ],
+   [
+    "Zebur",
+    "Hz. Davud"
+   ],
+   [
+    "İncil",
+    "Hz. İsa"
+   ],
+   [
+    "Kur'an",
+    "Hz. Muhammed"
+   ]
+  ]
+ },
+ {
+  "id": "din-5-k-01",
+  "konu": "din-5",
+  "tur": "dy",
+  "s": "Hutbe okunan merdivenli yere mihrap denir.",
+  "a": "Yanlış",
+  "x": "Orası minberdir. Mihrap, imamın namaz kıldırdığı oyuk bölümdür."
+ },
+ {
+  "id": "din-5-k-02",
+  "konu": "din-5",
+  "tur": "dy",
+  "s": "Selimiye Camii, Mimar Sinan'ın ustalık eseridir.",
+  "a": "Doğru",
+  "x": "Edirne'dedir ve UNESCO Dünya Mirası Listesi'ndedir."
+ },
+ {
+  "id": "din-5-k-03",
+  "konu": "din-5",
+  "tur": "dy",
+  "s": "Külliye, caminin çevresinde kurulan yapılar topluluğudur.",
+  "a": "Doğru",
+  "x": "Medrese, imaret ve darüşşifa bu yapılardandır."
+ },
+ {
+  "id": "din-5-k-04",
+  "konu": "din-5",
+  "tur": "bosluk",
+  "s": "Arap harfleriyle güzel yazı yazma sanatına ___ denir.",
+  "a": [
+   "hat",
+   "hat sanatı"
+  ],
+  "x": "Camilerde ayetler hat sanatıyla yazılır."
+ },
+ {
+  "id": "din-5-k-05",
+  "konu": "din-5",
+  "tur": "bosluk",
+  "s": "Cami avlusunda abdest alınan musluklu yapıya ___ denir.",
+  "a": [
+   "şadırvan"
+  ],
+  "x": "Ücretsiz su dağıtılan yapı ise sebildir."
+ },
+ {
+  "id": "din-5-k-06",
+  "konu": "din-5",
+  "tur": "eslestirme",
+  "s": "Yapıyı göreviyle eşleştir.",
+  "c": [
+   [
+    "Medrese",
+    "Eğitim yapılan okul"
+   ],
+   [
+    "İmaret",
+    "Yoksullara yemek verilen yer"
+   ],
+   [
+    "Darüşşifa",
+    "Hastaların tedavi edildiği yer"
+   ],
+   [
+    "Minare",
+    "Ezan okunan kule"
+   ]
+  ]
+ }
+]

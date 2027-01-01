@@ -10,10 +10,12 @@ import {
   FileText,
   Gauge,
   RotateCcw,
+  Shuffle,
   XCircle,
 } from 'lucide-react';
 import type { AnswerRecord, CurriculumUnit, QuizQuestion, SubjectMeta } from '../types';
 import {
+  mixedQuestions,
   subjectPdfUrl,
   testScores,
   unitLevelCheck,
@@ -63,6 +65,8 @@ interface UnitHubProps {
   onStartTest: (testNo?: number) => void;
   /** Yanlışlarım: verilen soruları tekrar çöz */
   onStartReview: (questions: QuizQuestion[]) => void;
+  /** Karışık alıştırma: doğru/yanlış, boşluk doldurma ve eşleştirme soruları */
+  onStartPractice: (questions: QuizQuestion[]) => void;
   /** Okuma ödevinden gelindiyse notlar açık başlar */
   initialTab?: HubTab;
   /** Bekleyen okuma ödevi varsa: notların altındaki "Okudum" */
@@ -568,11 +572,20 @@ export const CoverStack: React.FC<{
   </div>
   );
 
-export const UnitHub: React.FC<UnitHubProps> = ({ subject, unit, completed, answerLog, onBack, onStartTest, onStartReview, initialTab, onMarkRead, placement, onSavePlacement }) => {
+export const UnitHub: React.FC<UnitHubProps> = ({ subject, unit, completed, answerLog, onBack, onStartTest, onStartReview, onStartPractice, initialTab, onMarkRead, placement, onSavePlacement }) => {
   const notes = useMemo(() => unitNotes(unit), [unit]);
   const tests = useMemo(() => unitTestNumbers(unit), [unit]);
   const scores = useMemo(() => testScores(unit, answerLog), [unit, answerLog]);
   const wrong = useMemo(() => wrongQuestions(unit, answerLog), [unit, answerLog]);
+  const mixed = useMemo(() => mixedQuestions(unit), [unit]);
+  /** En çok 12 soru: önce hiç çözülmeyenler, sonra en eski çözülenler */
+  const startPractice = () => {
+    const last = new Map(answerLog.map((a) => [a.questionId, a.at]));
+    const picked = new Set(
+      [...mixed].sort((a, b) => (last.get(a.id) ?? '').localeCompare(last.get(b.id) ?? '')).slice(0, REVIEW_SIZE)
+    );
+    onStartPractice(mixed.filter((q) => picked.has(q)));
+  };
   const levelCount = useMemo(() => unitLevelCheck(unit)?.questions.length ?? 0, [unit]);
   const pdfUrl = subjectPdfUrl(unit.subject);
   // null: içerik kartları; biri seçilince yalnız o açılır
@@ -767,6 +780,20 @@ export const UnitHub: React.FC<UnitHubProps> = ({ subject, unit, completed, answ
                   <span style={{ flex: 1, textAlign: 'left' }}>
                     <strong style={{ display: 'block', fontSize: 15 }}>Mini Test</strong>
                     <span style={{ fontSize: 12.5, color: 'var(--ink-secondary)' }}>{unit.questions.length} soru</span>
+                  </span>
+                  <ArrowRight size={16} color="var(--ink-muted)" />
+                </button>
+              )}
+              {mixed.length > 0 && (
+                <button type="button" className="hub-test hub-mixed" onClick={startPractice}>
+                  <span className="hub-test-no" style={{ background: subject.accent }}>
+                    <Shuffle size={16} />
+                  </span>
+                  <span style={{ flex: 1, textAlign: 'left' }}>
+                    <strong style={{ display: 'block', fontSize: 15 }}>Karışık Alıştırma</strong>
+                    <span style={{ fontSize: 12.5, color: 'var(--ink-secondary)' }}>
+                      Doğru/yanlış, boşluk doldurma ve eşleştirme · {Math.min(mixed.length, REVIEW_SIZE)} soru
+                    </span>
                   </span>
                   <ArrowRight size={16} color="var(--ink-muted)" />
                 </button>

@@ -60,6 +60,16 @@ Her konunun okulda işlendiği haftalar `kaynak/*.md` dosyalarının başındaki
 | Bilişim | 5. Yapay Zekâ | 20-23 |
 | Bilişim | 6. Yazılım Tasarımı ve Programlama | 24-36 |
 
+## Karışık alıştırmalar
+
+Her derste `karisik.md` dosyası doğru/yanlış, boşluk doldurma ve eşleştirme sorularını tutar (7 derste 302 soru). Düzenledikten sonra:
+
+```bash
+python3 kaynaklar/karisik_derle.py    # karisik.md → karisik.json (kontrol ederek)
+```
+
+Bu soruları henüz bir öğretmen incelemedi.
+
 ## Fen Bilimleri (5. sınıf)
 
 ### Resmî kaynaklar (MEB)

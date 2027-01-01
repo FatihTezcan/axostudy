@@ -1,0 +1,892 @@
+[
+ {
+  "id": "fen-1-1-k-01",
+  "konu": "fen-1-1",
+  "tur": "dy",
+  "s": "Güneş bir gezegendir.",
+  "a": "Yanlış",
+  "x": "Güneş, kendi ışığını ve ısısını üreten bir yıldızdır."
+ },
+ {
+  "id": "fen-1-1-k-02",
+  "konu": "fen-1-1",
+  "tur": "dy",
+  "s": "Güneş kendi ekseni etrafında döner.",
+  "a": "Doğru",
+  "x": "Güneş lekelerinin yer değiştirmesi bunun kanıtıdır."
+ },
+ {
+  "id": "fen-1-1-k-03",
+  "konu": "fen-1-1",
+  "tur": "bosluk",
+  "s": "Güneş'in görünür yüzeyindeki daha koyu bölgelere Güneş ___ denir.",
+  "a": [
+   "lekesi",
+   "lekeleri"
+  ],
+  "x": "Çevresinden daha az sıcak oldukları için koyu görünürler."
+ },
+ {
+  "id": "fen-1-1-k-04",
+  "konu": "fen-1-1",
+  "tur": "eslestirme",
+  "s": "Günlük gözlemi açıklamasıyla eşleştir.",
+  "c": [
+   [
+    "Güneş'in küçük görünmesi",
+    "Çok uzakta olması"
+   ],
+   [
+    "Lekelerin yer değiştirmesi",
+    "Güneş'in dönmesi"
+   ],
+   [
+    "Lekelerin koyu görünmesi",
+    "Çevresinden az sıcak olması"
+   ]
+  ]
+ },
+ {
+  "id": "fen-1-2-k-01",
+  "konu": "fen-1-2",
+  "tur": "dy",
+  "s": "Ay kendi ışığını üretir.",
+  "a": "Yanlış",
+  "x": "Ay, Güneş'ten aldığı ışığı yansıtır."
+ },
+ {
+  "id": "fen-1-2-k-02",
+  "konu": "fen-1-2",
+  "tur": "dy",
+  "s": "Dünya'dan Ay'ın hep aynı yüzünü görürüz.",
+  "a": "Doğru",
+  "x": "Ay'ın dönme ve dolanma süreleri eşittir."
+ },
+ {
+  "id": "fen-1-2-k-03",
+  "konu": "fen-1-2",
+  "tur": "bosluk",
+  "s": "Ay'ın yüzeyinde göktaşı çarpmalarıyla oluşan çukurlara ___ denir.",
+  "a": [
+   "krater"
+  ],
+  "x": "Ay'ın yüzeyi kraterlerle kaplıdır."
+ },
+ {
+  "id": "fen-1-2-k-04",
+  "konu": "fen-1-2",
+  "tur": "eslestirme",
+  "s": "Ay'ın evresini Dünya'dan görünüşüyle eşleştir.",
+  "c": [
+   [
+    "Yeni Ay",
+    "Görünmez"
+   ],
+   [
+    "Hilal",
+    "İnce bir yay"
+   ],
+   [
+    "İlk Dördün",
+    "Sağ yarısı aydınlık"
+   ],
+   [
+    "Dolunay",
+    "Tamamı aydınlık"
+   ]
+  ]
+ },
+ {
+  "id": "fen-1-3-k-01",
+  "konu": "fen-1-3",
+  "tur": "dy",
+  "s": "Gece ve gündüz, Güneş'in Dünya etrafında dolanmasıyla oluşur.",
+  "a": "Yanlış",
+  "x": "Dünya'nın kendi ekseni etrafında dönmesiyle oluşur."
+ },
+ {
+  "id": "fen-1-3-k-02",
+  "konu": "fen-1-3",
+  "tur": "dy",
+  "s": "Ay, Dünya ile birlikte Güneş'in etrafında da dolanır.",
+  "a": "Doğru",
+  "x": "Ay, Dünya etrafında dolanırken Dünya'nın yolculuğuna da katılır."
+ },
+ {
+  "id": "fen-1-3-k-03",
+  "konu": "fen-1-3",
+  "tur": "bosluk",
+  "s": "Güneş, Dünya ve Ay içinde hacmi en küçük olan ___.",
+  "a": [
+   "Ay",
+   "Ay'dır"
+  ],
+  "x": "Büyükten küçüğe sıralama Güneş, Dünya, Ay'dır."
+ },
+ {
+  "id": "fen-1-3-k-04",
+  "konu": "fen-1-3",
+  "tur": "eslestirme",
+  "s": "Hareketi yaklaşık süresiyle eşleştir.",
+  "c": [
+   [
+    "Dünya'nın kendi etrafında dönmesi",
+    "1 gün"
+   ],
+   [
+    "Ay'ın Dünya etrafında dolanması",
+    "27 gün"
+   ],
+   [
+    "Dünya'nın Güneş etrafında dolanması",
+    "365 gün"
+   ]
+  ]
+ },
+ {
+  "id": "fen-2-1-k-01",
+  "konu": "fen-2-1",
+  "tur": "dy",
+  "s": "Kuvvetin birimi kilogramdır.",
+  "a": "Yanlış",
+  "x": "Kuvvetin birimi newtondur (N). Kilogram kütle birimidir."
+ },
+ {
+  "id": "fen-2-1-k-02",
+  "konu": "fen-2-1",
+  "tur": "dy",
+  "s": "Kuvvet bir cismin şeklini değiştirebilir.",
+  "a": "Doğru",
+  "x": "Hamuru sıkmak buna örnektir."
+ },
+ {
+  "id": "fen-2-1-k-03",
+  "konu": "fen-2-1",
+  "tur": "bosluk",
+  "s": "Kuvveti ölçen aracın adı ___.",
+  "a": [
+   "dinamometre",
+   "dinamometredir"
+  ],
+  "x": "İçindeki esnek yay, kuvvet büyüdükçe daha çok uzar."
+ },
+ {
+  "id": "fen-2-1-k-04",
+  "konu": "fen-2-1",
+  "tur": "eslestirme",
+  "s": "Olayı kuvvetin etkisiyle eşleştir.",
+  "c": [
+   [
+    "Duran topa vurmak",
+    "Hareket ettirmek"
+   ],
+   [
+    "Kalecinin topu tutması",
+    "Durdurmak"
+   ],
+   [
+    "Oyun hamurunu sıkmak",
+    "Şeklini değiştirmek"
+   ],
+   [
+    "Gelen topu yana çelmek",
+    "Yönünü değiştirmek"
+   ]
+  ]
+ },
+ {
+  "id": "fen-2-2-k-01",
+  "konu": "fen-2-2",
+  "tur": "dy",
+  "s": "Bir elmanın kütlesi Dünya'da da Ay'da da aynıdır.",
+  "a": "Doğru",
+  "x": "Kütle madde miktarıdır, yere göre değişmez."
+ },
+ {
+  "id": "fen-2-2-k-02",
+  "konu": "fen-2-2",
+  "tur": "dy",
+  "s": "Astronotun ağırlığı Ay'da Dünya'dakinden fazladır.",
+  "a": "Yanlış",
+  "x": "Ay'ın çekimi daha azdır, ağırlık yaklaşık altıda birine iner."
+ },
+ {
+  "id": "fen-2-2-k-03",
+  "konu": "fen-2-2",
+  "tur": "bosluk",
+  "s": "Bir cisme etki eden yer çekimi kuvvetine ___ denir.",
+  "a": [
+   "ağırlık"
+  ],
+  "x": "Ağırlık bir kuvvettir, newtonla ölçülür."
+ },
+ {
+  "id": "fen-2-2-k-04",
+  "konu": "fen-2-2",
+  "tur": "eslestirme",
+  "s": "Kavramı ilgili olduğu bilgiyle eşleştir.",
+  "c": [
+   [
+    "Kütlenin ölçüm aracı",
+    "Eşit kollu terazi"
+   ],
+   [
+    "Ağırlığın ölçüm aracı",
+    "Dinamometre"
+   ],
+   [
+    "Kütle birimi",
+    "Kilogram"
+   ],
+   [
+    "Ağırlık birimi",
+    "Newton"
+   ]
+  ]
+ },
+ {
+  "id": "fen-2-3-k-01",
+  "konu": "fen-2-3",
+  "tur": "dy",
+  "s": "Sürtünme kuvveti hareketle aynı yöndedir.",
+  "a": "Yanlış",
+  "x": "Sürtünme her zaman harekete zıt yöndedir."
+ },
+ {
+  "id": "fen-2-3-k-02",
+  "konu": "fen-2-3",
+  "tur": "dy",
+  "s": "Sürtünme olmasaydı yürüyemezdik.",
+  "a": "Doğru",
+  "x": "Ayağımız yerde kayar, bizi ileri itecek tutunma olmazdı."
+ },
+ {
+  "id": "fen-2-3-k-03",
+  "konu": "fen-2-3",
+  "tur": "bosluk",
+  "s": "Paraşütün yavaş inmesini sağlayan sürtünmeye ___ direnci denir.",
+  "a": [
+   "hava"
+  ],
+  "x": "Geniş yüzey hava direncini artırır."
+ },
+ {
+  "id": "fen-2-3-k-04",
+  "konu": "fen-2-3",
+  "tur": "eslestirme",
+  "s": "Uygulamayı sürtünmeye etkisiyle eşleştir.",
+  "c": [
+   [
+    "Lastiğe zincir takmak",
+    "Kaymayı önlemek için sürtünmeyi artırır"
+   ],
+   [
+    "Makineyi yağlamak",
+    "Aşınmayı önlemek için sürtünmeyi azaltır"
+   ],
+   [
+    "Gemiyi sivri yapmak",
+    "Su direncini azaltır"
+   ]
+  ]
+ },
+ {
+  "id": "fen-3-1-k-01",
+  "konu": "fen-3-1",
+  "tur": "dy",
+  "s": "Hayvan hücresinde hücre duvarı bulunur.",
+  "a": "Yanlış",
+  "x": "Hücre duvarı yalnızca bitki hücresinde bulunur."
+ },
+ {
+  "id": "fen-3-1-k-02",
+  "konu": "fen-3-1",
+  "tur": "dy",
+  "s": "Kloroplast, bitkiye yeşil rengini verir.",
+  "a": "Doğru",
+  "x": "Kloroplast aynı zamanda Güneş ışığıyla besin üretir."
+ },
+ {
+  "id": "fen-3-1-k-03",
+  "konu": "fen-3-1",
+  "tur": "bosluk",
+  "s": "Hücrenin yönetim merkezi olan kısma ___ denir.",
+  "a": [
+   "çekirdek"
+  ],
+  "x": "Çekirdek hücredeki olayları kontrol eder."
+ },
+ {
+  "id": "fen-3-1-k-04",
+  "konu": "fen-3-1",
+  "tur": "eslestirme",
+  "s": "Hücre kısmını göreviyle eşleştir.",
+  "c": [
+   [
+    "Mitokondri",
+    "Enerji üretir"
+   ],
+   [
+    "Ribozom",
+    "Protein üretir"
+   ],
+   [
+    "Koful",
+    "Su ve madde depolar"
+   ],
+   [
+    "Hücre zarı",
+    "Madde giriş çıkışını kontrol eder"
+   ]
+  ]
+ },
+ {
+  "id": "fen-3-2-k-01",
+  "konu": "fen-3-2",
+  "tur": "dy",
+  "s": "Kalp kası isteğimizle çalışır.",
+  "a": "Yanlış",
+  "x": "Kalp kası isteğimiz dışında, hiç durmadan çalışır."
+ },
+ {
+  "id": "fen-3-2-k-02",
+  "konu": "fen-3-2",
+  "tur": "dy",
+  "s": "Kemikler canlıdır.",
+  "a": "Doğru",
+  "x": "Kırıldıklarında kendilerini onarırlar."
+ },
+ {
+  "id": "fen-3-2-k-03",
+  "konu": "fen-3-2",
+  "tur": "bosluk",
+  "s": "İki ya da daha fazla kemiğin birleştiği yere ___ denir.",
+  "a": [
+   "eklem"
+  ],
+  "x": "Diz ve dirsek oynar eklemlere örnektir."
+ },
+ {
+  "id": "fen-3-2-k-04",
+  "konu": "fen-3-2",
+  "tur": "eslestirme",
+  "s": "Örneği türüyle eşleştir.",
+  "c": [
+   [
+    "Diz",
+    "Oynar eklem"
+   ],
+   [
+    "Omurlar arası",
+    "Yarı oynar eklem"
+   ],
+   [
+    "Kafatası kemikleri arası",
+    "Oynamaz eklem"
+   ],
+   [
+    "Uyluk kemiği",
+    "Uzun kemik"
+   ]
+  ]
+ },
+ {
+  "id": "fen-4-1-k-01",
+  "konu": "fen-4-1",
+  "tur": "dy",
+  "s": "Işık köşeyi dönebilir.",
+  "a": "Yanlış",
+  "x": "Işık doğrusal yayılır. Duvarın arkasını bu yüzden göremeyiz."
+ },
+ {
+  "id": "fen-4-1-k-02",
+  "konu": "fen-4-1",
+  "tur": "dy",
+  "s": "Ampulden çıkan ışık her yöne yayılır.",
+  "a": "Doğru",
+  "x": "Odanın ortasındaki ampul bu yüzden her yeri aydınlatır."
+ },
+ {
+  "id": "fen-4-1-k-03",
+  "konu": "fen-4-1",
+  "tur": "bosluk",
+  "s": "Işığın izlediği yolu gösteren oklu düz çizgiye ___ denir.",
+  "a": [
+   "ışın"
+  ],
+  "x": "Ok, ışığın gittiği yönü gösterir."
+ },
+ {
+  "id": "fen-4-1-k-04",
+  "konu": "fen-4-1",
+  "tur": "eslestirme",
+  "s": "Örneği ışık özelliğiyle eşleştir.",
+  "c": [
+   [
+    "Yıldız",
+    "Doğal ışık kaynağı"
+   ],
+   [
+    "El feneri",
+    "Yapay ışık kaynağı"
+   ],
+   [
+    "Ay",
+    "Işık kaynağı değil"
+   ]
+  ]
+ },
+ {
+  "id": "fen-4-2-k-01",
+  "konu": "fen-4-2",
+  "tur": "dy",
+  "s": "Saydam bir maddenin kalınlığı arttıkça geçen ışık da artar.",
+  "a": "Yanlış",
+  "x": "Kalınlık arttıkça geçen ışık azalır. Denizin dibi bu yüzden karanlıktır."
+ },
+ {
+  "id": "fen-4-2-k-02",
+  "konu": "fen-4-2",
+  "tur": "dy",
+  "s": "Renkli cam, arkasını net gösteriyorsa saydamdır.",
+  "a": "Doğru",
+  "x": "Saydamlık renge değil, arkasını net göstermesine bağlıdır."
+ },
+ {
+  "id": "fen-4-2-k-03",
+  "konu": "fen-4-2",
+  "tur": "bosluk",
+  "s": "Buzlu cam gibi ışığın bir kısmını geçiren maddelere ___ saydam denir.",
+  "a": [
+   "yarı"
+  ],
+  "x": "Arkası bulanık görünür."
+ },
+ {
+  "id": "fen-4-2-k-04",
+  "konu": "fen-4-2",
+  "tur": "eslestirme",
+  "s": "Kullanım yerini uygun maddeyle eşleştir.",
+  "c": [
+   [
+    "Mağaza vitrini",
+    "Saydam cam"
+   ],
+   [
+    "Banyo penceresi",
+    "Buzlu cam"
+   ],
+   [
+    "Karartma perdesi",
+    "Kalın, ışık geçirmeyen kumaş"
+   ]
+  ]
+ },
+ {
+  "id": "fen-4-3-k-01",
+  "konu": "fen-4-3",
+  "tur": "dy",
+  "s": "Kırmızı topun gölgesi kırmızıdır.",
+  "a": "Yanlış",
+  "x": "Gölge karanlıktır, renk taşımaz."
+ },
+ {
+  "id": "fen-4-3-k-02",
+  "konu": "fen-4-3",
+  "tur": "dy",
+  "s": "Cisim ışık kaynağına yaklaştırılırsa gölgesi büyür.",
+  "a": "Doğru",
+  "x": "Ekran sabitken cisim ışığa yaklaştıkça daha çok ışığın yolunu keser."
+ },
+ {
+  "id": "fen-4-3-k-03",
+  "konu": "fen-4-3",
+  "tur": "bosluk",
+  "s": "Tam gölge, ışığın ___ çizgi boyunca yayılmasının sonucudur.",
+  "a": [
+   "düz",
+   "doğrusal",
+   "doğru"
+  ],
+  "x": "Işık cismin etrafından dolanamaz."
+ },
+ {
+  "id": "fen-4-3-k-04",
+  "konu": "fen-4-3",
+  "tur": "eslestirme",
+  "s": "Değişikliği gölgeye etkisiyle eşleştir (ekran sabit).",
+  "c": [
+   [
+    "Cisim ışığa yaklaşır",
+    "Gölge büyür"
+   ],
+   [
+    "Cisim ekrana yaklaşır",
+    "Gölge küçülür"
+   ],
+   [
+    "Cismin yerine saydam cam konur",
+    "Tam gölge oluşmaz"
+   ]
+  ]
+ },
+ {
+  "id": "fen-5-1-k-01",
+  "konu": "fen-5-1",
+  "tur": "dy",
+  "s": "Katılarda tanecikler hiç hareket etmez.",
+  "a": "Yanlış",
+  "x": "Bulundukları yerde titreşirler."
+ },
+ {
+  "id": "fen-5-1-k-02",
+  "konu": "fen-5-1",
+  "tur": "dy",
+  "s": "Gazlar sıkıştırılabilir.",
+  "a": "Doğru",
+  "x": "Tanecikleri arasında çok fazla boşluk vardır."
+ },
+ {
+  "id": "fen-5-1-k-03",
+  "konu": "fen-5-1",
+  "tur": "bosluk",
+  "s": "Taneciğin bir yerden başka bir yere gitmesine ___ hareketi denir.",
+  "a": [
+   "öteleme"
+  ],
+  "x": "Sıvı ve gaz tanecikleri öteleme yapar."
+ },
+ {
+  "id": "fen-5-1-k-04",
+  "konu": "fen-5-1",
+  "tur": "eslestirme",
+  "s": "Olayı gösterdiği özellikle eşleştir.",
+  "c": [
+   [
+    "Parfüm kokusunun yayılması",
+    "Gaz tanecikleri hareket eder"
+   ],
+   [
+    "Şekerin suda gözden kaybolması",
+    "Tanecikler arasında boşluk vardır"
+   ],
+   [
+    "Mürekkebin suya dağılması",
+    "Sıvı tanecikleri hareket eder"
+   ]
+  ]
+ },
+ {
+  "id": "fen-5-2-k-01",
+  "konu": "fen-5-2",
+  "tur": "dy",
+  "s": "Termometre ısıyı ölçer.",
+  "a": "Yanlış",
+  "x": "Termometre sıcaklığı ölçer. Isı kalorimetre kabıyla yapılan deneylerle hesaplanır."
+ },
+ {
+  "id": "fen-5-2-k-02",
+  "konu": "fen-5-2",
+  "tur": "dy",
+  "s": "Isı, sıcak maddeden soğuk maddeye aktarılır.",
+  "a": "Doğru",
+  "x": "Sıcaklıklar eşitlenene kadar sürer."
+ },
+ {
+  "id": "fen-5-2-k-03",
+  "konu": "fen-5-2",
+  "tur": "bosluk",
+  "s": "Sıcak ve soğuk suyun karışınca aynı sıcaklığa gelmesine ısıl ___ denir.",
+  "a": [
+   "denge"
+  ],
+  "x": "Karışımın sıcaklığı ikisinin arasındadır."
+ },
+ {
+  "id": "fen-5-2-k-04",
+  "konu": "fen-5-2",
+  "tur": "eslestirme",
+  "s": "Kavramı bilgisiyle eşleştir.",
+  "c": [
+   [
+    "Isı",
+    "Bir enerji çeşididir"
+   ],
+   [
+    "Isı birimi",
+    "Joule"
+   ],
+   [
+    "Sıcaklık birimi",
+    "Santigrat derece"
+   ],
+   [
+    "Sıcaklığı ölçen araç",
+    "Termometre"
+   ]
+  ]
+ },
+ {
+  "id": "fen-5-3-k-01",
+  "konu": "fen-5-3",
+  "tur": "dy",
+  "s": "Su yalnızca 100 °C'de buharlaşır.",
+  "a": "Yanlış",
+  "x": "Buharlaşma her sıcaklıkta olur, 100 °C'de kaynar."
+ },
+ {
+  "id": "fen-5-3-k-02",
+  "konu": "fen-5-3",
+  "tur": "dy",
+  "s": "Buz erirken sıcaklığı değişmez.",
+  "a": "Doğru",
+  "x": "Buzun tamamı eriyene kadar sıcaklık 0 °C'de kalır."
+ },
+ {
+  "id": "fen-5-3-k-03",
+  "konu": "fen-5-3",
+  "tur": "bosluk",
+  "s": "Soğuk bardağın dışında su damlacıkları oluşması ___ olayıdır.",
+  "a": [
+   "yoğuşma",
+   "yoğunlaşma"
+  ],
+  "x": "Havadaki su buharı soğuk yüzeyde sıvı hâle geçer."
+ },
+ {
+  "id": "fen-5-3-k-04",
+  "konu": "fen-5-3",
+  "tur": "eslestirme",
+  "s": "Hâl değişimini adıyla eşleştir.",
+  "c": [
+   [
+    "Katıdan sıvıya",
+    "Erime"
+   ],
+   [
+    "Sıvıdan katıya",
+    "Donma"
+   ],
+   [
+    "Katıdan gaza",
+    "Süblimleşme"
+   ],
+   [
+    "Gazdan katıya",
+    "Kırağılaşma"
+   ]
+  ]
+ },
+ {
+  "id": "fen-5-4-k-01",
+  "konu": "fen-5-4",
+  "tur": "dy",
+  "s": "Mont ısı ürettiği için bizi ısıtır.",
+  "a": "Yanlış",
+  "x": "Mont ısı üretmez, vücut ısımızın kaybını azaltır."
+ },
+ {
+  "id": "fen-5-4-k-02",
+  "konu": "fen-5-4",
+  "tur": "dy",
+  "s": "Isı yalıtımı evi yazın da serin tutmaya yardım eder.",
+  "a": "Doğru",
+  "x": "Dışarıdaki ısının içeri girmesini azaltır."
+ },
+ {
+  "id": "fen-5-4-k-03",
+  "konu": "fen-5-4",
+  "tur": "bosluk",
+  "s": "Isıyı iyi ileten maddelere ısı ___ denir.",
+  "a": [
+   "iletkeni",
+   "iletken"
+  ],
+  "x": "Demir, bakır ve alüminyum örnektir."
+ },
+ {
+  "id": "fen-5-4-k-04",
+  "konu": "fen-5-4",
+  "tur": "eslestirme",
+  "s": "Eşyayı nedeniyle eşleştir.",
+  "c": [
+   [
+    "Tencerenin metal gövdesi",
+    "Yemeğin çabuk pişmesi"
+   ],
+   [
+    "Tencerenin plastik sapı",
+    "Elin yanmaması"
+   ],
+   [
+    "Termosun çift duvarı",
+    "Çayın sıcak kalması"
+   ]
+  ]
+ },
+ {
+  "id": "fen-6-1-k-01",
+  "konu": "fen-6-1",
+  "tur": "dy",
+  "s": "Anahtar açıkken ampul yanar.",
+  "a": "Yanlış",
+  "x": "Anahtar açıkken devre açıktır, elektrik dolaşmaz ve ampul yanmaz."
+ },
+ {
+  "id": "fen-6-1-k-02",
+  "konu": "fen-6-1",
+  "tur": "dy",
+  "s": "Duyun devre şemasında sembolü yoktur.",
+  "a": "Doğru",
+  "x": "Duy ve pil yatağı şemada gösterilmez."
+ },
+ {
+  "id": "fen-6-1-k-03",
+  "konu": "fen-6-1",
+  "tur": "bosluk",
+  "s": "Anahtarı kapalı ve kopukluğu olmayan devreye ___ devre denir.",
+  "a": [
+   "kapalı"
+  ],
+  "x": "Kapalı devrede ampul yanar."
+ },
+ {
+  "id": "fen-6-1-k-04",
+  "konu": "fen-6-1",
+  "tur": "eslestirme",
+  "s": "Devre elemanını göreviyle eşleştir.",
+  "c": [
+   [
+    "Pil",
+    "Elektrik enerjisi sağlar"
+   ],
+   [
+    "Ampul",
+    "Işık verir"
+   ],
+   [
+    "Anahtar",
+    "Devreyi açıp kapatır"
+   ],
+   [
+    "Kablo",
+    "Elemanları birbirine bağlar"
+   ]
+  ]
+ },
+ {
+  "id": "fen-6-2-k-01",
+  "konu": "fen-6-2",
+  "tur": "dy",
+  "s": "Devredeki pil sayısı artarsa ampul daha parlak yanar.",
+  "a": "Doğru",
+  "x": "Ampul sayısı aynı kaldığında pil sayısı parlaklığı artırır."
+ },
+ {
+  "id": "fen-6-2-k-02",
+  "konu": "fen-6-2",
+  "tur": "dy",
+  "s": "Bir deneyde bütün değişkenler aynı anda değiştirilmelidir.",
+  "a": "Yanlış",
+  "x": "Yalnızca bir değişken değiştirilir. Yoksa sonucun nedeni anlaşılmaz."
+ },
+ {
+  "id": "fen-6-2-k-03",
+  "konu": "fen-6-2",
+  "tur": "bosluk",
+  "s": "Deneyden önce kurulan, sınanabilir tahmine ___ denir.",
+  "a": [
+   "hipotez"
+  ],
+  "x": "Deney sonucu hipotezi destekler ya da desteklemez."
+ },
+ {
+  "id": "fen-6-2-k-04",
+  "konu": "fen-6-2",
+  "tur": "eslestirme",
+  "s": "\"Pil sayısı parlaklığı nasıl etkiler?\" deneyinde değişkenleri eşleştir.",
+  "c": [
+   [
+    "Pil sayısı",
+    "Bağımsız değişken"
+   ],
+   [
+    "Ampulün parlaklığı",
+    "Bağımlı değişken"
+   ],
+   [
+    "Ampul sayısı",
+    "Kontrol edilen değişken"
+   ]
+  ]
+ },
+ {
+  "id": "fen-7-1-k-01",
+  "konu": "fen-7-1",
+  "tur": "dy",
+  "s": "Kullanılmış peçete kâğıt geri dönüşüm kutusuna atılır.",
+  "a": "Yanlış",
+  "x": "Kirli peçete ve yağlı kâğıt geri dönüştürülemez."
+ },
+ {
+  "id": "fen-7-1-k-02",
+  "konu": "fen-7-1",
+  "tur": "dy",
+  "s": "Atık yönetiminde ilk ve en önemli adım atık oluşmasını önlemektir.",
+  "a": "Doğru",
+  "x": "Sonra yeniden kullanım, ardından geri dönüşüm gelir."
+ },
+ {
+  "id": "fen-7-1-k-03",
+  "konu": "fen-7-1",
+  "tur": "dy",
+  "s": "Atık piller evdeki normal çöpe atılabilir.",
+  "a": "Yanlış",
+  "x": "İçindeki zararlı maddeler toprağı ve suyu kirletir, ayrı toplanır."
+ },
+ {
+  "id": "fen-7-1-k-04",
+  "konu": "fen-7-1",
+  "tur": "bosluk",
+  "s": "Meyve ve sebze kabuklarından gübre elde etmeye ___ yapmak denir.",
+  "a": [
+   "kompost"
+  ],
+  "x": "Organik atıklar böyle toprağa geri kazandırılır."
+ },
+ {
+  "id": "fen-7-1-k-05",
+  "konu": "fen-7-1",
+  "tur": "bosluk",
+  "s": "Cam kavanozu yıkayıp tekrar kavanoz olarak kullanmak ___ kullanımdır.",
+  "a": [
+   "yeniden",
+   "tekrar"
+  ],
+  "x": "Ürün işlenmeden tekrar kullanılır."
+ },
+ {
+  "id": "fen-7-1-k-06",
+  "konu": "fen-7-1",
+  "tur": "eslestirme",
+  "s": "Atığı geri dönüşüm kutusunun rengiyle eşleştir.",
+  "c": [
+   [
+    "Gazete",
+    "Mavi"
+   ],
+   [
+    "Pet şişe",
+    "Sarı"
+   ],
+   [
+    "Cam kavanoz",
+    "Yeşil"
+   ],
+   [
+    "Konserve kutusu",
+    "Gri"
+   ]
+  ]
+ }
+]

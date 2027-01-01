@@ -69,7 +69,7 @@ export const WelcomeScreen: React.FC<WelcomeScreenProps> = ({ onStudent, onTeach
               </button>
             ))}
           </div>
-          <p className="welcome-note">Üyelik ve şifre yok. İlerlemen bu cihazda saklanır.</p>
+          <p className="welcome-note">İstersen hesap açar, istersen hesapsız başlarsın.</p>
         </section>
       </div>
     </div>

@@ -4,6 +4,7 @@ import type { AnswerRecord, CurriculumUnit, EquippedAccessories, GrowthStage, Qu
 import { pickSourceTest } from '../data/sourceTests';
 import { Inline, RichText } from './RichText';
 import { AxolotlAvatar } from './AxolotlAvatar';
+import { FillBlank, MatchPairs } from './QuestionInputs';
 import { soundEngine } from '../utils/sound';
 import { shuffleQuestion } from '../utils/quiz';
 import { useScrollLock } from './useScrollLock';
@@ -44,8 +45,25 @@ interface LessonModalProps {
   testNo?: number;
   /** Konu sayfasından gelince özet atlanır, doğrudan teste hazırlık açılır */
   skipSummary?: boolean;
-  /** Yanlışlarım: bu sorular tekrar çözülür; ünite bitmiş sayılmaz, token verilmez */
-  reviewQuestions?: QuizQuestion[];
+  /** Hazır soru listesi: Yanlışlarım, hata tekrarı ya da karışık alıştırma. Ünite bitmiş sayılmaz, token verilmez. */
+  custom?: CustomLesson;
+  /** Karışık alıştırma bitince (çoğu boş bırakılmadıysa) */
+  onCompletePractice: (firstTryCorrect: number, total: number) => void;
+}
+
+export interface CustomLesson {
+  kind: 'review' | 'practice';
+  questions: QuizQuestion[];
+  /** Başlığın üstündeki kısa etiket */
+  label: string;
+  /** Birden çok dersten soru varsa ünite adı yerine gösterilir */
+  title?: string;
+  /** Soru kimliği → hangi konudan olduğu */
+  topics?: Record<string, string>;
+  /** Soru kimliği → ünitesi; birden çok dersten soru varsa cevaplar kendi ünitesine yazılır */
+  unitIds?: Record<string, string>;
+  intro: string;
+  backLabel: string;
 }
 
 export const LessonModal: React.FC<LessonModalProps> = ({
@@ -64,14 +82,16 @@ export const LessonModal: React.FC<LessonModalProps> = ({
   onCompleteUnit,
   testNo,
   skipSummary = false,
-  reviewQuestions,
+  custom,
+  onCompletePractice,
 }) => {
-  const isReview = reviewQuestions !== undefined;
+  const isReview = custom?.kind === 'review';
   // Pencere açıldığı andaki durum: test bitince ünite bitmiş sayılır, bitiş ekranı yine ilk bitiriş gibi konuşmalı
   const [alreadyCompleted] = useState(completedNow);
-  const [step, setStep] = useState<'summary' | 'ready' | 'quiz' | 'done'>(skipSummary || isReview ? 'ready' : 'summary');
+  const [step, setStep] = useState<'summary' | 'ready' | 'quiz' | 'done'>(skipSummary || custom ? 'ready' : 'summary');
   const [qIndex, setQIndex] = useState(0);
   const [selectedIdx, setSelectedIdx] = useState<number | null>(null);
+  const [solved, setSolved] = useState(false);
   const [showHint, setShowHint] = useState(false);
   const [firstTryCount, setFirstTryCount] = useState(0);
   const [missedCurrent, setMissedCurrent] = useState(false);
@@ -82,7 +102,7 @@ export const LessonModal: React.FC<LessonModalProps> = ({
   const [tooManySkipped, setTooManySkipped] = useState(false);
   // Kaynaktaki (kaynaklar/) test; ünitenin kaynağı yoksa eski mini test
   const [questions] = useState(() =>
-    (reviewQuestions ?? pickSourceTest(unit, answerLog, testNo, startTestNo) ?? unit.questions).map(shuffleQuestion)
+    (custom?.questions ?? pickSourceTest(unit, answerLog, testNo, startTestNo) ?? unit.questions).map(shuffleQuestion)
   );
 
   // Test sürerken yanlışlıkla kapanıp ilerleme kaybolmasın: önce sor
@@ -110,11 +130,18 @@ export const LessonModal: React.FC<LessonModalProps> = ({
   const currentQ = questions[qIndex];
 
   const handleSelectOption = (idx: number) => {
-    if (selectedIdx === currentQ.correctIndex) return;
     // Aynı yanlış şıkka tekrar basmak yeni bir cevap sayılmaz
-    if (idx !== selectedIdx) onAnswer(unit, currentQ.id, idx === currentQ.correctIndex);
+    if (solved || idx === selectedIdx) return;
     setSelectedIdx(idx);
-    if (idx === currentQ.correctIndex) {
+    handleResult(idx === currentQ.correctIndex);
+  };
+
+  /** Bütün soru tipleri için ortak: cevap kaydedilir, ipucu ya da açıklama açılır. */
+  const handleResult = (correct: boolean) => {
+    if (solved) return;
+    onAnswer(unit, currentQ.id, correct);
+    if (correct) {
+      setSolved(true);
       soundEngine.playCorrect();
       setShowHint(false);
       if (!missedCurrent) setFirstTryCount((c) => c + 1);
@@ -130,7 +157,7 @@ export const LessonModal: React.FC<LessonModalProps> = ({
     // Yanlış şıktan sonra geçilse de kayıt düşer: bu denemenin bittiğini gösterir
     onAnswer(unit, currentQ.id, false, true);
     // Yanlış şıktan sonra geçilen soru yanlış sayılır, boş değil
-    const nextSkipped = selectedIdx === null ? new Set(skipped).add(qIndex) : skipped;
+    const nextSkipped = !missedCurrent ? new Set(skipped).add(qIndex) : skipped;
     setSkipped(nextSkipped);
     handleNextQuestion(nextSkipped.size);
   };
@@ -139,6 +166,7 @@ export const LessonModal: React.FC<LessonModalProps> = ({
     if (qIndex < questions.length - 1) {
       setQIndex((i) => i + 1);
       setSelectedIdx(null);
+      setSolved(false);
       setShowHint(false);
       setMissedCurrent(false);
     } else if (isReview) {
@@ -148,6 +176,10 @@ export const LessonModal: React.FC<LessonModalProps> = ({
       // Hepsini geçip ünite bitirmek ve token toplamak olmasın
       setTooManySkipped(true);
       setStep('done');
+    } else if (custom) {
+      soundEngine.playHatchCelebration();
+      setStep('done');
+      onCompletePractice(firstTryCount, questions.length);
     } else {
       // Ödül ilk denemede doğru bilinen sorulara göre: 3 soruluk testte en çok 45, 12 soruluk testte 51.
       // Biten ünitenin tekrarı token vermez; yoksa şıklara sırayla basarak sınırsız token toplanır.
@@ -218,11 +250,11 @@ export const LessonModal: React.FC<LessonModalProps> = ({
         {/* Header */}
         <div style={{ paddingRight: 36, marginBottom: 16 }}>
           <div style={{ fontSize: 12, fontWeight: 800, color: 'var(--brand-teal)', marginBottom: 4 }}>
-            Ünite {unit.order}{isReview ? ' · Yanlışlarım' : testNo ? ` · Test ${testNo}` : ''} · {step === 'summary' ? 'Kısa Konu Özeti' : step === 'ready' ? 'Teste Hazırlık' : step === 'quiz' ? `${isReview ? 'Soru' : 'Test'} (${qIndex + 1}/${questions.length})` : isReview ? 'Tekrar Bitti' : tooManySkipped ? 'Test Bitti' : 'Ünite Tamamlandı!'}
+            {!custom?.title && `Ünite ${unit.order}`}{custom ? `${custom.title ? '' : ' · '}${custom.label}` : testNo ? ` · Test ${testNo}` : ''} · {step === 'summary' ? 'Kısa Konu Özeti' : step === 'ready' ? 'Teste Hazırlık' : step === 'quiz' ? `${custom ? 'Soru' : 'Test'} (${qIndex + 1}/${questions.length})` : isReview ? 'Tekrar Bitti' : custom ? 'Alıştırma Bitti' : tooManySkipped ? 'Test Bitti' : 'Ünite Tamamlandı!'}
           </div>
-          <h2 id="lesson-modal-title" style={{ margin: 0, fontSize: 22, color: 'var(--ink-primary)' }}>{unit.shortTitle}</h2>
+          <h2 id="lesson-modal-title" style={{ margin: 0, fontSize: 22, color: 'var(--ink-primary)' }}>{custom?.title ?? unit.shortTitle}</h2>
           {/* Patika ve karne kısa adı kullanır; MEB tema adı altta */}
-          {unit.title !== unit.shortTitle && (
+          {!custom?.title && unit.title !== unit.shortTitle && (
             <div style={{ fontSize: 12.5, color: 'var(--ink-secondary)', marginTop: 2 }}>{unit.title}</div>
           )}
         </div>
@@ -320,13 +352,13 @@ export const LessonModal: React.FC<LessonModalProps> = ({
               {isReview ? 'Yanlışlarını Düzeltelim' : 'Hadi Teste'}{studentName ? `, ${studentName}` : ''}!
             </h3>
             <p style={{ margin: '0 auto 18px', maxWidth: 380, fontSize: 14, color: 'var(--ink-secondary)' }}>
-              {isReview
-                ? `Daha önce ilk seferde bilemediğin ${questions.length} soru. İlk seferde bildiklerin listeden çıkar.`
+              {custom
+                ? custom.intro
                 : `${questions.length} soru seni bekliyor. Takılırsan ipucu çıkar, bilmediğini boş bırakabilirsin!`}
             </p>
             <div style={{ display: 'flex', justifyContent: 'center', gap: 10, flexWrap: 'wrap' }}>
-              <button type="button" className="btn-soft" onClick={() => (skipSummary || isReview ? onClose() : setStep('summary'))}>
-                {skipSummary || isReview ? 'Konuya dön' : 'Özete dön'}
+              <button type="button" className="btn-soft" onClick={() => (skipSummary || custom ? onClose() : setStep('summary'))}>
+                {custom?.backLabel ?? (skipSummary ? 'Konuya dön' : 'Özete dön')}
               </button>
               <button type="button" className="btn-primary" autoFocus onClick={() => setStep('quiz')}>
                 Başlayalım!
@@ -369,8 +401,20 @@ export const LessonModal: React.FC<LessonModalProps> = ({
                 marginBottom: 14,
               }}
             >
+              {custom?.topics?.[currentQ.id] && (
+                <div style={{ fontSize: 12.5, fontWeight: 700, color: 'var(--ink-secondary)', marginBottom: 4 }}>
+                  {custom.topics[currentQ.id]}
+                </div>
+              )}
               <RichText text={currentQ.prompt} />
             </div>
+
+            {currentQ.kind === 'bosluk' && currentQ.accepted && (
+              <FillBlank key={currentQ.id} prompt={currentQ.prompt} accepted={currentQ.accepted} solved={solved} onResult={handleResult} />
+            )}
+            {currentQ.kind === 'eslestirme' && currentQ.pairs && (
+              <MatchPairs key={currentQ.id} pairs={currentQ.pairs} onResult={handleResult} />
+            )}
 
             <div style={{ display: 'flex', flexDirection: 'column', gap: 9, marginBottom: 16 }}>
               {currentQ.options.map((opt, idx) => {
@@ -449,7 +493,7 @@ export const LessonModal: React.FC<LessonModalProps> = ({
 
             {/* Açıklama cevabı söyler: yalnızca doğru şık bulununca */}
             <div aria-live="polite">
-              {selectedIdx === currentQ.correctIndex && currentQ.explanation && (
+              {solved && currentQ.explanation && (
                 <div
                   className="animate-pop-in"
                   style={{
@@ -474,7 +518,7 @@ export const LessonModal: React.FC<LessonModalProps> = ({
               )}
             </div>
 
-            {selectedIdx !== currentQ.correctIndex && (
+            {!solved && (
               <div style={{ display: 'flex', justifyContent: 'flex-end' }}>
                 <button type="button" className="btn-soft" onClick={handleSkip}>
                   <SkipForward size={15} />
@@ -483,7 +527,7 @@ export const LessonModal: React.FC<LessonModalProps> = ({
               </div>
             )}
 
-            {selectedIdx === currentQ.correctIndex && (
+            {solved && (
               <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 10 }}>
                 <span style={{ fontSize: 13.5, fontWeight: 800, color: 'var(--accent-sage)' }}>
                   {missedCurrent ? 'Doğru cevap! Bir sonrakinde ilk denemede bulursun.' : 'Harika! İlk denemede bildin.'}
@@ -521,8 +565,9 @@ export const LessonModal: React.FC<LessonModalProps> = ({
               <>
                 <h3 style={{ margin: '0 0 6px', fontSize: 21 }}>Test bitti, ama çoğu boş kaldı</h3>
                 <p style={{ margin: '0 auto 16px', maxWidth: 400, fontSize: 14, color: 'var(--ink-secondary)' }}>
-                  {questions.length} sorunun {skipped.size} tanesini boş bıraktın. Üniteyi bitirmek için soruların en az
-                  yarısını cevaplaman gerek. Önce konu notlarına göz at; boş bıraktıkların Yanlışlarım'da seni bekliyor.
+                  {questions.length} sorunun {skipped.size} tanesini boş bıraktın.{' '}
+                  {custom ? 'Puan kazanmak' : 'Üniteyi bitirmek'} için soruların en az yarısını cevaplaman gerek. Önce konu
+                  notlarına göz at; boş bıraktıkların yarın tekrar listene gelecek.
                 </p>
               </>
             ) : isReview ? (
@@ -531,9 +576,17 @@ export const LessonModal: React.FC<LessonModalProps> = ({
                   {firstTryCount === questions.length ? 'Hepsini düzelttin!' : 'Aferin, tekrar ettin!'}
                 </h3>
                 <p style={{ margin: '0 auto 16px', maxWidth: 400, fontSize: 14, color: 'var(--ink-secondary)' }}>
-                  {questions.length} sorunun {firstTryCount} tanesini bu sefer ilk denemede bildin; onlar Yanlışlarım'dan çıktı.
-                  {firstTryCount < questions.length && ' Kalanları bir dahaki sefere yine deneyebilirsin.'}
+                  {questions.length} sorunun {firstTryCount} tanesini bu sefer ilk denemede bildin.
+                  {firstTryCount < questions.length && ' Kalanlar yarın yeniden karşına çıkacak.'}
                   {skipped.size > 0 && ` (${skipped.size} tanesini boş bıraktın.)`}
+                </p>
+              </>
+            ) : custom ? (
+              <>
+                <h3 style={{ margin: '0 0 6px', fontSize: 21 }}>Alıştırma bitti, eline sağlık!</h3>
+                <p style={{ margin: '0 auto 16px', maxWidth: 400, fontSize: 14, color: 'var(--ink-secondary)' }}>
+                  {questions.length} sorunun {firstTryCount} tanesini ilk denemede bildin.
+                  {firstTryCount < questions.length && ' Kaçırdıkların yarın tekrar listene gelecek.'}
                 </p>
               </>
             ) : (
@@ -568,7 +621,7 @@ export const LessonModal: React.FC<LessonModalProps> = ({
                     </>
                   )}
                   {questions.length} sorunun {firstTryCount} tanesini ilk denemede bildin.
-                  {skipped.size > 0 && ` ${skipped.size} tanesini boş bıraktın; onlar Yanlışlarım'da.`}
+                  {skipped.size > 0 && ` ${skipped.size} tanesini boş bıraktın; yarın tekrar listene gelecek.`}
                   {!alreadyCompleted && unit.fenIngredient && (
                     <>
                       {' '}
@@ -581,7 +634,7 @@ export const LessonModal: React.FC<LessonModalProps> = ({
             )}
 
             <button type="button" className="btn-primary" onClick={onClose}>
-              {isReview || tooManySkipped ? 'Konuya dön' : 'Su Patikasında İlerle'}
+              {custom?.backLabel ?? (tooManySkipped ? 'Konuya dön' : 'Su Patikasında İlerle')}
               <ArrowRight size={15} />
             </button>
           </div>

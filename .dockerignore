@@ -1,0 +1,12 @@
+**/node_modules
+dist
+.git
+.github
+.claude
+.env
+.DS_Store
+*.log
+Dockerfile
+docker-compose.yml
+server
+icerik

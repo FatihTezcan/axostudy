@@ -5,6 +5,14 @@ import sosyalJson from '../../kaynaklar/sosyal/sosyal.json';
 import ingilizceJson from '../../kaynaklar/ingilizce/ingilizce.json';
 import dinJson from '../../kaynaklar/din/din.json';
 import bilisimJson from '../../kaynaklar/bilisim/bilisim.json';
+import fenKarisik from '../../kaynaklar/fen/karisik.json';
+import matematikKarisik from '../../kaynaklar/matematik/karisik.json';
+import turkceKarisik from '../../kaynaklar/turkce/karisik.json';
+import sosyalKarisik from '../../kaynaklar/sosyal/karisik.json';
+import ingilizceKarisik from '../../kaynaklar/ingilizce/karisik.json';
+import dinKarisik from '../../kaynaklar/din/karisik.json';
+import bilisimKarisik from '../../kaynaklar/bilisim/karisik.json';
+import { CURRICULUM_UNITS } from './curriculum';
 import type { AnswerRecord, CurriculumUnit, PlacementLevel, QuizQuestion, SubjectId } from '../types';
 
 /**
@@ -294,6 +302,77 @@ export function teacherTestQuestions(unit: CurriculumUnit, testNo?: number): Qui
   return testNo === undefined ? unit.questions : buildTest(topicsOfUnit(unit), testNo);
 }
 
+/* ---- Karışık sorular: doğru/yanlış, boşluk doldurma, eşleştirme (kaynaklar/<ders>/karisik.json) ---- */
+
+interface MixedQuestion {
+  id: string;
+  konu: string;
+  s: string;
+  x?: string;
+  tur: string; // 'dy' | 'bosluk' | 'eslestirme'
+  a?: string | string[];
+  c?: string[][];
+}
+
+const MIXED_BY_TOPIC = new Map<string, MixedQuestion[]>();
+for (const q of [
+  fenKarisik, matematikKarisik, turkceKarisik, sosyalKarisik, ingilizceKarisik, dinKarisik, bilisimKarisik,
+].flat() as MixedQuestion[]) {
+  MIXED_BY_TOPIC.set(q.konu, [...(MIXED_BY_TOPIC.get(q.konu) ?? []), q]);
+}
+
+/** Cevabı söylemeyen ipucu: kelimenin ilk harfi ve uzunluğu, sayılarda yalnızca konu. */
+function blankHint(answer: string, topic: string): string {
+  if (/^\d+$/.test(answer) || answer.length < 4) {
+    return leaksAnswer(topic, answer) || norm(topic).split(' ').includes(norm(answer))
+      ? 'Konu notlarındaki ilgili bölümü hatırla ve yeniden dene.'
+      : `“${topic}” notlarındaki ilgili bölümü hatırla ve yeniden dene.`;
+  }
+  const size = answer.includes(' ') ? `${answer.split(' ').length} sözcük` : `${answer.length} harfli`;
+  return `Cevap “${answer[0].toLocaleUpperCase('tr')}” ile başlıyor, ${size}.`;
+}
+
+function toMixedQuiz(q: MixedQuestion, topic: SourceTopic): QuizQuestion {
+  const base = { id: q.id, prompt: q.s, explanation: q.x };
+  if (q.tur === 'bosluk') {
+    const accepted = q.a as string[];
+    return { ...base, kind: 'bosluk', options: [], correctIndex: -1, accepted, hint: blankHint(accepted[0], topic.ad) };
+  }
+  if (q.tur === 'eslestirme') {
+    return {
+      ...base, kind: 'eslestirme', options: [], correctIndex: -1, pairs: q.c as [string, string][],
+      hint: 'Önce en emin olduğun çifti eşleştir, kalanlar kolaylaşır.',
+    };
+  }
+  return {
+    ...base, kind: 'dogru-yanlis', options: ['Doğru', 'Yanlış'], correctIndex: q.a === 'Doğru' ? 0 : 1,
+    hint: 'İfadeyi bir kez daha, yavaşça oku.',
+  };
+}
+
+/** Ünitenin karışık soruları (kaynağı yoksa boş). */
+export function mixedQuestions(unit: CurriculumUnit): QuizQuestion[] {
+  return topicsOfUnit(unit).flatMap((t) => (MIXED_BY_TOPIC.get(t.id) ?? []).map((q) => toMixedQuiz(q, t)));
+}
+
+const ALL_UNITS = new Map(Object.values(CURRICULUM_UNITS).flat().map((u) => [u.id, u]));
+const QUESTIONS_BY_UNIT = new Map<string, Map<string, QuizQuestion>>();
+
+/** Kimliği bilinen soruyu bulur (hangi testten olursa olsun); soru kaldırıldıysa null. */
+export function findQuestion(unitId: string, questionId: string): QuizQuestion | null {
+  let index = QUESTIONS_BY_UNIT.get(unitId);
+  if (!index) {
+    const unit = ALL_UNITS.get(unitId);
+    if (!unit) return null;
+    const fromTests = topicsOfUnit(unit).flatMap((topic) =>
+      topic.testler.flatMap((t) => t.sorular.flatMap((q) => toQuizQuestion(q, topic) ?? []))
+    );
+    index = new Map([...unit.questions, ...fromTests, ...mixedQuestions(unit)].map((q) => [q.id, q]));
+    QUESTIONS_BY_UNIT.set(unitId, index);
+  }
+  return index.get(questionId) ?? null;
+}
+
 /** Raporda tek satır: görseller çıkarılmış ilk paragraf, kalın işaretleri olmadan. */
 function plainPrompt(text: string): string {
   const firstLine = text
@@ -309,7 +388,10 @@ function plainPrompt(text: string): string {
 /** Kaynak sorularının metni (öğretmen raporunda "zorlanılan sorular" için). */
 export const SOURCE_PROMPTS = new Map<string, string>(
   SOURCES.flatMap((s) =>
-    s.konular.flatMap((k) => k.testler.flatMap((t) => t.sorular.map((q) => [q.id, plainPrompt(q.s)] as const)))
+    s.konular.flatMap((k) => [
+      ...k.testler.flatMap((t) => t.sorular.map((q) => [q.id, plainPrompt(q.s)] as const)),
+      ...(MIXED_BY_TOPIC.get(k.id) ?? []).map((q) => [q.id, q.s] as const),
+    ])
   )
 );
 
@@ -452,6 +534,22 @@ export function unitLevelCheck(unit: CurriculumUnit): LevelCheck | null {
     statusOf: (correct) => durumlar[String(Math.min(correct, maxKey))] ?? 'eksik',
     startTestOf: (status) => baslangicTesti[status] ?? 1,
   };
+}
+
+/** 36 haftalık plan: her haftada işlenen konular (kaynaktaki `haftalar` alanından). */
+export function planWeeks(): { week: number; topics: { topicId: string; unitId: string; subject: SubjectId; title: string }[] }[] {
+  const all = SOURCES.flatMap((s) =>
+    s.konular.flatMap((t) => {
+      const [from, to = from] = (t.haftalar ?? '').split('-').map(Number);
+      return from ? [{ from, to, topicId: t.id, unitId: unitIdOfTopic(s.ders, t), subject: s.ders, title: t.ad }] : [];
+    })
+  );
+  return Array.from({ length: 36 }, (_, i) => ({
+    week: i + 1,
+    topics: all
+      .filter((t) => t.from <= i + 1 && t.to >= i + 1)
+      .map(({ topicId, unitId, subject, title }) => ({ topicId, unitId, subject, title })),
+  }));
 }
 
 const PDF_URLS = import.meta.glob('../../kaynaklar/{matematik,fen,turkce,sosyal,ingilizce,din,bilisim}/pdf/*-soru-bankasi.pdf', {
