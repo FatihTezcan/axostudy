@@ -2,6 +2,7 @@
 id: eng-2
 unite: 2 | Classroom Life
 kodlar: ENG.5.2.R3, ENG.5.2.V1, ENG.5.2.G1
+haftalar: 8-12
 
 ## Çalışma notu
 ### 1. Sınıf dili ve kurallar

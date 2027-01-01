@@ -2,6 +2,7 @@
 id: tr-1
 unite: 1 | Oyun Dünyası
 kodlar: T.O.5.3, T.O.5.4, T.O.5.5, T.O.5.6, T.O.5.7, T.O.5.15, T.O.5.20, T.Y.5.16, DYS.DO.5.1, DYS.DO.5.8
+haftalar: 1-6
 
 ## Çalışma notu
 ### 1. Metni okumadan önce ve okurken

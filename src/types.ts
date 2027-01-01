@@ -30,6 +30,8 @@ export interface QuizQuestion {
   options: string[];
   correctIndex: number;
   hint: string;
+  /** Cevabı anlatır: öğrenciye yalnızca doğru şıkkı bulduktan sonra gösterilir */
+  explanation?: string;
 }
 
 export interface CurriculumUnit {

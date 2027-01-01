@@ -2,6 +2,7 @@
 id: eng-1
 unite: 1 | School Life
 kodlar: ENG.5.1.R3, ENG.5.1.V1, ENG.5.1.G1
+haftalar: 4-7
 
 ## Çalışma notu
 ### 1. Okuldaki kişiler ve yerler

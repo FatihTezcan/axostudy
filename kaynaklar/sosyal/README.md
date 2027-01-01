@@ -39,7 +39,7 @@ Soruya resim eklemek için ayrı satıra `![açıklama](gorsel/ad.svg)` yazılı
 
 - Resimli soruda `gorsel` alanı, kullanılan dosyaları listeler.
 - Resmin yeri soru metninde `![açıklama](gorsel/ad.svg)` satırıyla gösterilir. 8 soruda şıklar da bu biçimdedir. **Uygulama bu satırları resim olarak göstermeli**, yoksa sorular çözülemez.
-- `haftalar` şimdilik `null`. Okulda işlendiği haftalar yıllık plandan eklenmeli.
+- `haftalar` alanı temanın okulda işlendiği haftaları verir (ör. `14-18`). MEB'in 2026-2027 taslak çerçeve yıllık planından alındı. İki tema aynı haftayı paylaşabilir.
 
 ## Nasıl hazırlandı?
 

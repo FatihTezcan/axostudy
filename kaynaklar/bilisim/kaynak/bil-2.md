@@ -2,6 +2,7 @@
 id: bil-2
 unite: 2 | Dijital Ürün Tasarımı ve Geliştirme
 kodlar: BTY.5.2.1, BTY.5.2.2, BTY.5.2.3, BTY.5.2.4, BTY.5.2.5, BTY.5.2.6, BTY.5.2.7
+haftalar: 8-14
 
 ## Çalışma notu
 ### 1. Görselin temel özellikleri

@@ -2,6 +2,7 @@
 id: sos-4
 unite: 4 | Yaşayan Demokrasimiz
 kodlar: SB.5.4.1, SB.5.4.2, SB.5.4.3, SB.5.4.4
+haftalar: 20-28
 
 ## Çalışma notu
 ### 1. Demokrasi ve cumhuriyet

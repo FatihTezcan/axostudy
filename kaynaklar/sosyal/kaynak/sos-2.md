@@ -2,6 +2,7 @@
 id: sos-2
 unite: 2 | Evimiz Dünya
 kodlar: SB.5.2.1, SB.5.2.2, SB.5.2.3, SB.5.2.4
+haftalar: 6-13
 
 ## Çalışma notu
 ### 1. Göreceli konum

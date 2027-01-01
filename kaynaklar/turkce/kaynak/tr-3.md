@@ -2,6 +2,7 @@
 id: tr-3
 unite: 3 | Duygularımı Tanıyorum
 kodlar: T.O.5.5, T.O.5.6, T.O.5.11, T.O.5.13, T.O.5.16, T.O.5.18, T.O.5.20, T.Y.5.15, T.Y.5.16, DYS.DO.5.2, DYS.DO.5.7
+haftalar: 13-18
 
 ## Çalışma notu
 ### 1. Hikâye unsurları

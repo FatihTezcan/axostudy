@@ -2,6 +2,7 @@
 id: eng-5
 unite: 5 | Life in the Neighbourhood & City
 kodlar: ENG.5.5.R3, ENG.5.5.V1, ENG.5.5.G1
+haftalar: 21-24
 
 ## Çalışma notu
 ### 1. Şehirdeki yerler

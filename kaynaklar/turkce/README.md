@@ -36,7 +36,7 @@ Derleyici her temada 4×12 soru, her soruda 1 doğru ve 3 yanlış şık, açık
 
 - `zorluk` (kolay, orta, zor, çok zor) ve `cikmisTarzi` (bursluluk sınavı tarzında yazılan özgün sorularda `true`) alanları eklendi.
 - Soru metninde `**kalın**`, boş satırla ayrılan paragraflar, `/ ` ile başlayan şiir dizeleri ve `| a | b |` tabloları olabilir. Uygulama bunları biçimlendirmeli, yoksa işaretler ekranda görünür.
-- `haftalar` şimdilik `null`. Okulda işlendiği haftalar yıllık plandan eklenmeli.
+- `haftalar` alanı temanın okulda işlendiği haftaları verir (ör. `14-18`). MEB'in 2026-2027 taslak çerçeve yıllık planından alındı. İki tema aynı haftayı paylaşabilir.
 - Seviye belirlemede tema başına 2 değil **3 soru** vardır; puanlama kuralı json içindedir.
 
 ## Nasıl hazırlandı?

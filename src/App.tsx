@@ -63,6 +63,7 @@ import { soundEngine } from './utils/sound';
 import { awardEggs, ensureCollection, newAxolotl, pickEggSpecies } from './utils/eggs';
 import { AxolotlInventory } from './components/AxolotlInventory';
 import { PlacementTest } from './components/PlacementTest';
+import { assignedUnitIds, lockedUnitIds } from './utils/pathLock';
 import { levelAfterTest, migrateLegacyLevels, placementMark, startTestFor, unitPlacement, withUnitResult } from './utils/placement';
 import {
   ASSIGNMENT_REWARD,
@@ -291,6 +292,12 @@ function AppContent() {
   );
 
   const activeSubject = SUBJECTS.find((s) => s.id === activeSubjectId) ?? null;
+
+  /** Patikada sırası gelmemiş üniteler (bütün dersler) */
+  const lockedIds = useMemo(() => {
+    const assigned = assignedUnitIds(groups, state.studentId);
+    return new Set(Object.values(CURRICULUM_UNITS).flatMap((units) => [...lockedUnitIds(units, state, assigned)]));
+  }, [groups, state]);
 
   /** Menüden Su Patikası'na her girişte ders listesi gelir. */
   const goToTab = (tab: typeof navTab) => {
@@ -1071,6 +1078,8 @@ function AppContent() {
                 placementMarks={Object.fromEntries(
                   CURRICULUM_UNITS[activeSubject.id].map((u) => [u.id, placementMark(state.placement, u)])
                 )}
+                lockedIds={lockedIds}
+                onStartPlacement={() => setPlacementSubject(activeSubject.id)}
               />
               )}
             </section>
@@ -1122,6 +1131,7 @@ function AppContent() {
             }}
             placement={state.placement}
             onStartPlacement={setPlacementSubject}
+            lockedIds={lockedIds}
           />
         )}
       </main>

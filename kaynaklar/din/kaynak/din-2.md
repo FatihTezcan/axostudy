@@ -2,6 +2,7 @@
 id: din-2
 unite: 2 | Namaz
 kodlar: DKAB.5.2.1, DKAB.5.2.2, DKAB.5.2.3, DKAB.5.2.4
+haftalar: 8-16
 
 ## Çalışma notu
 ### 1. Allah'ın huzurunda olmak: Namaz
@@ -330,7 +331,7 @@ Namazın 12 farzı vardır. Bunların 6'sı namazdan önce (hazırlık), 6'sı n
    - Allah birdir, doğurmamış ve doğurulmamıştır, hiçbir şey O'na denk değildir.
    - Rabbin için namaz kıl ve kurban kes, seni kötüleyenin soyu kesiktir.
    - Bu evin Rabbine ibadet edin, O sizi açlıktan doyurdu.
-   > İlk seçenek Tahiyyat duasının özetidir. Diğerleri sırasıyla İhlas, Kevser ve Kureyş surelerinin anlamlarıdır.
+   > Doğru seçenek Tahiyyat duasının özetidir. Diğerleri İhlas, Kevser ve Kureyş surelerinin anlamlarıdır.
 5. [DKAB.5.2.2 | çok zor] Aşağıdaki eşleştirmelerden hangisi **yanlıştır**?
    + Ka'de-i ahîre → Namaza tekbirle başlamak
    - Kıraat → Ayakta Kur'an'dan bir bölüm okumak

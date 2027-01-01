@@ -19,6 +19,8 @@ interface ReportCardProps {
   /** Öğrenci ekranı: seviye belirleme sonuçları ve sınavı açma */
   placement?: PlayerState['placement'];
   onStartPlacement?: (subject: SubjectId) => void;
+  /** Öğrenci ekranı: patikada kilitli üniteler buradan da açılmaz */
+  lockedIds?: Set<string>;
 }
 
 /** Doğru oranı → 0–3 yıldız. Çocuk yüzde yerine yıldız görür. */
@@ -71,12 +73,15 @@ function nextStep(
 function unitLook(
   u: UnitReport,
   forTeacher: boolean,
-  mark: PlacementMark | null
+  mark: PlacementMark | null,
+  locked: boolean
 ): { cls: string; label: string; action: string | null } {
   if (u.needsReview) return { cls: 'is-review', label: forTeacher ? 'Tekrar etmeli' : 'Tekrar et', action: 'Tekrar et' };
   if (u.status === 'bitti') return { cls: 'is-done', label: 'Bitti', action: null };
   if (mark === 'eksik' || mark === 'tekrar')
     return { cls: 'is-review', label: PLACEMENT_LABEL[mark], action: mark === 'eksik' ? 'Başla' : 'Tekrar et' };
+  if (locked)
+    return { cls: 'is-new', label: mark === 'yakinda' ? PLACEMENT_LABEL.yakinda : 'Sırası gelince açılır', action: null };
   if (mark === 'yakinda' && u.status === 'baslamadi') return { cls: 'is-new', label: PLACEMENT_LABEL.yakinda, action: 'Başla' };
   if (u.status === 'yarim') return { cls: 'is-half', label: 'Yarım kaldı', action: 'Devam et' };
   return { cls: 'is-new', label: forTeacher ? 'Başlamadı' : 'Başlamadın', action: 'Başla' };
@@ -97,7 +102,8 @@ const SubjectCard: React.FC<{
   forTeacher: boolean;
   onOpenUnit?: (unitId: string) => void;
   markOf: MarkOf;
-}> = ({ r, open, onToggle, forTeacher, onOpenUnit, markOf }) => {
+  lockedIds?: Set<string>;
+}> = ({ r, open, onToggle, forTeacher, onOpenUnit, markOf, lockedIds }) => {
   const done = r.units.filter((u) => u.status === 'bitti').length;
   const review = r.units.filter((u) => u.needsReview).length;
   const pct = Math.round((done / r.units.length) * 100);
@@ -138,7 +144,7 @@ const SubjectCard: React.FC<{
       {open && (
         <ul className="report-units">
           {r.units.map((u) => {
-            const look = unitLook(u, forTeacher, markOf(u.id));
+            const look = unitLook(u, forTeacher, markOf(u.id), lockedIds?.has(u.id) ?? false);
             return (
               <li key={u.id} className="report-unit">
                 <UnitIcon cls={look.cls} />
@@ -175,6 +181,7 @@ export const ReportCard: React.FC<ReportCardProps> = ({
   onOpenUnit,
   placement,
   onStartPlacement,
+  lockedIds,
 }) => {
   const report = buildReport(progress, subjects);
   const markOf: MarkOf = (unitId) => {
@@ -245,6 +252,7 @@ export const ReportCard: React.FC<ReportCardProps> = ({
             forTeacher={forTeacher}
             onOpenUnit={onOpenUnit}
             markOf={markOf}
+            lockedIds={lockedIds}
           />
         ))}
         {!forTeacher && (

@@ -2,6 +2,7 @@
 id: sos-5
 unite: 5 | Hayatımızdaki Ekonomi
 kodlar: SB.5.5.1, SB.5.5.2, SB.5.5.3
+haftalar: 28-34
 
 ## Çalışma notu
 ### 1. Kaynakları verimli kullanmak

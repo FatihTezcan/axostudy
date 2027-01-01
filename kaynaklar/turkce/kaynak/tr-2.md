@@ -2,6 +2,7 @@
 id: tr-2
 unite: 2 | Atatürk'ü Tanımak
 kodlar: T.O.5.1, T.O.5.5, T.O.5.6, T.O.5.17, T.O.5.19, T.O.5.20, T.Y.5.15, T.Y.5.16, DYS.DO.5.3, DYS.DO.5.4
+haftalar: 6-12
 
 ## Çalışma notu
 ### 1. Şiirin biçimi
@@ -226,7 +227,7 @@ ayrıca, bir de, bundan başka, hatta, üstelik, ve, ile, hem ... hem ..., ek ol
    - Anıtkabir'i gördün mü
    - Samsun'a ne zaman çıktılar
    - Senin adın ne
-   > İlk cümlede "hangi" sözü vardır ama cümle soru sormaz.
+   > "Hangi kitabı seçerse seçsin okur" cümlesinde "hangi" sözü vardır ama cümle soru sormaz.
 3. [T.O.5.6 | zor | ★] (I) Mustafa askerî okula gitmek istiyordu. (II) Annesi bu isteğe önce karşı çıktı. (III) O ise sınava girdi ve kazandı. (IV) Zübeyde Hanım sonunda oğlunun kararını kabul etti.
 
    Numaralanmış cümlelerin hangisinde Mustafa'nın isteği için **harekete geçtiği** anlatılır?
@@ -296,7 +297,7 @@ ayrıca, bir de, bundan başka, hatta, üstelik, ve, ile, hem ... hem ..., ek ol
    - Asker, kaya gibi sağlam duruyordu.
    - Kar, yorgan gibi ovayı örtmüştü.
    - Sesi gök gürültüsü gibi yankılandı.
-   > İlk cümlede "söylediğiniz şekilde" anlamı vardır, bir varlık başka varlığa benzetilmemiştir.
+   > "Dediğiniz gibi" sözünde "söylediğiniz şekilde" anlamı vardır, bir varlık başka varlığa benzetilmemiştir.
 
 ## Test 4
 1. [T.O.5.6 | çok zor | ★] 1928'de yeni harfler kabul edilince Atatürk kara tahtanın başına geçti, halka yeni alfabeyi tanıttı. Ardından Millet Mektepleri açıldı; genç yaşlı birçok insan buralarda okuma yazma öğrendi. Atatürk'e "Başöğretmen" unvanı verildi.

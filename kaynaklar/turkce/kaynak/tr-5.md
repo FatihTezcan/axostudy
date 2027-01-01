@@ -2,6 +2,7 @@
 id: tr-5
 unite: 5 | İletişim ve Sosyal İlişkiler
 kodlar: T.O.5.1, T.O.5.5, T.O.5.6, T.O.5.8, T.O.5.9, T.O.5.12, T.O.5.20, T.Y.5.13, T.Y.5.15, T.Y.5.16, DYS.KY.5.9
+haftalar: 25-30
 
 ## Çalışma notu
 ### 1. Açık ve örtük anlatım
@@ -166,7 +167,7 @@ Aynı anda olanlar için: bu sırada, o esnada, aynı anda, bir yandan ... bir y
    - Öğretmen, Yarın geziye gidiyoruz. dedi.
    - Babam, Kapıyı kapat. diye seslendi.
    - Ela, Ben de gelirim. dedi.
-   > İlk cümlede söz değiştirilerek aktarılmıştır. Diğerlerinde söylenenler aynen verilmiştir.
+   > Doğru seçenekte söz değiştirilerek aktarılmıştır. Diğerlerinde söylenenler aynen verilmiştir.
 6. [T.O.5.6 | orta] **Ada:** Doğum günün için ne istersin?
    **Can:** Sürpriz olsun.
    **Ada:** Peki, kitap mı oyun mu?

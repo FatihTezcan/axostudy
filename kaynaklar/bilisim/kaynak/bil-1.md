@@ -2,6 +2,7 @@
 id: bil-1
 unite: 1 | Bilişim Teknolojilerinin Hayatımızdaki Yeri
 kodlar: BTY.5.1.1, BTY.5.1.2, BTY.5.1.3, BTY.5.1.4, BTY.5.1.5, BTY.5.1.6
+haftalar: 1-7
 
 ## Çalışma notu
 ### 1. Bilişim teknolojileri

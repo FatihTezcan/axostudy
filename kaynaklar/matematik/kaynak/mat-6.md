@@ -2,6 +2,7 @@
 id: mat-6
 unite: 6 | İşlemlerle Cebirsel Düşünme
 kodlar: MAT.5.2.1, MAT.5.2.2, MAT.5.2.3, MAT.5.2.4
+haftalar: 30-35
 
 ## Çalışma notu
 ### 1. Eşitliğin korunumu

@@ -2,6 +2,7 @@
 id: mat-5
 unite: 5 | İstatistiksel Araştırma Süreci
 kodlar: MAT.5.5.1, MAT.5.5.2
+haftalar: 26-30
 
 ## Çalışma notu
 ### 1. Kategorik veri nedir?

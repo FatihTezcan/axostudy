@@ -2,6 +2,7 @@
 id: sos-3
 unite: 3 | Ortak Mirasımız
 kodlar: SB.5.3.1, SB.5.3.2, SB.5.3.3
+haftalar: 14-20
 
 ## Çalışma notu
 ### 1. Ortak miras

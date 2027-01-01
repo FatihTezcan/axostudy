@@ -2,6 +2,7 @@
 id: sos-6
 unite: 6 | Teknoloji ve Sosyal Bilimler
 kodlar: SB.5.6.1, SB.5.6.2
+haftalar: 35-36
 
 ## Çalışma notu
 ### 1. Teknoloji toplumu nasıl değiştirir?

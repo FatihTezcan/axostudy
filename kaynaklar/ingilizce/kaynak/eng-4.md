@@ -2,6 +2,7 @@
 id: eng-4
 unite: 4 | Family Life
 kodlar: ENG.5.4.R3, ENG.5.4.V1, ENG.5.4.G1
+haftalar: 17-20
 
 ## Çalışma notu
 ### 1. Aile ve evdeki görevler

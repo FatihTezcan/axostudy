@@ -2,6 +2,7 @@
 id: tr-4
 unite: 4 | Geleneklerimiz
 kodlar: T.O.5.5, T.O.5.8, T.O.5.9, T.O.5.10, T.O.5.20, T.O.5.21, T.Y.5.13, T.Y.5.16, DYS.DO.5.5, DYS.DO.5.6, DYS.KY.5.6
+haftalar: 19-25
 
 ## Çalışma notu
 ### 1. Derin anlam: satır aralarını okumak
@@ -173,7 +174,7 @@ Cümleden çıkarınca anlam değişmiyorsa o sözcük gereksizdir: "Kulağıma 
    - O masalı çok severdim.
    - O akşam yağmur yağdı.
    - O evde büyüdüm.
-   > İlk cümlede "o" bir kişinin yerini tutar. Diğerlerinde masalı, akşamı ve evi belirtir.
+   > "O, bana masal anlatırdı." cümlesinde "o" bir kişinin yerini tutar. Diğerlerinde masalı, akşamı ve evi belirtir.
 7. [T.Y.5.13 | orta] Hangi cümlede **gereksiz** sözcük vardır?
    + Kulağıma alçak sesle fısıldadı.
    - Kulağıma bir şeyler söyledi.
@@ -260,7 +261,7 @@ Cümleden çıkarınca anlam değişmiyorsa o sözcük gereksizdir: "Kulağıma 
    - Hoca, komşusundan ödünç aldığı kazanın içine küçük bir tencere koyarak geri verir.
    - Hoca'nın komşusu çok iyi bir insandır, kazanını her isteyene verir.
    - Kazanlar doğuramaz ve ölemez, bu yüzden Hoca yalan söylemektedir.
-   > İlk seçenek fıkranın başını, sonunu ve verdiği dersi kapsar. Diğerleri yalnız bir bölümü ya da yorumu içerir.
+   > Doğru seçenek fıkranın başını, sonunu ve verdiği dersi kapsar. Diğerleri yalnız bir bölümü ya da yorumu içerir.
 7. [T.O.5.20 | zor] "Eli açık" ile "cimri" sözleri arasındaki anlam ilişkisi hangi ikilide de vardır?
    + çalışkan – tembel
    - konuk – misafir
@@ -292,7 +293,7 @@ Cümleden çıkarınca anlam değişmiyorsa o sözcük gereksizdir: "Kulağıma 
    - Kaç yaşındasın...
    - Dün köye gittik... ve döndük.
    - Adı... Hasan'dır.
-   > İlk cümle tamamlanmadan bırakılmıştır. Üç nokta bu durumu gösterir.
+   > "Kapıyı bir açtım ki..." cümlesi tamamlanmadan bırakılmıştır. Üç nokta bu durumu gösterir.
 11. [T.O.5.5 | zor] "Eskiden mahallede biri hastalanınca komşular sırayla yemek getirir, kimse kimseden bunun karşılığını beklemezdi. Bu **dayanışma** sayesinde zor günler kolay geçerdi." Metindeki "dayanışma" kelimesinin anlamı hangisidir?
    + İnsanların birbirine destek olması
    - Bir şeye sırtını yaslama
@@ -338,7 +339,7 @@ Cümleden çıkarınca anlam değişmiyorsa o sözcük gereksizdir: "Kulağıma 
    - Bu kilimi ninem dokudu.
    - Bu desen çok eskidir.
    - Bu odada misafir ağırlanırdı.
-   > İlk cümlede "bu" kilimin yerini tutar. Diğerlerinde kilimi, deseni ve odayı belirtir.
+   > "Bu, ninemden kalan bir kilimdir." cümlesinde "bu" kilimin yerini tutar. Diğerlerinde kilimi, deseni ve odayı belirtir.
 5. [T.O.5.21 | çok zor | ★] (I) Aşure, birçok malzemenin birlikte pişirildiği bir tatlıdır. (II) İçine buğday, nohut, fasulye, kuru kayısı ve incir konur. (III) Ninem kayısıyı küçük küçük doğrar. (IV) Pişen aşure komşulara dağıtılır, böylece paylaşma geleneği yaşatılır.
 
    Bu metin özetlenirken hangi cümle **ilk olarak çıkarılmalıdır**?

@@ -2,6 +2,7 @@
 id: sos-1
 unite: 1 | Birlikte Yaşamak
 kodlar: SB.5.1.1, SB.5.1.2, SB.5.1.3
+haftalar: 1-6
 
 ## Çalışma notu
 ### 1. Gruplar ve roller

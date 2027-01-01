@@ -26,7 +26,7 @@ export interface SourceTopic {
   ad: string; // konu adı
   not: string; // konu notu (başlıklı bölümler)
   unite: number;
-  /** Okulda işlendiği haftalar, ör. "2-3". Yalnızca Fen'de dolu. */
+  /** Okulda işlendiği haftalar, ör. "2-3" (MEB çerçeve yıllık planı). */
   haftalar: string | null;
   testler: { no: number; sorular: SourceQuestion[] }[];
 }
@@ -182,8 +182,8 @@ function leaksAnswer(text: string, answer: string): boolean {
 
 /**
  * Cevabı söylemeyen, gidilecek yolu gösteren ipucu: konu ve (varsa) konu notunun
- * ilgili bölümü. Kaynaktaki açıklama (q.x) cevabı içerdiği için öğrenciye gösterilmez;
- * yalnızca hangi bölümle ilgili olduğunu bulmak için kullanılır.
+ * ilgili bölümü. Kaynaktaki açıklama (q.x) cevabı içerdiği için ipucuna konmaz
+ * (doğru şık bulununca gösterilir); burada yalnızca hangi bölümle ilgili olduğunu bulmak için kullanılır.
  */
 function routeHint(q: SourceQuestion, topic: SourceTopic): string {
   const wanted = stems(`${q.s} ${q.a} ${q.x}`);
@@ -219,7 +219,7 @@ function routeHint(q: SourceQuestion, topic: SourceTopic): string {
 export function toQuizQuestion(q: SourceQuestion, topic: SourceTopic): QuizQuestion | null {
   const correctIndex = q.c.indexOf(q.a);
   if (correctIndex < 0) return null; // bozuk kayıt: teste hiç koyma
-  return { id: q.id, prompt: q.s, options: q.c, correctIndex, hint: routeHint(q, topic) };
+  return { id: q.id, prompt: q.s, options: q.c, correctIndex, hint: routeHint(q, topic), explanation: q.x };
 }
 
 /** Bir ünitenin test no'suna göre soru listesi (çok konuluysa konulara eşit dağıtılır). */
@@ -290,13 +290,8 @@ export function pickSourceTest(
 }
 
 /** Öğretmenin göreceği hali: öğrenciye gidecek sorular, kaynaktaki açıklamalarıyla. */
-export function teacherTestQuestions(unit: CurriculumUnit, testNo?: number): (QuizQuestion & { explanation?: string })[] {
-  if (testNo === undefined) return unit.questions;
-  const topics = topicsOfUnit(unit);
-  const explanations = new Map(
-    topics.flatMap((t) => t.testler.flatMap((x) => x.sorular.map((q) => [q.id, q.x] as const)))
-  );
-  return buildTest(topics, testNo).map((q) => ({ ...q, explanation: explanations.get(q.id) }));
+export function teacherTestQuestions(unit: CurriculumUnit, testNo?: number): QuizQuestion[] {
+  return testNo === undefined ? unit.questions : buildTest(topicsOfUnit(unit), testNo);
 }
 
 /** Raporda tek satır: görseller çıkarılmış ilk paragraf, kalın işaretleri olmadan. */

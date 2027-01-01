@@ -2,6 +2,7 @@
 id: bil-5
 unite: 5 | Yapay Zekâ
 kodlar: BTY.5.5.1, BTY.5.5.2
+haftalar: 20-23
 
 ## Çalışma notu
 ### 1. Yapay zekâ nerelerde kullanılır?

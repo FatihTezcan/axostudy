@@ -2,6 +2,64 @@
 
 Derslerin içeriğini hazırlarken kullandığımız resmî kaynaklar ve repodaki hazır içerik dosyaları.
 
+## Haftalık plan (36 hafta)
+
+Her konunun okulda işlendiği haftalar `kaynak/*.md` dosyalarının başındaki `haftalar:` satırında yazar. Uygulama bu bilgiyle okulda henüz işlenmemiş konuları "Yakında okulda" diye gösterir.
+
+- 1. hafta 14-18 Eylül 2026, 36. hafta 14-18 Haziran 2027. Ara tatiller ve yarıyıl tatili sayılmaz. 37. hafta sosyal etkinliktir.
+- Kaynak: MEB'in 2026-2027 [taslak çerçeve yıllık planları](https://tymm.meb.gov.tr/taslak-cerceve-planlari/temel-egitim), 5. sınıf sayfaları. Din Kültürü planı [Din Öğretimi Genel Müdürlüğünden](https://dogm.meb.gov.tr/Programlar/CerceveYillikPlan/DKAB/2026-2027dkab5_TYMM.xlsx). Dosyalar repoda yok.
+- İki konu aynı haftayı paylaşabilir. Planlar taslaktır, okulun kendi planı birkaç gün farklı olabilir.
+- Boş görünen haftalar: Fen 1. hafta giriş (laboratuvar güvenliği), İngilizce 1-3. haftalar oryantasyon ve tekrar, Din Kültürü 36. hafta okul temelli planlama.
+- Fen'de haftalar 18 konu için ayrı ayrı yazılıdır, tabloda ünite toplamı var.
+
+| Ders | Ünite / tema | Haftalar |
+|---|---|---|
+| Fen Bilimleri | 1. Gökyüzündeki Komşularımız ve Biz | 2-6 |
+| Fen Bilimleri | 2. Kuvveti Tanıyalım | 7-12 |
+| Fen Bilimleri | 3. Canlıların Yapısına Yolculuk | 13-19 |
+| Fen Bilimleri | 4. Işığın Dünyası | 20-23 |
+| Fen Bilimleri | 5. Maddenin Doğası | 23-29 |
+| Fen Bilimleri | 6. Yaşamımızdaki Elektrik | 30-33 |
+| Fen Bilimleri | 7. Sürdürülebilir Yaşam ve Geri Dönüşüm | 34-36 |
+| Matematik | 1. Geometrik Şekiller | 1-8 |
+| Matematik | 2. Sayılar ve Nicelikler (1) | 9-14 |
+| Matematik | 3. Geometrik Nicelikler | 14-18 |
+| Matematik | 4. Sayılar ve Nicelikler (2): Kesirler | 19-25 |
+| Matematik | 5. İstatistiksel Araştırma Süreci | 26-30 |
+| Matematik | 6. İşlemlerle Cebirsel Düşünme | 30-35 |
+| Matematik | 7. Veriden Olasılığa | 35-36 |
+| Türkçe | 1. Oyun Dünyası | 1-6 |
+| Türkçe | 2. Atatürk'ü Tanımak | 6-12 |
+| Türkçe | 3. Duygularımı Tanıyorum | 13-18 |
+| Türkçe | 4. Geleneklerimiz | 19-25 |
+| Türkçe | 5. İletişim ve Sosyal İlişkiler | 25-30 |
+| Türkçe | 6. Sağlıklı Yaşıyorum | 31-36 |
+| Sosyal Bilgiler | 1. Birlikte Yaşamak | 1-6 |
+| Sosyal Bilgiler | 2. Evimiz Dünya | 6-13 |
+| Sosyal Bilgiler | 3. Ortak Mirasımız | 14-20 |
+| Sosyal Bilgiler | 4. Yaşayan Demokrasimiz | 20-28 |
+| Sosyal Bilgiler | 5. Hayatımızdaki Ekonomi | 28-34 |
+| Sosyal Bilgiler | 6. Teknoloji ve Sosyal Bilimler | 35-36 |
+| İngilizce | 1. School Life | 4-7 |
+| İngilizce | 2. Classroom Life | 8-12 |
+| İngilizce | 3. Personal Life | 13-16 |
+| İngilizce | 4. Family Life | 17-20 |
+| İngilizce | 5. Life in the Neighbourhood & City | 21-24 |
+| İngilizce | 6. Life in the World | 25-28 |
+| İngilizce | 7. Life in Nature | 29-32 |
+| İngilizce | 8. Life in the Universe & Future | 33-36 |
+| Din Kültürü | 1. Allah İnancı | 1-7 |
+| Din Kültürü | 2. Namaz | 8-16 |
+| Din Kültürü | 3. Kur'an-ı Kerim | 17-24 |
+| Din Kültürü | 4. Peygamber Kıssaları | 25-30 |
+| Din Kültürü | 5. Mimarimizde Dinî Motifler | 31-35 |
+| Bilişim | 1. Bilişim Teknolojilerinin Hayatımızdaki Yeri | 1-7 |
+| Bilişim | 2. Dijital Ürün Tasarımı ve Geliştirme | 8-14 |
+| Bilişim | 3. Bilgisayar Ağları ve İletişim | 14-17 |
+| Bilişim | 4. Bilişim Etiği ve Siber Güvenlik | 18-19 |
+| Bilişim | 5. Yapay Zekâ | 20-23 |
+| Bilişim | 6. Yazılım Tasarımı ve Programlama | 24-36 |
+
 ## Fen Bilimleri (5. sınıf)
 
 ### Resmî kaynaklar (MEB)
