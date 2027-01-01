@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import {
   ArrowLeft,
   ClipboardCheck,
@@ -7,8 +7,11 @@ import {
   FlaskConical,
   Heart,
   Home,
+  LogIn,
+  LogOut,
   RotateCcw,
   Sparkles,
+  Trophy,
   Volume2,
   VolumeX,
   Waves,
@@ -19,7 +22,6 @@ import {
   DAILY_WORDS,
   SPECIES_MAP,
   STAGE_LABELS,
-  WARDROBE_ITEMS,
   getGrowthStage,
 } from './data/gameData';
 import type {
@@ -52,7 +54,7 @@ import { WelcomeScreen } from './components/WelcomeScreen';
 import { HomeView } from './components/HomeView';
 import { WaterwayPath } from './components/WaterwayPath';
 import { SubjectList } from './components/SubjectList';
-import { LessonModal } from './components/LessonModal';
+import { LessonModal, type CustomLesson } from './components/LessonModal';
 import { UnitHub } from './components/UnitHub';
 import { FenLabView } from './components/FenLabView';
 import { WardrobeView } from './components/WardrobeView';
@@ -60,27 +62,39 @@ import { AxolotlAvatar } from './components/AxolotlAvatar';
 import { ReportCard } from './components/ReportCard';
 import { TeacherPanel } from './components/TeacherPanel';
 import { soundEngine } from './utils/sound';
-import { awardEggs, ensureCollection, newAxolotl, pickEggSpecies } from './utils/eggs';
+import { awardEggs, newAxolotl, pickEggSpecies } from './utils/eggs';
 import { AxolotlInventory } from './components/AxolotlInventory';
 import { PlacementTest } from './components/PlacementTest';
 import { assignedUnitIds, lockedUnitIds } from './utils/pathLock';
-import { levelAfterTest, migrateLegacyLevels, placementMark, startTestFor, unitPlacement, withUnitResult } from './utils/placement';
+import { levelAfterTest, placementMark, startTestFor, unitPlacement, withUnitResult } from './utils/placement';
 import {
   ASSIGNMENT_REWARD,
   DAILY_REWARD,
   GROUPS_STORAGE_KEY,
   assignmentSolvedCount,
-  createId,
   dailyIndex,
   joinGroup,
   loadGroups,
   localDay,
   UNITS_BY_ID,
 } from './utils/classroom';
+import { AuthScreen } from './components/AuthScreen';
+import { BadgeList } from './components/BadgeList';
+import { GoalPanel } from './components/GoalPanel';
+import { LeagueView } from './components/LeagueView';
+import { WeeklyPlan } from './components/WeeklyPlan';
+import { findQuestion } from './data/sourceTests';
+import { moveGuestToAccount, openAccount, openOffline, useSavedState, type Account } from './utils/account';
+import { ApiError, api } from './utils/api';
+import { BADGES } from './utils/badges';
+import { defaultState, loadState } from './utils/playerState';
+import { GOAL_TOKENS, XP, addXp, buyFreeze, dueReviews, finishTest, recordAnswer, setDailyGoal } from './utils/progress';
+import { isPending, readAccount, removeState, stateKey, writeAccount } from './utils/storage';
 
-const STORAGE_KEY = 'axostudy_state_v1';
-/** Okunamayan kaydın yedeği (üzerine varsayılan durum yazılmadan önce) */
-const BROKEN_BACKUP_KEY = 'axostudy_state_v1_okunamayan';
+/** "Hesapsız devam et" seçildi: giriş ekranı kendiliğinden açılmaz */
+const GUEST_OK_KEY = 'axostudy_misafir';
+/** Bir tekrar oturumundaki en çok soru */
+const REVIEW_SIZE = 12;
 const TEACHER_HASH = '#ogretmen';
 const INTRO_HASH = '#tanitim';
 const INTRO_SEEN_KEY = 'axostudy_intro_seen';
@@ -92,121 +106,27 @@ function todayStr() {
   return localDay(new Date());
 }
 
-const DEFAULT_STATE: PlayerState = {
-  hatched: false,
-  studentName: '',
-  species: 'pembe',
-  tokens: 40,
-  growthXp: 0,
-  feedCount: 0,
-  streak: 1,
-  lastVisitDate: todayStr(),
-  soundEnabled: true,
-  completedUnits: [],
-  currentNodeBySubject: {
-    matematik: 0,
-    fen: 0,
-    turkce: 0,
-    sosyal: 0,
-    ingilizce: 0,
-    din: 0,
-    bilisim: 0,
-  },
-  solvedDailyWordIds: [],
-  solvedDailyIdiomIds: [],
-  collectedIngredients: ['kanat'], // starter lab sample so students can test the bubbling tube right away
-  unlockedTraits: [],
-  equippedTraits: [],
-  unlockedWardrobe: ['aq-nilufer'],
-  equippedAccessory: null,
-  equippedAccessories: {},
-  equippedAquarium: 'aq-nilufer',
-  unlockedHomes: ['shell'],
-  equippedHome: 'shell',
-  unlockedYardItems: ['lantern'],
-  equippedYardLeft: 'lantern',
-  equippedYardRight: null,
-  studentId: createId(),
-  answerLog: [],
-  claimedAssignmentIds: [],
-  axolotls: [],
-  activeAxolotlId: null,
-  eggs: [],
-  eggsGivenBySubject: {},
-  placement: {},
-};
-
-/** Kaldırılan türlerin eski kayıtları yeni türlere taşınır. */
-const LEGACY_SPECIES: Record<string, SpeciesId> = { vahsi: 'galaksi', bakir: 'gokmavisi' };
-
-/** Yuva numaraları değiştiyse eski kayıtlar yeni numaralara taşınır; bilinmeyen yuva kırık resim vermesin. */
-const LEGACY_HOMES: Record<string, HomeId> = {
-  'yuva-kabuk': 'shell',
-  'yuva-nilufer': 'lotus',
-  'yuva-mantar': 'mushroom',
-  'yuva-caydanlik': 'teapot',
-  'yuva-fanus': 'dome',
-};
-const VALID_HOMES: HomeId[] = ['shell', 'lotus', 'mushroom', 'dome', 'teapot'];
-const toHomeId = (id: string): HomeId | null => {
-  const mapped = LEGACY_HOMES[id] ?? id;
-  return VALID_HOMES.includes(mapped as HomeId) ? (mapped as HomeId) : null;
-};
-
-function loadState(): PlayerState {
-  try {
-    const raw = localStorage.getItem(STORAGE_KEY);
-    if (!raw) return DEFAULT_STATE;
-    const parsed = JSON.parse(raw) as Partial<PlayerState>;
-    const merged: PlayerState = {
-      ...DEFAULT_STATE,
-      ...parsed,
-      currentNodeBySubject: {
-        ...DEFAULT_STATE.currentNodeBySubject,
-        ...(parsed.currentNodeBySubject || {}),
-      },
-    };
-    merged.species = LEGACY_SPECIES[merged.species] ?? merged.species;
-    const homes = (merged.unlockedHomes ?? []).map(toHomeId).filter((h): h is HomeId => h !== null);
-    merged.equippedHome = toHomeId(merged.equippedHome) ?? 'shell';
-    merged.unlockedHomes = Array.from(new Set<HomeId>(['shell', merged.equippedHome, ...homes]));
-    // Migrate legacy single equippedAccessory into multi-slot equippedAccessories
-    const slots: EquippedAccessories = { ...(parsed.equippedAccessories || {}) };
-    if (merged.equippedAccessory && Object.keys(slots).length === 0) {
-      const legacyItem = WARDROBE_ITEMS.find((w) => w.id === merged.equippedAccessory);
-      if (legacyItem?.slot) {
-        slots[legacyItem.slot] = legacyItem.id;
-      }
-    }
-    merged.equippedAccessories = slots;
-    // Konu sayfasının eski seviye tespit kaydı ortak seviye kaydına taşınır
-    merged.placement = migrateLegacyLevels(merged.placement ?? {}, (id) => UNITS_BY_ID.get(id));
-    // Gentle daily streak update (never resets harshly on same day)
-    const today = todayStr();
-    if (merged.lastVisitDate !== today) {
-      const prev = new Date(merged.lastVisitDate);
-      const now = new Date(today);
-      const diffDays = Math.round((now.getTime() - prev.getTime()) / (1000 * 60 * 60 * 24));
-      merged.streak = diffDays === 1 ? merged.streak + 1 : 1;
-      merged.lastVisitDate = today;
-    }
-    // Eski kayıt: çatlamış aksolotl envantere girer, hak edilen yumurtalar verilir
-    return awardEggs(ensureCollection(merged));
-  } catch {
-    // Boş durum birazdan kaydın üzerine yazılacak: okunamayan kayıt kurtarılabilsin diye önce yedeklenir
-    try {
-      const raw = localStorage.getItem(STORAGE_KEY);
-      if (raw) localStorage.setItem(BROKEN_BACKUP_KEY, raw);
-    } catch {
-      // depolama yoksa yedek de alınamaz
-    }
-    return DEFAULT_STATE;
-  }
+interface AppContentProps {
+  /** null: hesapsız kullanım, ilerleme yalnızca bu cihazda */
+  account: Account | null;
+  /** Sunucuya ulaşılıyor mu (GitHub Pages yayınında sunucu yok) */
+  online: boolean;
+  /** Giriş ekranı; gösterilmeyecekse null */
+  authScreen: ReactNode;
+  /** Giriş ekranını öğrenci kendisi açtı */
+  authForced: boolean;
+  onSignIn: () => void;
+  onSignOut: (flush: () => Promise<void>) => void;
+  onSessionEnd: () => void;
 }
 
-function AppContent() {
-  const [state, setState] = useState<PlayerState>(loadState);
-  const [navTab, setNavTab] = useState<'anasayfa' | 'patika' | 'lab' | 'hazine' | 'karne'>('anasayfa');
+function AppContent({ account, online, authScreen, authForced, onSignIn, onSignOut, onSessionEnd }: AppContentProps) {
+  const userId = account?.user.id ?? null;
+  const [state, setState] = useState<PlayerState>(() => account?.initial ?? loadState(null));
+  const flush = useSavedState(account, state, setState, onSessionEnd);
+  const [navTab, setNavTab] = useState<'anasayfa' | 'patika' | 'lab' | 'lig' | 'hazine' | 'karne'>('anasayfa');
+  /** Su Patikası'nın ilk sayfası: ders listesi ya da 36 haftalık plan */
+  const [pathView, setPathView] = useState<'dersler' | 'plan'>('dersler');
   /** null: Su Patikası önce ders listesini gösterir (#14) */
   const [activeSubjectId, setActiveSubjectId] = useState<SubjectId | null>(null);
   // Test bitince aksolotl hemen değil, pencere kapanıp patika görününce yüzsün
@@ -220,8 +140,8 @@ function AppContent() {
   const [readingUnitId, setReadingUnitId] = useState<string | null>(null);
   /** Konu sayfasından seçilen test; null ise özetle başlayan eski akış */
   const [lessonTestNo, setLessonTestNo] = useState<number | undefined | null>(null);
-  /** Yanlışlarım'dan açılan tekrar: bu sorular çözülür, ünite bitmiş sayılmaz */
-  const [reviewQuestions, setReviewQuestions] = useState<QuizQuestion[] | null>(null);
+  /** Hazır soru listesiyle açılan ders (Yanlışlarım, hata tekrarı, karışık alıştırma): ünite bitmiş sayılmaz */
+  const [customLesson, setCustomLesson] = useState<CustomLesson | null>(null);
   const [growthCelebration, setGrowthCelebration] = useState<GrowthStage | null>(null);
   /** Bu oturumda yeni düşen yumurta sayısı; ders penceresi kapanınca kutlanır */
   const [eggNotice, setEggNotice] = useState(0);
@@ -233,6 +153,26 @@ function AppContent() {
     eggCountRef.current = state.eggs.length;
     if (gained > 0) setEggNotice((n) => n + gained);
   }, [state.eggs.length]);
+
+  // Yeni rozet ve tamamlanan günlük hedef kısa bir bildirimle kutlanır
+  const [toast, setToast] = useState<string | null>(null);
+  const prizesRef = useRef({ badges: state.badges, goals: state.goalDays.length });
+  useEffect(() => {
+    const before = prizesRef.current;
+    prizesRef.current = { badges: state.badges, goals: state.goalDays.length };
+    const fresh = BADGES.filter((b) => state.badges[b.id] && !before.badges[b.id]).map((b) => b.name);
+    const lines = [
+      ...(state.goalDays.length > before.goals ? [`Günlük hedefini tamamladın: +${GOAL_TOKENS} token!`] : []),
+      ...(fresh.length > 0 ? [`Yeni rozet: ${fresh.join(', ')}`] : []),
+    ];
+    if (lines.length > 0) setToast((prev) => [prev, ...lines].filter(Boolean).join(' '));
+  }, [state.badges, state.goalDays]);
+  useEffect(() => {
+    // Ders penceresi açıkken bildirim bekler, süre kapanınca başlar
+    if (!toast || activeUnitModal) return;
+    const id = window.setTimeout(() => setToast(null), 6000);
+    return () => window.clearTimeout(id);
+  }, [toast, activeUnitModal]);
 
   const [groups, setGroups] = useState<StudentGroup[]>(loadGroups);
   const [teacherMode, setTeacherMode] = useState(() => window.location.hash === TEACHER_HASH);
@@ -258,7 +198,7 @@ function AppContent() {
     // Öğretmen ve öğrenci ekranı ayrı sekmelerde açıkken birbirinin verisini ezmesin
     const onStorage = (e: StorageEvent) => {
       if (e.newValue === null) return;
-      if (e.key === STORAGE_KEY) setState(loadState());
+      if (e.key === stateKey(userId)) setState(loadState(userId));
       if (e.key === GROUPS_STORAGE_KEY) setGroups(loadGroups());
     };
     window.addEventListener('hashchange', onHashChange);
@@ -267,7 +207,7 @@ function AppContent() {
       window.removeEventListener('hashchange', onHashChange);
       window.removeEventListener('storage', onStorage);
     };
-  }, []);
+  }, [userId]);
 
   useEffect(() => {
     try {
@@ -279,12 +219,7 @@ function AppContent() {
 
   useEffect(() => {
     soundEngine.enabled = state.soundEnabled;
-    try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
-    } catch {
-      // ignore storage quota errors
-    }
-  }, [state]);
+  }, [state.soundEnabled]);
 
   const totalUnits = useMemo(
     () => Object.values(CURRICULUM_UNITS).reduce((sum, list) => sum + list.length, 0),
@@ -298,6 +233,13 @@ function AppContent() {
     const assigned = assignedUnitIds(groups, state.studentId);
     return new Set(Object.values(CURRICULUM_UNITS).flatMap((units) => [...lockedUnitIds(units, state, assigned)]));
   }, [groups, state]);
+
+  /** Bugün tekrar günü gelen hatalı sorular (kaynaktan kaldırılan soru listeye girmez) */
+  const due = dueReviews(state.reviews, todayStr()).flatMap(({ id, plan }) => {
+    const question = findQuestion(plan.unitId, id);
+    const unit = UNITS_BY_ID.get(plan.unitId);
+    return question && unit ? [{ question, unit }] : [];
+  });
 
   /** Menüden Su Patikası'na her girişte ders listesi gelir. */
   const goToTab = (tab: typeof navTab) => {
@@ -332,7 +274,7 @@ function AppContent() {
     return <TeacherPanel groups={groups} student={state} onChangeGroups={setGroups} />;
   }
 
-  if (introHash || (!state.hatched && !introSeen)) {
+  if (introHash || (!state.hatched && !introSeen && !account)) {
     return (
       <LandingPage
         returning={state.hatched}
@@ -352,7 +294,7 @@ function AppContent() {
   }
 
   // Tanıtımdan sonra: öğrenci mi öğretmen mi?
-  if (!state.hatched && !roleChosen) {
+  if (!state.hatched && !roleChosen && !account) {
     return (
       <WelcomeScreen
         onStudent={() =>
@@ -367,6 +309,8 @@ function AppContent() {
       />
     );
   }
+
+  if (authScreen && (authForced || !state.hatched)) return authScreen;
 
   // First-time egg hatching experience
   if (!state.hatched) {
@@ -410,25 +354,63 @@ function AppContent() {
   /** Konu sayfasından bir test başlat (testNo yoksa ünitenin mini testi). */
   const startHubTest = (unit: CurriculumUnit, testNo?: number) => {
     setLessonTestNo(testNo);
-    setReviewQuestions(null);
+    setCustomLesson(null);
     setActiveUnitModal(unit);
   };
 
-  const startHubReview = (unit: CurriculumUnit, questions: QuizQuestion[]) => {
+  const startCustomLesson = (unit: CurriculumUnit, lesson: CustomLesson) => {
     setLessonTestNo(undefined);
-    setReviewQuestions(questions);
+    setCustomLesson(lesson);
     setActiveUnitModal(unit);
+  };
+
+  const startHubReview = (unit: CurriculumUnit, questions: QuizQuestion[]) =>
+    startCustomLesson(unit, {
+      kind: 'review',
+      questions,
+      label: 'Yanlışlarım',
+      intro: `Daha önce ilk seferde bilemediğin ${questions.length} soru. İlk seferde bildiklerin listeden çıkar.`,
+      backLabel: 'Konuya dön',
+    });
+
+  const startPractice = (unit: CurriculumUnit, questions: QuizQuestion[]) =>
+    startCustomLesson(unit, {
+      kind: 'practice',
+      questions,
+      label: 'Karışık Alıştırma',
+      intro: `${questions.length} soru: doğru/yanlış, boşluk doldurma ve eşleştirme. Takılırsan ipucu çıkar.`,
+      backLabel: 'Konuya dön',
+    });
+
+  /** Anasayfadaki "Hatalarımı Tekrar Çöz": bütün derslerden bugün tekrar günü gelen sorular. */
+  const startDueReview = () => {
+    const batch = due.slice(0, REVIEW_SIZE);
+    if (batch.length === 0) return;
+    startCustomLesson(batch[0].unit, {
+      kind: 'review',
+      questions: batch.map((d) => d.question),
+      label: 'Aralıklı tekrar',
+      title: 'Hatalarımı Tekrar Çöz',
+      unitIds: Object.fromEntries(batch.map((d) => [d.question.id, d.unit.id])),
+      topics: Object.fromEntries(
+        batch.map((d) => [d.question.id, `${SUBJECTS.find((s) => s.id === d.unit.subject)?.name} · ${d.unit.shortTitle}`])
+      ),
+      intro: `Tekrar günü gelen ${batch.length} soru. Doğru bildiklerin önce 3 gün, sonra 1 hafta sonra yeniden sorulur.`,
+      backLabel: 'Anasayfaya dön',
+    });
   };
 
   const handleAnswer = (unit: CurriculumUnit, questionId: string, correct: boolean, skipped = false) => {
-    setState((prev) => ({
-      ...prev,
-      answerLog: [
-        ...prev.answerLog,
-        { unitId: unit.id, questionId, correct, at: new Date().toISOString(), ...(skipped ? { skipped: true } : {}) },
-      ],
-    }));
+    const at = new Date().toISOString();
+    // Hata tekrarında her soru kendi ünitesine yazılır
+    const unitId = customLesson?.unitIds?.[questionId] ?? unit.id;
+    setState((prev) =>
+      recordAnswer(prev, { unitId, questionId, correct, at, ...(skipped ? { skipped: true } : {}) })
+    );
   };
+
+  const handleCompletePractice = (firstTryCorrect: number, total: number) =>
+    setState((prev) => finishTest(prev, firstTryCorrect, total, todayStr()));
 
   /** Hata varsa mesajını, başarılıysa null döndürür. */
   const handleJoinGroup = (code: string, studentName: string): string | null => {
@@ -497,13 +479,15 @@ function AppContent() {
       pendingSwimRef.current = { subject: unit.subject, index: nextNode };
 
       // Her dersten bir yumurta: o derste 2 ünite bitince düşer
-      return awardEggs({
+      const next = awardEggs({
         ...prev,
         tokens: prev.tokens + earnedTokens,
         placement,
         completedUnits: nextCompleted,
         collectedIngredients: nextIngredients,
       });
+      const today = todayStr();
+      return addXp(finishTest(next, firstTryCorrect, total, today), alreadyDone ? 0 : XP.unitDone, today);
     });
   };
 
@@ -531,7 +515,7 @@ function AppContent() {
   const handleCloseLesson = () => {
     setActiveUnitModal(null);
     setLessonTestNo(null);
-    setReviewQuestions(null);
+    setCustomLesson(null);
     const pending = pendingSwimRef.current;
     if (!pending) return;
     pendingSwimRef.current = null;
@@ -576,11 +560,8 @@ function AppContent() {
     setState((prev) => {
       if (prev[key].includes(id)) return prev;
       const isToday = list[dailyIndex(list.length)].id === id;
-      return {
-        ...prev,
-        tokens: prev.tokens + (isToday ? DAILY_REWARD : 0),
-        [key]: [...prev[key], id],
-      };
+      const next = { ...prev, tokens: prev.tokens + (isToday ? DAILY_REWARD : 0), [key]: [...prev[key], id] };
+      return addXp(next, isToday ? XP.dailyCard : 0, todayStr());
     });
   };
   const handleSolveDailyWord = (id: string) => solveDaily('solvedDailyWordIds', DAILY_WORDS, id);
@@ -696,10 +677,10 @@ function AppContent() {
 
   const handleNewEgg = () => {
     if (window.confirm(
-        'Yeni yumurta çatlatırsan şunlar SİLİNİR: tokenların, bitirdiğin üniteler, ilerlemen, kazandığın malzemeler, kıyafetler, özellikler, aksolotl koleksiyonun ve yumurtaların. Sadece adın, sesin, karne kayıtların ve grup görevlerin kalır. Bu işlem geri alınamaz. Devam etmek istiyor musun?'
+        'Yeni yumurta çatlatırsan şunlar SİLİNİR: tokenların, bitirdiğin üniteler, ilerlemen, kazandığın malzemeler, kıyafetler, özellikler, aksolotl koleksiyonun ve yumurtaların. Sadece adın, sesin, karne kayıtların, XP\'in, serin, rozetlerin ve grup görevlerin kalır. Bu işlem geri alınamaz. Devam etmek istiyor musun?'
       )) {
       setState({
-        ...DEFAULT_STATE,
+        ...defaultState(),
         studentName: state.studentName,
         soundEnabled: state.soundEnabled,
         // Yeni yumurta maskotu sıfırlar; öğrenci kimliği ve grup görevleri aynı kalır
@@ -708,6 +689,19 @@ function AppContent() {
         claimedAssignmentIds: state.claimedAssignmentIds,
         placement: state.placement,
         noteReads: state.noteReads,
+        xpByDay: state.xpByDay,
+        dailyGoal: state.dailyGoal,
+        goalDays: state.goalDays,
+        streak: state.streak,
+        lastStudyDate: state.lastStudyDate,
+        freezes: state.freezes,
+        frozenDays: state.frozenDays,
+        reviews: state.reviews,
+        fixedMistakes: state.fixedMistakes,
+        learnedCount: state.learnedCount,
+        perfectTests: state.perfectTests,
+        testBonuses: state.testBonuses,
+        badges: state.badges,
       });
     }
   };
@@ -749,6 +743,7 @@ function AppContent() {
               { id: 'anasayfa', label: 'Anasayfa', short: 'Anasayfa', icon: Home },
               { id: 'patika', label: 'Su Patikası', short: 'Patika', icon: Waves },
               { id: 'lab', label: 'Fen Laboratuvarı', short: 'Lab', icon: FlaskConical },
+              { id: 'lig', label: 'Lig', short: 'Lig', icon: Trophy },
               { id: 'hazine', label: 'Hazine Köşesi', short: 'Hazine', icon: Heart },
               { id: 'karne', label: 'Karnem', short: 'Karne', icon: ClipboardCheck },
             ].map((item) => {
@@ -759,6 +754,7 @@ function AppContent() {
                   key={item.id}
                   type="button"
                   className="top-nav-btn"
+                  title={item.label}
                   aria-current={active ? 'page' : undefined}
                   onClick={() => goToTab(item.id as typeof navTab)}
                   style={{
@@ -776,8 +772,7 @@ function AppContent() {
                   }}
                 >
                   <Icon size={15} />
-                  <span className="nav-long">{item.label}</span>
-                  <span className="nav-short">{item.short}</span>
+                  {item.short}
                   {item.id === 'hazine' && state.eggs.length > 0 && (
                     <span className="nav-egg-badge" aria-label={`${state.eggs.length} yumurta bekliyor`}>
                       {state.eggs.length}
@@ -892,6 +887,18 @@ function AppContent() {
             >
               <RotateCcw size={14} />
             </button>
+
+            {(account || online) && (
+              <button
+                type="button"
+                className="account-btn"
+                onClick={account ? () => onSignOut(flush) : onSignIn}
+                aria-label={account ? `Çıkış yap (${account.user.email})` : 'Giriş yap ya da kayıt ol'}
+                title={account ? `${account.user.email} · çıkış yap` : 'Giriş yap ya da kayıt ol'}
+              >
+                {account ? <LogOut size={15} /> : <LogIn size={15} />}
+              </button>
+            )}
           </div>
         </div>
       </header>
@@ -918,17 +925,52 @@ function AppContent() {
             onReadNotes={openAssignedNotes}
             onClaimAssignment={handleClaimAssignment}
             onStartPlacement={setPlacementSubject}
+            goalPanel={
+              <GoalPanel
+                state={state}
+                onSetGoal={(dailyGoal) => setState((prev) => setDailyGoal(prev, dailyGoal, todayStr()))}
+                onBuyFreeze={() => setState(buyFreeze)}
+                dueCount={due.length}
+                onStartReview={startDueReview}
+              />
+            }
           />
+        )}
+
+        {navTab === 'lig' && (
+          <div className="workspace-single">
+            <LeagueView signedIn={account !== null} online={online} onSignIn={onSignIn} flush={flush} />
+          </div>
         )}
 
         {navTab === 'patika' && !activeSubject && (
           <div className="workspace-single">
             <section className="surface-card depth-panel" aria-label="Dersler">
               <header className="depth-head">
-                <h1 style={{ margin: 0, fontSize: 21 }}>Dersler</h1>
-                <span>Bir ders seç, kendi patikası açılsın</span>
+                <h1 style={{ margin: 0, fontSize: 21 }}>{pathView === 'plan' ? '36 Haftalık Plan' : 'Dersler'}</h1>
+                <div className="goal-options" role="group" aria-label="Görünüm">
+                  <button type="button" aria-pressed={pathView === 'dersler'} onClick={() => setPathView('dersler')}>
+                    Dersler
+                  </button>
+                  <button type="button" aria-pressed={pathView === 'plan'} onClick={() => setPathView('plan')}>
+                    36 hafta
+                  </button>
+                </div>
               </header>
-              <SubjectList completedUnits={state.completedUnits} onOpenSubject={openSubjectPath} />
+              {pathView === 'plan' ? (
+                <WeeklyPlan
+                  completedUnits={state.completedUnits}
+                  lockedIds={lockedIds}
+                  online={online}
+                  onOpenUnit={(unit) => {
+                    setActiveSubjectId(unit.subject);
+                    setHubUnit(unit);
+                    window.scrollTo(0, 0);
+                  }}
+                />
+              ) : (
+                <SubjectList completedUnits={state.completedUnits} onOpenSubject={openSubjectPath} />
+              )}
             </section>
           </div>
         )}
@@ -1057,6 +1099,7 @@ function AppContent() {
                   }
                   onStartTest={(no) => startHubTest(hubUnit, no)}
                   onStartReview={(qs) => startHubReview(hubUnit, qs)}
+                  onStartPractice={(qs) => startPractice(hubUnit, qs)}
                   placement={unitPlacement(state.placement, hubUnit)}
                   onSavePlacement={(level, correct, total) =>
                     setState((prev) => ({ ...prev, placement: withUnitResult(prev.placement, hubUnit, level, correct, total) }))
@@ -1119,6 +1162,7 @@ function AppContent() {
         )}
 
         {navTab === 'karne' && (
+          <>
           <ReportCard
             studentName={state.studentName}
             progress={state}
@@ -1133,8 +1177,18 @@ function AppContent() {
             onStartPlacement={setPlacementSubject}
             lockedIds={lockedIds}
           />
+          <BadgeList state={state} />
+          </>
         )}
       </main>
+
+      <div className="toast-area" aria-live="polite">
+        {toast && !activeUnitModal && (
+          <button type="button" className="toast animate-pop-in" onClick={() => setToast(null)}>
+            <Sparkles size={16} aria-hidden="true" /> {toast}
+          </button>
+        )}
+      </div>
 
       {/* Lesson Summary & Mini Quiz Modal */}
       {activeUnitModal && (
@@ -1154,7 +1208,8 @@ function AppContent() {
           onCompleteUnit={handleCompleteUnit}
           testNo={lessonTestNo ?? undefined}
           skipSummary={lessonTestNo !== null}
-          reviewQuestions={reviewQuestions ?? undefined}
+          custom={customLesson ?? undefined}
+          onCompletePractice={handleCompletePractice}
         />
       )}
 
@@ -1284,10 +1339,121 @@ function AppContent() {
 
 export default App;
 
+interface Session {
+  ready: boolean;
+  online: boolean;
+  account: Account | null;
+  /** Giriş ekranını öğrenci açtı ya da oturum kapandı */
+  authOpen: boolean;
+  notice: string | null;
+}
+
+/** Oturumu açar, kaydı getirir; uygulamanın kendisi AppContent'tedir. */
 export function App() {
+  const [session, setSession] = useState<Session>({
+    ready: false,
+    online: false,
+    account: null,
+    authOpen: false,
+    notice: null,
+  });
+  const [guestOk, setGuestOk] = useState(() => localStorage.getItem(GUEST_OK_KEY) === '1');
+
+  useEffect(() => {
+    let active = true;
+    const start = async (): Promise<Partial<Session>> => {
+      const known = readAccount();
+      try {
+        const { user } = await api.me();
+        if (user) {
+          writeAccount(user);
+          return { online: true, account: await openAccount(user) };
+        }
+        writeAccount(null);
+        // Oturumun süresi dolmuş: kayıt bu cihazda duruyor, yeniden girince birleşir
+        return known
+          ? { online: true, authOpen: true, notice: 'Oturumunun süresi doldu. Yeniden giriş yap, kaldığın yerden devam et.' }
+          : { online: true };
+      } catch {
+        // Sunucu yok ya da ulaşılamıyor: bilinen hesap varsa bu cihazdaki kaydıyla açılır
+        return { online: false, account: known ? openOffline(known) : null };
+      }
+    };
+    void start().then((result) => {
+      if (active) setSession((prev) => ({ ...prev, ...result, ready: true }));
+    });
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  const enter = async (user: Account['user']) => {
+    writeAccount(user);
+    const account = await openAccount(user);
+    window.scrollTo(0, 0);
+    setSession({ ready: true, online: true, account, authOpen: false, notice: null });
+  };
+
+  const onSessionEnd = useCallback(() => {
+    writeAccount(null);
+    setSession((prev) => ({
+      ...prev,
+      account: null,
+      authOpen: true,
+      notice: 'Oturumun kapandı. Yeniden giriş yap, kaldığın yerden devam et.',
+    }));
+  }, []);
+
+  const signOut = async (flush: () => Promise<void>) => {
+    const id = session.account?.user.id;
+    if (!id || !window.confirm('Hesabından çıkmak istiyor musun? İlerlemen hesabında kayıtlı kalır.')) return;
+    await flush();
+    try {
+      await api.logout();
+    } catch (e) {
+      window.alert(e instanceof ApiError ? e.message : 'Çıkış yapılamadı.');
+      return;
+    }
+    writeAccount(null);
+    // Ortak bilgisayarda kayıt geride kalmasın; gönderilememiş değişiklik varsa kalır ve sonra birleşir
+    if (!isPending(id)) removeState(id);
+    setSession((prev) => ({ ...prev, account: null, authOpen: true, notice: null }));
+  };
+
+  if (!session.ready) return <div className="app-loading" role="status" aria-label="Yükleniyor" />;
+
+  const { account, online, authOpen, notice } = session;
+  const showAuth = !account && (authOpen || (online && !guestOk));
   return (
     <>
-      <AppContent />
+      <AppContent
+        key={account?.user.id ?? 'misafir'}
+        account={account}
+        online={online}
+        authForced={authOpen}
+        authScreen={
+          showAuth && (
+            <AuthScreen
+              notice={notice}
+              hasGuestProgress={loadState(null).hatched}
+              onLogin={async (email, password) => enter((await api.login(email, password)).user)}
+              onRegister={async (name, email, password) => {
+                const { user } = await api.register(name, email, password);
+                moveGuestToAccount(user);
+                await enter(user);
+              }}
+              onGuest={() => {
+                localStorage.setItem(GUEST_OK_KEY, '1');
+                setGuestOk(true);
+                setSession((prev) => ({ ...prev, authOpen: false, notice: null }));
+              }}
+            />
+          )
+        }
+        onSignIn={() => setSession((prev) => ({ ...prev, authOpen: true }))}
+        onSignOut={(flush) => void signOut(flush)}
+        onSessionEnd={onSessionEnd}
+      />
       <WaterHost />
     </>
   );

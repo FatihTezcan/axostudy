@@ -29,6 +29,8 @@ interface HomeViewProps {
   onReadNotes: (unit: CurriculumUnit) => void;
   onClaimAssignment: (assignment: GroupAssignment) => void;
   onStartPlacement: (subject: SubjectId) => void;
+  /** Seri, günlük hedef ve hata tekrarı */
+  goalPanel: React.ReactNode;
 }
 
 export const HomeView: React.FC<HomeViewProps> = ({
@@ -47,6 +49,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
   onReadNotes,
   onClaimAssignment,
   onStartPlacement,
+  goalPanel,
 }) => {
   const stage = getGrowthStage(state.growthXp);
   const speciesInfo = SPECIES_MAP[state.species];
@@ -103,6 +106,8 @@ export const HomeView: React.FC<HomeViewProps> = ({
           </div>
         </div>
       </section>
+
+      {goalPanel}
 
       {/* Yumurta çatladıktan sonra: hiç seviye sınavı çözülmediyse önce nereden başlanacağını bulalım */}
       {Object.keys(state.placement).length === 0 && (

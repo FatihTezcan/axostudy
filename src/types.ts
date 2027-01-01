@@ -26,6 +26,12 @@ export interface SpeciesInfo {
 
 export interface QuizQuestion {
   id: string;
+  /** Soru tipi; yazılmamışsa çoktan seçmeli */
+  kind?: 'dogru-yanlis' | 'bosluk' | 'eslestirme';
+  /** Boşluk doldurma: kabul edilen cevaplar, ilki asıl cevap */
+  accepted?: string[];
+  /** Eşleştirme: doğru çiftler (sol, sağ) */
+  pairs?: [string, string][];
   prompt: string;
   options: string[];
   correctIndex: number;
@@ -211,6 +217,38 @@ export interface PlayerState {
   eggsGivenBySubject: Partial<Record<SubjectId, number>>;
   /** Seviye belirleme sonuçları (ders başına) */
   placement: Partial<Record<SubjectId, PlacementResult>>;
+  /** Gün → o gün kazanılan XP. Toplam XP ve haftalık lig puanı buradan hesaplanır. */
+  xpByDay: Record<string, number>;
+  /** Günlük XP hedefi */
+  dailyGoal: number;
+  /** Hedefe ulaşılan günler */
+  goalDays: string[];
+  /** Serinin sayıldığı son çalışma günü; hiç çalışılmadıysa null */
+  lastStudyDate: string | null;
+  /** Eldeki seri dondurma hakkı */
+  freezes: number;
+  /** Dondurmayla korunan günler */
+  frozenDays: string[];
+  /** Hatalı sorular ve aralıklı tekrar günleri (soru kimliği → plan) */
+  reviews: Record<string, ReviewPlan>;
+  /** Tekrar gününde ilk seferde doğru çözülen hata sayısı */
+  fixedMistakes: number;
+  /** Üç tekrarı da geçip öğrenilmiş sayılan soru sayısı */
+  learnedCount: number;
+  /** Bütün soruları ilk denemede bilinen test sayısı */
+  perfectTests: number;
+  /** Bugün bitirme puanı alınan testler; aynı test gün içinde bir kez puan verir */
+  testBonuses: { day: string; tests: string[] };
+  /** Rozet → kazanıldığı gün */
+  badges: Record<string, string>;
+}
+
+/** Aralıklı tekrar: adım 0 ertesi gün, 1 üç gün sonra, 2 bir hafta sonra. */
+export interface ReviewPlan {
+  unitId: string;
+  step: 0 | 1 | 2;
+  /** YYYY-MM-DD */
+  due: string;
 }
 
 /* ---- Öğretmen paneli / gruplar ---- */

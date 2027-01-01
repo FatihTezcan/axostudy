@@ -1298,10 +1298,6 @@ body::before {
 }
 
 /* ===== Üst menü: masaüstünde üstte, telefonda alt sekme çubuğu ===== */
-.nav-short {
-  display: none;
-}
-
 .brand-sub {
   white-space: nowrap;
 }
@@ -1341,19 +1337,13 @@ body::before {
   }
 }
 
-/* 1240px altında uzun etiketler (Su Patikası, Fen Laboratuvarı...) kısa olur */
+/* 1240px altında menü sıkışır, simgeler gizlenir */
 @media (max-width: 1240px) {
   .top-nav {
     gap: 2px;
   }
   .top-nav-btn {
     padding: 7px 11px !important;
-  }
-  .nav-long {
-    display: none;
-  }
-  .nav-short {
-    display: inline;
   }
   .top-nav {
     flex-wrap: nowrap;
@@ -1398,12 +1388,6 @@ body::before {
     display: block;
     width: 21px;
     height: 21px;
-  }
-  .nav-long {
-    display: none;
-  }
-  .nav-short {
-    display: inline;
   }
   .main-canvas {
     padding-bottom: 96px;
@@ -2468,8 +2452,8 @@ body::before {
   }
 }
 
-/* 320px telefonda üst çubuk sığsın: logo yazısı kalkar, aksolotl kalır */
-@media (max-width: 360px) {
+/* Telefonda üst çubuk sığsın: logo yazısı kalkar, aksolotl kalır */
+@media (max-width: 430px) {
   .top-bar .brand-mark-bubble {
     display: none;
   }
@@ -4449,4 +4433,681 @@ button .rich-img,
 .name-confirm-edit {
   display: inline-flex; align-items: center; gap: 4px; padding: 4px 10px; border-radius: 999px;
   border: 1px solid currentColor; background: transparent; color: var(--ink-secondary); font-size: 12.5px; font-weight: 700;
+}
+
+/* ===== Seri, günlük hedef, hata tekrarı ===== */
+.goal-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+.goal-card {
+  padding: 22px 26px;
+}
+.goal-card h2 {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 0;
+  font-size: 21px;
+  line-height: 1.2;
+}
+.goal-card h2 svg {
+  flex-shrink: 0;
+  color: var(--brand-teal);
+}
+.goal-card h2 svg.goal-flame {
+  color: var(--accent-coral);
+}
+.goal-card p {
+  margin: 4px 0 0;
+  font-size: 14.5px;
+  color: var(--ink-secondary);
+}
+.streak-week {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px;
+  max-width: 380px;
+  margin: 16px 0;
+  padding: 0;
+  list-style: none;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink-muted);
+}
+.streak-dot {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  margin: 0 auto 4px;
+  border: 2px dashed var(--border-strong);
+  border-radius: 50%;
+}
+.streak-week .is-on .streak-dot {
+  border: 0;
+  background: var(--accent-coral);
+  color: #ffffff;
+}
+.streak-week .is-frozen .streak-dot {
+  border: 2px solid #7fb6ff;
+  background: #e3efff;
+  color: #2a5db0;
+}
+.freeze-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border-hairline);
+  font-size: 14px;
+}
+.freeze-row svg {
+  vertical-align: -3px;
+  color: #2a5db0;
+}
+.freeze-row small {
+  display: block;
+  font-size: 12.5px;
+  color: var(--ink-muted);
+}
+.goal-bar-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 16px 0;
+}
+.goal-bar-row .report-bar {
+  flex: 1;
+}
+.goal-options,
+.auth-tabs {
+  display: flex;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 999px;
+  background: var(--bg-subtle);
+}
+.goal-options button,
+.auth-tabs button {
+  flex: 1;
+  padding: 8px 12px;
+  border: 0;
+  border-radius: 999px;
+  background: none;
+  color: var(--ink-secondary);
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.goal-options small {
+  font-weight: 500;
+}
+.goal-options button[aria-pressed='true'],
+.auth-tabs button[aria-pressed='true'] {
+  background: #ffffff;
+  color: var(--ink-primary);
+  box-shadow: 0 1px 4px rgba(10, 42, 51, 0.18);
+}
+.goal-options button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.goal-card .goal-level {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 16px;
+  font-size: 13.5px;
+}
+.goal-level .report-bar {
+  flex: 1;
+  min-width: 40px;
+}
+.goal-level .report-bar i {
+  background: var(--accent-amber);
+}
+.review-card {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+.review-card.is-due {
+  background: #fff8ec;
+}
+
+/* ===== Yeni soru tipleri ===== */
+.fill-blank {
+  display: flex;
+  gap: 10px;
+}
+.fill-blank .field-input {
+  flex: 1;
+  padding: 12px 15px;
+  border-width: 1.5px;
+  font-size: 16px;
+  font-weight: 700;
+}
+.fill-blank .is-right {
+  border-color: var(--accent-sage);
+  background: var(--accent-sage-soft);
+}
+.fill-blank .is-wrong {
+  border-color: #df9b62;
+  background: #fff5eb;
+}
+.match-help {
+  margin: 0 0 10px;
+  font-size: 13.5px;
+  color: var(--ink-secondary);
+}
+.match-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.match-grid > div {
+  display: grid;
+  grid-auto-rows: 1fr;
+  gap: 9px;
+}
+.match-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 50px;
+  padding: 9px 13px;
+  border: 1.5px solid var(--border-hairline);
+  border-radius: 14px;
+  background: #ffffff;
+  color: var(--ink-primary);
+  font-size: 14px;
+  font-weight: 700;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.match-box.is-selected {
+  border-color: var(--brand-teal);
+  background: var(--brand-teal-soft);
+}
+.match-box.is-wrong {
+  border-color: #df9b62;
+  background: #fff5eb;
+}
+.match-box.is-done {
+  border-color: var(--pair);
+  color: var(--pair);
+  cursor: default;
+}
+.match-no {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  flex-shrink: 0;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: var(--pair);
+  color: #ffffff;
+  font-size: 12px;
+}
+.hub-mixed {
+  margin-top: 10px;
+}
+
+/* ===== Rozetler ===== */
+.badge-panel {
+  max-width: 820px;
+  margin: 18px auto 0;
+  padding: 22px 24px;
+}
+.badge-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 20px 12px;
+  margin: 18px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.badge-grid li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  font-size: 15px;
+}
+.badge-icon {
+  display: grid;
+  place-items: center;
+  width: 58px;
+  height: 58px;
+  margin-bottom: 8px;
+  border: 2px dashed var(--border-strong);
+  border-radius: 50%;
+  color: var(--ink-muted);
+}
+.badge-grid .is-earned .badge-icon {
+  border: 3px solid #f2b441;
+  background: var(--accent-amber-soft);
+  color: #8a5a0b;
+}
+.badge-text {
+  font-size: 13px;
+  color: var(--ink-secondary);
+}
+.badge-grid small {
+  margin-top: 2px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink-muted);
+}
+.badge-grid .is-earned small {
+  color: #8a5a0b;
+}
+
+/* ===== Haftalık lig ===== */
+.league,
+.league-empty {
+  max-width: 680px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 24px 26px;
+}
+.league-empty {
+  text-align: center;
+}
+.league-empty svg,
+.league-cup {
+  color: #b9772f;
+}
+.league-cup.league-1 {
+  color: #6f8593;
+}
+.league-cup.league-2 {
+  color: var(--accent-amber);
+}
+.league-cup.league-3 {
+  color: #2a8fc4;
+}
+.league-empty p {
+  max-width: 440px;
+  margin: 6px auto 18px;
+  color: var(--ink-secondary);
+}
+.league-empty p:last-child {
+  margin-bottom: 0;
+}
+.league h1,
+.league-empty h1 {
+  margin: 0;
+  font-size: 25px;
+  line-height: 1.15;
+}
+.league-head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.league-head > div {
+  flex: 1;
+  min-width: 0;
+}
+.league-head p {
+  margin: 3px 0 0;
+  font-size: 14px;
+  color: var(--ink-secondary);
+}
+.league-steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+  margin: 18px 0 14px;
+  padding: 0;
+  list-style: none;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink-muted);
+}
+.league-steps li {
+  padding-top: 8px;
+  border-top: 4px solid var(--bg-tint);
+}
+.league-steps .is-current {
+  border-color: var(--brand-teal);
+  color: var(--ink-primary);
+}
+.league-last {
+  margin: 0 0 12px;
+  font-size: 14px;
+  color: var(--ink-secondary);
+}
+.league-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.league-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 12px;
+  border-radius: 12px;
+  font-size: 15px;
+}
+.league-list li + li:not(.is-me) {
+  border-top: 1px solid var(--bg-subtle);
+}
+.league-list .is-me {
+  background: var(--brand-teal-soft);
+  font-weight: 700;
+}
+.league-rank {
+  width: 26px;
+  text-align: center;
+  font-weight: 800;
+  color: var(--ink-muted);
+}
+.league-list .is-up .league-rank {
+  color: var(--accent-sage);
+}
+.league-name {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.league-name small {
+  margin-left: 8px;
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--ink-muted);
+}
+.league-up {
+  color: var(--accent-sage);
+}
+.league-down {
+  color: #a8641e;
+}
+
+/* ===== 36 haftalık plan ===== */
+.plan-total {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 16px;
+  margin: 14px 0 18px;
+}
+.plan-total > strong {
+  font-family: var(--font-display);
+  font-size: 34px;
+  line-height: 1;
+  color: var(--brand-teal-dark);
+}
+.plan-total > div {
+  flex: 1 1 240px;
+  font-size: 14px;
+}
+.plan-total .report-bar {
+  margin-top: 5px;
+}
+.plan-weeks {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 14px;
+  margin: 0 0 12px;
+  padding: 0;
+  list-style: none;
+}
+.plan-week {
+  padding: 14px 14px 8px;
+  border: 1.5px solid var(--border-hairline);
+  border-radius: 16px;
+  background: #ffffff;
+}
+.plan-week.is-now {
+  border-color: var(--brand-teal);
+  box-shadow: 0 0 0 2px var(--brand-teal);
+}
+.plan-week.is-locked {
+  background: var(--bg-subtle);
+}
+.plan-week.is-done {
+  border-color: #8fd3b2;
+  background: var(--accent-sage-soft);
+}
+.plan-week header {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 9px;
+}
+.plan-week h3 {
+  margin: 0;
+  font-size: 16px;
+}
+.plan-no {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--brand-teal);
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 800;
+}
+.plan-week.is-locked .plan-no {
+  background: #7d9aa1;
+}
+.plan-week.is-done .plan-no {
+  background: var(--accent-sage);
+}
+.plan-now {
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: var(--accent-coral-soft);
+  color: #a8324f;
+  font-size: 12px;
+  font-weight: 700;
+}
+.plan-state {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: auto;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--ink-muted);
+}
+.plan-week ul {
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.plan-week li button {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: 100%;
+  padding: 6px;
+  border: 0;
+  border-radius: 10px;
+  background: none;
+  color: var(--ink-primary);
+  font-size: 13.5px;
+  line-height: 1.3;
+  text-align: left;
+}
+.plan-week li button > span {
+  flex: 1;
+  min-width: 0;
+}
+.plan-week li button > svg {
+  flex-shrink: 0;
+  color: var(--ink-muted);
+}
+.plan-week small {
+  display: block;
+  font-size: 12px;
+  color: var(--ink-muted);
+}
+.plan-week li button:disabled {
+  cursor: default;
+}
+.plan-week li button:not(:disabled):hover {
+  background: rgba(20, 128, 138, 0.1);
+}
+
+/* ===== Giriş ve kayıt ===== */
+.auth-panel {
+  max-width: 460px;
+  margin: 0 auto;
+}
+.auth-panel .welcome-sub {
+  margin-bottom: 16px;
+}
+.auth-panel .auth-tabs {
+  background: #dff1ee;
+}
+.auth-notice {
+  margin: 0 0 14px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: #fff0cc;
+  color: #6f4714;
+  font-size: 14px;
+}
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin: 18px 0 14px;
+}
+.auth-form label {
+  font-size: 14px;
+  font-weight: 700;
+}
+.auth-form .field-input {
+  margin-top: 5px;
+  padding: 11px 14px;
+  font-size: 16px;
+  font-weight: 400;
+}
+.auth-form small {
+  display: block;
+  margin-top: 4px;
+  font-weight: 400;
+  color: #416571;
+}
+.auth-form .btn-primary {
+  padding: 12px 20px;
+}
+.form-error {
+  margin: 0;
+  padding: 9px 13px;
+  border-radius: 12px;
+  background: #fff5eb;
+  border: 1px solid #df9b62;
+  color: #7a430f;
+  font-size: 14px;
+}
+.auth-guest {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  border: 0;
+  border-radius: 999px;
+  background: none;
+  color: var(--brand-teal-dark);
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.auth-panel .welcome-note {
+  margin-top: 4px;
+  text-align: center;
+}
+.account-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border: 1px solid var(--border-hairline);
+  border-radius: 999px;
+  background: #ffffff;
+  color: #2e5560;
+}
+.app-loading {
+  min-height: 100vh;
+}
+
+/* ===== Kısa bildirim ===== */
+.toast-area {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 24px;
+  z-index: 70;
+  display: flex;
+  justify-content: center;
+  padding: 0 16px;
+  pointer-events: none;
+}
+.toast {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  border: 0;
+  border-radius: 20px;
+  background: #fff0cc;
+  color: #5f3d08;
+  box-shadow: 0 10px 30px rgba(0, 10, 14, 0.45);
+  font-size: 15px;
+  font-weight: 700;
+  text-align: left;
+  pointer-events: auto;
+}
+.toast svg {
+  flex-shrink: 0;
+}
+
+@media (max-width: 760px) {
+  .goal-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+  .goal-card,
+  .league,
+  .league-empty,
+  .badge-panel {
+    padding: 18px 16px;
+  }
+  .goal-options small {
+    display: block;
+  }
+  .goal-options {
+    border-radius: 18px;
+  }
+  .goal-options button {
+    border-radius: 14px;
+  }
+  .fill-blank {
+    flex-direction: column;
+  }
+  .toast-area {
+    bottom: 86px;
+  }
+  .top-nav {
+    grid-template-columns: repeat(6, 1fr);
+  }
 }
